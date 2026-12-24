@@ -1,0 +1,118 @@
+version: 0.1
+title: "Einer ist's, an dem wir hangen"
+default_language: de
+tags:
+  author: "Albert Knapp (1824)"
+  composer: "Hans Sachs (1513), Philipp Nicolai (1599)"
+  melody: "Wachet auf, ruft uns die Stimme"
+  reference.de-eg: "256"
+  reference.de-gl: "351"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 214 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2 |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2.
+      c4 | g2. d4:m c4 g4 c2 | s4
+      c4 g2. f4 c4 g4 | a2:m
+      d4:m c4 f2 c2 |
+      c2 f4 d4:m a2:m f4 c4 | g2 c2
+      e2:m a4:m e4:m | f4 c4 f4 g4 c1
+  - type: voice
+    number: 1
+    content: |
+      c2 e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 |
+      c e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 r4
+      g' | g2. f4 e d c2 | r4
+      g' g2. f4 e d | c2
+      d4 e f2 e |
+      g a4 b c2 c4 e | d2 c
+      g c4 g | a e f d c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ei -- ner ists, an dem wir han -- gen,
+      der für uns in den Tod ge -- gan -- gen
+      und uns er -- kauft mit sei -- nem Blut.
+      Uns -- re Lei -- ber, uns -- re Her -- zen
+      ge -- hö -- ren dir, o Mann der Schmer -- zen;
+      in dei -- ner Lie -- be ruht sich’s gut.
+      Nimm uns zum Ei -- gen -- tum,
+      be -- rei -- te dir zum Ruhm
+      dei -- ne Kin -- der.
+      Ver -- birg uns nicht das Gna -- den -- licht
+      von dei -- nem heil -- gen An -- ge -- sicht.
+  - type: lyrics
+    number: 2
+    content: |
+      Nicht wir ha -- ben dich er -- wäh -- let,
+      du selbst hast uns -- re Zahl ge -- zäh -- let
+      nach dei -- nem ew -- gen Gna -- den -- rat;
+      uns -- re Kraft ist schwach und nich -- tig,
+      und kei -- ner ist zum Wer -- ke tüch -- tig,
+      der nicht von dir die Stär -- ke hat.
+      Drum brich den eig -- nen Sinn,
+      denn Ar -- mut ist Ge -- winn
+      für den Him -- mel;
+      wer in sich schwach, folgt, Herr, dir nach
+      und trägt mit Eh -- ren dei -- ne Schmach.
+  - type: lyrics
+    number: 3
+    content: |
+      O Herr Je -- su, Eh -- ren -- kö -- nig,
+      die Ernt ist groß, der Schnit -- ter we -- nig,
+      drum sen -- de treu -- e Zeu -- gen aus.
+      Send auch uns hi -- naus in Gna -- den,
+      viel ar -- me Gäs -- te dir zu la -- den
+      zum Mahl in dei -- nes Va -- ters Haus.
+      Wohl dem, den dei -- ne Wahl
+      be -- ruft zum A -- bend -- mahl
+      im Reich Got -- tes!
+      Da ruht der Streit, da währt die Freud
+      heut, ges -- tern und in E -- wig -- keit.
+  - type: lyrics
+    number: 4
+    content: |
+      Sieh auf dei -- ne Mil -- li -- o -- nen,
+      die noch im To -- des -- schat -- ten woh -- nen,
+      von dei -- nem Him -- mel -- rei -- che fern.
+      Seit Jahr -- tau -- sen -- den ist ih -- nen
+      kein E -- van -- ge -- li -- um er -- schie -- nen,
+      kein gna -- den -- rei -- cher Mor -- gens -- tern.
+      Glanz der Ge -- rech -- tig -- keit,
+      geh auf, denn es ist Zeit!
+      Komm, Herr Je -- su,
+      zieh uns vo -- ran und mach uns Bahn,
+      gib dei -- ne Tü -- ren auf -- ge -- tan.
+  - type: lyrics
+    number: 5
+    content: |
+      Hei -- land, dei -- ne größ -- ten Din -- ge
+      be -- gin -- nest du still und ge -- rin -- ge.
+      Was sind wir Ar -- men, Herr, vor dir?
+      A -- ber du wirst für uns strei -- ten
+      und uns mit dei -- nen Au -- gen lei -- ten;
+      auf dei -- ne Kraft ver -- trau -- en wir.
+      Dein Senf -- korn, arm und klein,
+      wächst o -- hne gro -- ßen Schein
+      doch zum Bau -- me,
+      weil du, Herr Christ, sein Hü -- ter bist,
+      dem es von Gott ver -- trau -- et ist.

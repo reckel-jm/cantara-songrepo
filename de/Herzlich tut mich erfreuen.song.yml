@@ -1,0 +1,139 @@
+version: 0.1
+title: "Herzlich tut mich erfreuen"
+default_language: de
+tags:
+  author: "Johann Walter (1552)"
+  composer: "16. Jahrhundert Geistlich (1552)"
+  reference.de-eg: "148"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 097 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 b4:m g4 d4 b4:m a2 d2 |
+      b2:m fis2:m a4 b2:m a4 d2. |
+      b4:m a4 e4 a4 fis4:m b2:m a2 |
+      e4:m fis2:m b4:m g4 a4 d2. |
+      d4 a4 d4 e4:m b4:m g2 d2 |
+      g2 d2 b4:m a2 e4:m a2 |
+      e2:m fis4:m d4 e4:m fis4:m g2 d2 |
+      g2 a2 b4:m g2 a4 d1
+  - type: voice
+    number: 1
+    content: |
+      d4 d d fis d a'2 a |
+      d cis a4 b2 a4 fis2 r4 |
+      d a' b cis a d2 cis |
+      b4 a2 fis4 g e d2 r4 |
+      d a' a g fis g2 fis |
+      d fis b4 a2 g4 e2 |
+      b' a4 a g fis d2 fis |
+      b a fis4 g2 e4 d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herz -- lich tut mich er -- freu -- en
+      die lie -- be Som -- mer -- zeit,
+      wenn Gott wird schön er -- neu -- en
+      al -- les zur E -- wig -- keit.
+      Den Him -- mel und die Er -- de
+      wird Gott neu schaf -- fen gar,
+      all Kre -- a -- tur soll wer -- den
+      ganz herr -- lich, schön und klar.
+  - type: lyrics
+    number: 2
+    content: |
+      Kein Zung kann je er -- rei -- chen
+      die e -- wig Schön -- heit groß;
+      man kann’s mit nichts ver -- glei -- chen,
+      die Wort sind viel zu bloß.
+      Drum müs -- sen wir solchs spa -- ren
+      bis an den Jüngs -- ten Tag;
+      dann wol -- len wir er -- fah -- ren,
+      was Gott ist und ver -- mag.
+  - type: lyrics
+    number: 3
+    content: |
+      Da wer -- den wir mit Freu -- den
+      den Hei -- land schau -- en an,
+      der durch sein Blut und Lei -- den
+      den Him -- mel auf -- ge -- tan,
+      die lie -- ben Pa -- tri -- ar -- chen,
+      Pro -- phe -- ten all -- zu -- mal,
+      die Märt’ -- rer und A -- po -- stel
+      bei ihm in gro -- ßer Zahl.
+  - type: lyrics
+    number: 4
+    content: |
+      Al -- so wird Gott er -- lö -- sen
+      uns gar von al -- ler Not,
+      vom Teu -- fel, al -- lem Bö -- sen,
+      von Trüb -- sal, Angst und Spott,
+      von Trau -- ern, Weh und Kla -- gen,
+      von Krank -- heit, Schmerz und Leid,
+      von Schwer -- mut, Sorg und Za -- gen,
+      von al -- ler bö -- sen Zeit.
+  - type: lyrics
+    number: 5
+    content: |
+      Er wird uns fröh -- lich lei -- ten
+      ins e -- wig Pa -- ra -- deis,
+      die Hoch -- zeit zu be -- rei -- ten
+      zu sei -- nem Lob und Preis.
+      Da wird sein Freud und Won -- ne
+      in rech -- ter Lieb und Treu
+      aus Got -- tes Schatz und Bron -- ne
+      und täg -- lich wer -- den neu.
+  - type: lyrics
+    number: 6
+    content: |
+      Da wird man hö -- ren klin -- gen
+      die rech -- ten Sai -- ten -- spiel,
+      die Mu -- sik -- kunst wird brin -- gen
+      in Gott der Freu -- den viel,
+      die En -- gel wer -- den sin -- gen,
+      all Heil -- gen Got -- tes gleich
+      mit him -- me -- li -- schen Zun -- gen
+      e -- wig in Got -- tes Reich.
+  - type: lyrics
+    number: 7
+    content: |
+      Mit Gott wir wer -- den hal -- ten
+      das e -- wig A -- bend -- mahl,
+      die Speis wird nicht ver -- al -- ten
+      auf Got -- tes Tisch und Saal;
+      wir wer -- den Früch -- te es -- sen
+      vom Baum des Le -- bens stets,
+      vom Brunn der Le -- bens -- flüs -- se
+      trin -- ken zu -- gleich mit Gott.
+  - type: lyrics
+    number: 8
+    content: |
+      Wir wer -- den stets mit Schal -- le
+      vor Got -- tes Stuhl und Thron
+      mit Freu -- den sin -- gen al -- le
+      ein neu -- es Lied gar schön:
+      "Lob, Ehr, Preis, Kraft und Stär -- ke
+      Gott Va -- ter und dem Sohn,
+      des Heil -- gen Geis -- tes Wer -- ke
+      sei Lob und Dank ge -- tan."
+  - type: lyrics
+    number: 9
+    content: |
+      Ach Herr, durch dei -- ne Gü -- te
+      führ mich auf rech -- ter Bahn;
+      Herr Christ, mich wohl be -- hü -- te,
+      sonst möcht ich ir -- re -- gahn.
+      Halt mich im Glau -- ben fes -- te
+      in die -- ser bö -- sen Zeit,
+      hilf, dass ich mich stets rüs -- te
+      zur ew -- gen Hoch -- zeits -- freud.

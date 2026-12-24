@@ -1,0 +1,82 @@
+version: 0.1
+title: "Die Sonn hat sich mit ihrem Glanz gewendet"
+default_language: de
+tags:
+  author: "Otto von Schwerin (1647)"
+  composer: "Guillaume Franc (1542), Loys Bourgeois (1551)"
+  reference.de-eg: "476"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 048 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m | s2 c2 f2 d2:m | a4:m e4:m f4 a4:m e2 a2:m |
+      d2:m g2 a1:m | d4:m a4:m bes4 f4 c2 f2 |
+      d2:m a2:m d2:m f2 | c2 g1:m a2:m | s4
+      d4:m a2:m d2:m a2:m | c2 f4 c4 d2:m a2 | d1:m
+  - type: voice
+    number: 1
+    content: |
+      d2 | f g a d | c4 b a c b2 a |
+      d d4 d c2 e | c4 a bes a g2 f |
+      f e4 e d2 a' | c4 c g2 bes a | r4
+      a c2 d a | c a4 g f2 e | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Die Sonn hat sich mit ih -- rem Glanz ge -- wen -- det
+      und, was sie soll, auf die -- sen Tag voll -- en -- det;
+      die dunk -- le Nacht dringt al -- lent -- hal -- ben zu,
+      bringt Men -- schen, Vieh und al -- le Welt zur Ruh.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich prei -- se dich, du Herr der Nacht und Ta -- ge,
+      dass du mich heut vor al -- ler Not und Pla -- ge
+      durch dei -- ne Gnad und hoch -- ge -- rühm -- te Macht
+      hast un -- ver -- letzt und frei hin -- durch -- ge -- bracht.
+  - type: lyrics
+    number: 3
+    content: |
+      Ver -- gib, wo ich bei Ta -- ge so ge -- le -- bet,
+      dass ich nach dem, was fins -- ter ist, ge -- stre -- bet;
+      lass al -- le Schuld durch dei -- nen Gna -- den -- schein
+      in E -- wig -- keit bei dir ver -- lo -- schen sein.
+  - type: lyrics
+    number: 4
+    content: |
+      Schaff, dass mein Geist dich un -- ge -- hin -- dert schau -- e,
+      in -- dem ich mich der trü -- ben Nacht ver -- trau -- e,
+      und dass der Leib auf die -- sen schwe -- ren Tag
+      sich sei -- ner Kraft fein sanft er -- ho -- len mag.
+  - type: lyrics
+    number: 5
+    content: |
+      Ver -- gön -- ne, dass der lie -- ben En -- gel Scha -- ren
+      mich vor der Macht der Fins -- ter -- nis be -- wah -- ren,
+      auf dass ich vor der List und Ty -- ran -- nei
+      der ar -- gen Welt im Schla -- fen si -- cher sei.
+  - type: lyrics
+    number: 6
+    content: |
+      Herr, wenn mich wird die lan -- ge Nacht be -- de -- cken
+      und in die Ruh des tie -- fen Gra -- bes ste -- cken,
+      so bli -- cke mich mit dei -- nen Au -- gen an,
+      da -- raus ich Licht im To -- de neh -- men kann,
+  - type: lyrics
+    number: 7
+    content: |
+      und lass her -- nach zu -- gleich mit al -- len From -- men
+      mich zu dem Glanz des an -- dern Le -- bens kom -- men,
+      da du uns hast den gro -- ßen Tag be -- stimmt,
+      dem kei -- ne Nacht sein Licht und Klar -- heit nimmt.

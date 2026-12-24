@@ -1,0 +1,73 @@
+version: 0.1
+title: "Jesu, geh voran auf der Lebensbahn"
+default_language: de
+tags:
+  author: "Nikolaus Ludwig Graf von Zinzendorf (1725), Christian Gregor (1778)"
+  composer: "Adam Drese (1698)"
+  reference.de-eg: "391"
+  reference.de-gl: "206"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 126 (CC BY 4.0)"
+score:
+  key: g major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 e4:m | d2. |
+      g2 d4 | g2. |
+      g4 d4 a4:m | g2 d4 |
+      e4:m g4 d4 | e2:m b4 |
+      e4:m d4 e4:m | d2. |
+      g2 d4 | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'8 g fis4 g | a2 r4 |
+      g8 a b4 a | g2 r4 |
+      b8 c d4 c | b8 a b4 a |
+      g8 a b4 a | g8 fis g4 fis |
+      g8 g fis4 g | a2 r4 |
+      g8 a b4 a | g2 r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus, geh vo -- ran
+      auf der Le -- bens -- bahn!
+      Und wir wol -- len nicht ver -- wei -- len,
+      dir ge -- treu -- lich nach -- zu -- ei -- len;
+      führ uns an der Hand
+      bis ins Va -- ter -- land.
+  - type: lyrics
+    number: 2
+    content: |
+      Soll’s uns hart er -- gehn,
+      lass uns fes -- te stehn
+      und auch in den schwers -- ten Ta -- gen
+      nie -- mals ü -- ber Las -- ten kla -- gen;
+      denn durch Trüb -- sal hier
+      geht der Weg zu dir.
+  - type: lyrics
+    number: 3
+    content: |
+      Rüh -- ret eig -- ner Schmerz
+      ir -- gend un -- ser Herz,
+      küm -- mert uns ein frem -- des Lei -- den,
+      o so gib Ge -- duld zu bei -- den;
+      rich -- te un -- sern Sinn
+      auf das En -- de hin.
+  - type: lyrics
+    number: 4
+    content: |
+      Ord -- ne un -- sern Gang,
+      Je -- su, le -- bens -- lang.
+      Führst du uns durch rau -- he We -- ge,
+      gib uns auch die nöt’ -- ge Pfle -- ge;
+      tu uns nach dem Lauf
+      dei -- ne Tü -- re auf.

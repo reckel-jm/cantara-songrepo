@@ -1,0 +1,96 @@
+version: 0.1
+title: "Freuet euch, ihr Christen alle"
+default_language: de
+tags:
+  author: "Christian Keimann (1645)"
+  composer: "Andreas Hammerschmidt (1646)"
+  reference.de-eg: "34"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 056 (CC BY 4.0)"
+score:
+  key: d minor
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m g4:m d4:m | a4:m a4:7 d2:m |
+      d4:m c4 f2 | c2 f2 |
+      a4 d4:m g4:m d4:m | g4:m a4 d2:m |
+      d4:m d4:7 g2:m | c2 f2 |
+      bes4 f4 g2:m | c4:m d4 g2:m |
+      a4 d4:m e4:m d4:m | g4:m a4 d2:m
+  - type: voice
+    number: 1
+    content: |
+      a'4 a g f | e e d d |
+      f g a a | g g f2 |
+      e4 f g f | e e d2 |
+      a'4 a bes bes | g g a a |
+      f f bes bes | a a g2 |
+      e4 f g f | e e d2
+  - type: lyrics
+    number: 1
+    content: |
+      Freu -- et euch, ihr Chris -- ten al -- le,
+      freu -- e sich, wer im -- mer kann;
+      Gott hat viel an uns ge -- tan.
+      Freu -- et euch mit gro -- ßem Schal -- le,
+      dass er uns so hoch -- ge -- acht,
+      sich mit uns be -- freundt ge -- macht.
+  - type: lyrics
+    number: 2
+    content: |
+      Sie -- he, sie -- he, mei -- ne See -- le,
+      wie dein Hei -- land kommt zu dir,
+      brennt in Lie -- be für und für,
+      dass er in der Krip -- pen Höh -- le
+      har -- te lie -- get dir zu -- gut,
+      dich zu lö -- sen durch sein Blut.
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- su, wie soll ich dir dan -- ken?
+      Ich be -- ken -- ne, dass von dir
+      mei -- ne Se -- lig -- keit her -- rührt.
+      So lass mich von dir nicht wan -- ken,
+      nimm mich dir zu ei -- gen hin,
+      so emp -- fin -- det Herz und Sinn.
+  - type: lyrics
+    number: 4
+    content: |
+      Je -- su, nimm dich dei -- ner Glie -- der
+      fer -- ner noch in Gna -- den an;
+      schen -- ke, was man bit -- ten kann,
+      zu er -- qui -- cken dei -- ne Brü -- der;
+      gib der gan -- zen Chris -- ten -- schar
+      Frie -- den und ein se -- ligs Jahr.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m a2:m | e4:m e4:7 a2:m |
+      f2 g4:m f4 | c2 f2 |
+      bes4 f4 g2:m | c4 c4:7 f2 |
+      f4 a4:7 d4:m bes4 | g4:m a4:7 d2:m
+  - type: voice
+    number: 1
+    content: |
+      d'4 d c c | b bes a a |
+      c c bes a | g g f f |
+      f f bes bes | g g c c |
+      a a d d | d cis d d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Freu -- de, Freu -- de ü -- ber Freu -- de:
+      Chris -- tus weh -- ret al -- lem Lei -- de.
+      Won -- ne, Won -- ne ü -- ber Won -- ne:
+      Chris -- tus ist die Gna -- den -- son -- ne.

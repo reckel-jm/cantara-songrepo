@@ -1,0 +1,55 @@
+version: 0.1
+title: "Herr, öffne mir die Herzenstür"
+default_language: de
+tags:
+  author: "Gotha (1651), Johannes Olearius (1671)"
+  composer: "vor 1643"
+  melody: "Herr Jesu Christ, dich zu uns wend"
+  reference.de-eg: "197"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 093 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | s2 c4 f2 c4 | f4 d4:m c2
+      bes2 | c2 d4:m g2:m f4 | bes4 c4 f2
+      c2 | f2 d4:m g2 c4 | f4 g4 c2
+      d2 | g2:m f4 c2 d4:m | bes4 c4 f2
+  - type: voice
+    number: 1
+    content: |
+      f2 | a c4 a2 g4 | a b c2
+      d | c a4 g2 f4 | f e f2
+      g | a a4 g2 c4 | c b c2
+      a | bes a4 g2 f4 | f e f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, öff -- ne mir die Her -- zens -- tür,
+      zieh mein Herz durch dein Wort zu dir,
+      lass mich dein Wort be -- wah -- ren rein,
+      lass mich dein Kind und Er -- be sein.
+  - type: lyrics
+    number: 2
+    content: |
+      Dein Wort be -- wegt des Her -- zens Grund,
+      dein Wort macht Leib und Seel ge -- sund,
+      dein Wort ist’s, das mein Herz er -- freut,
+      dein Wort gibt Trost und Se -- lig -- keit.
+  - type: lyrics
+    number: 3
+    content: |
+      Ehr sei dem Va -- ter und dem Sohn,
+      dem Heil -- gen Geist in ei -- nem Thron;
+      der Hei -- li -- gen Drei -- ei -- nig -- keit
+      sei Lob und Preis in E -- wig -- keit.

@@ -1,0 +1,98 @@
+version: 0.1
+title: "Wach auf, mein Herz, und singe"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1647)"
+  composer: "Nikolaus Selnecker (1587), Johann Crüger (1649)"
+  melody: "Nun laßt uns Gott dem Herren"
+  reference.de-eg: "446"
+  reference.de-gl: "470"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 169 (CC BY 4.0)"
+score:
+  key: a major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2 | fis2:m cis4:m d2 fis4:m | e2 a2
+      fis2:m | a2 b4 e2. | fis2:m e2
+      cis2:m | fis2:m a4 e2 a4 | b2 e2
+      a2 | d2 a4 b2:m fis4:m | e2 a2
+  - type: voice
+    number: 1
+    content: |
+      a'2 | a gis4 fis2 a4 | b2 a
+      a | a b4 gis2 e4 | a2 gis
+      gis | a a4 b2 cis4 | b2 b
+      cis | d cis4 b2 a4 | b2 a \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wach auf, mein Herz, und sin -- ge
+      dem Schöp -- fer al -- ler Din -- ge,
+      dem Ge -- ber al -- ler Gü -- ter,
+      dem from -- men Men -- schen -- hü -- ter.
+  - type: lyrics
+    number: 2
+    content: |
+      Heut, als die dunk -- len Schat -- ten
+      mich ganz um -- ge -- ben hat -- ten,
+      hat Sa -- tan mein be -- geh -- ret;
+      Gott a -- ber hat’s ge -- weh -- ret.
+  - type: lyrics
+    number: 3
+    content: |
+      Du sprachst: Mein Kind, nun lie -- ge;
+      trotz’ dem, der dich be -- trü -- ge;
+      schlaf wohl, lass dir nicht grau -- en,
+      du sollst die Son -- ne schau -- en.
+  - type: lyrics
+    number: 4
+    content: |
+      Dein Wort, das ist ge -- sche -- hen:
+      Ich kann das Licht noch se -- hen,
+      von Not bin ich be -- frei -- et,
+      dein Schutz hat mich er -- neu -- et.
+  - type: lyrics
+    number: 5
+    content: |
+      Du willst ein Op -- fer ha -- ben,
+      hier bring ich mei -- ne Ga -- ben:
+      mein Weih -- rauch und mein Wid -- der
+      sind mein Ge -- bet und Lie -- der.
+  - type: lyrics
+    number: 6
+    content: |
+      Die wirst du nicht ver -- schmä -- hen,
+      du kannst ins Her -- ze se -- hen,
+      denn du weißt, dass zur Ga -- be
+      ich ja nichts Bess -- res ha -- be.
+  - type: lyrics
+    number: 7
+    content: |
+      So wollst du nun voll -- en -- den
+      dein Werk an mir und sen -- den,
+      der mich an die -- sem Ta -- ge
+      auf sei -- nen Hän -- den tra -- ge.
+  - type: lyrics
+    number: 8
+    content: |
+      Sprich Ja zu mei -- nen Ta -- ten,
+      hilf selbst das Bes -- te ra -- ten;
+      den An -- fang, Mitt und En -- de,
+      ach Herr, zum Bes -- ten wen -- de.
+  - type: lyrics
+    number: 9
+    content: |
+      Mich seg -- ne, mich be -- hü -- te,
+      mein Herz sei dei -- ne Hüt -- te,
+      dein Wort sei mei -- ne Spei -- se,
+      bis ich gen Him -- mel rei -- se.

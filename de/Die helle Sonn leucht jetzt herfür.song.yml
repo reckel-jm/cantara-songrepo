@@ -1,0 +1,61 @@
+version: 0.1
+title: "Die helle Sonn leucht jetzt herfür"
+default_language: de
+tags:
+  author: "Nikolaus Herman (1560)"
+  composer: "Melchior Vulpius (1609)"
+  reference.de-eg: "437"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 045 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/2
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2. g4 | a2. g4 a4 b4:m | fis2.:m
+      d4 a4 e4 | a2 g4 b2:m a4 | d2.
+      b2:m fis4:m | g2 b4:m a2 e4:m | fis2.
+      d2 e4:m | b2:m e4:m b2:m a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d2 fis4 g | a2. d4 cis b | a2 r4
+      a a gis | a2 b4 d2 cis4 | d2 r4
+      d d cis | b2 fis4 a2 g4 | fis2 r4
+      a a g | fis2 e4 d2 cis4 | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Die hel -- le Sonn leucht’t jetzt her -- für,
+      fröh -- lich vom Schlaf auf -- ste -- hen wir;
+      Gott Lob, der uns in die -- ser Nacht
+      be -- hüt hat vor des Teu -- fels Macht.
+  - type: lyrics
+    number: 2
+    content: |
+      Herr Christ, den Tag uns auch be -- hüt
+      vor Sünd und Schand durch dei -- ne Güt,
+      und lass die lie -- ben En -- gel dein
+      uns -- re Hü -- ter und Wäch -- ter sein,
+  - type: lyrics
+    number: 3
+    content: |
+      dass un -- ser Herz in G’hor -- sam leb,
+      dein Wort und Willn nicht wi -- der -- streb,
+      dass wir dich stets vor Au -- gen han
+      in al -- lem, das wir fan -- gen an.
+  - type: lyrics
+    number: 4
+    content: |
+      Lass un -- ser Werk ge -- ra -- ten wohl,
+      was ein je -- der aus -- rich -- ten soll,
+      das uns -- re Ar -- beit, Müh und Fleiß
+      ge -- reich zu dei’m Lob, Ehr und Preis.

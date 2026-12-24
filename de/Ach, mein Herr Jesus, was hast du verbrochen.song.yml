@@ -1,0 +1,61 @@
+version: 0.1
+title: "Ach, mein Herr Jesus, was hast du verbrochen"
+default_language: de
+tags:
+  author: "Johann Heermann (1630)"
+  composer: "Guillaume Franc (1543), Johann Crüger (1640)"
+  melody: "Herzliebster Jesu, was hast du verbrochen"
+  reference.de-gl: "158"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 099 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m es4 c4:m | d2:m g2:m | es4 d4 g4:m es4 | c2:m d2 |
+      d2 g4:m f4 | bes2 g2:m | c2:m g4:m bes4 | f2 bes2 |
+      g2:m d4:m es4 | f2 g2:m | d4:m bes4 es4 f4 | c2:m d2 |
+      g2:m c4:m g4:m | d2 g2:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 g | f2 d | g4 a bes bes | c2 a |
+      a bes4 c | d2 bes | es4 es d d | c2 bes |
+      bes a4 g | f2 d | f4 f g f | es2 d |
+      d' c4 bes | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ach, mein Herr Je -- sus, was hast Du ver -- bro -- chen,
+      dass man ein solch scharf Ur -- teil hat ge -- spro -- chen?
+      Was ist die Schuld, in was für Miss -- e -- ta -- ten
+      bist Du ge -- ra -- ten?
+  - type: lyrics
+    number: 2
+    content: |
+      Du wirst ge -- gei -- ßelt und mit Dorn’ ge -- krö -- net,
+      ins An -- ge -- sicht ge -- schla -- gen und ver -- höh -- net;
+      Du wirst mit Es -- sig und mit Gall’ ge -- trän -- ket,
+      ans Kreuz ge -- hen -- ket.
+  - type: lyrics
+    number: 3
+    content: |
+      O gro -- ße Lieb’, o Lieb’ ohn’ al -- le Ma -- ßen,
+      die Dich ge -- bracht auf die -- se Mar -- ter -- stra -- ßen!
+      Ich leb -- te mit der Welt in Lust und Freu -- den,
+      und Du musst’st lei -- den!
+  - type: lyrics
+    number: 4
+    content: |
+      Wie wun -- der -- bar -- lich ist doch die -- se Stra -- fe!
+      Der gu -- te Hir -- te lei -- det für die Scha -- fe;
+      die Schuld be -- zahlt der Her -- re, der Ge -- rech -- te,
+      für Sei -- ne Knech -- te.

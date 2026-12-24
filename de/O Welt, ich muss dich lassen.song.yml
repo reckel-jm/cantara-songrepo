@@ -1,0 +1,118 @@
+version: 0.1
+title: "O Welt, ich muss dich lassen"
+default_language: de
+tags:
+  author: "Nürnberg (1555)"
+  composer: "15. Jahrhundert Geistlich um (1505), Bei Bartholomäus Gesius (1605)"
+  reference.de-eg: "521"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 193 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      d4:m | c4 f4 bes4 f4 | c2.
+      a4:m | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      a4:m | d2:m c2 | f2 g2:m | f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | f g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      f | g a bes a | g2 r4
+      a | f2 g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      c | f2 g | a bes | a g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Welt, ich muss dich las -- sen,
+      ich fahr da -- hin mein Stra -- ßen
+      ins ew -- ge Va -- ter -- land.
+      Mein Geist will ich auf -- ge -- ben,
+      da -- zu mein Leib und Le -- ben
+      set -- zen in Got -- tes gnäd -- ge Hand.
+  - type: lyrics
+    number: 2
+    content: |
+      Mein Zeit ist nun voll -- en -- det,
+      der Tod das Le -- ben en -- det,
+      Ster -- ben ist mein Ge -- winn;
+      kein Blei -- ben ist auf Er -- den;
+      das Ew -- ge muss mir wer -- den,
+      mit Fried und Freud fahr ich da -- hin.
+  - type: lyrics
+    number: 3
+    content: |
+      Auf Gott steht mein Ver -- trau -- en,
+      sein Ant -- litz will ich schau -- en
+      wahr -- lich durch Je -- sum Christ,
+      der für mich ist ge -- stor -- ben,
+      des Va -- ters Huld er -- wor -- ben,
+      mein Mitt -- ler er auch wor -- den ist.
+  - type: lyrics
+    number: 4
+    content: |
+      Die Sünd mag mir nicht scha -- den,
+      er -- löst bin ich aus Gna -- den
+      um -- sonst durch Chris -- ti Blut.
+      Kein Werk kommt mir zu from -- men;
+      so will ich zu ihm kom -- men
+      al -- lein durch christ -- lich Glau -- ben gut.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich bin ein un -- nütz Knech -- te,
+      mein Tun ist viel zu schlech -- te,
+      denn dass ich ihm be -- zahl
+      da -- mit das e -- wig Le -- ben;
+      um -- sonst will er mirs ge -- ben
+      und nicht nach meim Ver -- dienst und Wahl.
+  - type: lyrics
+    number: 6
+    content: |
+      Drauf will ich fröh -- lich ster -- ben,
+      das Him -- mel -- reich er -- wer -- ben,
+      wie er mirs hat be -- reit’;
+      hier mag ich nicht mehr blei -- ben,
+      der Tod tut mich ver -- trei -- ben,
+      mein See -- le sich vom Lei -- be scheidt.
+  - type: lyrics
+    number: 7
+    content: |
+      Da -- mit fahr ich von hin -- nen.
+      O Welt, tu dich be -- sin -- nen,
+      denn du musst auch her -- nach;
+      tu dich zu Gott be -- keh -- ren
+      und von ihm Gnad be -- geh -- ren;
+      im Glau -- ben sei du auch nicht schwach.
+  - type: lyrics
+    number: 8
+    content: |
+      Die Zeit ist schon vor -- han -- den:
+      hör auf mit Sünd und Schan -- den
+      und richt dich auf die Bahn
+      mit Be -- ten und mit Wa -- chen;
+      sonst all ir -- di -- sche Sa -- chen
+      sollst du gut -- wil -- lig ge -- ben dran.
+  - type: lyrics
+    number: 9
+    content: |
+      Das schenk ich dir am En -- de:
+      A -- de, zu Gott dich wen -- de!
+      Zu ihm steht mein Be -- gehr.
+      Hüt dich vor Pein und Schmer -- zen,
+      nimm mein’ Ab -- schied zu Her -- zen;
+      meins Blei -- bens ist jetzt hier nicht mehr.

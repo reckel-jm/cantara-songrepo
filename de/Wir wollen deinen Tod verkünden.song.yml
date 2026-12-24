@@ -1,0 +1,82 @@
+version: 0.1
+title: "Wir wollen deinen Tod verkünden"
+default_language: de
+tags:
+  author: "Hermann Heinrich Grafe (1863)"
+  composer: "Christian Gregor (1784)"
+  melody: "Mein Jesu, der du vor dem Scheiden"
+  reference.de-gl: "516"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 271 (CC BY 4.0)"
+score:
+  key: f major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 c4 | d4:m f4 bes4 c4 | g2:m f4
+      f4 bes4 f4 | c4 d4:m a4 d4:m | c2. |
+      f2 c4 | d4:m f4 bes4 c4 | g2:m f4
+      f4 bes4 f4 | c4 d4:m a4 d4:m | c2. |
+      c2. | f2 bes4 f4 | c2.
+      c4 f4 d4:m | c4 f4 bes4 f4 | c2 f4
+  - type: voice
+    number: 1
+    content: |
+      a'4 a g | f c' d c | bes2 a4
+      f bes a | g f e f | g2 r4 |
+      a a g | f c' d c | bes2 a4
+      f bes a | g f e f | g2 r4 |
+      g g g | a f bes a | g2 g4
+      c c f, | g a bes a | g2 f4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wir wol -- len dei -- nen Tod ver -- kün -- den;
+      Herr Je -- su, lass es recht ge -- schehn!
+      Wir wol -- len statt auf uns -- re Sün -- den
+      auf dein voll -- brach -- tes Op -- fer sehn,
+      wie du auf e -- wig uns voll -- en -- det,
+      uns Gnad und Frie -- den reich ge -- spen -- det.
+  - type: lyrics
+    number: 2
+    content: |
+      Das Brot, das wir zu -- sam -- men bre -- chen,
+      ist die Ge -- mein -- schaft, Herr, mit dir.
+      Wie kannst du inn’ -- ger zu uns spre -- chen?
+      Was du uns bist, wir se -- hens hier:
+      Du willst mit dei -- nem Leib uns näh -- ren,
+      uns dei -- nes Le -- bens Kraft ge -- wäh -- ren.
+  - type: lyrics
+    number: 3
+    content: |
+      Ein Brot ist es, so sind wir Vie -- le
+      ein Leib in dir, Herr Je -- su Christ.
+      Schon sind wir’s hier, wie einst am Zie -- le,
+      wo du in uns ver -- klä -- ret bist.
+      Wie wir von ei -- nem Brot emp -- fin -- gen,
+      gib Ei -- nig -- keit in al -- len Din -- gen.
+  - type: lyrics
+    number: 4
+    content: |
+      Der Kelch des Dan -- kes, den wir seg -- nen,
+      ist die Ge -- mein -- schaft dei -- nes Bluts;
+      im Glau -- ben wir uns da be -- geg -- nen
+      als Er -- ben je -- nes sel’ -- gen Guts,
+      das du den Dei -- nen hast er -- wor -- ben,
+      da du für sie am Kreuz ge -- stor -- ben.
+  - type: lyrics
+    number: 5
+    content: |
+      Lass dei -- ne Lie -- be uns re -- gie -- ren
+      und durch des Heil -- gen Geis -- tes Kraft
+      in uns das Him -- mels -- feu -- er schü -- ren
+      zu wah -- rer, ech -- ter Bru -- der -- schaft.
+      Er -- bau uns als le -- bend’ -- ge Stei -- ne
+      zu ei -- ner hei -- li -- gen Ge -- mein -- de!

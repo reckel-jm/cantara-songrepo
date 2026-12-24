@@ -1,0 +1,75 @@
+version: 0.1
+title: "Herr, du hast uns erworben"
+default_language: de
+tags:
+  author: "Jacques Erné (1868), Rudolf Brockhaus (1908)"
+  composer: "Hans Leo Haßler (1601), Geistlich Görlitz (1613)"
+  melody: "Herzlich tut mir verlangen"
+  reference.de-gl: "142"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 098 (CC BY 4.0)"
+score:
+  key: e phrygian
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2:m | f2 c4 d2:m a4:m | f2 e2
+      e2 | a2.:m e2:m e4 | a2:m |
+      a2:m | f2 c4 d2:m a4:m | f2 e2
+      e2 | a2.:m e2:m e4 | a2:m | s4
+      a4:m g4 c4 f4 d4:m | a2:m c4
+      c4 | f4 c4 a4:m d4:m | a1
+      a2:m | g2. c2 g4 | d2 g2
+      c2 | d2:m c4 g2 d4:m | e1
+  - type: voice
+    number: 1
+    content: |
+      e2 | a g4 f2 e4 | d2 e
+      b' | c c4 b2 b4 | a2 |
+      e | a g4 f2 e4 | d2 e
+      b' | c c4 b2 b4 | a2 | r4
+      c b g a b | c2 c4
+      g | a g a f | e1
+      c'2 | b d4 c2 b4 | a2 b
+      e, | f e4 d2 d4 | e1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, Du hast uns er -- wor -- ben,
+      Er -- kauft mit Dei -- nem Blut.
+      Du bist für uns ge -- stor -- ben,
+      Du mach -- test al -- les gut.
+      Dein Tod ist un -- ser Le -- ben,
+      Du trugst die gan -- ze Schuld,
+      Hast selbst Dich uns ge -- ge -- ben.
+      Preis Dir für sol -- che Huld!
+  - type: lyrics
+    number: 2
+    content: |
+      Kein Tod kann uns nun schre -- cken.
+      Wer glaubt, der stirbt nicht mehr,
+      Du wirst ihn auf -- er -- we -- cken
+      Bei Dei -- ner Wie -- der -- kehr.
+      "Ich leb’- und ihr sollt le -- ben",
+      So hast Du einst ge -- sagt,
+      Wirst uns zu Dir er -- he -- ben,
+      Noch eh’ der Mor -- gen tagt.
+  - type: lyrics
+    number: 3
+    content: |
+      Dann wird auch das ver -- schlun -- gen,
+      Was sterb -- lich jetzt noch ist.
+      Du hast den Sieg er -- run -- gen,
+      Der Du das Le -- ben bist.
+      Drum komm, lass Dein Er -- schei -- nen
+      In ei -- nem sel’ -- gen Nu
+      Uns al -- le -- samt ver -- ei -- nen
+      Bei Dir in ew’ -- ger Ruh’!

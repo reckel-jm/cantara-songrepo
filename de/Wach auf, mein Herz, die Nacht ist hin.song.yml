@@ -1,0 +1,140 @@
+version: 0.1
+title: "Wach auf, mein Herz, die Nacht ist hin"
+default_language: de
+tags:
+  author: "Laurentius Laurenti (1700)"
+  composer: "Mainz (1390), Nürnberg (1523), Wittenberg (1535), Guillaume Franc (1543), Loys Bourgeois (1551), Johann Crüger (1653)"
+  melody: "Sei Lob und Ehr dem höchsten Gut"
+  reference.de-eg: "114"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 198 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m | c4:m d4 g2:m c2:m | es4 g4:m d2.
+      d4 | g2:m es2 c4:m g4:m | d2 g2:m
+      g2:m | c4:m d4 g2:m c2:m | es4 g4:m d2.
+      d4 | g2:m es2 c4:m g4:m | d2 g2:m
+      d2 | g4:m a4:m d2 g4:m es4:7 | d2
+      d2 | es4 g4:m d4 es4 | c2:m a2:m | g2:m
+      g2:m | c4:m es4 a4:m es4 | d2 g2:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 | es4 d g2 c | bes4 bes a2 r4
+      d | bes2 g c4 bes | a2 g
+      g | es4 d g2 c | bes4 bes a2 r4
+      d | bes2 g c4 bes | a2 g
+      a | bes4 c a a bes cis | d2
+      d, | g4 g fis es | g2 a | bes
+      d | c4 bes a g | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wach auf, mein Herz, die Nacht ist hin,
+      die Sonn ist auf -- ge -- gan -- gen.
+      Er -- mun -- tre dei -- nen Geist und Sinn,
+      den Hei -- land zu um -- fan -- gen,
+      der heu -- te durch des To -- des Tür
+      ge -- bro -- chen aus dem Grab her -- für
+      der gan -- zen Welt zur Won -- ne.
+  - type: lyrics
+    number: 2
+    content: |
+      Steh aus dem Grab der Sün -- den auf
+      und such ein neu -- es Le -- ben,
+      voll -- füh -- re dei -- nen Glau -- bens -- lauf
+      und lass dein Herz sich he -- ben
+      gen Him -- mel, da dein Je -- sus ist,
+      und such, was dro -- ben, als ein Christ,
+      der geist -- lich auf -- er -- stan -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      Ver -- giss nun, was da -- hin -- ten ist,
+      und tracht nach dem, was dro -- ben,
+      da -- mit dein Herz zu je -- der Frist
+      zu Je -- sus sei er -- ho -- ben.
+      Tritt un -- ter dich die bö -- se Welt
+      und stre -- be nach des Him -- mels Zelt,
+      wo Je -- sus ist zu fin -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Quält dich ein schwe -- rer Sor -- gen -- stein,
+      dein Je -- sus wird ihn he -- ben;
+      es kann ein Christ bei Kreu -- zes -- pein
+      in Freud und Won -- ne le -- ben.
+      Wirf dein An -- lie -- gen auf den Herrn
+      und sor -- ge nicht, er ist nicht fern,
+      weil er ist auf -- er -- stan -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Geh mit Ma -- ri -- a Mag -- da -- len
+      und Sa -- lo -- me zum Gra -- be,
+      die früh da -- hin aus Lie -- be gehn
+      mit ih -- rer Sal -- bungs -- ga -- be,
+      so wirst du sehn, dass Je -- sus Christ
+      vom Tod heut auf -- er -- stan -- den ist
+      und nicht im Grab zu fin -- den.
+  - type: lyrics
+    number: 6
+    content: |
+      Es hat der Löw aus Ju -- das Stamm
+      heut sieg -- reich ü -- ber -- wun -- den,
+      und das er -- würg -- te Got -- tes -- lamm
+      hat uns zum Heil er -- fun -- den
+      das Le -- ben und Ge -- rech -- tig -- keit,
+      weil er nach ü -- ber -- wund -- nem Streit
+      den Feind zur Schau ge -- tra -- gen.
+  - type: lyrics
+    number: 7
+    content: |
+      Drum auf, mein Herz, fang an den Streit,
+      weil Je -- sus ü -- ber -- wun -- den;
+      er wird auch ü -- ber -- win -- den weit
+      in dir, weil er ge -- bun -- den
+      der Fein -- de Macht, dass du auf -- stehst
+      und in ein neu -- es Le -- ben gehst
+      und Gott im Glau -- ben die -- nest.
+  - type: lyrics
+    number: 8
+    content: |
+      Scheu we -- der Teu -- fel, Welt noch Tod,
+      noch gar der Höl -- le Ra -- chen.
+      Dein Je -- sus lebt, es hat kein Not,
+      er ist noch bei den Schwa -- chen
+      und den Ge -- rin -- gen in der Welt
+      als ein ge -- krön -- ter Sie -- ges -- held;
+      drum wirst du ü -- ber -- win -- den.
+  - type: lyrics
+    number: 9
+    content: |
+      Ach mein Herr Je -- su, der du bist
+      vom To -- de auf -- er -- stan -- den,
+      rett uns aus Sa -- tans Macht und List
+      und aus des To -- des Ban -- den,
+      dass wir zu -- sam -- men ins -- ge -- mein
+      zum neu -- en Le -- ben ge -- hen ein,
+      das du uns hast er -- wor -- ben.
+  - type: lyrics
+    number: 10
+    content: |
+      Sei hoch -- ge -- lobt in die -- ser Zeit
+      von al -- len Got -- tes -- kin -- dern
+      und e -- wig in der Herr -- lich -- keit
+      von al -- len Ü -- ber -- win -- dern,
+      die ü -- ber -- wun -- den durch dein Blut;
+      Herr Je -- su, gib uns Kraft und Mut,
+      dass wir auch ü -- ber -- win -- den.

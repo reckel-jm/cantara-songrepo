@@ -1,0 +1,54 @@
+version: 0.1
+title: "Erhalt uns, Herr, bei deinem Wort"
+default_language: de
+tags:
+  author: "Martin Luther (1542)"
+  composer: "Martin Luther (1543)"
+  reference.de-eg: "193"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 058 (CC BY 4.0)"
+score:
+  key: e dorian
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m | s4 a4 b4:m a4 | g4 d4 e2:m |
+      e2:m a4 d4 | b4:m e4:m d4 a4 | b2:m
+      e2:m | c4 g4 d4 g4 | d2 g2 |
+      b2:m e4:m a4 | g4 d4 e4:m b4 | e2:m
+  - type: voice
+    number: 1
+    content: |
+      e2 | g4 e d e | g fis e2 |
+      g a4 a | b g a a | b2
+      b | c4 b d b | a a g2 |
+      b g4 a | g fis e dis | e2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Er -- halt uns, Herr, bei dei -- nem Wort
+      und steu -- re dei -- ner Fein -- de Mord,
+      die Je -- sus Chris -- tus, dei -- nen Sohn,
+      wol -- len stür -- zen von dei -- nem Thron.
+  - type: lyrics
+    number: 2
+    content: |
+      Be -- weis dein Macht, Herr Je -- su Christ,
+      der du Herr al -- ler Her -- ren bist,
+      be -- schirm dein ar -- me Chris -- ten -- heit,
+      dass sie dich lob in E -- wig -- keit.
+  - type: lyrics
+    number: 3
+    content: |
+      Gott Heil -- ger Geist, du Trös -- ter wert,
+      gib deim Volk ein’r -- lei Sinn auf Erd,
+      steh bei uns in der letz -- ten Not,
+      g’leit uns ins Le -- ben aus dem Tod.

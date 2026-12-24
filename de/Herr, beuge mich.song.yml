@@ -1,0 +1,76 @@
+version: 0.1
+title: "Herr, beuge mich"
+default_language: de
+tags:
+  author: "Hedwig von Redern"
+  composer: "Edward Miller (1790)"
+  melody: "Rockingham"
+  reference.de-gl: "226"
+  copyright: "Public Domain"
+  source: "freehymns, Rockingham (Public Domain)"
+score:
+  key: es major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | s4 as4 bes4:7 | es2 c4:m | es2 as4 | es2
+      bes4 | es2 g4:m | as2 es4 | bes4 bes4:7 es4 | s4 bes4
+      bes4 | s2 f4 | bes2 bes4:7 | es2 f4:7 | bes2
+      es4 | f2:m es4 | bes2:7 c4:m | es2 bes4:7 | es2
+  - type: voice
+    number: 1
+    content: |
+      es4 | g( as) f | es2 g4 | bes2 c4 | bes2
+      bes4 | es2 d4 | c2 bes4 | bes( as) g | g( f)
+      f | bes2 c4 | d2 bes4 | es( g,) a | bes2
+      es,4 | as2 g4 | f2 es4 | es8.( f16 g4) d | es2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, beu -- ge mich! Wie Du das Korn,
+      das gold -- ne, beugst im Mor -- gen -- hauch;
+      vor Dei -- nes Heil’ -- gen Geis -- tes Wehn,
+      da beu -- ge mich in De -- mut auch.
+  - type: lyrics
+    number: 2
+    content: |
+      Und wenn das trot -- zig Herz sich wehr,
+      dem Geist zu fol -- gen, wenn Er wirkt,
+      so komm im Feu -- er, Kraft des Herrn,
+      ver -- bren -- ne, was sich Dir ver -- birgt!
+  - type: lyrics
+    number: 3
+    content: |
+      Wie sich die Wel -- le vor dem Sturm
+      tief beu -- get, beu -- ge mich vor Dir,
+      und wie am U -- fer sie zer -- schellt,
+      gib im Zer -- bre -- chen Se -- gen mir!
+  - type: lyrics
+    number: 4
+    content: |
+      Herr, beu -- ge mich! Wie Du den Lauf
+      der Strö -- me hältst in Dei -- ner Hand,
+      so lei -- te Strö -- me Dei -- ner Kraft
+      da -- hin, wo jetzt noch dür -- res Land!
+  - type: lyrics
+    number: 5
+    content: |
+      Wie sich die Re -- be beugt und fügt,
+      wie es der Gärt -- ner ha -- ben will:
+      gib, dass ich nichts mehr su -- che selbst,
+      nein, Dir mich beu -- ge froh und still!
+  - type: lyrics
+    number: 6
+    content: |
+      Herr, beu -- ge mich! Mach aus dem Ton,
+      der doch zu nichts sonst für Dich wert,
+      ein Dir ge -- bräuch -- li -- ches Ge -- fäß,
+      das Dich ge -- beugt, ge -- rei -- nigt ehrt!

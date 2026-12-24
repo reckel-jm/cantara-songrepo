@@ -1,0 +1,71 @@
+version: 0.1
+title: "In dir ist Freude in allem Leide"
+default_language: de
+tags:
+  author: "Johann Lindemann (1598), Cyriacus Schneegaß (1598)"
+  composer: "Giovanni Giacomo Gastoldi (1591), Erfurt (1598)"
+  reference.de-eg: "398"
+  reference.de-gl: "256"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 119 (CC BY 4.0)"
+score:
+  key: f major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 bes4 | f2. c2 g4:m | d2.:m
+      c2 g4:m | f2 d4:m c2. | f2.
+      f2 bes4 | f2. c2 g4:m | d2.:m
+      c2 g4:m | f2 d4:m c2. | f2.
+      f4 bes4 c4:m | bes2. g4:m c4:m f4 | bes2.
+      f4 d4:m g4:m | c2 f4 g4:m es4 c4:m | bes2.
+      g2:m f4 | bes2 c4 d4:m bes4 c4 | f2.
+      f4 bes4 c4:m | bes2. g4:m c4:m f4 | bes2.
+      f4 d4:m g4:m | c2 f4 g4:m es4 c4:m | bes2.
+      g2:m f4 | bes2 c4 d4:m bes4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 c bes | a2 f4 c' c bes | a2 f4
+      c'2 bes4 | a4.( g8) f4 g2 g4 | f2.
+      c'4 c bes | a2 f4 c' c bes | a2 f4
+      c'2 bes4 | a4.( g8) f4 g2 g4 | f2.
+      a4 bes c | d2 bes4 d es c | d2 bes4
+      c a bes | c2 c4 bes g a | bes2 bes4
+      bes bes a | g4.( f8) e4 f f e | f2.
+      a4 bes c | d2 bes4 d es c | d2 bes4
+      c a bes | c2 c4 bes g a | bes2 bes4
+      bes bes a | g4.( f8) e4 f f e | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      In dir ist Freu -- de in al -- lem Lei -- de,
+      o du sü -- ßer Je -- su Christ!
+      Durch dich wir ha -- ben himm -- li -- sche Ga -- ben,
+      du der wah -- re Hei -- land bist;
+      hil -- fest von Schan -- den, ret -- test von Ban -- den.
+      Wer dir ver -- trau -- et, hat wohl ge -- bau -- et,
+      wird e -- wig blei -- ben. Hal -- le -- lu -- ja.
+      Zu dei -- ner Gü -- te steht un -- ser G’mü -- te,
+      an dir wir kle -- ben im Tod und Le -- ben;
+      nichts kann uns schei -- den. Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Wenn wir dich ha -- ben, kann uns nicht scha -- den
+      Teu -- fel, Welt, Sünd o -- der Tod;
+      du hast’s in Hän -- den, kannst al -- les wen -- den,
+      wie nur hei -- ßen mag die Not.
+      Drum wir dich eh -- ren, dein Lob ver -- meh -- ren
+      mit hel -- lem Schal -- le, freu -- en uns al -- le
+      zu die -- ser Stun -- de. Hal -- le -- lu -- ja.
+      Wir ju -- bi -- lie -- ren und tri -- um -- phie -- ren,
+      lie -- ben und lo -- ben dein Macht dort dro -- ben
+      mit Herz und Mun -- de. Hal -- le -- lu -- ja.

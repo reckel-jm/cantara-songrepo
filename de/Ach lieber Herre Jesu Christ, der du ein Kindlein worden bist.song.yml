@@ -1,0 +1,75 @@
+version: 0.1
+title: "Ach lieber Herre Jesu Christ, der du ein Kindlein worden bist"
+default_language: de
+tags:
+  author: "Johannes Freder (1565)"
+  composer: "Leipzig (1625)"
+  melody: "O Jesu Christ, meins Lebens Licht"
+  reference.de-eg: "203"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 186 (CC BY 4.0)"
+score:
+  key: a major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a4 fis4:m a4 | d2 fis4:m b2:m cis4 | fis2.:m
+      b4 e4 a4 | b2 cis4:m e2 b4 | e2.
+      cis4:m fis4:m e4 | cis2:m fis4:m d2 a4 | e2.
+      cis4:m a4 fis4:m | b2:m fis4:m d2 e4 | a2.
+  - type: voice
+    number: 1
+    content: |
+      a'4 a a | fis2 a4 b2 gis4 | fis2 r4
+      fis gis a | b2 e,4 gis2 fis4 | e2 r4
+      e a b | cis2 a4 d2 cis4 | b2 r4
+      cis cis cis | b2 a4 a2 gis4 | a2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ach lie -- ber Her -- re Je -- su Christ,
+      der du ein Kind -- lein wor -- den bist,
+      von ei -- ner Jung -- frau rein ge -- born,
+      dass wir nicht möch -- ten sein ver -- lorn,
+  - type: lyrics
+    number: 2
+    content: |
+      du hast die Kin -- der nicht ver -- acht’,
+      da sie sind wor -- den zu dir bracht,
+      du hast dein Händ auf sie ge -- legt,
+      sie schön um -- fan -- gen und ge -- sagt:
+  - type: lyrics
+    number: 3
+    content: |
+      "Die Kin -- der las -- set kom -- men her
+      zu mir, ihn’ nie -- mand sol -- ches wehr,
+      denn sol -- cher ist das Him -- mel -- reich,
+      die man mir bringt, beid, arm und reich."
+  - type: lyrics
+    number: 4
+    content: |
+      Ich bitt, lass dir be -- foh -- len sein,
+      ach lie -- ber Herr, dies Kin -- de -- lein,
+      be -- hü -- te es vor al -- lem Leid
+      und al -- le in der Chris -- ten -- heit.
+  - type: lyrics
+    number: 5
+    content: |
+      Durch dei -- ne En -- gel es be -- wahr
+      vor Un -- fall, Scha -- den und Ge -- fahr;
+      er -- barm dich sei -- ner gnä -- dig -- lich,
+      gib dei -- nen Se -- gen mil -- dig -- lich.
+  - type: lyrics
+    number: 6
+    content: |
+      Gib Gnad, dass es ge -- ra -- te wohl
+      zu dei -- nen Ehrn und Wohl -- ge -- falln,
+      auf dass es hier gott -- se -- lig -- lich,
+      her -- nach auch le -- be e -- wig -- lich.

@@ -1,0 +1,103 @@
+version: 0.1
+title: "Herr, stärke mich, dein Leiden zu bedenken"
+default_language: de
+tags:
+  author: "Christian Fürchtegott Gellert (1757)"
+  composer: "Guillaume Franc (1543), Johann Crüger (1640)"
+  melody: "Herzliebster Jesu, was hast du verbrochen"
+  reference.de-eg: "91"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 099 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m es4 c4:m | d2:m g2:m | es4 d4 g4:m es4 | c2:m d2 |
+      d2 g4:m f4 | bes2 g2:m | c2:m g4:m bes4 | f2 bes2 |
+      g2:m d4:m es4 | f2 g2:m | d4:m bes4 es4 f4 | c2:m d2 |
+      g2:m c4:m g4:m | d2 g2:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 g | f2 d | g4 a bes bes | c2 a |
+      a bes4 c | d2 bes | es4 es d d | c2 bes |
+      bes a4 g | f2 d | f4 f g f | es2 d |
+      d' c4 bes | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, stär -- ke mich, dein Lei -- den zu be -- den -- ken,
+      mich in das Meer der Lie -- be zu ver -- sen -- ken,
+      die dich be -- wog, von al -- ler Schuld des Bö -- sen
+      uns zu er -- lö -- sen.
+  - type: lyrics
+    number: 2
+    content: |
+      Ver -- eint mit Gott, ein Mensch gleich uns auf Er -- den
+      und bis zum Tod am Kreuz ge -- hor -- sam wer -- den,
+      an uns -- rer statt ge -- mar -- tert und zer -- schla -- gen,
+      die Sün -- de tra -- gen:
+  - type: lyrics
+    number: 3
+    content: |
+      welch wun -- der -- voll hoch -- hei -- li -- ges Ge -- schäf -- te!
+      Sinn ich ihm nach, so za -- gen mei -- ne Kräf -- te,
+      mein Herz er -- bebt; ich seh und ich emp -- fin -- de
+      den Fluch der Sün -- de.
+  - type: lyrics
+    number: 4
+    content: |
+      Gott ist ge -- recht, ein Rä -- cher al -- les Bö -- sen;
+      Gott ist die Lieb und lässt die Welt er -- lö -- sen.
+      Dies kann mein Geist mit Schre -- cken und Ent -- zü -- cken
+      am Kreuz er -- bli -- cken.
+  - type: lyrics
+    number: 5
+    content: |
+      Seh ich dein Kreuz den Klu -- gen die -- ser Er -- den
+      ein Är -- ger -- nis und ei -- ne Tor -- heit wer -- den:
+      so sei’s doch mir, trotz al -- len fre -- chen Spot -- tes,
+      die Weis -- heit Got -- tes.
+  - type: lyrics
+    number: 6
+    content: |
+      Es schlägt den Stolz und mein Ver -- dienst dar -- nie -- der,
+      es stürzt mich tief und es er -- hebt mich wie -- der,
+      lehrt mich mein Glück, macht mich aus Got -- tes Fein -- de
+      zu Got -- tes Freun -- de.
+  - type: lyrics
+    number: 7
+    content: |
+      Da du dich selbst für mich da -- hin -- ge -- ge -- ben,
+      wie könnt ich noch nach mei -- nem Wil -- len le -- ben,
+      und nicht viel -- mehr, weil ich dir an -- ge -- hö -- re,
+      zu dei -- ner Eh -- re?
+  - type: lyrics
+    number: 8
+    content: |
+      Ich will nicht Hass mit glei -- chem Hass ver -- gel -- ten,
+      wenn man mich schilt, nicht rä -- chend wie -- der -- schel -- ten,
+      du Hei -- li -- ger, du Herr und Haupt der Glie -- der,
+      schaltst auch nicht wie -- der.
+  - type: lyrics
+    number: 9
+    content: |
+      Un -- end -- lich Glück! Du lit -- test uns zu -- gu -- te.
+      Ich bin ver -- söhnt in dei -- nem teu -- ren Blu -- te.
+      Du hast mein Heil, da du für mich ge -- stor -- ben,
+      am Kreuz er -- wor -- ben.
+  - type: lyrics
+    number: 10
+    content: |
+      Wenn end -- lich, Herr, mich mei -- ne Sün -- den krän -- ken,
+      so lass dein Kreuz mir wie -- der Ru -- he schen -- ken.
+      Dein Kreuz, dies sei, wenn ich den Tod einst lei -- de,
+      mir Fried und Freu -- de.

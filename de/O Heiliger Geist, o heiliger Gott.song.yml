@@ -1,0 +1,83 @@
+version: 0.1
+title: "O Heiliger Geist, o heiliger Gott"
+default_language: de
+tags:
+  author: "Johannes Niedling (1651)"
+  composer: "Köln (1623), Samuel Scheidt (1650)"
+  reference.de-eg: "131"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 184 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e2.:m | a2:m b4:m e2:m a4 | d2
+      g4 a2 d4 | e2:m a4:m g4 c4 a4:m | g2
+      g4 c2 a4:m | d2 a4:m b2:m g4 | c2
+      g4 a2.:m | b2:m b4 e2.:m | a2:m
+      a4:m g4 c4 a4:m | g2. a4:m e4:m d4 | g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 g4. fis8 g4 | a2 fis4 g4. fis8 e4 | d2
+      b'4 a2 a4 | g2 a4 d,( e) fis | g2
+      b4 c2 c4 | a2 a4 b2 b4 | g2
+      g4 a2 a4 | fis2 fis4 g2 g4 | e2
+      a4 d, e fis | g2 b4 a g fis | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott,
+      du Trös -- ter wert in al -- ler Not,
+      du bist ge -- sandt von’s Him -- mels Thron
+      von Gott dem Va -- ter und dem Sohn.
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott!
+  - type: lyrics
+    number: 2
+    content: |
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott,
+      gib uns die Lieb zu dei -- nem Wort;
+      zünd an in uns der Lie -- be Flamm,
+      da -- nach zu lie -- ben al -- le -- samt.
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott!
+  - type: lyrics
+    number: 3
+    content: |
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott,
+      mehr’ un -- sern Glau -- ben im -- mer -- fort;
+      an Chris -- tus nie -- mand glau -- ben kann,
+      es sei denn durch dein Hilf ge -- tan.
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott!
+  - type: lyrics
+    number: 4
+    content: |
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott,
+      er -- leucht uns durch dein gött -- lich Wort;
+      lehr uns den Va -- ter ken -- nen schon,
+      da -- zu auch sei -- nen lie -- ben Sohn.
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott!
+  - type: lyrics
+    number: 5
+    content: |
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott,
+      du zeigst den Weg zur Him -- mels -- pfort;
+      lass uns hier kämp -- fen rit -- ter -- lich
+      und zu dir drin -- gen se -- lig -- lich.
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott!
+  - type: lyrics
+    number: 6
+    content: |
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott,
+      ver -- lass uns nicht in Not und Tod.
+      Wir sa -- gen dir Lob, Ehr und Dank
+      all -- zeit und un -- ser Le -- ben lang.
+      O Hei -- li -- ger Geist, o hei -- li -- ger Gott!

@@ -1,0 +1,97 @@
+version: 0.1
+title: "Wunderbarer König"
+default_language: de
+tags:
+  author: "Joachim Neander (1680), Bern (1853)"
+  composer: "Joachim Neander (1680), Johann Michael Müller (1719)"
+  reference.de-eg: "327"
+  reference.de-gl: "451"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 241 (CC BY 4.0)"
+score:
+  key: g major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e4:m b4:m g4 | d1 |
+      e2:m c4 e4:m | b2:m b2 |
+      c4 a4:m b4:m e4:m d4 g4 | d2:7 g2 |
+      g4 e4:m b4:m g4 | d1 |
+      e2:m c4 e4:m | b2:m b2 |
+      c4 a4:m b4:m e4:m d4 g4 | d2:7 g2 |
+      g2 e2:m | a1:m |
+      a2:m d2 | g1 |
+      d4 g4 c4 g4 | d2 g2 |
+      d4 g4 c4 g4 | d2 g2
+  - type: voice
+    number: 1
+    content: |
+      b'4 b b b | a2 a |
+      g4 g g g | fis2 fis |
+      e4 e d g a b | a2 g |
+      b4 b b b | a2 a |
+      g4 g g g | fis2 fis |
+      e4 e d g a b | a2 g |
+      b b | c1 |
+      a2 a | b1 |
+      d4 d c b | a2 b |
+      d4 d c b | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wun -- der -- ba -- rer Kö -- nig,
+      Herr -- scher von uns al -- len,
+      lass dir un -- ser Lob ge -- fal -- len.
+      Dei -- ne Va -- ter -- gü -- te
+      hast du las -- sen flie -- ßen,
+      ob wir schon dich oft ver -- lie -- ßen.
+      Hilf uns noch,
+      stärk uns doch;
+      lass die Zun -- ge sin -- gen,
+      lass die Stim -- me klin -- gen.
+  - type: lyrics
+    number: 2
+    content: |
+      Him -- mel, lo -- be präch -- tig
+      dei -- nes Schöp -- fers Ta -- ten
+      mehr als al -- ler Men -- schen Staa -- ten.
+      Gro -- ßes Licht der Son -- ne,
+      schie -- ße dei -- ne Strah -- len,
+      die das gro -- ße Rund be -- ma -- len.
+      Lo -- bet gern,
+      Mond und Stern,
+      seid be -- reit, zu eh -- ren
+      ei -- nen sol -- chen Her -- ren.
+  - type: lyrics
+    number: 3
+    content: |
+      O du mei -- ne See -- le,
+      sin -- ge fröh -- lich, sin -- ge,
+      sin -- ge dei -- ne Glau -- bens -- lie -- der;
+      was den O -- dem ho -- let,
+      jauch -- ze, prei -- se, klin -- ge;
+      wirf dich in den Staub dar -- nie -- der.
+      Er ist Gott
+      Ze -- ba -- oth,
+      er nur ist zu lo -- ben
+      hier und e -- wig dro -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Hal -- le -- lu -- ja brin -- ge,
+      wer den Her -- ren ken -- net,
+      wer den Her -- ren Je -- sus lie -- bet;
+      Hal -- le -- lu -- ja sin -- ge,
+      wel -- cher Chris -- tus nen -- net,
+      sich von Her -- zen ihm er -- gi -- bet.
+      O wohl dir!
+      Glau -- be mir:
+      end -- lich wirst du dro -- ben
+      o -- hne Sünd ihn lo -- ben.

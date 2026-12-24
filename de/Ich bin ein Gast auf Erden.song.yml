@@ -1,0 +1,118 @@
+version: 0.1
+title: "Ich bin ein Gast auf Erden"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1666)"
+  composer: "Hans Leo Haßler (1601), Geistlich Görlitz (1613)"
+  melody: "Herzlich tut mir verlangen"
+  reference.de-eg: "529"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 098 (CC BY 4.0)"
+score:
+  key: e phrygian
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2:m | f2 c4 d2:m a4:m | f2 e1 | a2.:m e2:m e4 | a2:m |
+      a2:m | f2 c4 d2:m a4:m | f2 e1 | a2.:m e2:m e4 | a2:m | s4
+      a4:m g4 c4 f4 d4:m | a2:m c2 | f4 c4 a4:m d4:m | a1
+      a2:m | g2. c2 g4 | d2 g2 c2 | d2:m c4 g2 d4:m | e1
+  - type: voice
+    number: 1
+    content: |
+      e2 | a g4 f2 e4 | d2 e b' | c c4 b2 b4 | a2 |
+      e | a g4 f2 e4 | d2 e b' | c c4 b2 b4 | a2 | r4
+      c b g a b | c2 c4 g | a g a f | e1
+      c'2 | b d4 c2 b4 | a2 b e, | f e4 d2 d4 | e1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich bin ein Gast auf Er -- den und hab hier kei -- nen Stand;
+      der Him -- mel soll mir wer -- den, da ist mein Va -- ter -- land.
+      Hier reis ich bis zum Gra -- be; dort in der ew -- gen Ruh
+      ist Got -- tes Gna -- den -- ga -- be, die schließt all Ar -- beit zu.
+  - type: lyrics
+    number: 2
+    content: |
+      Was ist mein gan -- zes We -- sen von mei -- ner Ju -- gend an
+      als Müh und Not ge -- we -- sen? So -- lang ich den -- ken kann,
+      hab ich so man -- chen Mor -- gen, so man -- che lie -- be Nacht
+      mit Kum -- mer und mit Sor -- gen des Her -- zens zu -- ge -- bracht.
+  - type: lyrics
+    number: 3
+    content: |
+      Mich hat auf mei -- nen We -- gen manch har -- ter Sturm er -- schreckt;
+      Blitz, Don -- ner, Wind und Re -- gen hat mir manch Angst er -- weckt;
+      Ver -- fol -- gung, Haß und Nei -- den, ob ich’s gleich nicht ver -- schuld’t,
+      hab ich doch müs -- sen lei -- den und tra -- gen mit Ge -- duld.
+  - type: lyrics
+    number: 4
+    content: |
+      So ging’s den lie -- ben Al -- ten, an de -- ren Fuß und Pfad
+      wir uns noch täg -- lich hal -- ten, wenn’s fehlt am gu -- ten Rat;
+      sie zo -- gen hin und wie -- der, ihr Kreuz war im -- mer groß,
+      bis dass der Tod sie nie -- der legt in des Gra -- bes Schoß.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich ha -- be mich er -- ge -- ben in glei -- ches Glück und Leid;
+      was will ich bes -- ser le -- ben als sol -- che gro -- ßen Leut?
+      Es muss ja durch -- ge -- drun -- gen, es muss ge -- lit -- ten sein;
+      wer nicht hat wohl ge -- run -- gen, geht nicht zur Freud hi -- nein.
+  - type: lyrics
+    number: 6
+    content: |
+      So will ich zwar nun trei -- ben mein Le -- ben durch die Welt,
+      doch denk ich nicht zu blei -- ben in die -- sem frem -- den Zelt.
+      Ich wand -- re mei -- ne Stra -- ße, die zu der Hei -- mat führt,
+      da mich ohn al -- le Ma -- ße mein Va -- ter trös -- ten wird.
+  - type: lyrics
+    number: 7
+    content: |
+      Mein Hei -- mat ist dort dro -- ben, da al -- ler En -- gel Schar
+      den gro -- ßen Herr -- scher lo -- ben, der al -- les ganz und gar
+      in sei -- nen Hän -- den trä -- get und für und für er -- hält,
+      auch al -- les hebt und le -- get, wie es ihm wohl -- ge -- fällt.
+  - type: lyrics
+    number: 8
+    content: |
+      Zu dem steht mein Ver -- lan -- gen, da wollt ich ger -- ne hin;
+      die Welt bin ich durch -- gan -- gen, dass ich’s fast mü -- de bin.
+      Je län -- ger ich hier wal -- le, je wen’ -- ger find ich Freud,
+      die mei -- nem Geist ge -- fal -- le; das meist ist Her -- ze -- leid.
+  - type: lyrics
+    number: 9
+    content: |
+      Die Her -- berg ist zu bö -- se, der Trüb -- sal ist zu viel.
+      Ach komm, mein Gott, und lö -- se mein Herz, wenn dein Herz will;
+      komm, mach ein se -- ligs En -- de an mei -- ner Wan -- der -- schaft,
+      und was mich kränkt, das wen -- de durch dei -- nen Arm und Kraft.
+  - type: lyrics
+    number: 10
+    content: |
+      Wo ich bis -- her ge -- ses -- sen, ist nicht mein rech -- tes Haus.
+      Wenn mein Ziel aus -- ge -- mes -- sen, so tret ich dann hi -- naus;
+      und was ich hier ge -- brau -- chet, das leg ich al -- les ab,
+      und wenn ich aus -- ge -- hau -- chet, so scharrt man mich ins Grab.
+  - type: lyrics
+    number: 11
+    content: |
+      Du a -- ber, mei -- ne Freu -- de, du mei -- nes Le -- bens Licht,
+      du ziehst mich, wenn ich schei -- de, hin vor dein An -- ge -- sicht
+      ins Haus der ew -- gen Won -- ne, da ich stets freu -- den -- voll
+      gleich wie die hel -- le Son -- ne mit an -- dern leuch -- ten soll.
+  - type: lyrics
+    number: 12
+    content: |
+      Da will ich im -- mer woh -- nen- und nicht nur als ein Gast
+      bei de -- nen, die mit Kro -- nen du aus -- ge -- schmü -- cket hast;
+      da will ich herr -- lich sin -- gen von dei -- nem gro -- ßen Tun
+      und frei von schnö -- den Din -- gen in mei -- nem Erb -- teil ruhn.

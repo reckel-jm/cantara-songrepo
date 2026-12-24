@@ -1,0 +1,120 @@
+version: 0.1
+title: "Wach auf, du Geist der ersten Zeugen"
+default_language: de
+tags:
+  author: "Karl Heinrich von Bogatzky (1750), Albert Knapp (1837)"
+  composer: "Hamburg (1690), Halle (1704), Johann Heinrich Egli (1787)"
+  melody: "Dir, dir, o Höchster, will ich singen"
+  reference.de-eg: "241"
+  reference.de-gl: "236"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 049 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 3/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | s2 es4 c4:m f2 | bes2.
+      f4 bes4 g4:m | d4:m c4 f4 g4:m f4 c4:m | f2. |
+      bes4 | s2 es4 c4:m f2 | bes2.
+      f4 bes4 g4:m | d4:m c4 f4 g4:m f4 c4:m | f2.
+      f4 bes4 c4:m | bes4 es4 c4:m bes4 f4 g4:m | f2.
+      bes4 f4 g4:m | d4:m es4 bes4 g4:m es4 f4 | bes1 s4
+  - type: voice
+    number: 1
+    content: |
+      f4 | bes f g g f4. es8 | d4 bes r4
+      c d e | f g a bes a g | f2 r4 |
+      f | bes f g g f4. es8 | d4 bes r4
+      c d e | f g a bes a g | f2 r4
+      f bes c | d bes es d c bes | c2 r4
+      d c bes | a g f bes bes a | bes1 r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wach auf, du Geist der ers -- ten Zeu -- gen,
+      die auf der Mau’r als treu -- e Wäch -- ter stehn,
+      die Tag und Näch -- te nim -- mer schwei -- gen
+      und die ge -- trost dem Feind ent -- ge -- gen -- gehn,
+      ja de -- ren Schall die gan -- ze Welt durch -- dringt
+      und al -- ler Völ -- ker Scha -- ren zu dir bringt.
+  - type: lyrics
+    number: 2
+    content: |
+      O dass dein Feu -- er bald ent -- brenn -- te,
+      o möcht es doch in al -- le Lan -- de gehn!
+      Ach Herr, gib doch in dei -- ne Ern -- te
+      viel Knech -- te, die in treu -- er Ar -- beit stehn.
+      O Herr der Ern -- te, sie -- he doch dar -- ein:
+      die Ernt ist groß, die Zahl der Knech -- te klein.
+  - type: lyrics
+    number: 3
+    content: |
+      Dein Sohn hat ja mit kla -- ren Wor -- ten
+      uns die -- se Bitt in un -- sern Mund ge -- legt.
+      O sie -- he, wie an al -- len Or -- ten
+      sich dei -- ner Kin -- der Herz und Sinn be -- wegt,
+      dich her -- zin -- brüns -- tig hier -- um an -- zu -- flehn;
+      drum hör, o Herr, und sprich: "Es soll ge -- schehn."
+  - type: lyrics
+    number: 4
+    content: |
+      So gib dein Wort mit gro -- ßen Scha -- ren,
+      die in der Kraft E -- van -- ge -- lis -- ten sein;
+      lass ei -- lend Hilf uns wi -- der -- fah -- ren
+      und brich in Sa -- tans Reich mit Macht hi -- nein.
+      O brei -- te, Herr, auf wei -- tem Er -- den -- kreis
+      dein Reich bald aus zu dei -- nes Na -- mens Preis!
+  - type: lyrics
+    number: 5
+    content: |
+      Ach dass die Hilf aus Zi -- on kä -- me!
+      O dass dein Geist, so wie dein Wort ver -- spricht,
+      dein Volk aus dem Ge -- fäng -- nis näh -- me!
+      O würd es doch nur bald vor A -- bend licht!
+      Ach reiß, o Herr, den Him -- mel bald ent -- zwei
+      und komm he -- rab zur Hilf und mach uns frei!
+  - type: lyrics
+    number: 6
+    content: |
+      Ach lass dein Wort recht schnel -- le lau -- fen,
+      es sei kein Ort ohn des -- sen Glanz und Schein.
+      Ach füh -- re bald da -- durch mit Hau -- fen
+      der Hei -- den Füll zu al -- len To -- ren ein!
+      Ja we -- cke dein Volk Is -- ra -- el bald auf,
+      und al -- so seg -- ne dei -- nes Wor -- tes Lauf!
+  - type: lyrics
+    number: 7
+    content: |
+      Lass je -- de hoh und nied -- re Schu -- le
+      die Werk -- statt dei -- nes gu -- ten Geis -- tes sein,
+      ja sit -- ze du nur auf dem Stuh -- le
+      und prä -- ge dich der Ju -- gend sel -- ber ein,
+      dass treu -- er Leh -- rer viel und Be -- ter sein,
+      die für die gan -- ze Kir -- che flehn und schrein!
+  - type: lyrics
+    number: 8
+    content: |
+      Herr, zür -- ne nicht, dass ich so bit -- te,
+      da ich vor dir nur Staub und A -- sche bin.
+      Du als der Brunn -- quell al -- ler Gü -- te
+      gibst sel -- ber mir et -- was von dei -- nem Sinn,
+      dass mich der Men -- schen E -- lend jam -- mern kann;
+      drum bitt ich, Herr; o nimm mein Bit -- ten an.
+  - type: lyrics
+    number: 9
+    content: |
+      Du wirst dein herr -- lich Werk voll -- en -- den,
+      der du der Wel -- ten Heil und Rich -- ter bist;
+      du wirst der Mensch -- heit Jam -- mer wen -- den,
+      so dun -- kel jetzt dein Weg, o Heil -- ger, ist.
+      Drum hört der Glaub nie auf, zu dir zu flehn;
+      du tust doch ü -- ber Bit -- ten und Ver -- stehn.

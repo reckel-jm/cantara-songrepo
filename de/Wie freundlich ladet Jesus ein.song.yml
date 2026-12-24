@@ -1,0 +1,55 @@
+version: 0.1
+title: "Wie freundlich ladet Jesus ein"
+default_language: de
+tags:
+  author: "Andreas Stoll (1882)"
+  composer: "Alexander Robert Reinagle (1836)"
+  melody: "St. Peter"
+  reference.de-gl: "191"
+  copyright: "Public Domain"
+  source: "freehymns, St. Peter (Public Domain)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | s4 g4:m as4 es4 | bes4 bes4:7 es4
+      es4 | f4:m es4 f4:m es4 | bes2.
+      es4:7 | as4 es4 as4 es4 | f4:m bes4:7 c4:m
+      c4:m | es4 f4:m es4 bes4:7 | es2.
+  - type: voice
+    number: 1
+    content: |
+      bes'4 | es d c bes | bes as g
+      g | f es as g | f2.
+      g4 | as g c bes | bes as g
+      es | g f es d | es2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wie freund -- lich la -- det Je -- sus ein:
+      "O kom -- me zu mir her!
+      Du wirst bei mir so glück -- lich sein,
+      mein Joch ist gar nicht schwer."
+  - type: lyrics
+    number: 2
+    content: |
+      Noch tönt der Ruf: O kom -- me doch
+      zu dem Er -- lö -- ser heut;
+      jetzt ist der Tag des Hei -- les noch,
+      die an -- ge -- neh -- me Zeit!
+  - type: lyrics
+    number: 3
+    content: |
+      Bald, bald kommt Je -- sus, Got -- tes Sohn,
+      der gan -- zen Schöp -- fung Haupt;
+      dann steht ver -- klärt vor Sei -- nem Thron,
+      wer hier an Ihn ge -- glaubt.

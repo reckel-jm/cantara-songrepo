@@ -1,0 +1,74 @@
+version: 0.1
+title: "Singet Gott, denn Gott ist Liebe"
+default_language: de
+tags:
+  author: "Philipp Friedrich Hiller (1762)"
+  composer: "Volkslied, geistlich Basel (1745)"
+  melody: "O du Liebe meiner Liebe"
+  reference.de-gl: "497"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 143 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 g2 | c4 g4 d2 |
+      g4 d4 e4:m a4:m | g4 d4 g2 |
+      g4 d4 g2 | c4 g4 d2 |
+      g4 d4 e4:m a4:m | g4 d4 g2 |
+      d4 g4 a4:7 d4 | e4:m d4 a4:m a4 |
+      d4 g4 a4:m g4 | c4 g4 d2 |
+      e4:m d4 g2 | a4:m g4 d2 |
+      g4 d4:7 e4:m a4:m | g4 d4:7 g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 a b d | c b a a |
+      b a g a | g fis g2 |
+      g4 a b d | c b a a |
+      b a g a | g fis g2 |
+      fis4 g a a | g fis e e |
+      fis g a b | c b a2 |
+      g4 a b d | c b a a |
+      b a g a | g fis g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Sin -- get Gott, denn Gott ist Lie -- be,
+      Lie -- be, die da e -- wig währt.
+      Singt durch Sei -- nes Geis -- tes Trie -- be,
+      wer es an sich selbst er -- fährt.
+      Lie -- be die _ in Er -- kennt -- nis
+      Sei -- nes Soh -- nes uns be -- zeugt;
+      Lie -- be, wel -- che das Ver -- ständ -- nis
+      al -- ler Men -- schen ü -- ber -- steigt.
+  - type: lyrics
+    number: 2
+    content: |
+      Lie -- be, die mein Herz darf glau -- ben,
+      ob sie mein Ver -- stand nicht fasst,
+      lass den Feind mich Dir nicht rau -- ben,
+      der uns als Ge -- lieb -- te hasst!
+      Lie -- be, lass es mir ge -- lin -- gen,
+      Dich zu ken -- nen, wie Du bist!
+      Lie -- be, lehr mich e -- wig sin -- gen,
+      wie es Got -- tes wür -- dig ist!
+  - type: lyrics
+    number: 3
+    content: |
+      Lie -- be, die er in Er -- kennt -- nis
+      sei -- nes Soh -- nes uns be -- zeugt,
+      Lie -- be, wel -- che das Ver -- ständ -- nis
+      al -- ler Men -- schen ü -- ber -- steigt,
+      du bist weit: ob al -- len Kin -- dern;
+      du währst lang: auf al -- le Zeit;
+      du reichst tief: zu ar -- men Sün -- dern;
+      du führst hoch: zur Herr -- lich -- keit.

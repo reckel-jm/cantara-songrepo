@@ -1,0 +1,89 @@
+version: 0.1
+title: "O lieber Herre Jesu Christ"
+default_language: de
+tags:
+  author: "Michael Weiße (1531)"
+  composer: "13. Jahrhundert Böhmische Brüder (1531)"
+  reference.de-eg: "68"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 191 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d2:m c4 | d4:m a4:m bes4 c4 g4:m c4 | f2
+      f4 a2:m d4:m | c2 f4 bes2 a4:m | d2:m
+      a4:m d4:m g2:m | f2 bes4 f4 g2 | c2
+      a4:m d4:m c2 | f2
+  - type: voice
+    number: 1
+    content: |
+      c4 f2 g4 | f( e) d( c) d e | f2
+      a4 c2 d4 | c2 a4 f2 a4 | f2
+      a4 f g2 | f d4 f d2 | c
+      c4 f g2 | f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O lie -- ber Her -- re Je -- su Christ,
+      der du un -- ser Er -- lö -- ser bist,
+      nimm heut an uns -- re Dank -- sa -- gung
+      aus Ge -- na -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Du hast ge -- se -- hen uns -- re Not,
+      da wir in Sün -- den wa -- ren tot,
+      und bist vom Him -- mel ge -- stie -- gen
+      aus Ge -- na -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      Hast in Ma -- ri -- en Jung -- frau -- schaft
+      durch dei -- nes Heil -- gen Geis -- tes Kraft
+      an -- ge -- nom -- men uns -- re Mensch -- heit
+      aus Ge -- na -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Du leh -- rest uns die neu Ge -- burt
+      und zei -- gest an die en -- ge Pfort
+      und den schma -- len Steig zum Le -- ben
+      aus Ge -- na -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Da -- nach er -- lit -- test du den Tod
+      in viel Ver -- ach -- tung, Hohn und Spott
+      für uns -- re Sünd und Miss -- e -- tat
+      aus Ge -- na -- den.
+  - type: lyrics
+    number: 6
+    content: |
+      Du stie -- gest auf zum höchs -- ten Thron
+      zu Got -- tes Rech -- ten als sein Sohn,
+      uns e -- wig -- lich zu ver -- tre -- ten
+      aus Ge -- na -- den.
+  - type: lyrics
+    number: 7
+    content: |
+      O Chri -- ste, ver -- samm -- le dein Heer,
+      re -- gie -- re es mit treu -- er Lehr
+      dei -- nem Na -- men zu Lob und Ehr
+      aus Ge -- na -- den.
+  - type: lyrics
+    number: 8
+    content: |
+      Hilf durch dein Mü -- he und Ar -- beit,
+      dass es er -- lang die Se -- lig -- keit,
+      Lob zu sin -- gen in E -- wig -- keit
+      dei -- ner Gna -- den.

@@ -1,0 +1,73 @@
+version: 0.1
+title: "Gott Vater, höre unsre Bitt"
+default_language: de
+tags:
+  author: "Johannes Bornschürer (1676)"
+  composer: "15. Jahrhundert Straßburg (1560)"
+  melody: "In dich hab ich gehoffet, Herr"
+  reference.de-eg: "205"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 118 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8:m g4 d4:m | a4:m g4 f4 c4 | d4.:m
+      s8 f4 d4:m | c4 d2:m e4:m | a4.:m
+      s8 d4:m g4 | a4:m f4 c4 d4:m | e4.:m
+      s8 g4 d4:m | a4:m
+      g4 f4 c4 | g4.:7
+      s8 a4:m g4 | f4 c4 d4:m a4 | d1:m
+  - type: voice
+    number: 1
+    content: |
+      d8 d4 a' | e g f e | d r8
+      d a'4 b | c b a g | a r8
+      a d4 b | c a g( f) | e r8
+      e d4 a' | e
+      g f e | d r8
+      d c4 d | f g f( e) | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott Va -- ter, hö -- re uns -- re Bitt:
+      teil die -- sem Kind den Se -- gen mit,
+      er -- zeig ihm dei -- ne Gna -- de,
+      lass’s sein dein Kind,
+      nimm weg sein Sünd,
+      dass ihm die -- selb nicht scha -- de.
+  - type: lyrics
+    number: 2
+    content: |
+      Herr Chri -- ste, nimm es gnä -- dig auf
+      durch die -- ses Bad der heil -- gen Tauf
+      zu dei -- nem Glied und Er -- ben,
+      da -- mit es dein
+      mög all -- zeit sein
+      im Le -- ben und im Ster -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Und du, o wer -- ter Heil -- ger Geist,
+      samt Va -- ter und dem Sohn ge -- preist,
+      wollst gleich -- falls zu uns kom -- men,
+      da -- mit jet -- zund
+      in dei -- nen Bund
+      es wer -- de auf -- ge -- nom -- men.
+  - type: lyrics
+    number: 4
+    content: |
+      O Hei -- li -- ge Drei -- ei -- nig -- keit,
+      dir sei Lob, Ehr und Dank be -- reit’
+      für die -- se gro -- ße Gü -- te.
+      Gib, dass da -- für
+      wir die -- nen dir;
+      vor Sün -- den uns be -- hü -- te.

@@ -1,0 +1,154 @@
+version: 0.1
+title: "O, dass ich tausend Zungen hätte"
+default_language: de
+tags:
+  author: "Johann Metzner (1704)"
+  composer: "Johann Balthasar König (1738)"
+  reference.de-eg: "330"
+  reference.de-gl: "247"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 177 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      g4 e4:m c4 | f4 a4:m f4 g4 | c2.
+      c4 f2 | bes4 g4:m f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      c a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      g g g | a c c b | c2 r4
+      c a f | d' bes a g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O dass ich tau -- send Zun -- gen hät -- te
+      und ei -- nen tau -- send -- fa -- chen Mund,
+      so stimmt ich da -- mit um die Wet -- te
+      aus al -- ler -- tiefs -- tem Her -- zens -- grund
+      ein Lob -- lied nach dem an -- dern an
+      von dem, was Gott an mir ge -- tan!
+  - type: lyrics
+    number: 2
+    content: |
+      O dass doch mei -- ne Stim -- me schall -- te
+      bis da -- hin, wo die Son -- ne steht!
+      O dass mein Blut mit Jauch -- zen wall -- te,
+      so -- lang es noch im Lau -- fe geht!
+      Ach wär ein je -- der Puls ein Dank
+      und je -- der O -- dem ein Ge -- sang!
+  - type: lyrics
+    number: 3
+    content: |
+      Was schweigt ihr denn, ihr mei -- ne Kräf -- te?
+      Auf, auf, braucht al -- len eu -- ren Fleiß
+      und ste -- het mun -- ter im Ge -- schäf -- te
+      zu Got -- tes, mei -- nes Her -- ren, Preis!
+      Mein Leib und See -- le schi -- cke dich
+      und lo -- be Gott herz -- in -- nig -- lich!
+  - type: lyrics
+    number: 4
+    content: |
+      Ihr grü -- nen Blät -- ter in den Wäl -- dern,
+      be -- wegt und regt euch doch mit mir,
+      ihr schwan -- ken Gräs -- lein in den Fel -- dern,
+      ihr Blu -- men, lasst doch eu -- re Zier
+      zu Got -- tes Ruhm be -- le -- bet sein
+      und stim -- met lieb -- lich mit mir ein!
+  - type: lyrics
+    number: 5
+    content: |
+      Ach al -- les, al -- les, was ein Le -- ben
+      und ei -- nem O -- dem in sich hat,
+      soll sich mir zum Ge -- hil -- fen ge -- ben;
+      denn mein Ver -- mö -- gen ist zu matt,
+      die gro -- ßen Wun -- der zu er -- höhn,
+      die al -- lent -- hal -- ben um mich stehn.
+  - type: lyrics
+    number: 6
+    content: |
+      Dir sei, o al -- ler -- liebs -- ter Va -- ter,
+      un -- end -- lich Lob für Leib und Geist,
+      für al -- les, mil -- des -- ter Be -- ra -- ter,
+      was dei -- ne Gü -- te mir er -- weist,
+      was du in dei -- ner gan -- zen Welt
+      zu mei -- nem Nut -- zen hast be -- stellt.
+  - type: lyrics
+    number: 7
+    content: |
+      Mein treus -- ter Je -- su, sei ge -- prie -- sen,
+      dass dein er -- bar -- mungs -- vol -- les Herz
+      sich mir so hilf -- reich hat er -- wie -- sen
+      und mich durch Blut und To -- des -- schmerz
+      von Sa -- tans Skla -- ve -- rei be -- freit,
+      zu dei -- nem Ei -- gen -- tum ge -- weiht.
+  - type: lyrics
+    number: 8
+    content: |
+      Auch sei dir e -- wig Ruhm und Eh -- re,
+      o Gott, du wer -- ter Heil -- ger Geist,
+      für dei -- nes Tros -- tes sü -- ße Leh -- re,
+      die mich ein Kind des Le -- bens heißt.
+      Denn wo was Guts von mir ge -- schicht,
+      das wir -- ket nur dein gött -- lich Licht.
+  - type: lyrics
+    number: 9
+    content: |
+      Wer ü -- ber -- strö -- met mich mit Se -- gen?
+      Bist du es nicht, o rei -- cher Gott?
+      Wer schüt -- zet mich auf mei -- nen We -- gen?
+      Du, du, o Herr Gott Ze -- ba -- oth!
+      Du trägst mit mei -- ner Sün -- den -- schuld
+      un -- säg -- lich gnä -- di -- ge Ge -- duld.
+  - type: lyrics
+    number: 10
+    content: |
+      Ich hab es ja mein Le -- be -- ta -- ge
+      schon so manch lie -- bes Mal ver -- spürt,
+      dass du mich un -- ter vie -- ler Pla -- ge
+      ge -- treu -- lich hast hin -- durch -- ge -- führt;
+      denn in der grö -- ßes -- ten Ge -- fahr
+      ward ich dein Trost -- licht stets ge -- wahr.
+  - type: lyrics
+    number: 11
+    content: |
+      Wie sollt ich nun nicht vol -- ler Freu -- den
+      in dei -- nem ste -- ten Lo -- be stehn?
+      Wie sollt ich auch im tiefs -- ten Lei -- den
+      nicht tri -- um -- phie -- rend mit dir gehn?
+      Und fie -- le auch der Him -- mel ein,
+      so will ich doch nicht trau -- rig sein.
+  - type: lyrics
+    number: 12
+    content: |
+      Ich will von dei -- ner Gü -- te sin -- gen,
+      so -- lan -- ge sich die Zun -- ge regt;
+      ich will dir Freu -- den -- op -- fer brin -- gen,
+      so -- lan -- ge sich mein Herz be -- wegt.
+      Ja, wenn der Mund wird kraft -- los sein,
+      so stimm ich doch mit Seuf -- zen ein.
+  - type: lyrics
+    number: 13
+    content: |
+      Ach nimm das ar -- me Lob auf Er -- den,
+      mein Gott, in al -- len Gna -- den hin!
+      Im Him -- mel soll es bes -- ser wer -- den,
+      wenn ich bei dei -- nen En -- geln bin.
+      Da sing ich dir im hö -- hern Chor
+      viel tau -- send Hal -- le -- lu -- ja vor.

@@ -1,0 +1,85 @@
+version: 0.1
+title: "Herr, Du hast Großes an uns hier getan"
+default_language: de
+tags:
+  author: "Eduard Ruprecht"
+  composer: "Charles Hutchinson Gabriel (1856–1932)"
+  melody: "O That Will Be Glory"
+  reference.de-gl: "499"
+  copyright: "Public Domain"
+  source: "freehymns, O That Will Be Glory (Public Domain)"
+score:
+  key: as major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as2. | s2. | s2. | s2. |
+      as4 es2:7 | c4:m es2:7 | as2 des4 | as2. |
+      es4 bes4 es4 | bes4 es4 bes4:7 | es2. | s2. |
+      g4:m bes4 bes4:7 | g4:m bes4:7 es4 | bes4:7 g4:m bes4:7 | es2.:7
+  - type: voice
+    number: 1
+    content: |
+      es4 as g | f es des | c es as | c2. |
+      c4 bes a | c bes g | bes as f | es2. |
+      es4 d es | f g as | g g as | bes2. |
+      bes4 d c | bes as g | as g f | es2.
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, du hast Gro -- ßes an uns hier ge -- tan!
+      Ju -- belnd im Stau -- be wir be -- ten dich an;
+      prei -- sen die Macht dei -- ner Gna -- de ver -- eint,
+      du uns -- rer See -- le ge -- treu -- es -- ter Freund!
+  - type: lyrics
+    number: 2
+    content: |
+      Du, dei -- ner Kin -- der ge -- krö -- ne -- tes Haupt,
+      zeigst o -- hne Hül -- le dich je -- dem, der glaubt;
+      wan -- delst im Krei -- se der Dei -- nen all -- hier,
+      dass je -- der se -- lig dich na -- he ver -- spür.
+  - type: lyrics
+    number: 3
+    content: |
+      Kö -- nig der Her -- zen, du hast uns er -- kauft
+      und uns mit Geist und mit Feu -- er ge -- tauft!
+      Nimm uns denn al -- le mit Leib und mit Seel;
+      dein _ sind wir e -- wig, Im -- ma -- nu -- el!
+  - type: lyrics
+    number: 4
+    content: |
+      Zieh durch die Lan -- de, o Hei -- land der Welt!
+      Beu -- ge, was dir sich ent -- ge -- gen noch stellt!
+      We -- cke die schla -- fen -- den Sün -- der in Eil,
+      der Lohn deiner Schmer -- zen werd voll dir zu -- teil!
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as2. | s2. | s4 es4:7 as4 | es2.:7 |
+      es2.:7 | s2. | s4 es2 | as2. |
+      as2. | s2. | des2. | c2. |
+      des2. | as2 des4 | as2 es4:7 | as2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 c c | c2. | c4 bes c | des2. |
+      des4 des des | des2. | des4 es bes | c2. |
+      es4 c bes | as bes c | des f, as | c2. |
+      bes4 as f | es es' f | es c des | c2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr -- lich -- keit dir, Je -- su al -- lein!
+      Herr -- lich -- keit dir, Je -- su al -- lein!
+      Al -- les, was O -- dem hat, stim -- me mit ein:
+      Herr -- lich -- keit Je -- su, ja Je -- su al -- lein!

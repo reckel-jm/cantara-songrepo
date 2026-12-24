@@ -1,0 +1,65 @@
+version: 0.1
+title: "Herr, dein Wort, die edle Gabe"
+default_language: de
+tags:
+  author: "Nikolaus Ludwig Graf von Zinzendorf (1725), Christian Gregor (1778)"
+  composer: "1688 Geistlich um (1735)"
+  melody: "Herz und Herz vereint zusammen"
+  reference.de-eg: "198"
+  reference.de-gl: "174"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 100 (CC BY 4.0)"
+score:
+  key: g major
+  time: 2/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 | g2 c4 g4 | d2
+      g4 a4:m | e4:m a4:m g4 d4 | g2
+      g4 d4 | g2 c4 g4 | d2
+      g4 a4:m | e4:m a4:m g4 d4 | g2
+      d4 e4:m | a4 d4 g4 d4 | a4:m a4
+      d4 g4 | a4:m g4 c4 g4 | d2
+      e4:m a4:m | g2 c4 g4 | d2
+      g4 a4:m | g4 a4:m e4:m d4 | g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 a | b d c b | a a
+      b a | g a g fis | g2
+      g4 a | b d c b | a a
+      b a | g a g fis | g2
+      fis4 g | a a g fis | e e
+      fis g | a b c b | a2
+      g4 a | b d c b | a a
+      b a | g a g fis | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, dein Wort, die e -- dle Ga -- be,
+      die -- sen Schatz er -- hal -- te mir;
+      denn ich zieh es al -- ler Ha -- be
+      und dem größ -- ten Reich -- tum für.
+      Wenn dein Wort nicht mehr soll gel -- ten,
+      wo -- rauf soll der Glau -- be ruhn?
+      Mir ist’s nicht um tau -- send Wel -- ten,
+      a -- ber um dein Wort zu tun.
+  - type: lyrics
+    number: 2
+    content: |
+      Hal -- le -- lu -- ja, Ja und A -- men!
+      Herr, du wol -- lest auf mich sehn,
+      dass ich mög in dei -- nem Na -- men
+      fest bei dei -- nem Wor -- te stehn.
+      Lass mich eif -- rig sein be -- flis -- sen,
+      dir zu die -- nen früh und spat
+      und zu -- gleich zu dei -- nen Fü -- ßen
+      sit -- zen, wie Ma -- ri -- a tat.

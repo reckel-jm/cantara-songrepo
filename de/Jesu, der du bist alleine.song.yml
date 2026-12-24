@@ -1,0 +1,120 @@
+version: 0.1
+title: "Jesu, der du bist alleine"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1731)"
+  composer: "Johann Löhner (1691), Johann Adam Hiller (1793)"
+  melody: "Alles ist an Gottes Segen"
+  reference.de-eg: "252"
+  reference.de-gl: "303"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 007 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m | c4 f4 bes4 c4 | f2
+      d4:m f4 | c4 a4:m d4:m g4 | c2
+      a4:m d4:m | c4 f4 g4:m f4 | c2
+      c2 | a4:m f4 g4:m c4 | f2
+      f2 | c4 a4:m d4:m g4 | c2
+      d4:m c4 | bes4 f4 c2 | f2
+  - type: voice
+    number: 1
+    content: |
+      f4 f | c' a bes c | a f
+      a a | g a f g | e c
+      e f | g a g f | e2
+      g4 g | c a bes c | a f
+      a a | g a f g | e c
+      f g8( a) | bes4 a g g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- su, der du bist al -- lei -- ne
+      Haupt und Kö -- nig der Ge -- mein -- de:
+      Seg -- ne mich, dein ar -- mes Glied;
+      wollst mir neu -- en Ein -- fluss ge -- ben
+      dei -- nes Geis -- tes, dir zu le -- ben;
+      stär -- ke mich durch dei -- ne Güt.
+  - type: lyrics
+    number: 2
+    content: |
+      Ach dein Le -- bens -- geist durch -- drin -- ge,
+      Gna -- de, Kraft und Se -- gen brin -- ge
+      dei -- nen Glie -- dern all -- zu -- mal,
+      wo sie hier zer -- streu -- et woh -- nen
+      un -- ter al -- len Na -- ti -- o -- nen,
+      die du ken -- nest ü -- ber -- all.
+  - type: lyrics
+    number: 3
+    content: |
+      O wie lieb ich, Herr, die Dei -- nen,
+      die dich su -- chen, die dich mei -- nen;
+      o wie köst -- lich sind sie mir!
+      Du weißt, wie mich’s oft er -- qui -- cket,
+      wenn ich See -- len hab er -- bli -- cket,
+      die sich ganz er -- ge -- ben dir.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich um -- fas -- se, die dir die -- nen;
+      ich ver -- ein’ -- ge mich mit ih -- nen,
+      und vor dei -- nem An -- ge -- sicht
+      wünsch ich Zi -- on tau -- send Se -- gen;
+      stär -- ke sie in dei -- nen We -- gen,
+      lei -- te sie in dei -- nem Licht.
+  - type: lyrics
+    number: 5
+    content: |
+      Die in Kreuz und Lei -- den le -- ben,
+      stär -- ke, dass sie ganz er -- ge -- ben
+      ih -- re Seel in dei -- ne Hand;
+      lass sie da -- durch wer -- den klei -- ner
+      und von al -- len Schla -- cken rei -- ner,
+      ganz und gar in dich ge -- wandt.
+  - type: lyrics
+    number: 6
+    content: |
+      Lass die Dei -- nen noch auf Er -- den
+      ganz nach dei -- nem Her -- zen wer -- den;
+      ma -- che dei -- ne Kin -- der schön,
+      ab -- ge -- schie -- den, klein und stil -- le,
+      sanft, ein -- fäl -- tig, wie dein Wil -- le
+      und wie du sie gern willst sehn.
+  - type: lyrics
+    number: 7
+    content: |
+      Son -- der -- lich ge -- den -- ke de -- ren,
+      die es, Herr, von mir be -- geh -- ren,
+      dass ich für sie be -- ten soll.
+      Auf dein Herz will ich sie le -- gen,
+      gib du je -- dem sol -- chen Se -- gen,
+      wie es Not; du kennst sie wohl.
+  - type: lyrics
+    number: 8
+    content: |
+      Teu -- er hast du uns er -- wor -- ben,
+      da du bist am Kreuz ge -- stor -- ben;
+      den -- ke, Je -- su, wir sind dein.
+      Halt uns fest, so -- lang wir le -- ben
+      und in die -- ser Wüs -- te schwe -- ben;
+      lass uns nim -- mer -- mehr al -- lein,
+  - type: lyrics
+    number: 9
+    content: |
+      bis wir einst mit al -- len From -- men
+      dort bei dir zu -- sam -- men -- kom -- men
+      und, von al -- len Fle -- cken rein,
+      da vor dei -- nem Thro -- ne ste -- hen,
+      uns in dir, dich in uns se -- hen,
+      e -- wig eins in dir zu sein.

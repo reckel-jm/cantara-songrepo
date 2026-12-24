@@ -1,0 +1,82 @@
+version: 0.1
+title: "Verzage nicht, du Häuflein klein"
+default_language: de
+tags:
+  author: "Jakob Fabricius (1622)"
+  composer: "Michael Altenburg (1632)"
+  reference.de-eg: "249"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 210 (CC BY 4.0)"
+score:
+  key: b dorian
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      b4:m | fis2:m d4 b4:m | a4 e4 fis4:m
+      fis4:m | a2 e4 b4:m | cis2 fis4
+      fis4 | e4 cis4:m b2:m fis4 g4 | fis2 b4:m
+      b4:m | a4 d4 g4 d4 | a2 b4:m
+      fis4:m | d2 a4 d4 | gis4:m e4 fis4
+      b4:m | fis4 g4 e4:m | fis4 b4
+  - type: voice
+    number: 1
+    content: |
+      fis4 | fis4. gis8 a4 b | a gis fis
+      a | a4. a8 b4 d | cis4. cis8 ais4
+      fis | gis8( fis gis ais b4) d cis b | cis2 b4
+      fis | a fis g fis | e4. fis8 d4
+      a' | a4. b8 a4 fis | b b ais
+      d | cis b b8 b | ais4 b \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ver -- za -- ge nicht, du Häuf -- lein klein,
+      ob -- schon die Fein -- de wil -- lens sein,
+      dich gänz -- lich zu ver -- stö -- ren,
+      und su -- chen dei -- nen Un -- ter -- gang,
+      da -- von dir wird recht angst und bang
+      Es wird nicht lan -- ge wäh -- ren.
+  - type: lyrics
+    number: 2
+    content: |
+      Trös -- te dich nur, dass dei -- ne Sach
+      ist Got -- tes, dem be -- fiehl die Rach
+      und lass es ihn nur wal -- ten.
+      Er wird durch ei -- nen Gi -- de -- on,
+      den er wohl weiß, dir hel -- fen schon,
+      dich und sein Wort er -- hal -- ten.
+  - type: lyrics
+    number: 3
+    content: |
+      So wahr Gott Gott ist und sein Wort,
+      muss Teu -- fel, Welt und Höl -- len -- pfort
+      und was dem tut an -- han -- gen
+      end -- lich wer -- den zu Hohn und Spott;
+      Gott ist mit uns und wir mit Gott,
+      den Sieg wolln wir er -- lan -- gen.
+  - type: lyrics
+    number: 4
+    content: |
+      Ach Gott, gib in -- des dei -- ne Gnad,
+      dass wir all Sünd und Miss -- e -- tat
+      in rech -- ter Buß er -- ken -- nen
+      und glau -- ben fest an Je -- sus Christ,
+      zu hel -- fen er ein Meis -- ter ist,
+      wie er sich selbst tut nen -- nen.
+  - type: lyrics
+    number: 5
+    content: |
+      Hilf, dass wir auch nach dei -- nem Wort
+      gott -- se -- lig le -- ben im -- mer -- fort
+      zu Eh -- ren dei -- nem Na -- men,
+      dass uns dein gu -- ter Geist re -- gier,
+      auf eb -- ner Bahn zum Him -- mel führ
+      durch Je -- sus Chris -- tus. A -- men.

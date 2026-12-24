@@ -1,0 +1,141 @@
+version: 0.1
+title: "Die Ernt ist nun zu Ende"
+default_language: de
+tags:
+  author: "Gottfried Tollmann (1725)"
+  composer: "David Wolder (1598)"
+  melody: "Aus meines Herzens Grunde"
+  reference.de-eg: "505"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 014 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | e2:m d4 g2. | d2 e4:m d2
+      g4 | d2 g4 d2. | g1 s4
+      g4 | e2:m d4 g2. | d2 e4:m d2
+      g4 | d2 g4 d2. | g1 s4
+      g4 | e2:m d4 g2. | d1 s4
+      e4:m | b2:m a4:m b2:m d4 | g1 s4
+      g4 | d2 a4:m g2 e4:m | b2 e4:m d2
+      g4 | b2:m g4 d2. | g1 s4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g2 d'4 b4.( a8) g4 | fis2( g4) a2
+      b4 | d2 b4 a2 a4 | g2.~ g4 r4
+      g | g2 d'4 b4.( a8) g4 | fis2( g4) a2
+      b4 | d2 b4 a2 a4 | g2.~ g4 r4
+      b | b2 d4 d4.( c8) b4 | a2.~ a4 r4
+      g | b2 a4 d2 a4 | b2. g2
+      b4 | d2 c4 b4.( a8) g4 | fis2( g4) a2
+      b4 | d2 b4 a2 a4 | g2.~ g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Die Ernt ist nun zu En -- de,
+      der Se -- gen ein -- ge -- bracht,
+      wor -- aus Gott al -- le Stän -- de
+      satt, reich und fröh -- lich macht.
+      Der al -- te Gott lebt noch,
+      man kann es deut -- lich mer -- ken
+      an so viel Lie -- bes -- wer -- ken;
+      drum prei -- sen wir ihn hoch.
+  - type: lyrics
+    number: 2
+    content: |
+      Wir rüh -- men sei -- ne Gü -- te,
+      die uns das Feld be -- stellt
+      und oft ohn uns -- re Bit -- te
+      ge -- tan, was uns ge -- fällt,
+      die im -- mer noch ge -- schont,
+      ob wir gleich gott -- los le -- ben,
+      die Fried und Ruh ge -- ge -- ben,
+      dass je -- der si -- cher wohnt.
+  - type: lyrics
+    number: 3
+    content: |
+      Zwar man -- chen schö -- nen Se -- gen
+      hat bö -- ses Tun ver -- derbt,
+      den wir auf gu -- ten We -- gen
+      sonst hät -- ten noch er -- erbt.
+      Doch hat Gott mehr ge -- tan
+      aus un -- ver -- dien -- ter Gü -- te,
+      als Mund, Herz und Ge -- mü -- te
+      nach Wür -- den rüh -- men kann.
+  - type: lyrics
+    number: 4
+    content: |
+      Er hat sein Herz ge -- nei -- get,
+      uns Sün -- der zu er -- freun,
+      und gnug -- sam sich be -- zeu -- get
+      durch Regn und Son -- nen -- schein.
+      Ward’s a -- ber nicht ge -- acht’,
+      so hat er sich ver -- bor -- gen
+      und durch ver -- bor -- gnes Sor -- gen
+      zum Be -- ten uns ge -- bracht.
+  - type: lyrics
+    number: 5
+    content: |
+      O al -- ler -- liebs -- ter Va -- ter,
+      du hast viel Dank ver -- dient;
+      du mil -- des -- ter Be -- ra -- ter,
+      machst, dass uns Se -- gen grünt.
+      Wohl -- an, dich lo -- ben wir
+      für ab -- ge -- wand -- ten Scha -- den,
+      für viel und gro -- ße Gna -- den;
+      Herr Gott, wir dan -- ken dir!
+  - type: lyrics
+    number: 6
+    content: |
+      Zum Dan -- ken kommt das Fle -- hen:
+      Lass uns, o from -- mer Gott,
+      vor Feu -- er si -- cher ste -- hen
+      und al -- ler an -- dern Not;
+      gib frie -- de -- vol -- le Zeit,
+      er -- hal -- te dei -- ne Ga -- ben,
+      dass wir uns da -- mit la -- ben;
+      re -- gier die Ob -- rig -- keit.
+  - type: lyrics
+    number: 7
+    content: |
+      Be -- son -- ders lass ge -- dei -- hen
+      dein rei -- nes wah -- res Wort,
+      dass wir uns des -- sen freu -- en
+      und auch an un -- serm Ort
+      dies gu -- te Sam -- körn -- lein
+      er -- wünsch -- te Früch -- te brin -- ge
+      und wir in al -- lem Din -- ge
+      recht from -- me Leu -- te sein.
+  - type: lyrics
+    number: 8
+    content: |
+      Gib, dass zu dir uns len -- ket,
+      was du zum Un -- ter -- halt
+      des Lei -- bes hast ge -- schen -- ket,
+      dass wir dich man -- nig -- falt
+      in dei -- nen Ga -- ben sehn,
+      mit Her -- zen, Mund und Le -- ben
+      dir Dank und Eh -- re ge -- ben.
+      O lass es doch ge -- schehn!
+  - type: lyrics
+    number: 9
+    content: |
+      Kommt un -- ser Le -- bens -- en -- de,
+      so nimm du un -- sern Geist
+      in dei -- ne Va -- ter -- hän -- de,
+      da er der Ruh ge -- nießt,
+      da ihm kein Leid be -- wusst;
+      so ern -- ten wir mit Freu -- den
+      nach aus -- ge -- stand -- nem Lei -- den
+      die Gar -- ben vol -- ler Lust.

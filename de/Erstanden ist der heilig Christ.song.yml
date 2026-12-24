@@ -1,0 +1,152 @@
+version: 0.1
+title: "Erstanden ist der heilig Christ"
+default_language: de
+tags:
+  author: "Böhmische Brüder (1544)"
+  composer: "14. Jahrhundert Böhmische Brüder (1531)"
+  reference.de-eg: "105"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 061 (CC BY 4.0)"
+score:
+  key: d major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | b2:m g4 a2 fis4:m | d2 e4 a2
+      d4 | b2:m g4 a2 b4:m | a2 g4 d2
+      e4:m | b2:m d4 a2 g4 | d2 e4:m b2:m
+      d4 | a2 g4 d2 a4 | b2:m a4 d2
+  - type: voice
+    number: 1
+    content: |
+      d'4 | d2 d4 cis2 cis4 | d2 b4 a2
+      a4 | b2 d4 cis2 b4 | a2 g4 fis2
+      e4 | fis2 fis4 a2 g4 | fis2 e4 d2
+      d4 | e2 g4 fis2 e4 | d2 cis4 d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Er -- stan -- den ist der heil -- ge Christ,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      der al -- ler Welt ein Trös -- ter ist.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Und wär er nicht _ er -- stan -- den,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      so wär _ die Welt ver -- gan -- gen.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      Und seit dass er er -- stan -- den ist,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      so lo -- ben wir den Her -- ren Christ.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 4
+    content: |
+      Drei Frau -- en gehn des Mor -- gens früh,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      den Herrn zu sal -- ben kom -- men sie.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 5
+    content: |
+      Sie su -- chen den Herrn Je -- sus Christ,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      der an dem Kreuz ge -- stor -- ben ist.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 6
+    content: |
+      Wer wälzt uns fort den schwe -- ren Stein,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      dass wir ge -- langn ins Grab hi -- nein?
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 7
+    content: |
+      Der Stein ist fort! Das Grab ist leer!
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+      Wer hilft uns? Wo ist un -- ser Herr?
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 8
+    content: |
+      Er -- schre -- cket nicht! Was wei -- net ihr?
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+      Der, den ihr sucht, der ist nicht hier.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 9
+    content: |
+      Du lie -- ber En -- gel, sag uns an,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      wo habt ihr ihn denn hin -- ge -- tan?
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 10
+    content: |
+      Er ist er -- stan -- den aus dem Grab,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      heut an dem heil -- gen Os -- ter -- tag.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 11
+    content: |
+      Zeig uns den Her -- ren Je -- sus Christ,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      der von dem Tod er -- stan -- den ist!
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 12
+    content: |
+      So tret’t her -- zu und seht die Statt,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      wo eu -- er Herr ge -- le -- gen hat.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 13
+    content: |
+      Wir se -- hen’s wohl, das Grab ist leer.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+      Wo a -- ber ist denn un -- ser Herr?
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 14
+    content: |
+      Ihr sollt nach Ga -- li -- lä -- a gehn;
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      dort wer -- det ihr den Hei -- land sehn.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 15
+    content: |
+      Du lie -- ber En -- gel, Dank sei dir.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+      Ge -- trös -- tet ge -- hen wir von hier.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 16
+    content: |
+      Nun sin -- get al -- le vol -- ler Freud:
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+      Der Herr ist auf -- er -- stan -- den heut.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 17
+    content: |
+      Des solln wir al -- le fröh -- lich sein,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      und Christ soll un -- ser Trös -- ter sein.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.

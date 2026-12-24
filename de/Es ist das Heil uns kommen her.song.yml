@@ -1,0 +1,158 @@
+version: 0.1
+title: "Es ist das Heil uns kommen her"
+default_language: de
+tags:
+  author: "Paul Speratus (1523)"
+  composer: "15. Jahrhundert Nürnberg (1523)"
+  reference.de-eg: "342"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 064 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8 a2 | d4 a4:m g4 d4 | g4.
+      s8 d4 g4 | d4 b4:m fis4:m e4 | a4.
+      s8 a2 | d4 a4:m g4 d4 | g4.
+      s8 d4 g4 | d4 b4:m fis4:m e4 | a4.
+      s8 d4 a4 | e4 a4 b4:m e4 | a4.
+      s8 b4:m d4 | g4 d4 a4 e4:m | b4.
+      s8 e2:m | d4 a4 b4:m a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'8 a4 a | a c b a | g r8
+      a fis4 d | fis gis a( b) | a r8
+      a a4 a | a c b a | g r8
+      a fis4 d | fis gis a( b) | a r8
+      a d4 cis | b cis d b | a r8
+      a d4 a | b fis a g | fis r8
+      fis e4 g | fis e d( e) | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Es ist das Heil uns kom -- men her
+      von Gnad und lau -- ter Gü -- te;
+      die Werk, die hel -- fen nim -- mer -- mehr,
+      sie mö -- gen nicht be -- hü -- ten.
+      Der Glaub sieht Je -- sum Chris -- tum an,
+      der hat gnug für uns all ge -- tan,
+      er ist der Mitt -- ler wor -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Was Gott im Gsetz ge -- bo -- ten hat,
+      da man es nicht konnt hal -- ten,
+      er -- hub sich Zorn und gro -- ße Not
+      vor Gott so man -- nig -- fal -- ten:
+      vom Fleisch wollt nicht he -- raus der Geist,
+      vom Gsetz er -- for -- dert al -- ler -- meist;
+      es war mit uns ver -- lo -- ren.
+  - type: lyrics
+    number: 3
+    content: |
+      Doch muss das Gsetz er -- fül -- let sein,
+      sonst wärn wir all ver -- dor -- ben;
+      drum schickt Gott sei -- nen Sohn he -- rein,
+      der sel -- ber Mensch ist wor -- den;
+      das ganz Ge -- setz hat er er -- füllt,
+      da -- mit seins Va -- ters Zorn ge -- stillt,
+      der ü -- ber uns ging al -- le.
+  - type: lyrics
+    number: 4
+    content: |
+      Und wenn es nun er -- fül -- let ist
+      durch den, der es konnt hal -- ten,
+      so ler -- ne jetzt ein from -- mer Christ
+      des Glau -- bens recht Ge -- stal -- te.
+      Nicht mehr denn: Lie -- ber Her -- re mein,
+      dein Tod wird mir das Le -- ben sein,
+      du hast für mich be -- zah -- let.
+  - type: lyrics
+    number: 5
+    content: |
+      Da -- ran ich kei -- nen Zwei -- fel trag,
+      dein Wort kann nicht be -- trü -- gen.
+      Nun sagst du, dass kein Mensch ver -- zag,
+      das wirst du nim -- mer lü -- gen:
+      Wer glaubt an mich und wird ge -- tauft,
+      dem -- sel -- ben ist der Himml er -- kauft,
+      dass er nicht werd ver -- lo -- ren.
+  - type: lyrics
+    number: 6
+    content: |
+      Es ist ge -- recht vor Gott al -- lein,
+      der die -- sen Glau -- ben fas -- set;
+      der Glaub gibt von sich aus den Schein,
+      so er die Werk nicht las -- set;
+      mit Gott der Glaub ist wohl da -- ran,
+      dem Nächs -- ten wird die Lieb Guts tun,
+      bist du aus Gott ge -- bo -- ren.
+  - type: lyrics
+    number: 7
+    content: |
+      Es wird die Sünd durchs Gsetz er -- kannt
+      und schlägt das Gwis -- sen nie -- der;
+      das E -- van -- ge -- lium kommt zu -- hand
+      und stärkt den Sün -- der wie -- der
+      und spricht: Nur kreuch zum Kreuz her -- zu,
+      im Gsetz ist we -- der Rast noch Ruh
+      mit al -- len sei -- nen Wer -- ken.
+  - type: lyrics
+    number: 8
+    content: |
+      Die Werk, die kom -- men gwiß -- lich her
+      aus ei -- nem rech -- ten Glau -- ben;
+      denn das nicht rech -- ter Glau -- be wär,
+      wolltst ihn der Werk be -- rau -- ben.
+      Doch macht al -- lein der Glaub ge -- recht;
+      die Werk, die sind des Nächs -- ten Knecht,
+      dran wir den Glau -- ben mer -- ken.
+  - type: lyrics
+    number: 9
+    content: |
+      Die Hoff -- nung wart’ zur rech -- ten Zeit,
+      was Got -- tes Wort zu -- sa -- ge;
+      wann das ge -- sche -- hen soll zur Freud,
+      setzt Gott kein gwis -- se Ta -- ge.
+      Er weiß wohl, wanns am bes -- ten ist,
+      und braucht an uns kein ar -- ge List;
+      des solln wir ihm ver -- trau -- en.
+  - type: lyrics
+    number: 10
+    content: |
+      Ob sichs an -- ließ, als wollt er nicht,
+      lass dich es nicht er -- schre -- cken;
+      denn wo er ist am bes -- ten mit,
+      da will ers nicht ent -- de -- cken.
+      Sein Wort lass dir ge -- wis -- ser sein;
+      und ob dein Fleisch spräch lau -- ter Nein,
+      so lass doch dir nicht grau -- en.
+  - type: lyrics
+    number: 11
+    content: |
+      Sei Lob und Ehr mit ho -- hem Preis
+      um die -- ser Gut -- tat wil -- len
+      Gott Va -- ter, Sohn und Heil -- gem Geist,
+      der woll in uns er -- fül -- len,
+      was er in uns ang -- fan -- gen hat
+      zu Eh -- ren sei -- ner Ma -- jes -- tät,
+      dass hei -- lig werd sein Na -- me.
+  - type: lyrics
+    number: 12
+    content: |
+      Sein Reich zu -- komm; sein Will auf Erd
+      gscheh wie im Him -- mels -- thro -- ne;
+      das täg -- lich Brot noch heut uns werd;
+      will uns -- rer Schuld ver -- scho -- nen,
+      als wir auch un -- sern Schuld -- nern tun;
+      lass uns nicht in Ver -- su -- chung stehn;
+      lös uns vom Ü -- bel. A -- men.

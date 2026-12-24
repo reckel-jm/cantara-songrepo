@@ -1,0 +1,127 @@
+version: 0.1
+title: "O Lebensbrünnlein tief und groß"
+default_language: de
+tags:
+  author: "Johannes Mühlmann (1618)"
+  composer: "Leipzig (1603)"
+  reference.de-eg: "399"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 190 (CC BY 4.0)"
+score:
+  key: d major
+  time: 2/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | b4:m e4:m fis4:m d4 | g2 d2.
+      fis4:m | d4 a4 b4:m fis4:m | e4:m e4 a2.
+      a4 | d2 g4 d4 | a2 d2 |
+      d4 | b4:m e4:m fis4:m d4 | g2 d2.
+      fis4:m | d4 a4 b4:m fis4:m | e4:m e4 a2.
+      a4 | d2 g4 d4 | a2 d2 | s4
+      d4 | b4:m e4:m fis4:m d4 | g4 e4:m d2.
+      a4 | b4:m a4 d4 fis4:m | g4 e4:m d2.
+      b4:m | fis4:m g4 d4 g4 | d4 e4:m a2 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 | fis g a fis | b b a2 r4
+      a | d cis b a | b b a2 r4
+      a | a fis g fis | e2 d |
+      d4 | fis g a fis | b b a2 r4
+      a | d cis b a | b b a2 r4
+      a | a fis g fis | e2 d | r4
+      d | fis g a a | b cis d2 r4
+      a | b a fis a | g g fis2 r4
+      d' | cis b a g | fis( e8 d e2) | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Le -- bens -- brünn -- lein tief und groß,
+      ent -- sprun -- gen aus des Va -- ters Schoß,
+      ein wah -- rer Gott ohn En -- de,
+      der du dich uns hast of -- fen -- bart
+      in uns -- rer Mensch -- heit, rein und zart,
+      dein lieb Herz zu uns wen -- de.
+      Denn wie ein Hirsch nach fri -- scher Quell,
+      so schreit zu dir mein ar -- me Seel
+      aus die -- ser Welt E -- len -- de.
+  - type: lyrics
+    number: 2
+    content: |
+      O Le -- bens -- brünn -- lein, durch dein Wort
+      hast du dich uns an al -- lem Ort
+      er -- gossn mit rei -- chen Ga -- ben,
+      voll Wahr -- heit und gött -- li -- cher Gnad,
+      die uns er -- schie -- nen früh und spat,
+      das mat -- te Herz zu la -- ben.
+      O fri -- scher Quell, o Brün -- ne -- lein,
+      er -- quick und lass die See -- le mein
+      in dir das Le -- ben ha -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Wie ein Blüm -- lein in dür -- rem Land,
+      durch Som -- mer -- hitz sehr aus -- ge -- brannt,
+      vom Tau sich tut er -- qui -- cken,
+      al -- so, wenn mein Herz in der Not
+      ver -- schmacht’, hält sich’s an sei -- nen Gott
+      und lässt sich nicht er -- sti -- cken;
+      ja wie ein grü -- ner Pal -- men -- baum
+      un -- ter der Last sich ma -- chet Raum,
+      läs -- set sich’s nicht er -- drü -- cken.
+  - type: lyrics
+    number: 4
+    content: |
+      O Le -- bens -- brünn -- lein, Je -- su Christ,
+      dein Gü -- te un -- er -- schöpf -- lich ist,
+      nie -- mand kann sie er -- mes -- sen;
+      da -- rum mir auch nichts man -- geln wird,
+      wenn mich ver -- sorgt der treu -- e Hirt,
+      der mir mein Herz be -- ses -- sen.
+      Mit sei -- nem E -- van -- ge -- li -- o
+      macht er mein Herz im Leib so froh,
+      dass ich sein nicht ver -- ges -- se.
+  - type: lyrics
+    number: 5
+    content: |
+      All un -- ser Leid auf die -- ser Erd
+      ist nicht im Al -- lerg’ -- rings -- ten wert,
+      wenn wir das recht be -- den -- ken,
+      der ü -- ber -- gro -- ßen Herr -- lich -- keit
+      und wun -- der -- schö -- nen Him -- mels -- freud,
+      die Chris -- tus uns wird schen -- ken.
+      Da, da wird er uns all -- zu -- gleich
+      in sei -- nes lie -- ben Va -- ters Reich
+      mit ew -- ger Won -- ne trän -- ken.
+  - type: lyrics
+    number: 6
+    content: |
+      Gott selbst wird sein mein Speis und Trank,
+      mein Ruhm, mein Lied, mein Lob -- ge -- sang,
+      mein Lust und Wohl -- ge -- fal -- len,
+      mein Reich -- tum, Zierd und wer -- te Kron,
+      mein Klar -- heit, Licht und hel -- le Sonn,
+      in ew -- ger Freud zu wal -- len;
+      ja dass ich’s sag mit ei -- nem Wort,
+      was mir Gott wird be -- sche -- ren dort:
+      "Er wird sein alls in al -- len."
+  - type: lyrics
+    number: 7
+    content: |
+      Hüpf auf, mein Herz, spring, tanz und sing,
+      in dei -- nem Gott sei gu -- ter Ding,
+      der Him -- mel steht dir of -- fen.
+      Lass Schwer -- mut dich nicht neh -- men ein,
+      denn auch die liebs -- ten Kin -- der -- lein
+      hat stets das Kreuz be -- trof -- fen.
+      Drum sei ge -- trost und glau -- be fest,
+      dass du noch hast das Al -- ler -- best
+      in je -- ner Welt zu hof -- fen.

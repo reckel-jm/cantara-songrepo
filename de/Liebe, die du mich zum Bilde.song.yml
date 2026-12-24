@@ -1,0 +1,101 @@
+version: 0.1
+title: "Liebe, die du mich zum Bilde"
+default_language: de
+tags:
+  author: "Johann Scheffler (1657), Angelus Silesius (1657), Frankfurt (1695)"
+  composer: "Heinrich Albert (1642)"
+  melody: "Gott des Himmels und der Erden"
+  reference.de-eg: "401"
+  reference.de-gl: "491"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 063a (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 g4 d4 | e4:m b4:m c2 | g1 |
+      c4 a4:m e4:m d4 | g4 d4 g2 |
+      g4 d4 g4 d4 | e4:m b4:m c2 | g1 |
+      e4:m b4 e4:m a4:m | g4 d4:7 g2 |
+      g2 d4 g4 | c4 g4 d2 |
+      c4 a4:m g4 c4 | g4 d4:7 g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 a b d | g, fis e2 | d1 |
+      e4 fis g a | b a g2 |
+      g4 a b d | g, fis e2 | d1 |
+      e4 fis g a | b a g2 |
+      b4 b a b | c b a2 |
+      e4 fis g a | b a g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lie -- be, die du mich zum Bil -- de
+      dei -- ner Gott -- heit hast ge -- macht,
+      Lie -- be, die du mich so mil -- de
+      nach dem Fall hast wie -- der -- bracht:
+      Lie -- be, dir er -- geb ich mich,
+      dein zu blei -- ben e -- wig -- lich.
+  - type: lyrics
+    number: 2
+    content: |
+      Lie -- be, die du mich er -- ko -- ren,
+      eh ich noch ge -- schaf -- fen war,
+      Lie -- be, die du Mensch ge -- bo -- ren
+      und mir gleich wardst ganz und gar:
+      Lie -- be, dir er -- geb ich mich,
+      dein zu blei -- ben e -- wig -- lich.
+  - type: lyrics
+    number: 3
+    content: |
+      Lie -- be, die für mich ge -- lit -- ten
+      und ge -- stor -- ben in der Zeit,
+      Lie -- be, die mir hat er -- strit -- ten
+      ew -- ge Lust und Se -- lig -- keit:
+      Lie -- be, dir er -- geb ich mich,
+      dein zu blei -- ben e -- wig -- lich.
+  - type: lyrics
+    number: 4
+    content: |
+      Lie -- be, die du Kraft und Le -- ben,
+      Licht und Wahr -- heit, Geist und Wort,
+      Lie -- be, die sich ganz er -- ge -- ben
+      mir zum Heil und See -- len -- hort:
+      Lie -- be, dir er -- geb ich mich,
+      dein zu blei -- ben e -- wig -- lich.
+  - type: lyrics
+    number: 5
+    content: |
+      Lie -- be, die mich hat ge -- bun -- den
+      an ihr Joch mit Leib und Sinn,
+      Lie -- be, die mich ü -- ber -- wun -- den
+      und mein Herz hat ganz da -- hin:
+      Lie -- be, dir er -- geb ich mich,
+      dein zu blei -- ben e -- wig -- lich.
+  - type: lyrics
+    number: 6
+    content: |
+      Lie -- be, die mich e -- wig lie -- bet
+      und für mei -- ne See -- le bitt’,
+      Lie -- be, die das Lös -- geld gi -- bet
+      und mich kräf -- tig -- lich ver -- tritt:
+      Lie -- be, dir er -- geb ich mich,
+      dein zu blei -- ben e -- wig -- lich.
+  - type: lyrics
+    number: 7
+    content: |
+      Lie -- be, die mich wird er -- we -- cken
+      aus dem Grab der Sterb -- lich -- keit,
+      Lie -- be, die mich wird um -- ste -- cken
+      mit dem Laub der Herr -- lich -- keit:
+      Lie -- be, dir er -- geb ich mich,
+      dein zu blei -- ben e -- wig -- lich.

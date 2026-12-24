@@ -1,0 +1,64 @@
+version: 0.1
+title: "Jesus lebt! Er hat gesiegt"
+default_language: de
+tags:
+  author: "Christian Fürchtegott Gellert, Carl Friedrich Brockhaus (1858)"
+  composer: "Johann Crüger (1653)"
+  melody: "Jesus, meine Zuversicht"
+  reference.de-gl: "9"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 134a (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c4 a4:m b4:m a4:m | d4:m e4 a2:m |
+      g4 c4 d4:m c4 | g2 c2
+  - type: voice
+    number: 1
+    content: |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      e4 fis gis a | a gis a2 |
+      b4 c d e | d d c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus lebt! Er hat ge -- siegt.
+      Wer kann Sei -- nen Ruhm ver -- kün -- den!
+      Mei -- ne Sünd’ im Gra -- be liegt,
+      Kei -- ne Schuld ist mehr zu fin -- den.
+      Ja, Er lebt– ich ster -- be nicht,
+      Denn Sein Tod war mein Ge -- richt.
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- sus lebt! Er lebt für mich,
+      Nie kann ich ver -- las -- sen ste -- hen,
+      Er, der mich er -- warb für sich,
+      Lässt nur Lieb’ und Gnad’ mich se -- hen.
+      Ob der Feind sein Haupt er -- hebt
+      Die -- ses bleibt: Mein Je -- sus lebt!
+  - type: lyrics
+    number: 3
+    content: |
+      Ja, Du lebst, Du bist ge -- krönt,
+      Hast den Him -- mel ein -- ge -- nom -- men;
+      Und nach Dir mein Herz sich sehnt,
+      Bis ich wer -- de zu Dir kom -- men,
+      Bis ich schau’ Dein An -- ge -- sicht,
+      O welch sel’ -- ge Zu -- ver -- sicht!

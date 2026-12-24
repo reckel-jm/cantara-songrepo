@@ -1,0 +1,99 @@
+version: 0.1
+title: "Herzlich lieb hab ich dich, o Herr"
+default_language: de
+tags:
+  author: "Martin Schalling (1569)"
+  composer: "Straßburg (1577)"
+  reference.de-eg: "397"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 078 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | d4:m es4 f4 g4:m | es2 bes4
+      g4:m | d4:m es4 f4 bes4 | g2:m d4:m
+      bes4 | es4 c4:m bes2 | f2:7 bes4
+      bes4 | d4:m es4 f4 g4:m | es2 bes4
+      g4:m | d4:m es4 f4 bes4 | g2:m d4:m
+      bes4 | es4 c4:m bes2 | f2:7 bes4
+      bes4 | g4:m d4:7 g4:m es4:7 | g2:m d4
+      d4 | g4:m f4:7 bes4 es4 | bes4 c4:7 f4
+      bes4 | es4 f4 bes4 g4:m | es4 f4 bes4
+      f4 | bes4 f4 c4 d4:m | bes4 c4 f4
+      bes4 | d4:7 g4:m d4
+      g4:m | c4:m f4 bes4 g4:m | es4 f4 bes4
+      bes4 | g4:m es4 c4:m bes4 | es4 f4 bes4
+  - type: voice
+    number: 1
+    content: |
+      bes'4 | a g f d | g g f
+      bes | a g f d | g g f
+      f | g a bes d | c2 bes4
+      bes | a g f d | g g f
+      bes | a g f d | g g f
+      f | g a bes d | c2 bes4
+      bes | bes c bes g8( a) | bes4 bes a
+      a | bes c bes g8( a) | bes4 bes a
+      d | es c d bes | bes a bes
+      a | bes a g f | f e f
+      d' | c bes a
+      d | es c d bes | bes a bes
+      bes | bes bes c bes | bes a bes \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herz -- lich lieb hab ich dich, o Herr.
+      Ich bitt, wollst sein von mir nicht fern
+      mit dei -- ner Güt und Gna -- den.
+      Die gan -- ze Welt er -- freut mich nicht,
+      nach Erd und Him -- mel frag ich nicht,
+      wenn ich nur dich kann ha -- ben.
+      Und wenn mir gleich mein Herz zer -- bricht,
+      so bist doch du [mei -- ne] Zu -- ver -- sicht,
+      mein Teil und mei -- nes Her -- zens Trost,
+      der mich durch sein Blut hat er -- löst.
+      Herr Je -- su Christ,
+      mein Gott und Herr, mein Gott und Herr,
+      in Schan -- den lass mich nim -- mer -- mehr.
+  - type: lyrics
+    number: 2
+    content: |
+      Es ist ja, Herr, dein G’schenk und Gab
+      mein Leib und Seel und was ich hab
+      in die -- sem ar -- men Le -- ben.
+      Da -- mit ich’s brauch zum Lo -- be dein,
+      zu Nutz und Dienst des Nächs -- ten mein,
+      wollst mir dein Gna -- de ge -- ben.
+      Be -- hüt mich, Herr, vor fal -- scher Lehr,
+      des Sa -- tans Mord und Lü -- gen wehr;
+      in al -- lem Kreuz er -- hal -- te mich,
+      auf dass ich’s trag ge -- dul -- dig -- lich.
+      Herr Je -- su Christ,
+      mein Herr und Gott, mein Herr und Gott,
+      tröst mir mein Herz in To -- des -- not.
+  - type: lyrics
+    number: 3
+    content: |
+      Ach Herr, lass dein lieb’ En -- ge -- lein
+      an mei -- nem End die See -- le mein
+      in A -- bra -- hams Schoß tra -- gen.
+      Der Leib in sein’m Schlaf -- käm -- mer -- lein
+      gar sanft ohn al -- le Qual und Pein
+      ruh bis zum Jüngs -- ten Ta -- ge.
+      Als -- dann vom Tod er -- we -- cke mich,
+      dass mei -- ne Au -- gen se -- hen dich
+      in al -- ler Freud, o Got -- tes Sohn,
+      mein Hei -- land und mein Gna -- den -- thron.
+      Herr Je -- su Christ,
+      er -- hö -- re mich, er -- hö -- re mich.
+      Ich will dich prei -- sen e -- wig -- lich.

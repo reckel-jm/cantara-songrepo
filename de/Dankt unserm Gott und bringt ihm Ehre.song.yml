@@ -1,0 +1,75 @@
+version: 0.1
+title: "Dankt unserm Gott und bringt ihm Ehre"
+default_language: de
+tags:
+  author: "Matthias Jorissen (1793), Rudolf Brockhaus (1908)"
+  composer: "Christian Friedrich Richter (1703)"
+  melody: "Die Tugend wird durch's Kreuz geübet"
+  reference.de-gl: "139"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 033 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | e4:m d4 g2 | d2 g2 | s4
+      g4 d2 | g4 e4:m d4 a4 | d2.
+      g4 | e4:m d4 g4 e4:m | d2 g2 | s4
+      g4 fis4:m d4 | g4 e4:m d4 a4:7 | d2.
+      d4 | a2 d2 | e4:m d4 g2 | s4
+      g4 b4:7 b4:m | e4:m d4 g4 a4 | d2.
+      d4 | g4 a4:m g2 | d2 g2 | s4
+      c4 a4:7 a4:m | d4:7 g2 d4:7 | g2.
+  - type: voice
+    number: 1
+    content: |
+      d4 | g a b g | d' d b g | r4
+      b a d | b e d cis | d2.
+      d,4 | g a b g | d' d b g | r4
+      b a d | b e d cis | d2.
+      a4 | a a fis d | g a b g | r4
+      b a b | g fis e e | d2.
+      d4 | g a b g | d' d b g | r4
+      d' g, c | fis, g8( a) b4 a | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dankt un -- serm Gott und bringt Ihm Eh -- re,
+      Denn Er ist freund -- lich je -- der -- zeit!
+      Froh -- lockt, dass Sei -- ne Gü -- te wäh -- re
+      Von E -- wig -- keit zu E -- wig -- keit!
+      Ja, rüh -- met Ihn mit Herz und Mun -- de,
+      Er ist al -- lein des Rüh -- mens wert.
+      Ein Lob -- ge -- sang sei je -- de Stun -- de,
+      Die Sei -- ne Gü -- te uns be -- schert!
+  - type: lyrics
+    number: 2
+    content: |
+      Du, gro -- ßer Gott, bist uns -- re Stär -- ke,
+      Bist un -- ser Licht in dunk -- ler Nacht.
+      Du hast durch wun -- der -- ba -- re Wer -- ke
+      Heil und Er -- lö -- sung uns ge -- bracht.
+      Wir wa -- ren hoff -- nungs -- los ver -- lo -- ren,
+      In Welt und Sün -- den -- lust ver -- strickt.
+      Du hast uns für Dich selbst er -- ko -- ren,
+      Des Fein -- des Macht und List ent -- rückt.
+  - type: lyrics
+    number: 3
+    content: |
+      Dich sol -- len Herz und Zun -- ge lo -- ben,
+      Er -- he -- ben Dei -- ne Ma -- jes -- tät.
+      Dein Ruhm, o Gott, sei hoch er -- ho -- ben,
+      Der ü -- ber al -- le Him -- mel geht!
+      Dein Va -- te -- rant -- litz voll Er -- bar -- men
+      Be -- strah -- let uns zu je -- der Zeit.
+      Du trägst Dein Volk auf mächt’ -- gen Ar -- men,
+      Du gro -- ßer Gott von E -- wig -- keit!

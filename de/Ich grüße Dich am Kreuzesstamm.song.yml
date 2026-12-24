@@ -1,0 +1,80 @@
+version: 0.1
+title: "Ich grüße Dich am Kreuzesstamm"
+default_language: de
+tags:
+  author: "Valentin Ernst Löscher (1722)"
+  composer: "Matthias Greitter (1525)"
+  melody: "Es sind doch selig, alle, die"
+  reference.de-eg: "90"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 069 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | g4 e4:m d2 | b4:m e4:m a2 |
+      d2 g4 d4 | e4:m b2:m g4 | d2
+      g2 | a4 e4:m b4:m d4 | a2 d2 |
+      d2 | g4 e4:m d2 | b4:m e4:m a2 |
+      d2 g4 d4 | e4:m b2:m g4 | d2
+      g2 | a4 e4:m b4:m d4 | a2 d2 |
+      d2 b2:m | fis2:m b4:m e4:m | fis2
+      b2:m | s2 fis4:m a4 | e4:m e4 a2 |
+      d2 fis4:m b4:m | a4 d4 e4:m a4 | d2
+      a2 | d4 g4 a2 | b4:m d4 a2 |
+      fis2:m e4 a4 | d2 e4:m e4 | a2
+      b2:m | a4 d4 e4:m d4 | a2 d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | d4 e fis d | fis g a2 |
+      a g4 fis | e d fis g | a2
+      b | a4 g fis d | e2 d |
+      d | d4 e fis d | fis g a2 |
+      a g4 fis | e d fis g | a2
+      b | a4 g fis d | e2 d |
+      d' d4 d | cis a b b | fis2
+      d' | d4 d cis a | b b a2 |
+      fis a4 b | a fis g( a) | fis2
+      e | fis4 g a4. g8 | fis4 fis e2 |
+      a b4 cis | d4. cis8 b4 b | a2
+      d, | e4 fis g fis | e2 d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich grü -- ße dich am Kreu -- zess -- tamm,
+      du hoch -- ge -- lob -- tes Got -- tes -- lamm,
+      mit an -- dachts -- vol -- lem Her -- zen.
+      Hier hängst du zwar in lau -- ter Not
+      und bist ge -- hor -- sam bis zum Tod,
+      ver -- gehst in tau -- send Schmer -- zen;
+      doch sieht mein Glau -- be wohl an dir,
+      dass Got -- tes Ma -- jes -- tät und Zier
+      in die -- sem Lei -- be woh -- ne
+      und dass du hier so wür -- dig seist,
+      dass man dich Herr und Kö -- nig heißt
+      als auf dem Eh -- ren -- thro -- ne.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich fol -- ge dir durch Tod und Leid,
+      o Her -- zog mei -- ner Se -- lig -- keit,
+      nichts soll mich von dir tren -- nen.
+      Du gehst den en -- gen Weg vo -- ran;
+      dein Kreu -- zes -- tod macht off -- ne Bahn
+      den See -- len, die dich ken -- nen.
+      Ach Je -- su, dei -- ne höchs -- te Treu
+      macht, dass mir nichts un -- mög -- lich sei,
+      da du für mich ge -- stor -- ben;
+      ich scheu -- e nicht den bit -- tern Tod
+      und bin ge -- wiss in al -- ler Not:
+      "Wer glaubt, ist un -- ver -- dor -- ben."

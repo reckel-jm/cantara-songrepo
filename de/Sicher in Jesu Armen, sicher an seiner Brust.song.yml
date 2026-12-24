@@ -1,0 +1,64 @@
+version: 0.1
+title: "Sicher in Jesu Armen, sicher an seiner Brust"
+default_language: de
+tags:
+  author: "Dora Rappard (1875)"
+  composer: "William Howard Doane (1832–1915)"
+  melody: "Safe In The Arms Of Jesus"
+  reference.de-gl: "213"
+  copyright: "Public Domain"
+  source: "freehymns, Safe In The Arms Of Jesus (Public Domain)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g1 | s1 | s1 | d1 |
+      g1 | s2 g2:7 | c2 g4 d4:7 | g1 |
+      d1 | s1 | a4 a4:7 g4 a4:7 | d1 |
+      d2. d4:7 | g1 | d4 a2. | d2 d2:7 |
+      g1 | s1 | s1 | d1 |
+      g1 | s2 g2:7 | c2 g4 d4:7 | g1
+  - type: voice
+    number: 1
+    content: |
+      b'4 a8. g16 d4 g | b4.( c8) b2 | d4 e8. d16 b4 g | a1 |
+      b4 a8. g16 d4 g | b4.( c8) d2 | d8( c) b a g4 fis | g1 |
+      a4 a8. b16 a4 a | a2 d | cis4 cis8. cis16 b4 a | a2( d) |
+      a4 a8. b16 a4 d | d2 b | a4 cis8. d16 e4 cis | d2( c) |
+      b4 a8. g16 d4 g | b4.( c8) b2 | d4 e8. d16 b4 g | a1 |
+      b4 a8. g16 d4 g | b4.( c8) d2 | d8( c) b a g4 fis | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Si -- cher in Je -- su Ar -- men, si -- cher an sei -- ner Brust,
+      ru -- hend in sei -- ner Lie -- be, da find ich Him -- mels -- lust.
+      Mit hol -- der Hir -- ten -- stim -- me ruft mir mein Hei -- land zu:
+      "Lass ab vom eig -- nen Rin -- gen, an mei -- nem Her -- zen ruh!"
+      Si -- cher in Je -- su Ar -- men, si -- cher an sei -- ner Brust,
+      ru -- hend in sei -- ner Lie -- be, da find ich Him -- mels -- lust.
+  - type: lyrics
+    number: 2
+    content: |
+      Si -- cher in Je -- su Ar -- men, los von der Sor -- ge Qual,
+      si -- cher in der Ver -- su -- chung durch Je -- su Wun -- den -- mal!
+      Frei von dem Druck des Kum -- mers, frei von des Zwei -- fels Pfad,
+      nur noch ein we -- nig Prü -- fung, nur et -- was Trä -- nen -- saat!
+      Si -- cher in Je -- su Ar -- men, los von der Sor -- ge Qual,
+      si -- cher in der Ver -- su -- chung durch Je -- su Wun -- den -- mal!
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- su, des Her -- zens Zu -- flucht, Je -- su, du starbst für mich!
+      Si -- cher auf die -- sen Fel -- sen stütz ich mich e -- wig -- lich.
+      Hier will ich stil -- le war -- ten, bis dass ver -- geht die Nacht,
+      bis an dem gold -- nen U -- fer leuch -- tend der Tag er -- wacht.
+      Je -- su, des Her -- zens Zu -- flucht, Je -- su, du starbst für mich!
+      Si -- cher auf die -- sen Fel -- sen stütz ich mich e -- wig -- lich.

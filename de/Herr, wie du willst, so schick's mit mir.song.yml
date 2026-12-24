@@ -1,0 +1,70 @@
+version: 0.1
+title: "Herr, wie du willst, so schick's mit mir"
+default_language: de
+tags:
+  author: "Kaspar Bienemann (1574)"
+  composer: "Wolfgang Dachstein (1524), Martin Luther (1524), Hans Leo Haßler (1601)"
+  melody: "Aus tiefer Noth schrei ich zu dir"
+  reference.de-eg: "367"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 018a (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | d4:7 g4 a4:m d4 | e4:m d4 g4
+      c4 | g4 d4 e4:m g4 | d2:7 g4
+      g4 | d4:7 e4:m c4 d4 | g4 d4 g4
+      c4 | g4 d4 e4:m g4 | d2:7 g4
+      e4:m | a2:m b4 e4:m | a4 d4 a4
+      fis4 | b4:m g4 d4 g4 | a4:m d4:7 e4:m
+      d4 | g4 c4 d4:7 e4:m | d2:7 g4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | fis g a a | g a b
+      c | b a g g | a2 g4
+      g | fis g a a | g a b
+      c | b a g g | a2 g4
+      g | a c b g | a fis e
+      fis | d d a' b | c a g
+      d' | b c a g | a2 g4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, wie du willst, so schick’s mit mir
+      im Le -- ben und im Ster -- ben;
+      al -- lein zu dir steht mein Be -- gier,
+      lass mich, Herr, nicht ver -- der -- ben.
+      Er -- halt mich nur in dei -- ner Huld,
+      sonst wie du willst; gib mir Ge -- duld,
+      denn dein Will ist der bes -- te.
+  - type: lyrics
+    number: 2
+    content: |
+      Zucht, Ehr und Treu ver -- leih mir, Herr,
+      und Lieb zu dei -- nem Wor -- te;
+      be -- hüt mich, Herr, vor fal -- scher Lehr
+      und gib mir hier und dor -- te,
+      was die -- net mir zur Se -- lig -- keit;
+      wend ab all Un -- ge -- rech -- tig -- keit
+      in mei -- nem gan -- zen Le -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Soll ich ein -- mal nach dei -- nem Rat
+      von die -- ser Welt ab -- schei -- den,
+      ver -- leih mir, Herr, nur dei -- ne Gnad,
+      dass es ge -- scheh mit Freu -- den.
+      Mein’ Leib und Seel be -- fehl ich dir;
+      o Herr, ein se -- ligs End gib mir
+      durch Je -- sus Chris -- tus. A -- men.

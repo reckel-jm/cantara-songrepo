@@ -1,0 +1,67 @@
+version: 0.1
+title: "Ich will, solang ich lebe"
+default_language: de
+tags:
+  author: "Cornelius Becker (1602)"
+  composer: "Heinrich Schütz (1628)"
+  reference.de-eg: "276"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 115 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | b2:m a4 e2:m a4 | d2. a4 | d4 fis4:m g4 e4:m | d1 |
+      d2 | b2:m a4 e2:m a4 | d2. a4 | d4 fis4:m g4 e4:m | d1 |
+      b2:m | fis2:m b4:m e2:m a4 | d2. b4:m | e4:m c4 a4 d4 | g2 c4
+      a4 | d4 b4:m g4 e4:m | fis2:m b4:m g4 | d4 e4:m a4:m b4 | e2:m d2 | g2
+      d2 | e4:m b4:m g4 a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'2 | b a4 g2 e4 | fis2 d4 e | fis a g g | fis1 |
+      a2 | b a4 g2 e4 | fis2 d4 e | fis a g g | fis1 |
+      d'2 | a b4 g2 a4 | fis2. fis4 | g g a a | b2 e,4
+      e | fis fis g g | a2 d,4 g | fis e e dis | e2( fis | g)
+      fis | e4 d d cis | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich will, so lang ich le -- be, rüh -- men den Her -- ren mein,
+      im Her -- zen stets mir schwe -- be das Lob der Eh -- ren sein;
+      mein Mund soll al -- le -- zeit des Her -- ren Ruhm ver -- kün -- den,
+      dass E -- len -- de emp -- fin -- den in Trüb -- sal, Trost und Freud,
+      in Trüb -- sal, Trost und Freud.
+  - type: lyrics
+    number: 2
+    content: |
+      Lasst uns bei -- sam -- men ste -- hen, ihr lie -- ben Chris -- ten -- leut,
+      des Her -- ren Nam er -- hö -- hen in Lieb und Ei -- nig -- keit.
+      Ich rief in mei -- ner Not; als in Ge -- fahr mein Le -- ben,
+      den Fein -- den ü -- ber -- ge -- ben, half mir der treu -- e Gott,
+      half mir der treu -- e Gott.
+  - type: lyrics
+    number: 3
+    content: |
+      All, die im Glau -- ben ste -- hen, sieht Gott in Gna -- den an,
+      lässt sie mit ih -- rem Fle -- hen zu sei -- nem Her -- zen nahn.
+      Sein Ant -- litz ist ge -- richt’, zu til -- gen von der Er -- den
+      all, die er -- fun -- den wer -- den, dass sie ihn fürch -- ten nicht,
+      dass sie ihn fürch -- ten nicht.
+  - type: lyrics
+    number: 4
+    content: |
+      Viel muss der G’rech -- te lei -- den, das ist des Her -- ren Will;
+      doch wird’s ver -- kehrt in Freu -- den mit Gnad, drum halt nur still!
+      Gott fasst in sei -- ne Huld all sei -- ne treu -- en Knech -- te,
+      die hal -- ten sei -- ne Rech -- te, löst sie von al -- ler Schuld,
+      löst sie von al -- ler Schuld.

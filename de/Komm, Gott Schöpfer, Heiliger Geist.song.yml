@@ -1,0 +1,81 @@
+version: 0.1
+title: "Komm, Gott Schöpfer, Heiliger Geist"
+default_language: de
+tags:
+  author: "Martin Luther (1524)"
+  composer: "Kempten (1000), Erfurt (1524), Martin Luther (1529)"
+  reference.de-eg: "126"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 135 (CC BY 4.0)"
+score:
+  key: f mixolydian
+  time: 5/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 es4 bes4 c4:m bes4 g4:m f4 bes2 | s4
+      g4:m d4:m c4:m g4:m f4 d4:m bes4 f2 | s4
+      c4:m d4:m g4:m es4 f4 d4:m g4:m c2:m | s4
+      f4 g2:m c4:m es2 bes4 f1
+  - type: voice
+    number: 1
+    content: |
+      f2 g4 f es f bes c bes2 | r4
+      bes f g bes c d d c2 | r4
+      c d bes g f a bes c2 | r4
+      f, bes g es g2 f4 f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Komm, Gott Schöp -- fer, Hei -- li -- ger Geist,
+      be -- such das Herz der Men -- schen dein,
+      mit Gna -- den sie füll, denn du weißt,
+      dass sie dein Ge -- schöp -- fe sein.
+  - type: lyrics
+    number: 2
+    content: |
+      Denn du bist der Trös -- ter ge -- nannt,
+      des Al -- ler -- höchs -- ten Ga -- be teu’r,
+      ein geist -- lich Salb an uns ge -- wandt,
+      ein le -- bend Brunn, Lieb und Feu’r.
+  - type: lyrics
+    number: 3
+    content: |
+      Zünd uns ein Licht an im Ver -- stand,
+      gib uns ins Herz der Lieb In -- brunst,
+      das schwach Fleisch in uns, dir be -- kannt,
+      er -- halt fest dein Kraft und Gunst.
+  - type: lyrics
+    number: 4
+    content: |
+      Du bist mit Ga -- ben sie -- ben -- falt
+      der Fin -- ger an Gotts rech -- ter Hand;
+      des Va -- ters Wort gibst du gar bald
+      mit Zun -- gen in al -- le Land.
+  - type: lyrics
+    number: 5
+    content: |
+      Des Fein -- des List treib von uns fern,
+      den Fried schaff bei uns dei -- ne Gnad,
+      dass wir deim Lei -- ten fol -- gen gern
+      und mei -- den der See -- len Schad.
+  - type: lyrics
+    number: 6
+    content: |
+      Lehr uns den Va -- ter ken -- nen wohl,
+      da -- zu Je -- sus Christ, sei -- nen Sohn,
+      dass wir des Glau -- bens wer -- den voll,
+      dich, bei -- der Geist, zu ver -- stehn.
+  - type: lyrics
+    number: 7
+    content: |
+      Gott Va -- ter sei Lob und dem Sohn,
+      der von den To -- ten auf -- er -- stand,
+      dem Trös -- ter sei das -- selb ge -- tan
+      in E -- wig -- keit al -- le Stund.

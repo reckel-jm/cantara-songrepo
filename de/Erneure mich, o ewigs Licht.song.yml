@@ -1,0 +1,61 @@
+version: 0.1
+title: "Erneure mich, o ewigs Licht"
+default_language: de
+tags:
+  author: "Johann Friedrich Ruopp (1704)"
+  composer: "Nürnberg (1676)"
+  melody: "O Jesu Christe, wahres Licht"
+  reference.de-eg: "390"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 187 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e4:m d4 | g2 b4:m c2 g4 | d2.
+      a4:m g4 c4 | d2 g4 d2. | g2.
+      d4 b4:m e4:m | a2 d4 a2:m a4 | b2.:m
+      e4:m d4 g4 | c2 g4 d2. | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 g a | b2 d4 g,4.( a8) b4 | a2 r4
+      a b c | d2 b4 a2 a4 | g2 r4
+      fis fis g | a4.( g8) fis4 e2 e4 | d2 r4
+      g a b | c2 b4 a2 a4 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Er -- neu -- re mich, o e -- wigs Licht,
+      und lass von dei -- nem An -- ge -- sicht
+      mein Herz und Seel mit dei -- nem Schein
+      durch -- leuch -- tet und er -- fül -- let sein.
+  - type: lyrics
+    number: 2
+    content: |
+      Er -- töt in mir die bö -- se Lust,
+      feg aus den al -- ten Sün -- den -- wust.
+      Ach, rüst mich aus mit Kraft und Mut,
+      zu kämp -- fen ge -- gen Fleisch und Blut.
+  - type: lyrics
+    number: 3
+    content: |
+      Schaff in mir, Herr, den neu -- en Geist,
+      der dir mit Lust Ge -- hor -- sam leist’
+      und nichts sonst, als was du willst, will;
+      ach Herr, mit ihm mein Herz er -- füll.
+  - type: lyrics
+    number: 4
+    content: |
+      Auf dich lass mei -- ne Sin -- ne gehn,
+      lass sie nach dem, was dro -- ben, stehn,
+      bis ich dich schau, o e -- wigs Licht,
+      von An -- ge -- sicht zu An -- ge -- sicht.

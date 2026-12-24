@@ -1,0 +1,73 @@
+version: 0.1
+title: "Mein schönste Zier und Kleinod bist"
+default_language: de
+tags:
+  author: "Johannes Eccard (1598)"
+  composer: "Leipzig (1573), Nürnberg (1581), Seth Calvisius (1594)"
+  reference.de-eg: "473"
+  reference.de-gl: "298"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 156 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 d4:m c4 f4 d4:m | g4:m d4:m bes4 c4 f2 | s4
+      d4:m g4:m f4 bes4 c4 | f4 a2:m g4 c2 | s4
+      f2 d4:m bes4 a4:m | d2:m g2.:m
+      a4:m | d4:m c4 f2.
+      d4:m | g4:m d4:m bes2.
+      g4:m | f4 c4 d4:m g4:m a4:m c4 | s2 f1
+  - type: voice
+    number: 1
+    content: |
+      f2 f4 c' c( bes8 a | g4) f d e f2 | r4
+      f g a bes g | a( c2) b4 c2 | r4
+      a a a bes a | f2 g r4
+      c, | f g a2 r4
+      a | g f bes2 r4
+      bes | a g f g a( g8 f | g2) f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mein schöns -- te Zier und Klein -- od bist
+      auf Er -- den Du, Herr Je -- su Christ;
+      Dich will ich las -- sen wal -- ten
+      und al -- le -- zeit
+      in Lieb und Leid
+      in mei -- nem Her -- zen hal -- ten.
+  - type: lyrics
+    number: 2
+    content: |
+      Dein Lieb und Treu vor al -- lem geht,
+      kein Ding auf Erd so fest be -- steht;
+      solchs muss man frei be -- ken -- nen.
+      Drum soll nicht Tod,
+      nicht Angst, nicht Not
+      von Dei -- ner Lieb mich tren -- nen.
+  - type: lyrics
+    number: 3
+    content: |
+      Dein Wort ist wahr und trü -- get nicht
+      und hält ge -- wiss, was es ver -- spricht,
+      im Tod und auch im Le -- ben.
+      Du bist nun mein
+      und ich bin Dein,
+      Dir hab ich mich er -- ge -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Der Tag nimmt ab. Ach schöns -- te Zier,
+      Herr Je -- su Christ, bleib Du bei mir,
+      es will nun A -- bend wer -- den.
+      Lass doch Dein Licht
+      aus -- lö -- schen nicht
+      bei uns all -- hier auf Er -- den.

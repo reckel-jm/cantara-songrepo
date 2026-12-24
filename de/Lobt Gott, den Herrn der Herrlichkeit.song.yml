@@ -1,0 +1,55 @@
+version: 0.1
+title: "Lobt Gott, den Herrn der Herrlichkeit"
+default_language: de
+tags:
+  author: "Matthias Jorissen (1798)"
+  composer: "Genf (1551)"
+  melody: "Herr Gott, dich loben alle wir"
+  reference.de-eg: "300"
+  reference.de-gl: "416"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 091 (CC BY 4.0)"
+score:
+  key: g major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 e4:m b4:m c4 d4 | g2 a2:m g2 |
+      g2 e4:m g4 d4 e4:m | c2 g2 d2 |
+      e2:m d4 g4 a4:m g4 | e2:m d2 g2 |
+      d2 g1 | d4 a4:m g2 d2 | g1.
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 fis e d | g2 a b |
+      b b4 b a g | c2 b a |
+      g a4 b a g | e2 fis g |
+      d' b g | a4 c b2 a | g1. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lobt Gott, den Herrn der Herr -- lich -- keit,
+      ihr sei -- ne Knech -- te, steht ge -- weiht
+      zu sei -- nem Diens -- te Tag und Nacht;
+      lob -- sin -- get sei -- ner Ehr und Macht.
+  - type: lyrics
+    number: 2
+    content: |
+      Hebt eu -- re Hän -- de auf und geht
+      zum Thro -- ne sei -- ner Ma -- jes -- tät
+      in eu -- res Got -- tes Hei -- lig -- tum,
+      bringt sei -- nem Na -- men Preis und Ruhm.
+  - type: lyrics
+    number: 3
+    content: |
+      Gott heil -- ge dich in sei -- nem Haus
+      und seg -- ne dich von Zi -- on aus,
+      der Him -- mel schuf und Erd und Meer.
+      Jauchzt, er ist al -- ler Her -- ren Herr!

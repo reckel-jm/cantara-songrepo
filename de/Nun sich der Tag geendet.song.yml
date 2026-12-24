@@ -1,0 +1,75 @@
+version: 0.1
+title: "Nun sich der Tag geendet"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1745)"
+  composer: "15. Jahrhundert Geistlich um (1505), Bei Bartholomäus Gesius (1605)"
+  melody: "O Welt, ich muß dich lassen"
+  reference.de-eg: "481"
+  reference.de-gl: "299"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 193 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      d4:m | c4 f4 bes4 f4 | c2.
+      a4:m | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      a4:m | d2:m c2 | f2 g2:m | f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | f g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      f | g a bes a | g2 r4
+      a | f2 g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      c | f2 g | a bes | a g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun sich der Tag ge -- en -- det,
+      mein Herz zu dir sich wen -- det
+      und dan -- ket in -- nig -- lich;
+      dein hol -- des An -- ge -- sich -- te
+      zum Se -- gen auf mich rich -- te,
+      er -- leuch -- te und ent -- zün -- de mich.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich schlie -- ße mich aufs Neu -- e
+      in dei -- ne Va -- ter -- treu -- e
+      und Schutz und Her -- ze ein;
+      die ir -- di -- schen Ge -- schäf -- te
+      und al -- le fins -- tern Kräf -- te
+      ver -- trei -- be durch dein Na -- he -- sein.
+  - type: lyrics
+    number: 3
+    content: |
+      Dass du mich stets um -- gi -- best,
+      dass du mich herz -- lich lie -- best
+      und rufst zu dir hi -- nein,
+      dass du ver -- gnügst al -- lei -- ne
+      so we -- sent -- lich, so rei -- ne,
+      lass früh und spät mir wich -- tig sein.
+  - type: lyrics
+    number: 4
+    content: |
+      Ein Tag, der sagt dem an -- dern,
+      mein Le -- ben sei ein Wan -- dern
+      zur gro -- ßen E -- wig -- keit.
+      O E -- wig -- keit, so schö -- ne,
+      mein Herz an dich ge -- wöh -- ne,
+      mein Heim ist nicht in die -- ser Zeit.

@@ -1,0 +1,100 @@
+version: 0.1
+title: "Der Mond ist aufgegangen"
+default_language: de
+tags:
+  author: "Matthias Claudius (1779)"
+  composer: "Johann Abraham Peter Schulz (1790)"
+  reference.de-eg: "482"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 039 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | c4 d4:m g4:m f4 | c2:7 f4
+      f4 | d4:m a4:m bes4 f4 | g2:m f4
+      a4:m | d4:m a4:m bes4 f4 | c2.
+      d4:m | g4:m d4:m bes4 f4 | c2 f4
+      f4 | a4:m f4 bes4 f4 | g2:m f4
+      f4 | d4:m a4:m bes4 f4 | c2 f4
+  - type: voice
+    number: 1
+    content: |
+      f4 | g f bes a | g2 f4
+      a | a a d c | bes2 a4
+      a | a a bes a | g2.
+      f4 | g f bes a | g2 f4
+      a | a a d c | bes2 a4
+      a | a a bes a | g g f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der Mond ist auf -- ge -- gan -- gen,
+      die gold -- nen Stern -- lein pran -- gen
+      am Him -- mel hell und klar.
+      Der Wald steht schwarz und schwei -- get,
+      und aus den Wie -- sen stei -- get
+      der wei -- ße Ne -- bel wun -- der -- bar.
+  - type: lyrics
+    number: 2
+    content: |
+      Wie ist die Welt so stil -- le
+      und in der Dämm’ -- rung Hül -- le
+      so trau -- lich und so hold
+      als ei -- ne stil -- le Kam -- mer,
+      wo ihr des Ta -- ges Jam -- mer
+      ver -- schla -- fen und ver -- ges -- sen sollt.
+  - type: lyrics
+    number: 3
+    content: |
+      Seht ihr den Mond dort ste -- hen?
+      Er ist nur halb zu se -- hen
+      und ist doch rund und schön.
+      So sind wohl man -- che Sa -- chen,
+      die wir ge -- trost be -- la -- chen,
+      weil uns -- re Au -- gen sie nicht sehn.
+  - type: lyrics
+    number: 4
+    content: |
+      Wir stol -- zen Men -- schen -- kin -- der
+      sind ei -- tel ar -- me Sün -- der
+      und wis -- sen gar nicht viel.
+      Wir spin -- nen Luft -- ge -- spins -- te
+      und su -- chen vie -- le Küns -- te
+      und kom -- men wei -- ter von dem Ziel.
+  - type: lyrics
+    number: 5
+    content: |
+      Gott, lass dein Heil uns schau -- en,
+      auf nichts Ver -- gäng -- lichs trau -- en,
+      nicht Ei -- tel -- keit uns freun;
+      lass uns ein -- fäl -- tig wer -- den
+      und vor dir hier auf Er -- den
+      wie Kin -- der fromm und fröh -- lich sein.
+  - type: lyrics
+    number: 6
+    content: |
+      Wollst end -- lich son -- der Grä -- men
+      aus die -- ser Welt uns neh -- men
+      durch ei -- nen sanf -- ten Tod;
+      und wenn du uns ge -- nom -- men,
+      lass uns in’ Him -- mel kom -- men,
+      du un -- ser Herr und un -- ser Gott.
+  - type: lyrics
+    number: 7
+    content: |
+      So legt euch denn, ihr Brü -- der,
+      in Got -- tes Na -- men nie -- der;
+      kalt ist der A -- bend -- hauch.
+      Ver -- schon uns, Gott, mit Stra -- fen
+      und lass uns ru -- hig schla -- fen.
+      Und un -- sern kran -- ken Nach -- barn auch!

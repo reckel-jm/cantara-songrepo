@@ -1,0 +1,99 @@
+version: 0.1
+title: "Halt im Gedächtnis Jesus Christ"
+default_language: de
+tags:
+  author: "Cyriakus Günther (1714)"
+  composer: "Wittenberg (1524)"
+  melody: "Es spricht der Unweisen Mund wohl"
+  reference.de-eg: "405"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 070 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 c4 d4 | g4 e4:m d4 b4:m | e4.:m
+      s8 e4:m a4:m | g4 c4 d2 | g2 |
+      g2 c4 d4 | g4 e4:m d4 b4:m | e4.:m
+      s8 e4:m a4:m | g4 c4 d2 | g4.
+      s8 a4 d4 | e4:m a4 b4:m e4:m | d4.
+      s8 e4:m d4 | g4 c4 g4 d4 | g4.
+      s8 g4 c4 | d4 g4 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 fis | d g a b | g r8
+      fis g4 a | b c a2 | g |
+      g g4 fis | d g a b | g r8
+      fis g4 a | b c a2 | g4 r8
+      g e4 fis | g e d cis | d r8
+      d g4 a | b c b a | b r8
+      a b4( c) | d b a8( g) a4 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Halt im Ge -- dächt -- nis Je -- sus Christ,
+      o Mensch, der auf die Er -- den
+      vom Thron des Him -- mels kom -- men ist,
+      dein Bru -- der da zu wer -- den;
+      ver -- giss nicht, dass er dir zu -- gut
+      hat an -- ge -- nom -- men Fleisch und Blut,
+      dank ihm für die -- se Lie -- be!
+  - type: lyrics
+    number: 2
+    content: |
+      Halt im Ge -- dächt -- nis Je -- sus Christ,
+      der für dich hat ge -- lit -- ten,
+      ja gar am Kreuz ge -- stor -- ben ist
+      und da -- durch hat be -- strit -- ten
+      Welt, Sün -- de, Teu -- fel, Höll und Tod
+      und dich er -- löst aus al -- ler Not;
+      dank ihm für die -- se Lie -- be!
+  - type: lyrics
+    number: 3
+    content: |
+      Halt im Ge -- dächt -- nis Je -- sus Christ,
+      der auch am drit -- ten Ta -- ge
+      sieg -- reich vom Tod er -- stan -- den ist,
+      be -- freit von Not und Pla -- ge.
+      Be -- den -- ke, dass er Fried ge -- macht,
+      sein Un -- schuld Le -- ben wie -- der -- bracht;
+      dank ihm für die -- se Lie -- be!
+  - type: lyrics
+    number: 4
+    content: |
+      Halt im Ge -- dächt -- nis Je -- sus Christ,
+      der nach den Lei -- dens -- zei -- ten
+      gen Him -- mel auf -- ge -- fah -- ren ist,
+      die Stätt dir zu be -- rei -- ten,
+      da du sollst blei -- ben al -- le -- zeit
+      und se -- hen sei -- ne Herr -- lich -- keit;
+      dank ihm für die -- se Lie -- be!
+  - type: lyrics
+    number: 5
+    content: |
+      Halt im Ge -- dächt -- nis Je -- sus Christ,
+      der einst wird wie -- der -- kom -- men
+      und sich, was tot und le -- bend ist,
+      zu rich -- ten vor -- ge -- nom -- men;
+      o den -- ke, dass du da be -- stehst
+      und mit ihm in sein Reich ein -- gehst,
+      ihm e -- wig -- lich zu dan -- ken.
+  - type: lyrics
+    number: 6
+    content: |
+      Gib, Je -- su, gib, dass ich dich kann
+      mit wah -- rem Glau -- ben fas -- sen
+      und nie, was du an mir ge -- tan,
+      mög aus dem Her -- zen las -- sen,
+      dass des -- sen ich in al -- ler Not
+      mich trös -- ten mög und durch den Tod
+      zu dir ins Le -- ben drin -- gen.

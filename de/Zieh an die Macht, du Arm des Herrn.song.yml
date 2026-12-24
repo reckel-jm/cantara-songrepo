@@ -1,0 +1,79 @@
+version: 0.1
+title: "Zieh an die Macht, du Arm des Herrn"
+default_language: de
+tags:
+  author: "Friedrich Oser (1865)"
+  composer: "Melchior Vulpius (1609)"
+  melody: "Lobt Gott den Herrn, ihr Heiden all"
+  reference.de-eg: "377"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 150 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 c2 | f2. c4 f4 g4 | c2.
+      c2 f4 | bes2. f4 c2 | f2.
+      f4 c2 | f2. c4 f4 g4 | c2.
+      c2 f4 | bes2. f4 c2 | f2.
+      d4:m f4 c4 | f2 a4:m bes2 f4 | c2.
+      d4:m g4:m f4 | c2 d4:m a2:m g4 | c2.
+      d4:m a4:m f4 | g2.:m d4:m c2 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 c c | a4.( g8 f4) e f d | c2.
+      c'4 c a | d4.( c8 bes4) a g2 | f r4
+      c' c c | a4.( g8 f4) e f d | c2.
+      c'4 c a | d4.( c8 bes4) a g2 | f r4
+      f f g | a2 c4 bes2 a4 | g2 r4
+      f g a | g2 f4 e2 d4 | c2 r4
+      f a c | bes4.( a8 g4) f e2 | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Zieh an die Macht, du Arm des Herrn,
+      wohl -- auf und hilf uns strei -- ten.
+      Noch hilfst du dei -- nem Vol -- ke gern,
+      wie du ge -- tan vor -- zei -- ten.
+      Wir sind im Kamp -- fe Tag und Nacht,
+      o Herr, nimm gnä -- dig uns in Acht
+      und steh uns an der Sei -- ten.
+  - type: lyrics
+    number: 2
+    content: |
+      Mit dir, du star -- ker Hei -- land du,
+      muss uns der Sieg ge -- lin -- gen;
+      wohl gilt’s zu strei -- ten im -- mer -- zu,
+      bis einst wir dir lob -- sin -- gen.
+      Nur Mut, die Stund ist nim -- mer weit,
+      da wir nach al -- lem Kampf und Streit
+      die Le -- bens -- kron er -- rin -- gen.
+  - type: lyrics
+    number: 3
+    content: |
+      Drängt uns der Feind auch um und um,
+      wir las -- sen uns nicht grau -- en;
+      du wirst aus dei -- nem Hei -- lig -- tum
+      schon uns -- re Not er -- schau -- en.
+      Fort strei -- ten wir in dei -- ner Hut
+      und wi -- der -- ste -- hen bis aufs Blut
+      und wol -- len dir nur trau -- en.
+  - type: lyrics
+    number: 4
+    content: |
+      Herr, du bist Gott! In dei -- ne Hand
+      o lass ge -- trost uns fal -- len.
+      Wie du ge -- hol -- fen un -- serm Land,
+      so hilfst du fort noch al -- len,
+      die dir ver -- traun und dei -- nem Bund
+      und freu -- dig dir von Her -- zens -- grund
+      ihr Lob -- lied las -- sen schal -- len.

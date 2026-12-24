@@ -1,0 +1,139 @@
+version: 0.1
+title: "Wir danken dir, Herr Jesu Christ, dass du gen Himmel g'fahren bist"
+default_language: de
+tags:
+  author: "Michael Praetorius (1607)"
+  composer: "Nikolaus Herman (1560)"
+  melody: "Erschienen ist der herrlich Tag"
+  reference.de-eg: "121"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 060 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m g4 | f2 d4:m c2 d4 | g2
+      d4 g2 c4 | d2.:m a2:m e4 | a2:m
+      f4 c2 f4 | g2. d2:m g4 | c2
+      f4 d2:m c4 | a2:m c4 d2:m c4 | f2
+      c4 d4:m g4 a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 d d | a'2 b4 c4.( b8) a4 | g2
+      a4 b2 c4 | d2 a4 c( a) b | a2
+      a4 c2 a4 | g2 d4 f4.( e8) d4 | c2
+      c4 f2 g4 | a2 g4 f2 c'4 | a2
+      g4 f( g) e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wir dan -- ken dir, Herr Je -- su Christ,
+      dass du gen Him -- mel g’fah -- ren bist:
+      o star -- ker Gott Im -- ma -- nu -- el,
+      stärk uns an Leib, stärk uns an Seel.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Nun freu sich al -- le Chris -- ten -- heit
+      und sing und spring ohn al -- les Leid.
+      Gott Lob und Dank im höchs -- ten Thron,
+      weil un -- ser Bru -- der Got -- tes Sohn.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      Zum Him -- mel er ge -- fah -- ren ist,
+      bleibt doch bei uns zu al -- ler Frist
+      und herr -- schet nun in sei -- nem Reich
+      als wah -- rer Gott und Mensch zu -- gleich.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 4
+    content: |
+      Ü -- ber all Him -- mel hoch er -- höht,
+      ü -- ber all En -- gel mäch -- tig schwebt,
+      ü -- ber all Men -- schen er re -- giert
+      und al -- le Kre -- a -- tu -- ren führt.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 5
+    content: |
+      Zur Rech -- ten Gott des Va -- ters groß
+      hat er all Macht ohn al -- le Maß,
+      all Ding sind ihm ganz un -- ter -- tan,
+      Got -- tes und der Ma -- ri -- a Sohn.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 6
+    content: |
+      All Teu -- fel, Welt, Sünd, Höll und Tod,
+      er al -- les ü -- ber -- wun -- den hat.
+      Trotz, wer da will, es liegt nichts dran,
+      den Sieg muss er doch all -- zeit han.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 7
+    content: |
+      Wohl dem, der ihm ver -- trau -- en tut
+      und hat in ihm nur fri -- schen Mut.
+      Welt, wie du willst, wer fragt nach dir?
+      Nach Chris -- tus steht un -- ser Be -- gier.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 8
+    content: |
+      Er ist der Herr und un -- ser Trost,
+      der uns durch sein Blut hat er -- löst
+      und das Ge -- fäng -- nis in der Tat
+      ge -- fan -- gen weg -- ge -- füh -- ret hat.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 9
+    content: |
+      Wir freu -- en uns aus Her -- zens -- grund
+      und sin -- gen fröh -- lich mit dem Mund:
+      Er, Chris -- tus, un -- ser Fleisch und Blut
+      ist un -- ser al -- ler -- höchs -- tes Gut.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 10
+    content: |
+      Durch ihn der Him -- mel un -- ser ist.
+      Hilf uns, o Bru -- der Je -- sus Christ,
+      dass wir ver -- trau -- en fest auf dich
+      und durch dich le -- ben e -- wig -- lich.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 11
+    content: |
+      A -- men, A -- men, Herr Je -- sus Christ,
+      der du zum Him -- mel gefah -- ren bist:
+      Er -- halt uns, Herr, bei rech -- ter Lehr,
+      des Teu -- fels Trug und Lis -- ten wehr.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 12
+    content: |
+      Komm, lie -- ber Herr, komm, es ist Zeit
+      zum Jüngs -- ten Tag in Herr -- lich -- keit.
+      Führ uns aus die -- sem Jam -- mer -- tal
+      in den e -- wi -- gen Him -- mels -- saal.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 13
+    content: |
+      A -- men, sin -- gen wir noch ein -- mal,
+      wir seh -- nen uns zum Him -- mels -- saal,
+      da wir mit dei -- nen En -- ge -- lein
+      das A -- men wol -- len sin -- gen fein.
+      Hal -- le -- lu -- ja.

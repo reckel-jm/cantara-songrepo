@@ -1,0 +1,126 @@
+version: 0.1
+title: "Christ, unser Herr, zum Jordan kam"
+default_language: de
+tags:
+  author: "Martin Luther (1541)"
+  composer: "Martin Luther (1524)"
+  reference.de-eg: "202"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 027 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2.:m f4 | es4 bes4 g4:m d4 | g4.:m
+      s8 bes2 | es4 bes4 c4:m g4 | c2:m |
+      c2.:m f4 | es4 bes4 g4:m d4 | g4.:m
+      s8 bes2 | es4 bes4 c4:m g4 | c4.:m
+      s8 d4:m f4 | bes4 es4 c4:m d4:m | g4.:m
+      s8 c4:m f4 | d4:m g8:m c4.:m d4 | g4.:m
+      s8 bes4 d4:m | es4 bes4 g4:m c4:m | g4.
+      s8 c4:m f4 | es4 as8 f4.:m g4 | c4.:m
+      s8 f4 c4:m | d2:m g4:m d4 | g1:m
+  - type: voice
+    number: 1
+    content: |
+      c2 es4 f | g f bes a | g r8
+      g bes4. a8 | g4 f es( d) | c2 |
+      c es4 f | g f bes a | g r8
+      g bes4. a8 | g4 f es( d) | c r8
+      c f4 f | d g g f | g r8
+      g c4 c | d bes8 c4( bes8 a4) | g r8
+      g bes4 a | g f g es | d r8
+      c es4 f | g es8 f4( es8 d4) | c r8
+      c' c4 c | d4. c8 bes4( a) | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Christ, un -- ser Herr, zum Jor -- dan kam
+      nach sei -- nes Va -- ters Wil -- len,
+      von Sankt Jo -- hann die Tau -- fe nahm,
+      sein Werk und Amt zu [er -- fül -- len.]
+      Da wollt er stif -- ten uns ein Bad,
+      zu wa -- schen uns von Sün -- den,
+      er -- säu -- fen auch den bit -- tern Tod
+      durch sein selbst Blut und Wun -- den,
+      es galt ein neu -- es Le -- ben.
+  - type: lyrics
+    number: 2
+    content: |
+      So hört und mer -- ket al -- le wohl,
+      was Gott selbst Tau -- fe nen -- net
+      und was ein Chri -- ste glau -- ben soll,
+      der sich zu ihm be -- ken -- net.
+      Gott spricht und will, dass Was -- ser sei,
+      doch nicht al -- lein schlicht Was -- ser,
+      sein hei -- ligs Wort ist auch da -- bei
+      mit rei -- chem Geist ohn Ma -- ßen:
+      der ist all -- hier der Täu -- fer.
+  - type: lyrics
+    number: 3
+    content: |
+      Solchs hat er uns ge -- zei -- get klar
+      mit Bil -- dern und mit Wor -- ten.
+      Des Va -- ters Stimm man of -- fen -- bar
+      da -- selbst am Jor -- dan hör -- te;
+      er sprach: "Das ist mein lie -- ber Sohn,
+      an dem ich hab Ge -- fal -- len;
+      den will ich euch be -- foh -- len han,
+      dass ihr ihn hö -- ret al -- le
+      und fol -- get sei -- nem Leh -- ren."
+  - type: lyrics
+    number: 4
+    content: |
+      Auch Got -- tes Sohn hier sel -- ber steht
+      in sei -- ner zar -- ten Mensch -- heit,
+      der Hei -- lig Geist her -- nie -- der -- fährt
+      in Tau -- ben -- bild ver -- klei -- det,
+      dass wir nicht sol -- len zwei -- feln dran:
+      Wenn wir ge -- tau -- fet wer -- den,
+      all drei Per -- son’ ge -- tau -- fet han,
+      da -- durch bei uns auf Er -- den
+      zu woh -- nen sich be -- ge -- ben.
+  - type: lyrics
+    number: 5
+    content: |
+      Sein Jün -- ger heißt der Her -- re Christ:
+      "Geht hin, all Welt zu leh -- ren,
+      dass sie ver -- lorn in Sün -- den ist,
+      sich soll zur Bu -- ße keh -- ren;
+      wer glau -- bet und sich tau -- fen lässt,
+      soll da -- durch se -- lig wer -- den;
+      ein neu -- ge -- bor -- ner Mensch er heißt,
+      der nicht mehr kön -- ne ster -- ben,
+      das Him -- mel -- reich soll er -- ben."
+  - type: lyrics
+    number: 6
+    content: |
+      Wer nicht glaubt die -- ser gro -- ßen Gnad,
+      der bleibt in sei -- nen Sün -- den
+      und ist ver -- dammt zum ew -- gen Tod
+      tief in der Höl -- len Grun -- de.
+      Nichts hilft sein ei -- gen Hei -- lig -- keit,
+      all sein Tun ist ver -- lo -- ren,
+      die Erb -- sünd macht’s zur Nich -- tig -- keit,
+      da -- rin er ist ge -- bo -- ren,
+      ver -- mag sich selbst nicht hel -- fen.
+  - type: lyrics
+    number: 7
+    content: |
+      Das Aug al -- lein das Was -- ser sieht,
+      wie Men -- schen Was -- ser gie -- ßen;
+      der Glaub im Geist die Kraft ver -- steht
+      des Blu -- tes Je -- su Chris -- ti;
+      und ist vor ihm ein ro -- te Flut,
+      von Chris -- ti Blut ge -- fär -- bet,
+      die al -- len Scha -- den hei -- len tut,
+      von A -- dam her ge -- er -- bet,
+      auch von uns selbst be -- gan -- gen.

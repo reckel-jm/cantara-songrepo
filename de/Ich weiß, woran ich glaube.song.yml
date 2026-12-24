@@ -1,0 +1,108 @@
+version: 0.1
+title: "Ich weiß, woran ich glaube"
+default_language: de
+tags:
+  author: "Ernst Moritz Arndt (1819)"
+  composer: "Heinrich Schütz (1628)"
+  reference.de-eg: "357"
+  reference.de-gl: "230"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 113 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 | e4:m f4 c2 | d2:m c4
+      c4 | d4:m c4 f4 g4 | c2
+      c2 | e4:m f4 c2 | d2:m c4
+      c4 | d4:m c4 f4 g4 | c2
+      c2 | f4 d4:m c4 g4 | a2 d4:m
+      g4 | c4 e4:m c4 d4 | g2
+      c2 | e4:m d4:m g4 a4:m | e2:m f4
+      c4 | d4:m a4:m f2 g2 | c2
+  - type: voice
+    number: 1
+    content: |
+      c'2 | b4 a c g | f2 e4
+      e' | d c c b | c2
+      c | b4 a c g | f2 e4
+      e' | d c c b | c2
+      g | a4 b c b | a2 f4
+      d | e g g fis | g2
+      e | g4 a b c | b2 a4
+      g | f e f2 d | c \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich weiß, wo -- ran ich glau -- be,
+      ich weiß, was fest be -- steht,
+      wenn al -- les hier im Stau -- be
+      wie Sand und Staub ver -- weht;
+      ich weiß, was e -- wig blei -- bet,
+      wo al -- les wankt und fällt,
+      wo Wahn die Wei -- sen trei -- bet
+      und Trug die Klu -- gen prellt.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich weiß, was e -- wig dau -- ert,
+      ich weiß, was nim -- mer lässt;
+      auf ew -- gen Grund ge -- mau -- ert,
+      steht die -- se Schutz -- wehr fest.
+      Es sind des Hei -- lands Wor -- te,
+      die Wor -- te fest und klar;
+      an die -- sem Fel -- sen -- hor -- te
+      halt ich un -- wan -- del -- bar.
+  - type: lyrics
+    number: 3
+    content: |
+      Auch kenn ich wohl den Meis -- ter,
+      der mir die Fes -- te baut;
+      er heißt der Fürst der Geis -- ter,
+      auf den der Him -- mel schaut,
+      vor dem die Se -- ra -- phi -- nen
+      an -- be -- tend nie -- der -- knien,
+      um den die En -- gel die -- nen;
+      ich weiß und ken -- ne ihn.
+  - type: lyrics
+    number: 4
+    content: |
+      Das ist das Licht der Hö -- he,
+      das ist der Je -- sus Christ,
+      der Fels, auf dem ich ste -- he,
+      der di -- a -- man -- ten ist,
+      der nim -- mer -- mehr kann wan -- ken,
+      der Hei -- land und der Hort,
+      die Leuch -- te der Ge -- dan -- ken,
+      die leuch -- ten hier und dort.
+  - type: lyrics
+    number: 5
+    content: |
+      Er, den man blut -- be -- de -- cket
+      am A -- bend einst be -- grub,
+      er, der von Gott er -- we -- cket.
+      Sich aus dem Grab er -- hob.
+      Der mei -- ne Schuld ver -- söh -- net,
+      der sei -- nen Geist mir schenkt.
+      Der mich mit Gna -- de krö -- net
+      und e -- wig mein ge -- denkt.
+  - type: lyrics
+    number: 6
+    content: |
+      So weiß ich, was ich glau -- be;
+      ich weiß, was fest be -- steht
+      und in dem Er -- den -- stau -- be
+      nicht mit als Staub ver -- weht;
+      ich weiß, was in dem Grau -- en
+      des To -- des e -- wig bleibt
+      und selbst auf Er -- de -- nau -- en
+      des Him -- mels Blu -- men treibt.

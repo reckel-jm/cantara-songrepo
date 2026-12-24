@@ -1,0 +1,91 @@
+version: 0.1
+title: "Ich glaube, dass die Heiligen"
+default_language: de
+tags:
+  author: "Philipp Friedrich Hiller (1731)"
+  composer: "Johann Crüger (1653), Peter Sohren (1668), Halle (1704)"
+  melody: "Du Lebensbrot, Herr Jesu Christ"
+  reference.de-eg: "253"
+  reference.de-gl: "306"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 052 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | g4:m f4 bes4 es4 | c2:m f4
+      bes4 | es4 c4:m g4:m bes4 | f2 bes4
+      bes4 | g4:m f4 bes4 es4 | c2:m f4
+      bes4 | es4 c4:m g4:m bes4 | f2 bes4
+      g4:m | d4:m es4 bes4 g4:m | c2:m bes4
+      f4 | es4 c4:m bes4 f4 | c2 d4:m
+      bes4 | f4 bes4 es4 bes4 | f2 bes4
+  - type: voice
+    number: 1
+    content: |
+      f4 | bes c d g, | c4. bes8 a4
+      f | g a bes d | c2 bes4
+      f | bes c d g, | c4. bes8 a4
+      f | g a bes d | c2 bes4
+      bes | a g f g | es4. es8 d4
+      f | g a bes a | g4. g8 f4
+      bes | c d es d | c2 bes4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich glau -- be, dass die Hei -- li -- gen
+      im Geist Ge -- mein -- schaft ha -- ben,
+      weil sie in ei -- ner Gna -- de stehn
+      und ei -- nes Geis -- tes Ga -- ben.
+      So vie -- le Chris -- tus nen -- net sein,
+      die ha -- ben al -- les Gut ge -- mein
+      und al -- le Him -- mels -- schät -- ze.
+  - type: lyrics
+    number: 2
+    content: |
+      Denn in der neu -- en Kre -- a -- tur
+      ist kei -- ner klein noch grö -- ßer;
+      wir ha -- ben ei -- nen Chris -- tus nur,
+      den ei -- ni -- gen Er -- lö -- ser.
+      Das Licht, das Heil, der Mor -- gens -- tern,
+      Wort, Tauf und Nacht -- mahl uns -- res Herrn
+      ist al -- len gleich ge -- schen -- ket.
+  - type: lyrics
+    number: 3
+    content: |
+      Wir ha -- ben al -- le ü -- ber -- dies
+      Ge -- mein -- schaft an dem Lei -- den,
+      am Kreuz, an der Be -- küm -- mer -- nis,
+      an Spott und Trau -- rig -- kei -- ten;
+      wir tra -- gen, doch nicht o -- hne Ruhm,
+      all -- zeit das Ster -- ben Je -- su um
+      an dem ge -- plag -- ten Lei -- be.
+  - type: lyrics
+    number: 4
+    content: |
+      So trägt ein Glied des an -- dern Last
+      um sei -- nes Haup -- tes wil -- len;
+      denn wer der an -- dern Las -- ten fasst,
+      lernt das Ge -- setz er -- fül -- len,
+      wo -- rin uns Chris -- tus vor -- an -- geht.
+      Dies kö -- nig -- lich Ge -- bot be -- steht
+      in ei -- nem Wor -- te: Lie -- be.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich will mich der Ge -- mein -- schaft nicht
+      der Hei -- li -- gen ent -- zie -- hen;
+      wenn mei -- nen Nächs -- ten Not an -- ficht,
+      so will ich ihn nicht flie -- hen.
+      Hab ich Ge -- mein -- schaft an dem Leid,
+      so lass mich an der Herr -- lich -- keit
+      auch einst Ge -- mein -- schaft ha -- ben.

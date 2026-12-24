@@ -1,0 +1,140 @@
+version: 0.1
+title: "Von Gott will ich nicht lassen"
+default_language: de
+tags:
+  author: "Ludwig Helmbold (1563), Nürnberg (1569)"
+  composer: "Lyon (1557), Erfurt (1563)"
+  reference.de-eg: "365"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 212 (CC BY 4.0)"
+score:
+  key: g dorian
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4:m | s4 d4 g2:m | a2 bes4
+      d4:m | c4 g4:m a2:m | g2.:m
+      g4:m | s4 d4 g2:m | a2 bes4
+      d4:m | c4 g4:m a2:m | g2.:m
+      bes4 | f4 g4:m es4 f4 | bes2.
+      d4:m | g4:m f4 d4:m g4:m | c2 d4
+      d4:m | bes4 f4 c4 g4:m | a2 d4:m
+      a4:m | bes4 g4:m c4 d4 | g2.:m
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g a bes g | a2 f4
+      f | g g a a | d,2 r4
+      g | g a bes g | a2 f4
+      f | g g a a | d,2 r4
+      d' | c bes bes a | bes2 r4
+      a | bes c d bes | c2 a4
+      a | bes a g g | a2 f4
+      e | d g g fis | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Von Gott will ich nicht las -- sen,
+      denn er lässt nicht von mir,
+      führt mich durch al -- le Stra -- ßen,
+      da ich sonst irr -- te sehr.
+      Er reicht mir sei -- ne Hand;
+      den A -- bend und den Mor -- gen
+      tut er mich wohl ver -- sor -- gen,
+      wo ich auch sei im Land
+  - type: lyrics
+    number: 2
+    content: |
+      Wenn sich der Men -- schen Hul -- de
+      und Wohl -- tat all ver -- kehrt,
+      so findt sich Gott gar bal -- de,
+      sein Macht und Gnad be -- währt.
+      Er hilft aus al -- ler Not,
+      er -- rett’ von Sünd und Schan -- den,
+      von Ket -- ten und von Ban -- den,
+      und wenn’s auch wär der Tod.
+  - type: lyrics
+    number: 3
+    content: |
+      Auf ihn will ich ver -- trau -- en
+      in mei -- ner schwe -- ren Zeit;
+      es kann mich nicht ge -- reu -- en,
+      er wen -- det al -- les Leid.
+      Ihm sei es heim -- ge -- stellt;
+      mein Leib, mein Seel, mein Le -- ben
+      sei Gott dem Herrn er -- ge -- ben;
+      er schaff’s, wie’s ihm ge -- fällt!
+  - type: lyrics
+    number: 4
+    content: |
+      Es tut ihm nichts ge -- fal -- len,
+      denn was mir nütz -- lich ist.
+      Er meint’s gut mit uns al -- len,
+      schenkt uns den Her -- ren Christ,
+      sein ein -- ge -- bor -- nen Sohn;
+      durch ihn er uns be -- sche -- ret,
+      was Leib und Seel er -- näh -- ret.
+      Lobt ihn in’s Him -- mels Thron!
+  - type: lyrics
+    number: 5
+    content: |
+      Lobt ihn mit Herz und Mun -- de,
+      welchs er uns bei -- des schenkt!
+      Das ist ein sel -- ge Stun -- de,
+      da -- rin man sein ge -- denkt;
+      denn sonst ver -- dirbt all Zeit,
+      die wir zu -- bringn auf Er -- den.
+      Wir sol -- len se -- lig wer -- den
+      und bleibn in E -- wig -- keit.
+  - type: lyrics
+    number: 6
+    content: |
+      Auch wenn die Welt ver -- ge -- het
+      mit ih -- rem Stolz und Pracht,
+      nicht Ehr noch Gut be -- ste -- het,
+      das vor ward groß ge -- acht,
+      wir wer -- den nach dem Tod
+      tief in die Erd be -- gra -- ben:
+      wenn wir ge -- schla -- fen ha -- ben,
+      will uns er -- we -- cken Gott.
+  - type: lyrics
+    number: 7
+    content: |
+      Die Seel bleibt un -- ver -- lo -- ren,
+      ge -- führt in Ab -- rams Schoß,
+      der Leib wird neu ge -- bo -- ren,
+      von al -- len Sün -- den los,
+      ganz hei -- lig, rein und zart,
+      ein Kind und Erb des Her -- ren;
+      da -- ran muss uns nicht ir -- ren
+      des Teu -- fels lis -- tig Art.
+  - type: lyrics
+    number: 8
+    content: |
+      Da -- rum, ob ich schon dul -- de
+      hier Wi -- der -- wär -- tig -- keit,
+      wie ich auch wohl ver -- schul -- de,
+      kommt doch die E -- wig -- keit,
+      ist al -- ler Freu -- den voll,
+      die o -- hne al -- les En -- de,
+      die -- weil ich Chris -- tum ken -- ne,
+      mir wi -- der -- fah -- ren soll.
+  - type: lyrics
+    number: 9
+    content: |
+      Das ist des Va -- ters Wil -- le,
+      der uns ge -- schaf -- fen hat.
+      Sein Sohn hat Guts die Fül -- le
+      er -- wor -- ben uns und Gnad.
+      Auch Gott der Hei -- lig Geist
+      im Glau -- ben uns re -- gie -- ret,
+      zum Reich der Him -- mel füh -- ret.
+      Ihm sei Lob, Ehr und Preis!

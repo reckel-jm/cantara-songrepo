@@ -1,0 +1,206 @@
+version: 0.1
+title: "Zieh ein zu deinen Toren"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "Johann Crüger (1653)"
+  reference.de-eg: "133"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 242 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m f2 bes4 f4 | c2 f2
+      f2 | g4:m f4 c4 d4:m c2 |
+      f2 | d2:m f2 bes4 f4 | c2 f2
+      f2 | g4:m f4 c4 d4:m c2 | s4
+      c4 f4 a4:m f4 g4 | c2.
+      f4 | c4 d4:m g4:m f4 | bes2 f4
+      d4:m | g2:m c4:m g4:m | d2 g2.:m
+      c4 | g2:m f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      a'2 | f c' bes4 a | g2 f
+      a | g4 f e f g2 |
+      a | f c' bes4 a | g2 f
+      a | g4 f e f g2 | r4
+      g a c c b | c2 r4
+      c | g f g a | bes2 a4
+      a | g d' c bes | a2 g r4
+      g | bes bes a2 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Zieh ein zu dei -- nen To -- ren,
+      sei mei -- nes Her -- zens Gast,
+      der du, da ich ver -- lo -- ren,
+      mich neu -- ge -- bo -- ren hast,
+      o hoch -- ge -- lieb -- ter Geist
+      des Va -- ters und des Soh -- nes,
+      mit bei -- den glei -- chen Thro -- nes,
+      mit bei -- den gleich ge -- preist.
+  - type: lyrics
+    number: 2
+    content: |
+      Zieh ein, lass mich emp -- fin -- den
+      und schme -- cken dei -- ne Kraft,
+      die Kraft die uns von Sün -- den
+      Hilf und Er -- ret -- tung schafft.
+      Ent -- sünd -- ge mei -- nen Sinn,
+      dass ich mit rei -- nem Geis -- te
+      dir Ehr und Diens -- te leis -- te
+      die ich dir schul -- dig bin.
+  - type: lyrics
+    number: 3
+    content: |
+      Du bist das heil -- ge Ö -- le
+      da -- durch ge -- sal -- bet ist
+      mein Leib und mei -- ne See -- le
+      dem Her -- ren Je -- sus Christ
+      zum wah -- ren Ei -- gen -- tum,
+      zum Pries -- ter und Pro -- phe -- ten,
+      zum Kön’ -- ge den in Nö -- ten
+      Gott schützt im Hei -- lig -- tum.
+  - type: lyrics
+    number: 4
+    content: |
+      Du bist ein Geist, der leh -- ret
+      wie man recht be -- ten soll,
+      dein Be -- ten wird er -- hö -- ret,
+      dein Sin -- gen klin -- get wohl;
+      es steigt zum Him -- mel an,
+      es steigt und lässt nicht a -- be,
+      bis der ge -- hol -- fen ha -- be
+      der al -- len hel -- fen kann.
+  - type: lyrics
+    number: 5
+    content: |
+      Du bist ein Geist der Freu -- den,
+      vom Trau -- ern hältst du nicht,
+      er -- leuch -- test uns im Lei -- den
+      mit dei -- nes Tros -- tes Licht.
+      Ach ja, wie man -- ches Mal
+      hast du mit sü -- ßen Wor -- ten
+      mir auf -- ge -- tan die Pfor -- ten
+      zum güld -- nen Freu -- den -- saal!
+  - type: lyrics
+    number: 6
+    content: |
+      Du bist ein Geist der Lie -- be,
+      ein Freund der Freund -- lich -- keit,
+      willst nicht, dass uns be -- trü -- be
+      Zorn, Zank, Hass, Neid und Streit.
+      Der Feind -- schaft bist du feind,
+      willst, dass durch Lie -- bes -- flam -- men
+      sich wie -- der tun zu -- sam -- men,
+      die vol -- ler Zwie -- tracht seind.
+  - type: lyrics
+    number: 7
+    content: |
+      Du, Herr, hast selbst in Hän -- den
+      die gan -- ze wei -- te Welt,
+      kannst Men -- schen -- her -- zen wen -- den,
+      wie dir es wohl -- ge -- fällt;
+      so gib doch dei -- ne Gnad
+      zum Fried und Lie -- bes -- ban -- den,
+      ver -- knüpf in al -- len Lan -- den
+      was sich ge -- tren -- net hat.
+  - type: lyrics
+    number: 8
+    content: |
+      Ach, e -- dle Frie -- dens -- quel -- le,
+      schließ dei -- nen Ab -- grund auf,
+      und gib dem Frie -- den schnel -- le
+      hier wie -- der sei -- nen Lauf!
+      Halt ein die gro -- ße Flut,
+      die Flut, die ein -- ge -- ris -- sen,
+      so dass _ man sieht flie -- ßen
+      wie Was -- ser Men -- schen -- blut!
+  - type: lyrics
+    number: 9
+    content: |
+      O lass dein Volk er -- ken -- nen
+      die Viel -- heit ih -- rer Sünd,
+      auch Got -- tes Grimm so bren -- nen,
+      dass er bei uns ent -- zünd
+      den erns -- ten bit -- tern Schmerz
+      und Bu -- ße die be -- reu -- et,
+      des sich zu -- erst er -- freu -- et
+      ein welt -- er -- geb -- nes Herz.
+  - type: lyrics
+    number: 10
+    content: |
+      Auf Bu -- ße folgt der Gna -- den,
+      auf Reu der Freu -- den Blick;
+      sich bes -- sern heilt den Scha -- den,
+      fromm wer -- den brin -- get Glück.
+      Herr! tu’s zu dei -- ner Ehr,
+      er -- wei -- che Stahl und Stei -- ne,
+      auf dass das Her -- ze wei -- ne,
+      der Bö -- se sich be -- kehr.
+  - type: lyrics
+    number: 11
+    content: |
+      Er -- he -- be dich und steu -- re
+      dem Herz -- leid auf der Erd,
+      bring wie -- der und er -- neu -- re
+      die Wohl -- fahrt dei -- ner Herd!
+      Lass blü -- hen wie zu -- vorn
+      die Län -- der so ver -- hee -- ret,
+      die Kir -- chen so zer -- stö -- ret
+      durch Krieg und Feu -- ers -- zorn.
+  - type: lyrics
+    number: 12
+    content: |
+      Be -- schirm die Po -- li -- zei -- en,
+      bau uns -- rer Fürs -- ten Thron,
+      dass sie und wir ge -- dei -- hen;
+      schmück als mit ei -- ner Kron
+      die Al -- ten mit Ver -- stand,
+      mit Fröm -- mig -- keit die Ju -- gend,
+      mit Got -- tes -- furcht und Tu -- gend
+      das Volk im gan -- zen Land.
+  - type: lyrics
+    number: 13
+    content: |
+      Er -- fül -- le die Ge -- mü -- ter
+      mit rei -- ner Glau -- bens -- zier,
+      die Häu -- ser und die Gü -- ter
+      mit Se -- gen für und für;
+      ver -- treib den bö -- sen Geist,
+      der dir sich wi -- der -- set -- zet
+      und was dein Herz er -- göt -- zet
+      aus un -- sern Her -- zen reißt.
+  - type: lyrics
+    number: 14
+    content: |
+      Gib Freu -- dig -- keit und Stär -- ke,
+      zu ste -- hen in dem Streit,
+      den Sa -- tans Reich und Wer -- ke
+      uns täg -- lich an -- er -- beut.
+      Hilf kämp -- fen rit -- ter -- lich,
+      da -- mit wir ü -- ber -- win -- den
+      und ja zum Dienst der Sün -- den
+      kein Christ er -- ge -- be sich.
+  - type: lyrics
+    number: 15
+    content: |
+      Richt un -- ser gan -- zes Le -- ben
+      all -- zeit nach dei -- nem Sinn,
+      und wenn wir’s sol -- len ge -- ben
+      in s’To -- des Hän -- de hin,
+      wenn’s mit uns hie wird aus,
+      so hilf uns fröh -- lich ster -- ben
+      und nach dem Tod er -- er -- ben
+      des ew -- gen Le -- bens Haus!

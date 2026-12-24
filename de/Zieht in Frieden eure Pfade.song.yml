@@ -1,0 +1,65 @@
+version: 0.1
+title: "Zieht in Frieden eure Pfade"
+default_language: de
+tags:
+  author: "Gustav Knak (1843)"
+  composer: "Hans Sachs (1513), Philipp Nicolai (1599)"
+  melody: "Wachet auf, ruft uns die Stimme"
+  reference.de-eg: "258"
+  reference.de-gl: "245"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 214 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2 |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2.
+      c4 | g2. d4:m c4 g4 c2 | s4
+      c4 g2. f4 c4 g4 | a2:m
+      d4:m c4 f2 c2 |
+      c2 f4 d4:m a2:m
+      f4 c4 | g2 c2
+      e2:m a4:m e4:m | f4 c4 f4 g4 c1
+  - type: voice
+    number: 1
+    content: |
+      c2 e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 |
+      c e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 r4
+      g' | g2. f4 e d c2 | r4
+      g' g2. f4 e d | c2
+      d4 e f2 e |
+      g a4 b c2
+      c4 e | d2 c
+      g c4 g | a e f d c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Zieht in Frie -- den eu -- re Pfa -- de!
+      Mit euch des gro -- ßen Got -- tes Gna -- de
+      und sei -- ner heil’ -- gen En -- gel Wacht!
+      Wenn euch Je -- su Hän -- de schir -- men,
+      geht’s un -- ter Son -- nen -- schein und Stür -- men
+      ge -- trost und froh bei Tag und Nacht.
+      Lebt wohl, lebt wohl im Herrn!
+      Er sei euch nim -- mer fern
+      spät und frü -- he!
+      Ver -- gesst uns nicht
+      in sei -- nem Licht,
+      und wenn ihr sucht sein An -- ge -- sicht.

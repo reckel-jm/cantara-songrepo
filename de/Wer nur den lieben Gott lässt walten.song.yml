@@ -1,0 +1,100 @@
+version: 0.1
+title: "Wer nur den lieben Gott lässt walten"
+default_language: de
+tags:
+  author: "Georg Neumark (1641)"
+  composer: "Georg Neumark (1641), Johann Sebastian Bach (1724)"
+  reference.de-eg: "369"
+  reference.de-gl: "481"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 224 (CC BY 4.0)"
+score:
+  key: g dorian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m d4 | g2:m d4:m es2 c4:m | d2.
+      bes4 f4 c4 | d2:m g4:m c2 d4 | g2.:m
+      g2:m d4 | g2:m d4:m es2 c4:m | d2.
+      bes4 f4 c4 | d2:m g4:m c2 d4 | g2.:m
+      d4 g4:m f4 | bes2 d4:m c2:m f4 | bes2.
+      g4:m c2:m | d2 g4:m c2 d4 | g2.:m
+  - type: voice
+    number: 1
+    content: |
+      d4 g a | bes2 a4 g2 a4 | fis d r4
+      f f e | d2 g4 g2 fis4 | g2 r4
+      d g a | bes2 a4 g2 a4 | fis d r4
+      f f e | d2 g4 g2 fis4 | g2 r4
+      a bes c | d2 d4 c2 c4 | bes2.
+      bes4 a g | fis2 g4 g2 fis4 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wer nur den lie -- ben Gott lässt wal -- ten
+      und hof -- fet auf ihn al -- le -- zeit,
+      den wird er wun -- der -- bar er -- hal -- ten
+      in al -- ler Not und Trau -- rig -- keit.
+      Wer Gott, dem Al -- ler -- höchs -- ten, traut,
+      der hat auf kei -- nen Sand ge -- baut.
+  - type: lyrics
+    number: 2
+    content: |
+      Was hel -- fen uns die schwe -- ren Sor -- gen,
+      was hilft uns un -- ser Weh und Ach?
+      Was hilft es, dass wir al -- le Mor -- gen
+      be -- seuf -- zen un -- ser Un -- ge -- mach?
+      Wir ma -- chen un -- ser Kreuz und Leid
+      nur grö -- ßer durch die Trau -- rig -- keit.
+  - type: lyrics
+    number: 3
+    content: |
+      Man hal -- te nur ein we -- nig stil -- le
+      und sei doch in sich selbst ver -- gnügt,
+      wie un -- ser’s Got -- tes Gna -- den -- wil -- le,
+      wie sein All -- wis -- sen -- heit es fügt;
+      Gott, der uns sich hat aus -- er -- wählt,
+      der weiß auch sehr wohl, was uns fehlt.
+  - type: lyrics
+    number: 4
+    content: |
+      Er kennt die rech -- ten Freu -- den -- stun -- den,
+      er weiß wohl, wann es nütz -- lich sei;
+      wenn er uns nur hat treu er -- fun -- den
+      und mer -- ket kei -- ne Heu -- che -- lei,
+      so kommt Gott, eh wir’s uns ver -- sehn,
+      und läs -- set uns viel Guts ge -- schehn.
+  - type: lyrics
+    number: 5
+    content: |
+      Denk nicht in dei -- ner Drang -- sals -- hit -- ze,
+      dass du von Gott ver -- las -- sen seist
+      und dass ihm der im Scho -- ße sit -- ze,
+      der sich mit ste -- tem Glü -- cke speist.
+      Die Fol -- ge -- zeit ver -- än -- dert viel
+      und set -- zet jeg -- li -- chem sein Ziel.
+  - type: lyrics
+    number: 6
+    content: |
+      Es sind ja Gott sehr leich -- te Sa -- chen
+      und ist dem Höchs -- ten al -- les gleich:
+      Den Rei -- chen klein und arm zu ma -- chen,
+      den Ar -- men a -- ber groß und reich.
+      Gott ist der rech -- te Wun -- der -- mann,
+      der bald er -- höhn, bald stür -- zen kann.
+  - type: lyrics
+    number: 7
+    content: |
+      Sing, bet und geh auf Got -- tes We -- gen,
+      ver -- richt das Dei -- ne nur ge -- treu
+      und trau des Him -- mels rei -- chem Se -- gen,
+      so wird er bei dir wer -- den neu;
+      denn wel -- cher sei -- ne Zu -- ver -- sicht
+      auf Gott setzt, den ver -- lässt er nicht.

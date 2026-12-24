@@ -1,0 +1,137 @@
+version: 0.1
+title: "Herr, höre, Herr, erhöre"
+default_language: de
+tags:
+  author: "Benjamin Schmolck (1714)"
+  composer: "15. Jahrhundert Geistlich um (1505), Bei Bartholomäus Gesius (1605)"
+  melody: "O Welt, ich muß dich lassen"
+  reference.de-eg: "423"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 193 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      d4:m | c4 f4 bes4 f4 | c2.
+      a4:m | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      a4:m | d2:m c2 | f2 g2:m | f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | f g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      f | g a bes a | g2 r4
+      a | f2 g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      c | f2 g | a bes | a g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, hö -- re, Herr, er -- hö -- re,
+      breit dei -- nes Na -- mens Eh -- re
+      an al -- len Or -- ten aus;
+      be -- hü -- te al -- le Stän -- de
+      durch dei -- ner All -- macht Hän -- de,
+      schütz Kir -- che, Ob -- rig -- keit und Haus.
+  - type: lyrics
+    number: 2
+    content: |
+      Ach lass dein Wort uns al -- len
+      noch fer -- ner reich -- lich schal -- len
+      zu uns -- rer See -- len Nutz.
+      Be -- wahr vor al -- len Rot -- ten,
+      die dei -- ner Wahr -- heit spot -- ten,
+      biet al -- len dei -- nen Fein -- den Trutz.
+  - type: lyrics
+    number: 3
+    content: |
+      Gib du ge -- treu -- e Leh -- rer
+      und un -- ver -- dross -- ne Hö -- rer,
+      die bei -- de Tä -- ter sein;
+      auf Pflan -- zen und Be -- gie -- ßen
+      lass dein Ge -- dei -- hen flie -- ßen
+      und ern -- te rei -- che Früch -- te ein.
+  - type: lyrics
+    number: 4
+    content: |
+      Lass al -- le, die re -- gie -- ren,
+      ihr Amt ge -- treu -- lich füh -- ren,
+      schaff je -- der -- mann sein Recht,
+      dass Fried und Treu sich müs -- sen
+      in un -- serm Lan -- de küs -- sen,
+      und seg -- ne bei -- de, Herrn und Knecht.
+  - type: lyrics
+    number: 5
+    content: |
+      Wend ab in al -- len Gna -- den
+      so Feu’r als Was -- ser -- scha -- den,
+      treib Sturm und Ha -- gel ab,
+      be -- wahr des Lan -- des Früch -- te
+      und ma -- che nicht zu -- nich -- te,
+      was dei -- ne mil -- de Hand uns gab.
+  - type: lyrics
+    number: 6
+    content: |
+      Gib uns den lie -- ben Frie -- den,
+      mach al -- le Feind er -- mü -- den,
+      ver -- leih ge -- sun -- de Luft,
+      lass kei -- ne teu -- ren Zei -- ten
+      auf uns -- re Gren -- zen schrei -- ten,
+      da man nach Brot ver -- ge -- bens ruft.
+  - type: lyrics
+    number: 7
+    content: |
+      Die Hung -- ri -- gen er -- qui -- cke
+      und brin -- ge die zu -- rü -- cke,
+      die sonst ver -- ir -- ret sein.
+      Die Wit -- wen und die Wai -- sen
+      wollst du mit Tros -- te spei -- sen,
+      wenn sie zu dir um Hil -- fe schrein.
+  - type: lyrics
+    number: 8
+    content: |
+      Sei al -- len Kin -- dern Va -- ter,
+      den Müt -- tern sei Be -- ra -- ter,
+      den Klei -- nen gib Ge -- deihn;
+      und zie -- he uns -- re Ju -- gend
+      zur Fröm -- mig -- keit und Tu -- gend,
+      dass sich die El -- tern ih -- rer freun.
+  - type: lyrics
+    number: 9
+    content: |
+      Komm als ein Arzt der Kran -- ken,
+      und die im Glau -- ben wan -- ken,
+      lass nicht zu -- grun -- de gehn.
+      Die Al -- ten heb und tra -- ge,
+      auf dass sie ih -- re Pla -- ge
+      ge -- dul -- dig mö -- gen ü -- ber -- stehn.
+  - type: lyrics
+    number: 10
+    content: |
+      Bleib der Ver -- folg -- ten Stüt -- ze,
+      die Rei -- sen -- den be -- schüt -- ze,
+      die Ster -- ben -- den be -- gleit
+      mit dei -- nen En -- gels -- cha -- ren,
+      dass sie in Frie -- den fah -- ren
+      zur ew -- gen Ruh und Herr -- lich -- keit.
+  - type: lyrics
+    number: 11
+    content: |
+      Nun, Herr, du wirst er -- fül -- len,
+      was wir nach dei -- nem Wil -- len
+      in De -- mut jetzt be -- gehrt.
+      Wir spre -- chen nun das A -- men
+      in uns -- res Je -- su Na -- men,
+      so ist all un -- ser Flehn ge -- währt.

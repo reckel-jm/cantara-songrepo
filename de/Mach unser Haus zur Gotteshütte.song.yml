@@ -1,0 +1,64 @@
+version: 0.1
+title: "Mach unser Haus zur Gotteshütte"
+default_language: de
+tags:
+  author: "Peter Friedrich Engstfeld"
+  composer: "Johann Balthasar König (1738)"
+  melody: "O daß ich tausend Zungen hätte"
+  reference.de-gl: "420"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 177 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      g4 e4:m c4 | f4 a4:m f4 g4 | c2.
+      c4 f2 | bes4 g4:m f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      c a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      g g g | a c c b | c2 r4
+      c a f | d' bes a g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mach un -- ser Haus zur Got -- tes -- hüt -- te
+      und keh -- re freund -- lich bei uns ein;
+      o woh -- ne Du in uns -- rer Mit -- te,
+      dann wer -- den wir sehr glück -- lich sein.
+      Und Du, des Hau -- ses Mit -- ge -- noss,
+      Du wan -- delst es zum Kö -- nigs -- schloss.
+  - type: lyrics
+    number: 2
+    content: |
+      Wo Du bist, Herr, da woh -- net Freu -- de,
+      da blü -- het Him -- mels -- se -- lig -- keit;
+      da klei -- dest al -- les Du in Sei -- de,
+      sieht auch die Welt ein ärm -- lich Kleid;
+      da ist der reichs -- te Ü -- ber -- fluss
+      und selbst beim Man -- gel Hoch -- ge -- nuss.
+  - type: lyrics
+    number: 3
+    content: |
+      Du we -- ckest freund -- lich je -- den Mor -- gen
+      und lo -- ckest huld -- reich zum Ge -- bet.
+      Du ü -- ber -- nimmst des Hau -- ses Sor -- gen;
+      Du weißt am bes -- ten, wie es steht.
+      Und ist die Last auch zent -- ner -- schwer:
+      Wo Du bist, geht sichs leicht ein -- her.

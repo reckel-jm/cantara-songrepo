@@ -1,0 +1,79 @@
+version: 0.1
+title: "Nun singet und seid froh"
+default_language: de
+tags:
+  author: "Hannover (1646)"
+  composer: "Wittenberg (1529)"
+  reference.de-eg: "35"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 173 (CC BY 4.0)"
+score:
+  key: f major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | s2 d4:m a2:m bes4 | f2 bes4 f2
+      c4 | d2:m bes4 f2 bes4 | c2 g4 c2. |
+      f2 d4:m c2 g4:m | f1 s4
+      d4:m | g2:m c4 f2 c4 | d2:m c4 f2
+      d4:m | f2 bes4 c2 g4:m | a2. d2:m
+      d4:m | g2:m c4 f2 c4 | f2 c4 f2. |
+      bes2 g4:m c2 a4:m | d2.:m c2. | f2. c2. | f1 s4
+  - type: voice
+    number: 1
+    content: |
+      f4 | f2 f4 a2 bes4 | c2( d4 c2)
+      c4 | f,2 f4 a2 bes4 | c2( d4 c2) r4 |
+      c2 d4 c2 bes4 | a2. f2
+      f4 | g2 g4 a2 g4 | f2( g4 a2)
+      a4 | c2 d4 c2 bes4 | a2. f2
+      f4 | g2 g4 a2 g4 | f2( g4 a2) r4 |
+      d,2( d4 e2 e4) | f2.( c'2) r4 | a2( a4) g2( g4) | f2.~ f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun sin -- get und seid froh,
+      jauchzt al -- le und sagt so:
+      Un -- sers Her -- zens Won -- ne
+      liegt in der Krip -- pen bloß
+      und leucht’ doch als die Son -- ne
+      in sei -- ner Mut -- ter Schoß.
+      Du bist A und O.
+  - type: lyrics
+    number: 2
+    content: |
+      Sohn Got -- tes aus der Höh,
+      nach dir ist mir so weh.
+      Tröst mir mein Ge -- mü -- te,
+      o Kind -- lein zart und rein,
+      durch al -- le dei -- ne Gü -- te,
+      o liebs -- tes Je -- su -- lein.
+      Zeuch mich hin nach dir.
+  - type: lyrics
+    number: 3
+    content: |
+      Groß ist des Va -- ters Huld,
+      der Sohn tilgt uns -- re Schuld.
+      Wir warn all ver -- lo -- ren
+      durch Sünd und Ei -- tel -- keit,
+      so hat er uns er -- wor -- ben
+      die e -- wig Him -- mels -- freud.
+      Ei -- a, wärn wir da!
+  - type: lyrics
+    number: 4
+    content: |
+      Wo ist der Freu -- den Ort?
+      Nir -- gends _ mehr denn dort,
+      da die En -- gel sin -- gen
+      mit den _ Heil -- gen all
+      und die Psal -- men _ klin -- gen
+      im ho -- hen Him -- mels -- saal.
+      Ei -- a, wärn wir da!

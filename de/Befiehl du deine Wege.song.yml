@@ -1,0 +1,174 @@
+version: 0.1
+title: "Befiehl du deine Wege"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "Bartholomäus Gesius (1603), Georg Philipp Telemann (1730)"
+  reference.de-eg: "361"
+  reference.de-gl: "175"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 017 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4:m | s4 a4 d4:m g4 | a2 d4:m
+      c4 | g4 a4:m d4:m e4 | a2.:m
+      d4:m | s4 a4 d4:m g4 | a2 d4:m
+      c4 | g4 a4:m d4:m e4 | a2.:m
+      a4:m | g4 c4 d4:m g4 | c2 f4
+      f4 | c4 d4:m f4 c4 | f2.
+      f4 | d4:m c4 f4 c4 | d2:m a4
+      d4:m | g4 a4 d4:m a4 | d2.:m
+  - type: voice
+    number: 1
+    content: |
+      d4 | f e f g | a2 a4
+      c | b a a gis | a2 r4
+      d, | f e f g | a2 a4
+      c | b a a gis | a2 r4
+      a | b c d b | c2 a4
+      a | g f f e | f2 r4
+      a | f g a g | f2 e4
+      f | g a f e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Be -- fiehl du dei -- ne We -- ge
+      und was dein Her -- ze kränkt
+      der al -- ler -- treus -- ten Pfle -- ge
+      des, der den Him -- mel lenkt.
+      Der Wol -- ken, Luft und Win -- den
+      gibt We -- ge, Lauf und Bahn
+      der wird auch We -- ge fin -- den,
+      da dein Fuß ge -- hen kann.
+  - type: lyrics
+    number: 2
+    content: |
+      Dem Her -- ren musst du trau -- en,
+      wenn dir’s soll wohl -- er -- gehn;
+      auf sein Werk musst du schau -- en,
+      wenn dein Werk soll be -- stehn.
+      Mit Sor -- gen und mit Grä -- men
+      und mit selbst -- eig -- ner Pein
+      lässt Gott sich gar nichts neh -- men:
+      es muss er -- be -- ten sein.
+  - type: lyrics
+    number: 3
+    content: |
+      Dein ew -- ge Treu und Gna -- de,
+      o Va -- ter, weiß und sieht,
+      was gut sei o -- der scha -- de
+      dem sterb -- li -- chen Geb -- lüt;
+      und was du dann er -- le -- sen,
+      das treibst du, star -- ker Held,
+      und bringst zum Stand und We -- sen,
+      was dei -- nem Rat ge -- fällt.
+  - type: lyrics
+    number: 4
+    content: |
+      Weg hast du al -- ler -- we -- gen,
+      an Mit -- teln fehlt dir’s nicht;
+      dein Tun ist lau -- ter Se -- gen,
+      dein Gang ist lau -- ter Licht.
+      Dein Werk kann nie -- mand hin -- dern,
+      dein Ar -- beit darf nicht ruhn,
+      wenn du, was dei -- nen Kin -- dern
+      er -- sprieß -- lich ist, willst tun.
+  - type: lyrics
+    number: 5
+    content: |
+      Und ob gleich al -- le Teu -- fel
+      hier woll -- ten wi -- der -- stehn,
+      so wird doch o -- hne Zwei -- fel
+      Gott nicht zu -- rü -- cke gehn;
+      was er sich vor -- ge -- nom -- men
+      und was er ha -- ben will,
+      das muss doch end -- lich kom -- men
+      zu sei -- nem Zweck und Ziel.
+  - type: lyrics
+    number: 6
+    content: |
+      Hoff, o du ar -- me See -- le,
+      hoff und sei un -- ver -- zagt!
+      Gott wird dich aus der Höh -- le,
+      da dich der Kum -- mer plagt,
+      mit gro -- ßen Gna -- den rü -- cken;
+      er -- war -- te nur die Zeit,
+      so wirst du schon er -- bli -- cken
+      die Sonn der schöns -- ten Freud.
+  - type: lyrics
+    number: 7
+    content: |
+      Auf, auf, gib dei -- nem Schmer -- ze
+      und Sor -- gen Gu -- te Nacht!
+      Lass fah -- ren, was das Her -- ze
+      be -- trübt und trau -- rig macht;
+      bist du doch nicht Re -- gen -- te,
+      der al -- les füh -- ren soll:
+      Gott sitzt im Re -- gi -- men -- te
+      und füh -- ret al -- les wohl.
+  - type: lyrics
+    number: 8
+    content: |
+      Ihn, ihn lass tun und wal -- ten!
+      Er ist ein wei -- ser Fürst
+      und wird sich so ver -- hal -- ten,
+      dass du dich wun -- dern wirst,
+      wenn er, wie ihm ge -- büh -- ret,
+      mit wun -- der -- ba -- rem Rat
+      das Werk hin -- aus -- ge -- füh -- ret,
+      das dich be -- küm -- mert hat.
+  - type: lyrics
+    number: 9
+    content: |
+      Er wird zwar ei -- ne Wei -- le
+      mit sei -- nem Trost ver -- ziehn
+      und tun an sei -- nem Tei -- le,
+      als hätt in sei -- nem Sinn
+      er dei -- ner sich be -- ge -- ben
+      und solltst du für und für
+      in Angst und Nö -- ten schwe -- ben,
+      als frag er nicht nach dir.
+  - type: lyrics
+    number: 10
+    content: |
+      Wirds a -- ber sich be -- fin -- den,
+      dass du ihm treu ver -- bleibst,
+      so wird er dich ent -- bin -- den,
+      da du’s am minds -- ten gläubst;
+      er wird dein Her -- ze lö -- sen
+      von der so schwe -- ren Last,
+      die du zu kei -- nem Bö -- sen
+      bis -- her ge -- tra -- gen hast.
+  - type: lyrics
+    number: 11
+    content: |
+      Wohl dir, du Kind der Treu -- e!
+      Du hast und trägst da -- von
+      mit Ruhm und Dank -- ge -- schrei -- e
+      den Sieg und Eh -- ren -- kron;
+      Gott gibt dir selbst die Pal -- men
+      in dei -- ne rech -- te Hand,
+      und du singst Freu -- den -- psal -- men
+      dem, der dein Leid ge -- wandt.
+  - type: lyrics
+    number: 12
+    content: |
+      Mach End, o Herr, mach En -- de
+      mit al -- ler uns -- rer Not;
+      stärk uns -- re Füß und Hän -- de
+      und lass bis in den Tod
+      uns all -- zeit dei -- ner Pfle -- ge
+      und Treu emp -- foh -- len sein,
+      so ge -- hen uns -- re We -- ge
+      ge -- wiss zum Him -- mel ein.

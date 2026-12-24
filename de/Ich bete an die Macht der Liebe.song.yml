@@ -1,0 +1,92 @@
+version: 0.1
+title: "Ich bete an die Macht der Liebe"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1757)"
+  composer: "Dmitri Stepanowitsch Bortnjanski (1822)"
+  melody: "Ich bete an die Macht der Liebe"
+  reference.de-gl: "45"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 086 (CC BY 4.0)"
+score:
+  key: c major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4 | s2 d4:m | c2. | g4:7 c4 g4 | c2. |
+      f2. | c2. | g4 g4:7 c4 | g2
+      g4 | c2 d4:m | c2. | g4:7 c4 g4 | c2. |
+      f2. | c2. | f2. | g2
+      g4 | s2 g4:7 | c2 g4 | c4 d4:m c4 | s2 g4 |
+      a4:m e4:m f4 | c2. | d4:m c4 d4:m | c2 g4 | c2
+  - type: voice
+    number: 1
+    content: |
+      g'4 | e2 f4 | g2 c4 | d( c) b | c2 g4 |
+      a c a | g2 e4 | g( f) e | d2
+      g4 | e2 f4 | g2 c4 | d( c) b | c2 g4 |
+      a c a | g2 e4 | a4.( g8 f) e | d2
+      g4 | b2 g4 | c2 g4 | e'( d) c | c2 b4 |
+      c b a | g2 e4 | a( g) f | e2( d4) | c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Für dich sei ganz mein Herz und Le -- ben,
+      mein sü -- ßer Gott, und all mein Gut!
+      Für dich hast du mir’s nur ge -- ge -- ben;
+      in dir es nur und se -- lig ruht.
+      Her -- stel -- ler mei -- nes schwe -- ren Fal -- les,
+      für dich sei e -- wig Herz und al -- les!
+  - type: lyrics
+    number: 2
+    content: |
+      Ich be -- te an die Macht der Lie -- be,
+      die sich in Je -- sus of -- fen -- bart;
+      ich geb mich hin dem frei -- en Trie -- be,
+      wo -- durch ich Wurm ge -- lie -- bet ward;
+      ich will, an -- statt an mich zu den -- ken,
+      ins Meer der Lie -- be mich ver -- sen -- ken.
+  - type: lyrics
+    number: 3
+    content: |
+      Ich liebt und leb -- te recht im Zwan -- ge,
+      wie ich mir leb -- te o -- hne dich.
+      Ich woll -- te dich nicht, ach so lan -- ge;
+      doch lieb -- test du und such -- test mich,
+      mich bö -- ses Kind aus bö -- sem Sa -- men,
+      im ho -- hen, hol -- den Je -- sus -- na -- men.
+  - type: lyrics
+    number: 4
+    content: |
+      Wie bist du mir so zart ge -- wo -- gen,
+      und wie ver -- langt dein Herz nach mir!
+      Durch Lie -- be sanft und tief ge -- zo -- gen,
+      neigt sich mein al -- les auch zu dir.
+      Du trau -- te Lie -- be, gu -- tes We -- sen,
+      du hast mich und ich dich er -- le -- sen.
+  - type: lyrics
+    number: 5
+    content: |
+      Ehr sei dem ho -- hen Je -- sus -- na -- men,
+      in dem der Lie -- be Quell ent -- springt,
+      von dem hier al -- le Bäch -- lein ka -- men,
+      aus dem der Sel -- gen Schar dort trinkt.
+      Wie beu -- gen sie sich o -- hne En -- de!
+      Wie fal -- ten sie die fro -- hen Hän -- de!
+  - type: lyrics
+    number: 6
+    content: |
+      O Je -- su, dass dein Na -- me blie -- be
+      im Grun -- de tief ge -- drü -- cket ein!
+      Möcht dei -- ne sü -- ße Je -- sus -- lie -- be
+      in Herz und Sinn ge -- prä -- get sein!
+      Im Wort, im Werk und al -- lem We -- sen
+      sei Je -- sus und sonst nichts zu le -- sen!

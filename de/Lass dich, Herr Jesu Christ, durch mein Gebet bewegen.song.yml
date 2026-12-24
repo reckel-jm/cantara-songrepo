@@ -1,0 +1,75 @@
+version: 0.1
+title: "Lass dich, Herr Jesu Christ, durch mein Gebet bewegen"
+default_language: de
+tags:
+  author: "Johann Heermann (1630)"
+  composer: "Braunschweig (1648)"
+  melody: "O Gott, du frommer Gott"
+  reference.de-eg: "496"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 181 (CC BY 4.0)"
+score:
+  key: a minor
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2:m | s4 e4 a4:m g4 | c2
+      a2:m | d4:m a4:m e4:m f4 | g2 c2 |
+      a2:m | s4 e4 a4:m g4 | c2
+      a2:m | d4:m a4:m e4:m f4 | g2 c2 |
+      e2:m | c4 g4 c4 a4:m | g2
+      c2 | f4 c4 g2 | c2
+      c2 | a4:m d4:m c4 a4:m | g2
+      d2:m | a4:m d4:m a4:m e4 | a2:m
+  - type: voice
+    number: 1
+    content: |
+      e2 | a4 gis a b | c2
+      c | d4 c b a | g2 e |
+      e | a4 gis a b | c2
+      c | d4 c b a | g2 e |
+      e | e4 d e fis | g2
+      e | f4 e d d | c2
+      e | e4 d e fis | g2
+      a | c4 d c b | a2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lass dich, Herr Je -- su Christ,
+      durch mein Ge -- bet be -- we -- gen,
+      komm in mein Herz und Haus
+      und brin -- ge mir den Se -- gen.
+      All Ar -- beit, Müh’ und Kunst
+      ohn’ dich nichts rich -- tet aus.
+      Wo du mit Gna -- den bist,
+      kommt Se -- gen in das Haus.
+  - type: lyrics
+    number: 2
+    content: |
+      Herr, leit und füh -- re mich!
+      So -- lang ich leb’ auf Er -- den,
+      lass mich nicht o -- hne dich
+      durch mich ge -- füh -- ret wer -- den.
+      Führ ich mich o -- hne dich,
+      so werd ich bald ver -- führt.
+      Wenn du mich füh -- rest selbst,
+      tu ich, was mir ge -- bührt.
+  - type: lyrics
+    number: 3
+    content: |
+      O Gott, du gro -- ßer Gott,
+      o Va -- ter, hör mein Fle -- hen!
+      O Je -- su, Got -- tes Sohn,
+      lass dei -- ne Kraft mich se -- hen!
+      O wer -- ter Heil -- ger Geist,
+      re -- gie -- re mich all -- zeit,
+      dass ich dir die -- ne hier
+      und dort in E -- wig -- keit.

@@ -1,0 +1,68 @@
+version: 0.1
+title: "Schon bricht des Tages Glanz hervor"
+default_language: de
+tags:
+  author: "Jochen Klepper (1939)"
+  composer: "Nürnberg (1676)"
+  melody: "O Jesu Christe, wahres Licht"
+  reference.de-eg: "453"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 187 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e4:m d4 | g2 b4:m c2 g4 | d2.
+      a4:m g4 c4 | d2 g4 d2. | g2.
+      d4 b4:m e4:m | a2 d4 a2:m a4 | b2.:m
+      e4:m d4 g4 | c2 g4 d2. | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 g a | b2 d4 g,4.( a8) b4 | a2 r4
+      a b c | d2 b4 a2 a4 | g2 r4
+      fis fis g | a4.( g8) fis4 e2 e4 | d2 r4
+      g a b | c2 b4 a2 a4 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Schon bricht des Ta -- ges Glanz her -- vor.
+      Voll De -- mut fleht zu Gott em -- por,
+      dass, was auch die -- sen Tag ge -- schieht,
+      Vor al -- lem Un -- heil er be -- hüt’.
+  - type: lyrics
+    number: 2
+    content: |
+      Er hal -- te uns die Lip -- pen rein,
+      kein Ha -- der darf uns heut ent -- zwein.
+      Er ma -- che un -- ser Au -- ge frei
+      und zei -- ge, was da ei -- tel sei.
+  - type: lyrics
+    number: 3
+    content: |
+      Ringt um des Her -- zens Lau -- ter -- keit!
+      Legt ab des Her -- zens Här -- tig -- keit!
+      Des Flei -- sches Hoff -- art beugt und brecht!
+      Und Trank und Spei -- se brau -- chet recht.
+  - type: lyrics
+    number: 4
+    content: |
+      Auf dass, wenn dann die Son -- ne sinkt
+      und Dun -- kel wie -- der uns um -- ringt,
+      wir le -- dig al -- ler Last der Welt
+      lob -- sin -- gen dem im Ster -- nen -- zelt.
+  - type: lyrics
+    number: 5
+    content: |
+      Lob dem, der un -- ser Va -- ter ist
+      und sei -- nem Soh -- ne Je -- su Christ,
+      dem Geist auch, der uns Trost ver -- leiht,
+      vor -- dem, jetzt und in E -- wig -- keit.

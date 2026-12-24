@@ -1,0 +1,75 @@
+version: 0.1
+title: "Wir wollen singn ein Lobgesang"
+default_language: de
+tags:
+  author: "Nikolaus Herman (1560)"
+  composer: "Bartholomäus Gesius (1603)"
+  reference.de-eg: "141"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 236 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4:m | g2 f4 c2 d4:m | a4:m d4:m c4 f2. |
+      a4:m f4 c4 d2:m bes4 | f4 c2 f2. |
+      f4 d4:m a4:m g2 c4 | d2:m g4 a2. |
+      d4:m a4:m d4:m e2:m a4:m | d4:m a2 d2:m
+  - type: voice
+    number: 1
+    content: |
+      d4 | d2 f4 e2 d4 | e( f) g a2 r4 |
+      a a c a2 bes4 | a g2 f r4 |
+      f f a g2 e4 | f2 g4 a2 r4 |
+      a a a g2 e4 | f e2 d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wir wol -- len sin -- gen [ein’ Lob -- ge -- sang]
+      Chris -- tus dem Herr zu Preis und Dank,
+      der Sankt Jo -- hann vor -- aus -- ge -- sandt,
+      durch ihn sein An -- kunft macht be -- kannt.
+  - type: lyrics
+    number: 2
+    content: |
+      Die Buß er pre -- digt in der Wüst:
+      "Eu -- er Le -- ben ihr bes -- sern müsst,
+      das Him -- mel -- reich kommt jetzt her -- bei,
+      tut rech -- te Buß ohn Heu -- che -- lei!"
+  - type: lyrics
+    number: 3
+    content: |
+      Man fragt ihn, ob er Chris -- tus wär.
+      "Ich bin’s nicht, bald wird kom -- men er,
+      der lang vor mir ge -- we -- sen ist,
+      der Welt Hei -- land, der wah -- re Christ."
+  - type: lyrics
+    number: 4
+    content: |
+      Er zeigt ihn mit dem Fin -- ger an,
+      sprach: "Sie -- he, das ist Got -- tes Lamm,
+      das trägt die Sünd der gan -- zen Welt,
+      sein Op -- fer Gott al -- lein ge -- fällt.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich hin viel zu ge -- ring da -- zu,
+      dass ich auf -- lö -- sen sollt sein Schuh;
+      tau -- fen wird er mit Feu’r und Geist,
+      wah -- rer Sohn Gotts er ist und heißt."
+  - type: lyrics
+    number: 6
+    content: |
+      Wir dan -- ken dir, Herr Je -- su Christ,
+      des Vor -- läu -- fer Jo -- han -- nes ist;
+      hilf, dass wir fol -- gen sei -- ner Lehr,
+      so tun wir dir die rech -- te Ehr.

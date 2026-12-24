@@ -1,0 +1,140 @@
+version: 0.1
+title: "Der lieben Sonne Licht und Pracht"
+default_language: de
+tags:
+  author: "Christian Scriver (1684)"
+  composer: "Halle (1704), Georg Philipp Telemann (1730), Leipzig (1736)"
+  reference.de-eg: "479"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 038 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | d4 e4:m b4 e4:m | a4:m g4 d4
+      d4 | g4 d4 e4:m b4:m | a2:7 d4
+      g4 | d4 e4:m b4 e4:m | a4:m g4 d4
+      d4 | g4 d4 e4:m b4:m | a2:7 d4
+      d4 | g4 c4 b4:m e4:m | c2.
+      g4 | a4:m e4:m c4 g4 | d2.
+      d4 | g4 c4 a4:m g4 | a4:m e4:m b4
+      g4 | a4:m g4 c4 a4:m | g4 d4 g4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | d g fis g | a b a
+      d | b a g fis | e2 d4
+      g | d g fis g | a b a
+      d | b a g fis | e2 d4
+      a' | d c b g | c2 r4
+      b | a g c b | a2 r4
+      a | b e, fis g | a g fis
+      g | a b e, c' | b a g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der lie -- ben Son -- ne Licht und Pracht
+      hat nun den Tag voll -- füh -- ret,
+      die Welt hat sich zur Ruh’ ge -- macht.
+      Tu, Seel’, was dir ge -- büh -- ret.
+      Tritt an die Him -- mel -- tür
+      und bring ein Lied her -- für.
+      Lass dei -- ne Au -- gen, Herz und Sinn
+      auf Je -- sum sein ge -- rich -- tet hin.
+  - type: lyrics
+    number: 2
+    content: |
+      Ihr hel -- len Ster -- ne leuch -- tet wohl
+      und ge -- bet eu -- re Strah -- len.
+      Ihr macht die Nacht des Lich -- tes voll:
+      doch noch zu tau -- send -- ma -- len
+      scheint hel -- ler in mein Herz
+      die ew’ -- ge Him -- mels -- kerz’,
+      mein Je -- sus, mei -- ner See -- len Ruhm,
+      mein Schatz, mein Schutz und Ei -- gen -- tum.
+  - type: lyrics
+    number: 3
+    content: |
+      Der Schlaf zwar Herr -- schet in der Nacht
+      bei Men -- schen und bei Tie -- ren.
+      Doch ei -- ner ist’s, der dro -- ben wacht,
+      bei dem kein Schlaf zu spü -- ren,
+      es schlum -- mert, Je -- sus, nicht
+      dein Aug’, auf mich ge -- richt’t,
+      drum soll mein Herz auch wa -- chend sein,
+      dass Je -- sus wa -- che nicht al -- lein.
+  - type: lyrics
+    number: 4
+    content: |
+      Ver -- schmä -- he nicht dies schlech -- te Lied,
+      das ich dir, Je -- su, sin -- ge.
+      In mei -- nem Her -- zen ist kein Fried’,
+      bis ich es zu dir brin -- ge.
+      Ich brin -- ge, was ich kann.
+      Ach, nimm es gnä -- dig an!
+      Es ist doch herz -- lich gut ge -- meint,
+      o Je -- su, mei -- ner See -- len Freund.
+  - type: lyrics
+    number: 5
+    content: |
+      Mit dir will ich zu Bet -- te gehn.
+      Dir will ich mich be -- feh -- len.
+      Du wirst, mein Schutz -- Herr, auf mich sehn,
+      zum Bes -- ten mei -- ner See -- len.
+      Ich fürch -- te kei -- ne Not,
+      auch selbs -- ten nicht den Tod.
+      Denn wer mit Je -- su schla -- fen geht,
+      mit Freu -- den wie -- der auf -- er -- steht.
+  - type: lyrics
+    number: 6
+    content: |
+      Ihr Höl -- len -- geis -- ter, pa -- cket euch,
+      hier habt ihr nichts zu schaf -- fen.
+      Dies Haus ge -- hört in Je -- su Reich,
+      lasst es nur si -- cher schla -- fen.
+      Der En -- gel star -- ke Wacht
+      hält es in gu -- ter Acht,
+      ihr Heer und La -- ger ist sein Schutz
+      drum sei auch al -- len Teu -- feln Trutz.
+  - type: lyrics
+    number: 7
+    content: |
+      So will ich denn nun schla -- fen ein,
+      Je -- su, in dei -- nem Na -- men.
+      Dein Auf -- sicht soll die De -- cke sein,
+      mein Bet -- te dein Er -- bar -- men,
+      mein Kis -- sen dei -- ne Brust,
+      mein Traum die sü -- ße Lust,
+      die aus dem Wort des Le -- bens fließt,
+      und dein Geist in mein Her -- ze gießt.
+  - type: lyrics
+    number: 8
+    content: |
+      So oft bei Nacht mein Her -- ze schlägt,
+      soll dich mein Geist um -- fan -- gen.
+      So viel -- mal sich mein Herz be -- wegt,
+      soll dies sein mein Ver -- lan -- gen,
+      dass ich mit lau -- tem Schall
+      mög’ ru -- fen ü -- ber -- all:
+      ach, Je -- su, Je -- su, du bist mein,
+      und ich bin auch und blei -- be dein.
+  - type: lyrics
+    number: 9
+    content: |
+      Nun, mat -- ter Leib, gib dich zur Ruh,
+      und schla -- fe sanft und stil -- le.
+      Ihr mü -- den Au -- gen, schließt euch zu,
+      denn das ist Got -- tes Wil -- le.
+      Schließt a -- ber dies mit ein:
+      Herr Je -- su, ich bin dein.
+      So ist der Schluss recht wohl ge -- macht.
+      Nun Je -- su, Je -- su, gu -- te Nacht!

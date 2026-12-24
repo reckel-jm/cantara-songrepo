@@ -1,0 +1,90 @@
+version: 0.1
+title: "Gott rufet noch. Sollt ich nicht endlich hören"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1735)"
+  composer: "Guillaume Franc (1542), Loys Bourgeois (1551)"
+  melody: "Die Sonn hat sich mit ihrem Glanz gewendet"
+  reference.de-eg: "392"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 048 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m | s2 c2 f2 d2:m | a4:m e4:m f4 a4:m e2 a2:m |
+      d2:m g2 a1:m | d4:m a4:m bes4 f4 c2 f2 |
+      d2:m a2:m d2:m f2 | c2 g1:m a2:m | s4
+      d4:m a2:m d2:m a2:m | c2 f4 c4 d2:m a2 | d1:m
+  - type: voice
+    number: 1
+    content: |
+      d2 | f g a d | c4 b a c b2 a |
+      d d4 d c2 e | c4 a bes a g2 f |
+      f e4 e d2 a' | c4 c g2 bes a | r4
+      a c2 d a | c a4 g f2 e | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott ru -- fet noch. Sollt ich nicht end -- lich hö -- ren?
+      Wie lass ich mich be -- zau -- bern und be -- tö -- ren!
+      Die kur -- ze Freud, die kur -- ze Zeit ver -- geht,
+      und mei -- ne Seel noch so ge -- fähr -- lich steht.
+  - type: lyrics
+    number: 2
+    content: |
+      Gott ru -- fet noch. Sollt ich nicht end -- lich kom -- men?
+      Ich hab so lang die treu -- e Stimm ver -- nom -- men.
+      Ich wusst es wohl: Ich war nicht, wie ich sollt.
+      Er wink -- te mir, ich ha -- be nicht ge -- wollt.
+  - type: lyrics
+    number: 3
+    content: |
+      Gott ru -- fet noch. Wie, dass ich mich nicht ge -- be!
+      Ich fürcht sein Joch und doch in Ban -- den le -- be.
+      Ich hal -- te Gott und mei -- ne See -- le auf.
+      Er zie -- het mich; mein ar -- mes Her -- ze, lauf!
+  - type: lyrics
+    number: 4
+    content: |
+      Gott ru -- fet noch. Ob ich mein Ohr ver -- stop -- fet,
+      er ste -- het noch an mei -- ner Tür und klop -- fet.
+      Er ist be -- reit, dass er mich noch emp -- fang.
+      Er war -- tet noch auf mich; wer weiß, wie lang?
+  - type: lyrics
+    number: 5
+    content: |
+      Gib dich, mein Herz, gib dich nun ganz ge -- fan -- gen.
+      Wo willst du Trost, wo willst du Ruh er -- lan -- gen?
+      Lass los, lass los; brich al -- le Band ent -- zwei!
+      Dein Geist wird sonst in E -- wig -- keit nicht frei.
+  - type: lyrics
+    number: 6
+    content: |
+      Gott lo -- cket mich; nun län -- ger nicht ver -- wei -- let!
+      Gott will mich ganz; nun län -- ger nicht ge -- tei -- let!
+      Fleisch, Welt, Ver -- nunft, sag im -- mer, was du willt,
+      meins Got -- tes Stimm mir mehr als dei -- ne gilt.
+  - type: lyrics
+    number: 7
+    content: |
+      Ich fol -- ge Gott, ich will ihm ganz ge -- nü -- gen.
+      Die Gna -- de soll im Her -- zen end -- lich sie -- gen.
+      Ich ge -- be mich; Gott soll hin -- fort al -- lein
+      und un -- be -- dingt mein Herr und Meis -- ter sein.
+  - type: lyrics
+    number: 8
+    content: |
+      Ach nimm mich hin, du Lang -- mut o -- hne Ma -- ße;
+      er -- greif mich wohl, dass ich dich nie ver -- las -- se.
+      Herr, re -- de nur, ich geb be -- gie -- rig Acht;
+      führ, wie du willst, ich bin in dei -- ner Macht.

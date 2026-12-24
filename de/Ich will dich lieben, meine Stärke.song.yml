@@ -1,0 +1,100 @@
+version: 0.1
+title: "Ich will dich lieben, meine Stärke"
+default_language: de
+tags:
+  author: "Johann Scheffler (1657), Angelus Silesius (1657)"
+  composer: "Joh. Balthasar König (1738)"
+  reference.de-eg: "400"
+  reference.de-gl: "163"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 114 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 a4 | b4:m d4 g4 a4 | e2:m d2 | s4
+      a4 d4 b4:m | fis4:m d4 a4 e4 | a2. |
+      d2 a4 | b4:m d4 g4 a4 | e2:m d2 | s4
+      a4 d4 b4:m | fis4:m d4 a4 e4 | a2. |
+      a4 e4 a4 | d4 a4 fis4:m e4:m | a2.
+      fis4:m | b4:m g4 d4 a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 fis a | d a b a | g2 fis | r4
+      e fis gis | a d cis b | a2 r4 |
+      d, fis a | d a b a | g2 fis | r4
+      e fis gis | a d cis b | a2 r4 |
+      e e e | fis e fis g | e2 r4
+      a | d, g fis e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich will dich lie -- ben, mei -- ne Stär -- ke,
+      ich will dich lie -- ben, mei -- ne Zier;
+      ich will dich lie -- ben mit dem Wer -- ke
+      und im -- mer -- wäh -- ren -- der Be -- gier!
+      Ich will dich lie -- ben, schöns -- tes Licht,
+      bis mir das Her -- ze bricht.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich will dich lie -- ben, o mein Le -- ben,
+      als mei -- nen al -- ler -- bes -- ten Freund;
+      ich will dich lie -- ben und er -- he -- ben,
+      so -- lan -- ge mich dein Glanz be -- scheint;
+      ich will dich lie -- ben, Got -- tes Lamm,
+      als mei -- nen Bräu -- ti -- gam.
+  - type: lyrics
+    number: 3
+    content: |
+      Ach, dass ich dich so spät er -- kann -- te,
+      du hoch -- ge -- lob -- te Schön -- heit du,
+      dass ich nicht e -- her mein dich nann -- te,
+      du höchs -- tes Gut und wah -- re Ruh;
+      es ist mir leid, ich bin be -- trübt,
+      dass ich so spät ge -- liebt.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich lief ver -- irrt und war ver -- blen -- det,
+      ich such -- te dich und fand dich nicht;
+      ich hat -- te mich von dir ge -- wen -- det
+      und lieb -- te das ge -- schaff -- ne Licht.
+      Nun a -- ber ists durch dich ge -- schehn,
+      dass ich dich hab er -- sehn.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich dan -- ke dir, du wah -- re Son -- ne,
+      dass mir dein Glanz hat Licht ge -- bracht;
+      ich dan -- ke dir, du Him -- mels -- won -- ne,
+      dass du mich froh und frei ge -- macht;
+      ich dan -- ke dir, du güld -- ner Mund,
+      dass du mich machst ge -- sund.
+  - type: lyrics
+    number: 6
+    content: |
+      Er -- hal -- te mich auf dei -- nen Ste -- gen
+      und lass mich nicht mehr ir -- re -- gehn;
+      lass mei -- nen Fuß in dei -- nen We -- gen
+      nicht strau -- cheln o -- der stil -- le -- stehn;
+      er -- leucht mir Leib und See -- le ganz,
+      du star -- ker Him -- mels -- glanz.
+  - type: lyrics
+    number: 7
+    content: |
+      Ich will dich lie -- ben, mei -- ne Kro -- ne,
+      ich will dich lie -- ben, mei -- nen Gott;
+      ich will dich lie -- ben o -- hne Loh -- ne
+      auch in der al -- ler -- größ -- ten Not;
+      ich will dich lie -- ben, schöns -- tes Licht,
+      bis mir das Her -- ze bricht.

@@ -1,0 +1,64 @@
+version: 0.1
+title: "O Jesu, teures Gotteslamm"
+default_language: de
+tags:
+  author: "Elberfeld (1858)"
+  composer: "Johann Schop (1642), Johann Crüger (1653)"
+  melody: "O Ewigkeit, du Donnerwort"
+  reference.de-gl: "69"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 179 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | b4:m e4:m a2 d2 | g4 e4:m d2.
+      d4 | s4 g4 a2 d2 | g4 d4 a2.
+      fis4:m | b2:m e4:m d4 | a2 d2
+      d2 | b4:m e4:m a2 d2 | g4 e4:m d2.
+      d4 | s4 g4 a2 d2 | g4 d4 a2.
+      fis4:m | b2:m e4:m d4 | a2 d2.
+      fis4:m | a4 d4 e2:m | b4:m b4 e2.:m
+      fis4:m | g4 e4:m b2:m d2 | g4 a4 d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis4 g a2 a | b4 cis d2 r4
+      d, | fis g a2 a | g4 fis e2 r4
+      fis | fis d g fis | e2 d
+      d | fis4 g a2 a | b4 cis d2 r4
+      d, | fis g a2 a | g4 fis e2 r4
+      fis | fis d g fis | e2 d r4
+      a' | e fis g g | fis fis e2 r4
+      a | b cis d2 d, | e4 e d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr Je -- sus teu -- res Got -- tes -- lamm!
+      Du wur -- dest an des Kreu -- zes Stamm
+      Für uns -- re Sünd’ ge -- schlach -- tet.
+      Für uns gingst Du in Not und Tod,
+      Du op -- fer -- test Dich völ -- lig Gott,
+      Für uns wardst Du ver -- ach -- tet.
+      Jetzt kann uns nichts ver -- dam -- men mehr.
+      O Je -- su, Dir sei Dank und Ehr’!
+  - type: lyrics
+    number: 2
+    content: |
+      Dein glück -- lich Volk, o Herr, er -- scheint
+      An Dei -- nem Ti -- sche hier ver -- eint,
+      Von Dei -- ner Lieb’ ge -- la -- den.
+      Durch die -- sen Kelch und die -- ses Brot
+      Ver -- kün -- den, Herr, wir Dei -- nen Tod
+      Und Dei -- ne rei -- chen Gna -- den.
+      Nichts drü -- cket das Ge -- wis -- sen mehr.
+      O Je -- su, Dir sei Dank und Ehr’!

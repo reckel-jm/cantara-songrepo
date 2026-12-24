@@ -1,0 +1,119 @@
+version: 0.1
+title: "O Tod, wo ist dein Stachel nun?"
+default_language: de
+tags:
+  author: "Georg Weissel (1644)"
+  composer: "15. Jahrhundert Nürnberg (1523)"
+  melody: "Es ist das Heil uns kommen her"
+  reference.de-eg: "113"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 064 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8 a2 | d4 a4:m g4 d4 | g4.
+      s8 d4 g4 | d4 b4:m fis4:m e4 | a4.
+      s8 a2 | d4 a4:m g4 d4 | g4.
+      s8 d4 g4 | d4 b4:m fis4:m e4 | a4.
+      s8 d4 a4 | e4 a4 b4:m e4 | a4.
+      s8 b4:m d4 | g4 d4 a4 e4:m | b4.
+      s8 e2:m | d4 a4 b4:m a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'8 a4 a | a c b a | g r8
+      a fis4 d | fis gis a( b) | a r8
+      a a4 a | a c b a | g r8
+      a fis4 d | fis gis a( b) | a r8
+      a d4 cis | b cis d b | a r8
+      a d4 a | b fis a g | fis r8
+      fis e4 g | fis e d( e) | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Tod, wo ist dein Sta -- chel nun?
+      Wo ist dein Sieg, o Höl -- le?
+      Was kann uns jetzt der Teu -- fel tun,
+      wie grau -- sam er sich stel -- le?
+      Gott sei ge -- dankt, der uns den Sieg
+      so herr -- lich hat nach die -- sem Krieg
+      durch Je -- sus Christ ge -- ge -- ben!
+  - type: lyrics
+    number: 2
+    content: |
+      Wie sträub -- te sich die al -- te Schlang,
+      da Chris -- tus mit ihr kämpf -- te!
+      Mit List und Macht sie auf ihn drang
+      und den -- noch er sie dämpf -- te.
+      Ob sie ihn in die Fer -- se sticht,
+      so sie -- get sie doch da -- rum nicht,
+      der Kopf ist ihr zer -- tre -- ten
+  - type: lyrics
+    number: 3
+    content: |
+      Le -- ben -- dig Chris -- tus kommt her -- für,
+      die Feind nimmt er ge -- fan -- gen,
+      zer -- bricht der Höl -- le Schloss und Tür,
+      trägt weg den Raub mit Pran -- gen.
+      Nichts ist, das in dem Sie -- ges -- lauf
+      den star -- ken Held kann hal -- ten auf,
+      alls liegt da ü -- ber -- wun -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Des Her -- ren Rech -- te, die be -- hält
+      den Sieg und ist er -- hö -- het;
+      des Her -- ren Rech -- te mäch -- tig fällt,
+      was ihr ent -- ge -- gen -- ste -- het.
+      Tod, Teu -- fel, Höll und al -- le Feind
+      durch Chris -- ti Sieg be -- zwun -- gen seind,
+      ihr Zorn ist kraft -- los wor -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Es war ge -- tö -- tet Je -- sus Christ,
+      und sieh, er le -- bet wie -- der.
+      Weil nun das Haupt er -- stan -- den ist,
+      stehn wir auch auf, die Glie -- der.
+      So je -- mand Chris -- ti Wor -- ten glaubt,
+      im Tod und Gra -- be der nicht bleibt;
+      er lebt, ob er gleich stir -- bet.
+  - type: lyrics
+    number: 6
+    content: |
+      Wer täg -- lich hier durch wah -- re Reu
+      mit Chris -- tus auf -- er -- ste -- het,
+      ist dort vom an -- dern To -- de frei,
+      der -- selb ihn nicht an -- ge -- het.
+      Ge -- nom -- men ist dem Tod die Macht,
+      Un -- schuld und Le -- ben wie -- der -- bracht
+      und un -- ver -- gäng -- lich We -- sen.
+  - type: lyrics
+    number: 7
+    content: |
+      Das ist die rei -- che Os -- ter -- beut,
+      der wir teil -- haf -- tig wer -- den:
+      Fried, Freu -- de, Heil, Ge -- rech -- tig -- keit
+      im Him -- mel und auf Er -- den.
+      Hier sind wir still und war -- ten fort,
+      bis un -- ser Leib wird ähn -- lich dort
+      Chris -- ti ver -- klär -- tem Lei -- be.
+  - type: lyrics
+    number: 8
+    content: |
+      O Tod, wo ist dein Sta -- chel nun?
+      Wo ist dein Sieg, o Höl -- le?
+      Was kann uns jetzt der Teu -- fel tun,
+      wie grau -- sam er sich stel -- le?
+      Gott sei ge -- dankt, der uns den Sieg
+      so herr -- lich hat in die -- sem Krieg
+      durch Je -- sus Christ ge -- ge -- ben!

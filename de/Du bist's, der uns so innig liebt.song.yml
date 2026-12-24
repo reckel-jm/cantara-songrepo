@@ -1,0 +1,70 @@
+version: 0.1
+title: "Du bist's, der uns so innig liebt"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus"
+  composer: "Severus Gastorius (1675)"
+  melody: "Was Gott tut, das ist wohl getan"
+  reference.de-gl: "59"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 217 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | d4:m c4 f4 bes4 | c2:7 f4
+      bes4 | c4 bes4 f2 | c2:7
+      f2 | d4:m c4 f4 bes4 | c2:7 f4
+      bes4 | c4 bes4 f2 | c2:7
+      f2 | d4:m bes4 c2 | a4:m f4 bes4
+      f4 | g4 f4 c2 | g2 c4
+      f4 | bes4 d4:m g4:m f4 | c2 f4
+  - type: voice
+    number: 1
+    content: |
+      c4 | f g a bes | c4. bes8 a4
+      d | c bes a8 g a4 | g2
+      f4 c | f g a bes | c4.( bes8) a4
+      d | c bes a8 g a4 | g2
+      f4( c') | d d g, g | c c f,
+      a | g f e e | d2 c4
+      c' | bes a g a | g2 f4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du bists, der uns so in -- nig liebt,
+      Du Gott voll Huld und Gü -- te.
+      Du bist’s, der stets so reich -- lich gibt,
+      Dein Herz wird nie -- mals mü -- de.
+      Und wie Du liebst und wie Du gibst,
+      um stets uns zu be -- glü -- cken,
+      ist nie -- mals aus -- zu -- drü -- cken.
+  - type: lyrics
+    number: 2
+    content: |
+      Ja, wahr -- lich, un -- ser Glück ist groß,
+      wir sind aus Dir ent -- spros -- sen!
+      Du mach -- test uns- welch glück -- lich Los!
+      zu Dei -- nen Haus -- ge -- nos -- sen.
+      Noch le -- ben wir als Frem -- de hier.
+      Doch kann uns nichts mehr tren -- nen,
+      weil wir Dich Va -- ter nen -- nen.
+  - type: lyrics
+    number: 3
+    content: |
+      O Dank für Dei -- ne Lieb’ und Huld!
+      Dein Na -- me sei ge -- prie -- sen!
+      O Va -- ter, Dank für die Ge -- duld,
+      die Du uns stets er -- wie -- sen!
+      Bald wer -- den dort wir im -- mer -- fort
+      Dir Lob und Eh -- re brin -- gen
+      und Dei -- ne Huld be -- sin -- gen.

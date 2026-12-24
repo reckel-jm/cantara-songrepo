@@ -1,0 +1,82 @@
+version: 0.1
+title: "Es geht daher des Tages Schein"
+default_language: de
+tags:
+  author: "Michael Weiße (1531)"
+  composer: "Böhmische Brüder (1531)"
+  reference.de-eg: "439"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 062 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4:m | c2 g4 a2:m c4 | d4:m a2 d2:m
+      d4:m | a2:m e4:m a2:m d4 | g4 d2 g2
+      e4:m | a2:m e4:m f4 c2 | d2.:m g2
+      g4 | c2 g4 a2:m c4 | d4:m a2 d1
+  - type: voice
+    number: 1
+    content: |
+      d4 | e2 g4 a2 g4 | f e2 d
+      d4 | a'2 b4 c2 a4 | b a2 g
+      g4 | c2 b4 a g2 | f f4 d2
+      d4 | e2 g4 a2 g4 | f e2 d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Es geht da -- her des Ta -- ges Schein.
+      So lasst uns al -- le dank -- bar sein
+      dem gü -- ti -- gen und mil -- den Gott,
+      der uns die Nacht be -- wah -- ret hat
+  - type: lyrics
+    number: 2
+    content: |
+      Lasst uns Gott bit -- ten die -- se Stund,
+      herz -- lich sin -- gen mit glei -- chem Mund,
+      be -- geh -- ren, dass er uns auch wollt
+      be -- wah -- ren heut in sei -- ner Huld.
+  - type: lyrics
+    number: 3
+    content: |
+      O star -- ker Gott von E -- wig -- keit,
+      der du uns aus Barm -- her -- zig -- keit
+      mit dei -- ner gro -- ßen Kraft und Macht
+      be -- wah -- ret hast in die -- ser Nacht,
+  - type: lyrics
+    number: 4
+    content: |
+      du wol -- lest uns durch dei -- nen Sohn
+      an die -- sem Tag auch Hil -- fe tun,
+      dass nim -- mer -- mehr ein Feind uns fällt,
+      wenn un -- sern See -- len er nach -- stellt.
+  - type: lyrics
+    number: 5
+    content: |
+      O Her -- re Gott, nimm un -- ser wahr,
+      sei un -- ser Wäch -- ter im -- mer -- dar,
+      sei Schutz -- herr, Kö -- nig uns und Held,
+      der uns vor -- an -- zieht in das Feld.
+  - type: lyrics
+    number: 6
+    content: |
+      Wir op -- fern uns dir, Her -- re Gott,
+      dass du un -- ser Herz, Wort und Tat
+      wol -- lest lei -- ten nach dei -- nem Mut,
+      dass un -- ser Werk ge -- ra -- te gut.
+  - type: lyrics
+    number: 7
+    content: |
+      Das brin -- gen wir in dei -- nem Sohn
+      zum Frü -- hop -- fer vor dei -- nen Thron;
+      da -- rauf wir nun zu dei -- nem Lob
+      mö -- gen ge -- nie -- ßen dei -- ner Gab.

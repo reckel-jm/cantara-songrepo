@@ -1,0 +1,83 @@
+version: 0.1
+title: "Dies ist die Nacht, da mir erschienen"
+default_language: de
+tags:
+  author: "Kaspar Friedrich Nachtenhöfer (1684)"
+  composer: "Johann Balthasar König (1738)"
+  melody: "O daß ich tausend Zungen hätte"
+  reference.de-eg: "40"
+  reference.de-gl: "439"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 177 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      g4 e4:m c4 | f4 a4:m f4 g4 | c2.
+      c4 f2 | bes4 g4:m f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      c a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      g g g | a c c b | c2 r4
+      c a f | d' bes a g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dies ist die Nacht, da mir er -- schie -- nen
+      des gro -- ßen Got -- tes Freund -- lich -- keit;
+      das Kind, dem al -- le En -- gel die -- nen,
+      bringt Licht in mei -- ne Dun -- kel -- heit,
+      und die -- ses Welt- und Him -- mels -- licht
+      weicht hun -- dert -- tau -- send Son -- nen nicht.
+  - type: lyrics
+    number: 2
+    content: |
+      Lass dich er -- leuch -- ten, mei -- ne See -- le,
+      ver -- säu -- me nicht den Gna -- den -- schein;
+      der Glanz in die -- ser klei -- nen Höh -- le
+      streckt sich in al -- le Welt hi -- nein;
+      er trei -- bet weg der Höl -- len Macht,
+      der Sün -- den und des Kreu -- zes Nacht.
+  - type: lyrics
+    number: 3
+    content: |
+      In die -- sem Lich -- te kannst du se -- hen
+      das Licht der kla -- ren Se -- lig -- keit;
+      wenn Son -- ne, Mond und Stern ver -- ge -- hen,
+      viel -- leicht noch in gar kur -- zer Zeit,
+      wird die -- ses Licht mit sei -- nem Schein
+      dein Him -- mel und dein Al -- les sein.
+  - type: lyrics
+    number: 4
+    content: |
+      Lass nur in -- des -- sen hel -- le schei -- nen
+      dein Glau -- bens- und dein Lie -- bes -- licht;
+      mit Gott musst du es treu -- lich mei -- nen,
+      sonst hilft dir die -- se Son -- ne nicht;
+      willst du ge -- nie -- ßen die -- sen Schein,
+      so darfst du nicht mehr dun -- kel sein.
+  - type: lyrics
+    number: 5
+    content: |
+      Drum, Je -- su, schö -- ne Weih -- nachts -- son -- ne,
+      be -- strah -- le mich mit dei -- ner Gunst;
+      dein Licht sei mei -- ne Weih -- nachts -- won -- ne
+      und leh -- re mich die Weih -- nachts -- kunst,
+      wie ich im Lich -- te wan -- deln soll
+      und sei des Weih -- nachts -- glan -- zes voll.

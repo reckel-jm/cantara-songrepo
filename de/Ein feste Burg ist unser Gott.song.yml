@@ -1,0 +1,91 @@
+version: 0.1
+title: "Ein feste Burg ist unser Gott"
+default_language: de
+tags:
+  author: "Martin Luther (1528)"
+  composer: "Martin Luther (1528)"
+  reference.de-eg: "362"
+  reference.de-gl: "232"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 055 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2. a2:m | e2:m d4:m c2 g4 d2 | g2.
+      a4:m e2:m f2 | c2 a4:m bes2 c4 g2 | c2.
+      c2. a2:m | e2:m d4:m c2 g4 d2 | g2.
+      a4:m e2:m f2 | c2 a4:m bes2 c4 g2 | c2. |
+      c4 | s2 e4:m a2:m g2 d4 | g2
+      a2:m g2 a2:m | g2 c1
+      e2:m | a2:m g2 d2 g2 |
+      f2 d2:m e4:m a2:m g4 | c2.
+      a4:m e2:m f2 | c2 a4:m bes2 c4 g2 | c1
+  - type: voice
+    number: 1
+    content: |
+      c'4 c2 c | g a4 c2( b4) a2 | g r4
+      c b2 a | g a4 f2( e4 d2) | c r4
+      c' c2 c | g a4 c2( b4) a2 | g r4
+      c b2 a | g a4 f2( e4 d2) | c r4 |
+      c | e4.( f8 g4) a2( g) fis4 | g2
+      c, g' a | b c r2
+      b | c b a g |
+      a a g4 a2 g4 | e2 r4
+      c' b2 a | g a4 f2( e4 d2) | c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ein fes -- te Burg ist un -- ser Gott,
+      ein gu -- te Wehr und Waf -- fen.
+      Er hilft uns frei aus al -- ler Not,
+      die uns jetzt hat be -- trof -- fen.
+      Der alt bö -- se Feind,
+      mit Ernst er’s jetzt meint,
+      groß Macht und viel List
+      sein grau -- sam Rüs -- tung ist,
+      auf Erd ist nicht seins -- glei -- chen.
+  - type: lyrics
+    number: 2
+    content: |
+      Mit uns -- rer Macht ist nichts ge -- tan,
+      wir sind gar bald ver -- lo -- ren;
+      es streit’ für uns der rech -- te Mann,
+      den Gott hat selbst er -- ko -- ren.
+      Fragst du, wer der ist?
+      Er heißt Je -- sus Christ,
+      der Herr Ze -- ba -- oth,
+      und ist kein and -- rer Gott;
+      das Feld muss er be -- hal -- ten.
+  - type: lyrics
+    number: 3
+    content: |
+      Und wenn die Welt voll Teu -- fel wär
+      und wollt uns gar ver -- schlin -- gen,
+      so fürch -- ten wir uns nicht so sehr,
+      es soll uns doch ge -- lin -- gen.
+      Der Fürst die -- ser Welt,
+      wie saur er sich stellt,
+      tut er uns doch nicht;
+      das macht, er ist ge -- richt’:
+      ein Wört -- lein kann ihn fäl -- len.
+  - type: lyrics
+    number: 4
+    content: |
+      Das Wort sie sol -- len las -- sen stahn
+      und kein Dank da -- zu ha -- ben;
+      er ist bei uns wohl auf dem Plan
+      mit sei -- nem Geist und Ga -- ben.
+      Neh -- men sie den Leib,
+      Gut, Ehr, Kind und Weib:
+      lass fah -- ren da -- hin,
+      sie ha -- bens kein Ge -- winn,
+      das Reich muss uns doch blei -- ben.

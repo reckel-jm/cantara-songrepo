@@ -1,0 +1,138 @@
+version: 0.1
+title: "Jesus Christus herrscht als König"
+default_language: de
+tags:
+  author: "Philipp Friedrich Hiller (1755)"
+  composer: "Johann Löhner (1691), Johann Adam Hiller (1793)"
+  melody: "Alles ist an Gottes Segen"
+  reference.de-eg: "123"
+  reference.de-gl: "302"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 007 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m | c4 f4 bes4 c4 | f2
+      d4:m f4 | c4 a4:m d4:m g4 | c2
+      a4:m d4:m | c4 f4 g4:m f4 | c2
+      c2 | a4:m f4 g4:m c4 | f2
+      f2 | c4 a4:m d4:m g4 | c2
+      d4:m c4 | bes4 f4 c2 | f2
+  - type: voice
+    number: 1
+    content: |
+      f4 f | c' a bes c | a f
+      a a | g a f g | e c
+      e f | g a g f | e2
+      g4 g | c a bes c | a f
+      a a | g a f g | e c
+      f g8( a) | bes4 a g g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus Chris -- tus herrscht als Kö -- nig,
+      al -- les wird ihm un -- ter -- tä -- nig,
+      al -- les legt ihm Gott zu Fuß.
+      Al -- ler Zun -- ge soll be -- ken -- nen,
+      Je -- sus sei der Herr zu nen -- nen,
+      dem man Eh -- re ge -- ben muss.
+  - type: lyrics
+    number: 2
+    content: |
+      Fürs -- ten -- tü -- mer und Ge -- wal -- ten,
+      Mäch -- te, die die Thron -- wacht hal -- ten,
+      ge -- ben ihm die Herr -- lich -- keit;
+      al -- le Herr -- schaft dort im Him -- mel,
+      hier im ir -- di -- schen Ge -- tüm -- mel
+      ist zu sei -- nem Dienst be -- reit.
+  - type: lyrics
+    number: 3
+    content: |
+      Gott ist Herr, der Herr ist Ei -- ner,
+      und dem -- sel -- ben glei -- chet kei -- ner,
+      nur der Sohn, der ist ihm gleich;
+      des -- sen Stuhl ist un -- um -- stöß -- lich,
+      des -- sen Le -- ben un -- auf -- lös -- lich,
+      des -- sen Reich ein e -- wig Reich.
+  - type: lyrics
+    number: 4
+    content: |
+      Glei -- cher Macht und glei -- cher Eh -- ren
+      sitzt er un -- ter lich -- ten Chö -- ren
+      ü -- ber al -- len Che -- ru -- bim;
+      in der Welt und Him -- mel En -- den
+      hat er al -- les in den Hän -- den,
+      denn der Va -- ter gab es ihm.
+  - type: lyrics
+    number: 5
+    content: |
+      Nur in ihm, o Wun -- der -- ga -- ben,
+      kön -- nen wir Er -- lö -- sung ha -- ben,
+      die Er -- lö -- sung durch sein Blut.
+      Hört’s: das Le -- ben ist er -- schie -- nen,
+      und ein e -- wi -- ges Ver -- süh -- nen
+      kommt in Je -- sus uns zu -- gut.
+  - type: lyrics
+    number: 6
+    content: |
+      Je -- sus Chris -- tus ist der Ei -- ne,
+      der ge -- grün -- det die Ge -- mei -- ne,
+      die ihn ehrt als teu -- res Haupt.
+      Er hat sie mit Blut er -- kau -- fet,
+      mit dem Geis -- te sie ge -- tau -- fet,
+      und sie le -- bet, weil sie glaubt.
+  - type: lyrics
+    number: 7
+    content: |
+      Gebt, ihr Sün -- der, ihm die Her -- zen,
+      klagt, ihr Kran -- ken, ihm die Schmer -- zen,
+      sagt, ihr Ar -- men, ihm die Not.
+      Wun -- den müs -- sen Wun -- den hei -- len,
+      Heils -- öl weiß er aus -- zu -- tei -- len,
+      Reich -- tum schenkt er nach dem Tod.
+  - type: lyrics
+    number: 8
+    content: |
+      Zwar auch Kreuz drückt Chris -- ti Glie -- der
+      hier auf kur -- ze Zei -- ten nie -- der,
+      und das Lei -- den geht zu -- vor.
+      Nur Ge -- duld, es fol -- gen Freu -- den;
+      nichts kann sie von Je -- sus schei -- den,
+      und ihr Haupt zieht sie em -- por.
+  - type: lyrics
+    number: 9
+    content: |
+      Ih -- nen steht der Him -- mel of -- fen,
+      wel -- cher ü -- ber al -- les Hof -- fen,
+      ü -- ber al -- les Wün -- schen ist.
+      Die ge -- hei -- lig -- te Ge -- mei -- ne
+      weiß, dass ei -- ne Zeit er -- schei -- ne,
+      da sie ih -- ren Kö -- nig grüßt.
+  - type: lyrics
+    number: 10
+    content: |
+      Jauchz ihm, Men -- ge heil -- ger Knech -- te,
+      rühmt, voll -- en -- de -- te Ge -- rech -- te
+      und du Schar, die Pal -- men trägt,
+      und ihr Zeu -- gen mit der Kro -- ne
+      und du Chor vor sei -- nem Thro -- ne,
+      der die Got -- tes -- har -- fen schlägt.
+  - type: lyrics
+    number: 11
+    content: |
+      Ich auch auf der tiefs -- ten Stu -- fen,
+      ich will glau -- ben, re -- den, ru -- fen,
+      ob ich schon noch Pil -- grim bin:
+      Je -- sus Chris -- tus herrscht als Kö -- nig,
+      al -- les sei ihm un -- ter -- tä -- nig;
+      eh -- ret, lie -- bet, lo -- bet ihn!

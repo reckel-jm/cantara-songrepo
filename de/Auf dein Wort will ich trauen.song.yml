@@ -1,0 +1,97 @@
+version: 0.1
+title: "Auf dein Wort will ich trauen"
+default_language: de
+tags:
+  author: "Dora Rappard (1912)"
+  composer: "Bartholomäus Gesius (1603), Georg Philipp Telemann (1730)"
+  melody: "Befiehl du deine Wege"
+  reference.de-gl: "267"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 017 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4:m | s4 a4 d4:m g4 | a2 d4:m
+      c4 | g4 a4:m d4:m e4 | a2.:m
+      d4:m | s4 a4 d4:m g4 | a2 d4:m
+      c4 | g4 a4:m d4:m e4 | a2.:m
+      a4:m | g4 c4 d4:m g4 | c2 f4
+      f4 | c4 d4:m f4 c4 | f2.
+      f4 | d4:m c4 f4 c4 | d2:m a4
+      d4:m | g4 a4 d4:m a4 | d2.:m
+  - type: voice
+    number: 1
+    content: |
+      d4 | f e f g | a2 a4
+      c | b a a gis | a2 r4
+      d, | f e f g | a2 a4
+      c | b a a gis | a2 r4
+      a | b c d b | c2 a4
+      a | g f f e | f2 r4
+      a | f g a g | f2 e4
+      f | g a f e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Auf dein Wort will ich trau -- en,
+      mein Herr und Gott, al -- lein;
+      auf Fel -- sen muss man bau -- en,
+      um still und stark zu sein.
+      Was Gott sagt, das be -- ste -- het,
+      es ist des Glau -- bens Hort.
+      Ob al -- le Welt ver -- ge -- het,
+      fest bleibt dein hei -- lig Wort.
+  - type: lyrics
+    number: 2
+    content: |
+      Auf dein Wort will ich hof -- fen
+      in Not und Angst und Schmerz,
+      der Weg zum Thron ist of -- fen,
+      ich flie -- he an dein Herz;
+      denn, was du uns ver -- hei -- ßen,
+      er -- füllst du fort und fort.
+      Kein Feind soll mir ent -- rei -- ßen
+      den Trost von dei -- nem Wort.
+  - type: lyrics
+    number: 3
+    content: |
+      Auf dein Wort will ich mer -- ken,
+      es leuch -- tet mei -- nem Fuß,
+      zeigt, wie in Wort und Wer -- ken
+      ich sein und han -- deln muss.
+      Lehr mich ihm fol -- gen schlich -- te
+      an je -- dem Tag und Ort,
+      dass mei -- nen Gang ich rich -- te
+      mit Fleiß nach dei -- nem Wort.
+  - type: lyrics
+    number: 4
+    content: |
+      Auf dein Wort will ich’s wa -- gen,
+      das Netz zu wer -- fen aus,
+      will dei -- ne Bot -- schaft tra -- gen
+      in man -- ches Herz und Haus.
+      Herr, lass es wohl ge -- lin -- gen,
+      schaff Früch -- te da und dort;
+      nicht Eig -- nes will ich brin -- gen,
+      nur dein le -- ben -- dig Wort.
+  - type: lyrics
+    number: 5
+    content: |
+      Auf dein Wort will ich be -- ten,
+      wie du es uns ge -- lehrt,
+      dem Feind ent -- ge -- gen -- tre -- ten,
+      wie du dich einst ge -- wehrt.
+      Auf mei -- nen Er -- den -- pfa -- den
+      bis hin zur Him -- mels -- pfort,
+      will ich, Gott al -- ler Gna -- den,
+      mich stüt -- zen auf dein Wort.

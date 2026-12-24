@@ -1,0 +1,176 @@
+version: 0.1
+title: "Kommt, Kinder, lasst uns gehen"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1738)"
+  composer: "Heinrich Schütz (1628)"
+  melody: "Ich will, solang ich lebe"
+  reference.de-eg: "393"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 115 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | b2:m a4 e2:m a4 | d2.
+      a4 | d4 fis4:m g4 e4:m | d1 |
+      d2 | b2:m a4 e2:m a4 | d2.
+      a4 | d4 fis4:m g4 e4:m | d1 |
+      b2:m | fis2:m b4:m e2:m a4 | d2.
+      b4:m | e4:m c4 a4 d4 | g2 c4
+      a4 | d4 b4:m g4 e4:m | fis2:m b4:m
+      g4 | d4 e4:m a4:m b4 | e2:m d2 | g2
+      d2 | e4:m b4:m g4 a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'2 | b a4 g2 e4 | fis2 d4
+      e | fis a g g | fis1 |
+      a2 | b a4 g2 e4 | fis2 d4
+      e | fis a g g | fis1 |
+      d'2 | a b4 g2 a4 | fis2.
+      fis4 | g g a a | b2 e,4
+      e | fis fis g g | a2 d,4
+      g | fis e e dis | e2( fis | g)
+      fis | e4 d d cis | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Kommt, Kin -- der, lasst uns ge -- hen,
+      der A -- bend kommt her -- bei;
+      es ist ge -- fähr -- lich ste -- hen
+      in die -- ser Wüs -- ten -- ei.
+      Kommt, stär -- ket eu -- ren Mut,
+      zur E -- wig -- keit zu wan -- dern
+      von ei -- ner Kraft zur an -- dern;
+      es ist das En -- de gut,
+      es ist das En -- de gut.
+  - type: lyrics
+    number: 2
+    content: |
+      Es soll uns nicht ge -- reu -- en
+      der schma -- le Pil -- ger -- pfad;
+      wir ken -- nen ja den Treu -- en,
+      der uns ge -- ru -- fen hat.
+      Kommt, folgt und trau -- et dem;
+      ein je -- der sein Ge -- sich -- te
+      mit gan -- zer Wen -- dung rich -- te
+      fest nach Je -- ru -- sa -- lem,
+      fest nach Je -- ru -- sa -- lem.
+  - type: lyrics
+    number: 3
+    content: |
+      Geht’s der Na -- tur ent -- ge -- gen,
+      so geht’s ge -- rad und fein;
+      die Fleisch und Sin -- nen pfle -- gen
+      noch schlech -- te Pil -- ger sein.
+      Ver -- lasst die Kre -- a -- tur
+      und was euch sonst will bin -- den;
+      lasst gar euch selbst da -- hin -- ten,
+      es geht durchs Ster -- ben nur,
+      es geht durchs Ster -- ben nur.
+  - type: lyrics
+    number: 4
+    content: |
+      Man muss wie Pil -- ger wan -- deln,
+      frei, bloß und wahr -- lich leer;
+      viel sam -- meln, hal -- ten, han -- deln
+      macht un -- sern Gang nur schwer.
+      Wer will, der trag sich tot;
+      wir rei -- sen ab -- ge -- schie -- den,
+      mit we -- ni -- gem zu -- frie -- den;
+      wir brau -- chen’s nur zur Not,
+      wir brau -- chen’s nur zur Not.
+  - type: lyrics
+    number: 5
+    content: |
+      Schmückt eu -- er Herz aufs Bes -- te,
+      sonst we -- der Leib noch Haus;
+      wir sind hier frem -- de Gäs -- te
+      und zie -- hen bald hi -- naus.
+      Ge -- mach bringt Un -- ge -- mach;
+      ein Pil -- ger muss sich schi -- cken,
+      sich dul -- den und sich bü -- cken
+      den kur -- zen Pil -- ger -- tag,
+      den kur -- zen Pil -- ger -- tag.
+  - type: lyrics
+    number: 6
+    content: |
+      Kommt, Kin -- der, lasst uns ge -- hen,
+      der Va -- ter ge -- het mit;
+      er selbst will bei uns ste -- hen
+      bei je -- dem sau -- ren Tritt;
+      er will uns ma -- chen Mut,
+      mit sü -- ßen Son -- nen -- bli -- cken
+      uns lo -- cken und er -- qui -- cken;
+      ach ja, wir ha -- ben’s gut,
+      ach ja, wir ha -- ben’s gut.
+  - type: lyrics
+    number: 7
+    content: |
+      Kommt, Kin -- der, lasst uns wan -- dern,
+      wir ge -- hen Hand in Hand;
+      eins freu -- et sich am an -- dern
+      in die -- sem wil -- den Land.
+      Kommt, lasst uns kind -- lich sein,
+      uns auf dem Weg nicht strei -- ten;
+      die En -- gel selbst be -- glei -- ten
+      als Brü -- der uns -- re Reihn,
+      als Brü -- der uns -- re Reihn.
+  - type: lyrics
+    number: 8
+    content: |
+      Sollt wo ein Schwa -- cher fal -- len,
+      so greif der Stärk -- re zu;
+      man trag, man hel -- fe al -- len,
+      man pflan -- ze Lieb und Ruh.
+      Kommt, bin -- det fes -- ter an;
+      ein je -- der sei der Kleins -- te,
+      doch auch wohl gern der Reins -- te
+      auf uns -- rer Lie -- bes -- bahn,
+      auf uns -- rer Lie -- bes -- bahn.
+  - type: lyrics
+    number: 9
+    content: |
+      Kommt, lasst uns mun -- ter wan -- dern,
+      der Weg kürzt im -- mer ab;
+      ein Tag, der folgt dem an -- dern,
+      bald fällt das Fleisch ins Grab.
+      Nur noch ein we -- nig Mut,
+      nur noch ein we -- nig treu -- er,
+      von al -- len Din -- gen frei -- er,
+      ge -- wandt zum ew -- gen Gut,
+      ge -- wandt zum ew -- gen Gut.
+  - type: lyrics
+    number: 10
+    content: |
+      Es wird nicht lang mehr wäh -- ren,
+      halt noch ein we -- nig aus;
+      es wird nicht lang mehr wäh -- ren,
+      so kom -- men wir nach Haus;
+      da wird man e -- wig ruhn,
+      wenn wir mit al -- len From -- men
+      heim zu dem Va -- ter kom -- men;
+      wie wohl, wie wohl wird’s tun,
+      wie wohl, wie wohl wird’s tun.
+  - type: lyrics
+    number: 11
+    content: |
+      Drauf wol -- len wir’s denn wa -- gen,
+      es ist wohl wa -- gens -- wert,
+      und gründ -- lich dem ab -- sa -- gen,
+      was auf -- hält und be -- schwert.
+      Welt, du bist uns zu klein;
+      wir gehn durch Je -- su Lei -- ten
+      hin in die E -- wig -- kei -- ten:
+      Es soll nur Je -- sus sein,
+      es soll nur Je -- sus sein.

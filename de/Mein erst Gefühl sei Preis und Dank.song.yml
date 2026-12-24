@@ -1,0 +1,105 @@
+version: 0.1
+title: "Mein erst Gefühl sei Preis und Dank"
+default_language: de
+tags:
+  author: "Christian Fürchtegott Gellert (1757)"
+  composer: "Böhmen (1595), Michael Praetorius (1610)"
+  melody: "Ich dank dir schon durch deinen Sohn"
+  reference.de-eg: "451"
+  reference.de-gl: "401"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 105 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | g4 d4 e2.:m a4 | d4 g4 a2.
+      d4 | g4 e4:m d2 a4 d4 | e2 a2.
+      a4 | d2 a4 b2:m d4 | g2 d4 a2
+      a4 | d2 e2:m b4:m d4 | a2 d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 | d d g2. e4 | fis g a2 r4
+      a | b cis d2( cis4) d | b2 a r4
+      a | fis2 a4 b2 a4 | g2 fis4 e2
+      a4 | a fis g2( fis4) fis | e2 d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mein erst Ge -- fühl sei Preis und Dank;
+      er -- heb ihn, mei -- ne See -- le!
+      Der Herr hört dei -- nen Lob -- ge -- sang;
+      lob -- sing ihm, mei -- ne See -- le!
+  - type: lyrics
+    number: 2
+    content: |
+      Mich selbst zu schüt -- zen o -- hne Macht,
+      lag ich und schlief im Frie -- den.
+      Wer schafft die Si -- cher -- heit der Nacht
+      und Ru -- he für die Mü -- den?
+  - type: lyrics
+    number: 3
+    content: |
+      Du bist es, Herr und Gott der Welt,
+      und dein ist un -- ser Le -- ben;
+      du bist es, der es uns er -- hält
+      und mir’s jetzt neu ge -- ge -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Ge -- lo -- bet seist du, Gott der Macht,
+      ge -- lobt sei dei -- ne Treu -- e,
+      dass ich nach ei -- ner sanf -- ten Nacht
+      mich die -- ses Tags er -- freu -- e.
+  - type: lyrics
+    number: 5
+    content: |
+      Lass dei -- nen Se -- gen auf mir ruhn,
+      mich dei -- ne We -- ge wal -- len,
+      und leh -- re du mich sel -- ber tun
+      nach dei -- nem Wohl -- ge -- fal -- len.
+  - type: lyrics
+    number: 6
+    content: |
+      Nimm mei -- nes Le -- bens gnä -- dig wahr,
+      auf dich hofft mei -- ne See -- le;
+      sei mir ein Ret -- ter in Ge -- fahr,
+      ein Va -- ter, wenn ich feh -- le.
+  - type: lyrics
+    number: 7
+    content: |
+      Gib mir ein Herz voll Zu -- ver -- sicht,
+      er -- füllt mit Lieb und Ru -- he,
+      ein wei -- ses Herz, das sei -- ne Pflicht
+      er -- kenn und wil -- lig tu -- e:
+  - type: lyrics
+    number: 8
+    content: |
+      dass ich als ein ge -- treu -- er Knecht
+      nach dei -- nem Rei -- che stre -- be,
+      gott -- se -- lig, züch -- tig und ge -- recht
+      durch dei -- ne Gna -- de le -- be;
+  - type: lyrics
+    number: 9
+    content: |
+      dass ich, dem Nächs -- ten bei -- zu -- stehn,
+      nie Fleiß und Ar -- beit scheu -- e,
+      mich gern an and -- rer Wohl -- er -- gehn
+      und ih -- rer Tu -- gend freu -- e;
+  - type: lyrics
+    number: 10
+    content: |
+      dass ich das Glück der Le -- bens -- zeit
+      in dei -- ner Furcht ge -- nie -- ße
+      und mei -- nen Lauf mit Freu -- dig -- keit,
+      wenn du ge -- bietst, be -- schlie -- ße.

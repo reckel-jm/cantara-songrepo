@@ -1,0 +1,63 @@
+version: 0.1
+title: "Harre, meine Seele, harre des Herrn"
+default_language: de
+tags:
+  author: "Johann Friedrich Räder (1848)"
+  composer: "César Malan (1827)"
+  reference.de-gl: "119"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 260 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 b4:m a4 | d1 | a2 d2 | a1 |
+      d2 g4 a4 | d2 b2:m | e2.:m a4 | d1 |
+      g2 e4:m d4 | a1 | d2 a4 e4:m | d1 |
+      e1 | a2 d2 | a2 e4:m e4 | a1 |
+      d2 b4:m a4 | d1 | a2 d2 | a1 |
+      d2. fis4:7 | s2 g4 e4:m | d2 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'4. a8 b4 a | fis2 d | e fis4. g8 | a2. r4 |
+      a4. a8 b4 a | fis2 d | e4. e8 g4 cis, | d2. r4 |
+      g2 g4 fis | e2. r4 | a4. b8 a4 g | fis2. r4 |
+      gis4. gis8 b4 b | a2 d | cis4. cis8 b4 b | a2. r4 |
+      a2 b4 a | fis2 d | e fis4. g8 | a2. r4 |
+      a4. a8 d4 cis | cis2 b4 e | d2 cis | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Har -- re, mei -- ne See -- le, har -- re des Herrn!
+      Al -- les ihm be -- feh -- le, hilft er doch so gern.
+      Sei un -- ver -- zagt, bald der Mor -- gen tagt,
+      und ein neu -- er Früh -- ling folgt dem Win -- ter nach.
+      In al -- len Stür -- men, in al -- ler Not
+      wird er dich be -- schir -- men, der treu -- e Gott.
+  - type: lyrics
+    number: 2
+    content: |
+      Har -- re, mei -- ne See -- le, har -- re des Herrn!
+      Al -- les ihm be -- feh -- le, hilft er doch so gern.
+      Wenn al -- les bricht, Gott ver -- lässt uns nicht;
+      grö -- ßer als der Hel -- fer ist die Not ja nicht.
+      E -- wi -- ge Treu -- e, Ret -- ter in Not,
+      rett auch uns -- re See -- le, du treu -- er Gott!
+  - type: lyrics
+    number: 3
+    content: |
+      Har -- re, mei -- ne See -- le, har -- re des Herrn!
+      Al -- les ihm be -- feh -- le, hilft er doch so gern.
+      Bald hö -- ret auf un -- ser Pil -- ger -- lauf,
+      und die Kla -- gen schwei -- gen; Je -- sus nimmt uns auf.
+      Nach al -- len Lei -- den, nach al -- ler Not
+      fol -- gen ew -- ge Freu -- den. Ge -- lobt sei Gott!

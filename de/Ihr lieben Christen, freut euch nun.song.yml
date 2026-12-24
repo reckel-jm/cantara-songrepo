@@ -1,0 +1,159 @@
+version: 0.1
+title: "Ihr lieben Christen, freut euch nun"
+default_language: de
+tags:
+  author: "Erasmus Alber (1546)"
+  composer: "Nikolaus Herman (1560)"
+  melody: "Steht auf, ihr lieben Kinderlein"
+  reference.de-eg: "6"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 202 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 g4 d4 | a4 fis4:m e4:m e4 a2.
+      a4 | d4 b4:m fis4:m a4 b4:m g4 d2 | s4
+      a4 b2:m g4 d4 g4 a4 | d2
+      d2 b2:m e2:m | fis2:m g2 a4 d4 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      d4 d d | a' a b b a2 r4
+      a | a d cis a b b a2 | r4
+      a d4. cis8 b4 a b a | fis2
+      fis b b | a g a4( fis) e2 | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ihr lie -- ben Chris -- ten, freut euch nun
+      bald wird er -- schei -- nen Got -- tes Sohn,
+      der un -- ser Bru -- der wor -- den ist,
+      das ist der lieb’ Herr Je -- sus Christ.
+  - type: lyrics
+    number: 2
+    content: |
+      Der Jüngs -- te Tag ist nun nicht fern.
+      Komm, Je -- su Chri -- ste, lie -- ber Herr!
+      kein Tag ver -- geht, wir war -- ten dein
+      und woll -- ten gern bald bei dir sein.
+  - type: lyrics
+    number: 3
+    content: |
+      Ver -- ra -- ten ist der Wie -- der- -- Christ
+      sein Heu -- che -- lei und ar -- ge List
+      sind of -- fen -- bar und klar am Tag,
+      des führt er täg -- lich gro -- ße Klag.
+  - type: lyrics
+    number: 4
+    content: |
+      Du treu -- er Hei -- land Je -- su Christ,
+      die -- weil die Zeit er -- fül -- let ist,
+      die uns ver -- kün -- det Da -- ni -- el,
+      so komm, lie -- ber Im -- ma -- nu -- el.
+  - type: lyrics
+    number: 5
+    content: |
+      Sankt Si -- me -- on wart auch auf dich,
+      und dei -- ner Zu -- kunft freu -- et sich,
+      er ward auch sei -- ne Bitt’ ge -- währt,
+      da er sah, was sein Herz be -- gehrt.
+  - type: lyrics
+    number: 6
+    content: |
+      Er sprach: Nun will ich ster -- ben gern,
+      weil ich ge -- sehn hab mei -- nen Herrn,
+      doch soll es nicht ge -- stor -- ben sein,
+      son -- dern im Frie -- de fahr ich fein.
+  - type: lyrics
+    number: 7
+    content: |
+      So war -- ten wir nun auch der Stund’
+      und bit -- ten dich von Her -- zens -- grund:
+      du wol -- lest nicht aus -- blei -- ben lang,
+      und stra -- fen ein -- mal die alt Schlang’.
+  - type: lyrics
+    number: 8
+    content: |
+      Die al -- le Welt er -- mor -- det hat,
+      und kann nicht Lü -- gens wer -- den satt,
+      die nimm samt ih -- rer Läs -- ter- -- Schul,
+      und wirf sie in den feuer’ -- gen Pfuhl.
+  - type: lyrics
+    number: 9
+    content: |
+      Dein lie -- ben Kin -- der war -- ten all,
+      wenn doch ein -- mal die Welt zer -- fall,
+      und wenn des Teu -- fels Reich zer -- geh’
+      und er in ew’ -- gen Schan -- den steh’.
+  - type: lyrics
+    number: 10
+    content: |
+      Er ist’s, der dei -- nen Na -- men schändt,
+      und der die ar -- men Leut’ ver -- blendt,
+      der bö -- se Geist sucht sei -- nen Ruhm,
+      und hin -- dert, dass dein Reich nicht komm.
+  - type: lyrics
+    number: 11
+    content: |
+      Was du be -- fiehlst, das läs -- tert er,
+      und tobt dar -- wi -- der greu -- lich sehr,
+      was uns be -- schert dein mil -- de Hand,
+      das nähm uns gern der Höl -- len- -- Brand.
+  - type: lyrics
+    number: 12
+    content: |
+      Der Sa -- tan hört nicht auf zu wehrn,
+      dass sich so we -- nig Leut be -- kehrn,
+      er wendt die Leut’ von dei -- nem Wort,
+      und rich -- tet an Hass, Neid und Mord.
+  - type: lyrics
+    number: 13
+    content: |
+      Der Teu -- fel brächt’ uns gern zu Fall
+      und wollt uns gern ver -- schlin -- gen all.
+      Er tracht’ nach Leib, Seel’, Gut und Ehr.
+      Herr Christ, dem al -- ten Dra -- chen wehr.
+  - type: lyrics
+    number: 14
+    content: |
+      Die Welt kann nun nicht län -- ger stehn,
+      ist schwach und alt, sie muss ver -- gehn
+      sie kracht an al -- len Or -- ten sehr,
+      und kann die Last nicht tra -- gen mehr.
+  - type: lyrics
+    number: 15
+    content: |
+      Die Kre -- a -- tur nicht län -- ger kann
+      der Ei -- tel -- keit sein un -- ter -- tan,
+      und wollt gern wie -- der wer -- den frei
+      von’s Tür -- kens Mord und Heu -- che -- lei.
+  - type: lyrics
+    number: 16
+    content: |
+      Der Papst hat sie schon hart be -- schwert,
+      und all’ gut’ Or -- de -- nung ver -- kehrt,
+      drum wär sie gern samt uns er -- löst,
+      wir hof -- fen all auf dei -- nen Trost.
+  - type: lyrics
+    number: 17
+    content: |
+      Die al -- ten Vä -- ter war -- ten all,
+      wenn du er -- scheinst mit gro -- ßem Schall,
+      mit al -- ler lie -- ben En -- gel- -- Schar,
+      drauf war -- ten sie manch’ hun -- dert Jahr’.
+  - type: lyrics
+    number: 18
+    content: |
+      Ach lie -- ber Herr, eil zum Ge -- richt!
+      Lass sehn dein Herr -- lich An -- ge -- sicht,
+      das We -- sen der Drei -- fal -- tig -- keit.
+      Das helf uns Gott in E -- wig -- keit.

@@ -1,0 +1,118 @@
+version: 0.1
+title: "Ich habe nun den Grund gefunden"
+default_language: de
+tags:
+  author: "Johann Andreas Rothe (1722)"
+  composer: "Johann Balthasar König (1738)"
+  melody: "O daß ich tausend Zungen hätte"
+  reference.de-eg: "354"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 177 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      g4 e4:m c4 | f4 a4:m f4 g4 | c2.
+      c4 f2 | bes4 g4:m f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      c a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      g g g | a c c b | c2 r4
+      c a f | d' bes a g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich ha -- be nun den Grund ge -- fun -- den,
+      der mei -- nen An -- ker e -- wig hält.
+      Wo an -- ders als in Je -- su Wun -- den?
+      Da lag er vor der Zeit der Welt,
+      der Grund, der un -- be -- weg -- lich steht,
+      wenn Erd und Him -- mel un -- ter -- geht.
+  - type: lyrics
+    number: 2
+    content: |
+      Es ist das e -- wi -- ge Er -- bar -- men,
+      das al -- les Den -- ken ü -- ber -- steigt;
+      es sind die off -- nen Lie -- bes -- ar -- me
+      des, der sich zu dem Sün -- der neigt,
+      dem al -- le -- mal das Her -- ze bricht,
+      wir kom -- men o -- der kom -- men nicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Wir sol -- len nicht ver -- lo -- ren wer -- den,
+      Gott will, uns soll ge -- hol -- fen sein;
+      des -- we -- gen kam der Sohn auf Er -- den
+      und nahm her -- nach den Him -- mel ein,
+      des -- we -- gen klopft er für und für
+      so stark an un -- sers Her -- zens Tür.
+  - type: lyrics
+    number: 4
+    content: |
+      O Ab -- grund, wel -- cher al -- le Sün -- den
+      durch Chris -- ti Tod ver -- schlun -- gen hat!
+      Das heißt die Wun -- de recht ver -- bin -- den;
+      da fin -- det kein Ver -- dam -- men statt,
+      weil Chris -- ti Blut be -- stän -- dig schreit:
+      Barm -- her -- zig -- keit, Barm -- her -- zig -- keit!
+  - type: lyrics
+    number: 5
+    content: |
+      Dar -- ein will ich mich gläu -- big sen -- ken,
+      dem will ich mich ge -- trost ver -- traun,
+      und wenn mich mei -- ne Sün -- den krän -- ken,
+      nur bald nach Got -- tes Her -- zen schaun;
+      da fin -- det sich zu al -- ler Zeit
+      un -- end -- li -- che Barm -- her -- zig -- keit.
+  - type: lyrics
+    number: 6
+    content: |
+      Wird al -- les and -- re weg -- ge -- ris -- sen,
+      was Seel und Leib er -- qui -- cken kann;
+      darf ich von kei -- nem Tros -- te wis -- sen
+      und schei -- ne völ -- lig aus -- ge -- tan;
+      ist die Er -- ret -- tung noch so weit:
+      mir bleibt nur die Barm -- her -- zig -- keit.
+  - type: lyrics
+    number: 7
+    content: |
+      Muss ich an mei -- nen bes -- ten Wer -- ken,
+      dar -- in -- nen ich ge -- wan -- delt bin,
+      viel Un -- voll -- kom -- men -- heit be -- mer -- ken,
+      so fällt wohl al -- les Rüh -- men hin;
+      doch ist auch die -- ser Trost be -- reit:
+      ich hof -- fe auf Barm -- her -- zig -- keit.
+  - type: lyrics
+    number: 8
+    content: |
+      Es ge -- he nur nach des -- sen Wil -- len,
+      bei dem so viel Er -- bar -- men ist;
+      er wol -- le selbst mein Her -- ze stil -- len,
+      da -- mit es das nur nicht ver -- gisst;
+      so ste -- het es in Lieb und Leid
+      in, durch und auf Barm -- her -- zig -- keit.
+  - type: lyrics
+    number: 9
+    content: |
+      Bei die -- sem Grun -- de will ich blei -- ben,
+      so -- lan -- ge mich die Er -- de trägt.
+      Das will ich den -- ken, tun und trei -- ben,
+      so -- lan -- ge sich ein Glied be -- wegt.
+      So sing ich eins -- tens höchst er -- freut:
+      O Ab -- grund der Barm -- her -- zig -- keit!

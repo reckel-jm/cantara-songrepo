@@ -1,0 +1,145 @@
+version: 0.1
+title: "Die güldne Sonne voll Freud und Wonne"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1666)"
+  composer: "Johann Georg Ebeling (1666)"
+  reference.de-eg: "449"
+  reference.de-gl: "297"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 044 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 bes4 | c2 d4:m | f4 bes4 c4 | f2. |
+      d4:m g4:m f4 | bes2. | c4 a4:m g4:m | f2 a4:m |
+      bes4 f4 g4:m | f2. | bes2 c4 | f2. |
+      f2 bes4 | f2 c4 | d2:m g4 | c2. |
+      f2 c4 | f4 d4:m g4:m | f2 g4 | c2. |
+      f4 bes4 g4:m | f2. | bes2 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 c d | c4.( bes8) a4 | c bes g | a4.( g8) f4 |
+      a bes c | d2 d4 | g, a bes | c2 c4 |
+      f, f g | a4. bes8 c4 | g4. f8 e4 | f2 r4 |
+      c' c bes | a a g | f4. e8 d4 | e c r4 |
+      f f g | a a g | a4. a8 b4 | c c r4 |
+      a f g | a4. bes8 c4 | g4. f8 e4 | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Die güld -- ne Son -- ne voll Freud und Won -- ne
+      bringt un -- sern Gren -- zen mit ih -- rem Glän -- zen
+      ein herz -- er -- qui -- cken -- des, lieb -- li -- ches Licht.
+      Mein Haupt und Glie -- der, die la -- gen dar -- nie -- der;
+      a -- ber nun steh ich, bin mun -- ter und fröh -- lich,
+      schau -- e den Him -- mel mit mei -- nem Ge -- sicht.
+  - type: lyrics
+    number: 2
+    content: |
+      Mein Au -- ge schau -- et, was Gott ge -- bau -- et
+      zu sei -- nen Eh -- ren und uns zu leh -- ren,
+      wie sein Ver -- mö -- gen sei mäch -- tig und groß
+      und wo die From -- men dann sol -- len hin -- kom -- men,
+      wann sie mit Frie -- den von hin -- nen ge -- schie -- den
+      aus die -- ser Er -- den ver -- gäng -- li -- chem Schoß.
+  - type: lyrics
+    number: 3
+    content: |
+      Las -- set uns sin -- gen, dem Schöp -- fer brin -- gen
+      Gü -- ter und Ga -- ben; was wir nur ha -- ben,
+      al -- les sei Got -- te zum Op -- fer ge -- setzt!
+      Die bes -- ten Gü -- ter sind uns -- re Ge -- mü -- ter;
+      dank -- ba -- re Lie -- der sind Weih -- rauch und Wid -- der,
+      an wel -- chen er sich am meis -- ten er -- götzt.
+  - type: lyrics
+    number: 4
+    content: |
+      A -- bend und Mor -- gen sind sei -- ne Sor -- gen;
+      seg -- nen und meh -- ren, Un -- glück ver -- weh -- ren
+      sind sei -- ne Wer -- ke und Ta -- ten al -- lein.
+      Wenn wir uns le -- gen, so ist er zu -- ge -- gen;
+      wenn wir auf -- ste -- hen, so lässt er auf -- ge -- hen
+      ü -- ber uns sei -- ner Barm -- her -- zig -- keit Schein.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich hab er -- ho -- ben zu dir hoch dro -- ben
+      all mei -- ne Sin -- nen; lass mein Be -- gin -- nen
+      ohn al -- len An -- stoß und glück -- lich er -- gehn.
+      Las -- ter und Schan -- de, des Sa -- ta -- nas Ban -- de,
+      Fal -- len und Tü -- cke treib fer -- ne zu -- rü -- cke;
+      lass mich auf dei -- nen Ge -- bo -- ten be -- stehn.
+  - type: lyrics
+    number: 6
+    content: |
+      Lass mich mit Freu -- den ohn al -- les Nei -- den
+      se -- hen den Se -- gen, den du wirst le -- gen
+      in mei -- nes Bru -- ders und Nä -- hes -- ten Haus.
+      Gei -- zi -- ges Bren -- nen, un -- christ -- li -- ches Ren -- nen
+      nach Gut mit Sün -- de, das til -- ge ge -- schwin -- de
+      von mei -- nem Her -- zen und wirf es hi -- naus.
+  - type: lyrics
+    number: 7
+    content: |
+      Mensch -- li -- ches We -- sen, was ist’s ge -- we -- sen?
+      In ei -- ner Stun -- de geht es zu -- grun -- de,
+      so -- bald das Lüft -- lein des To -- des drein bläst.
+      Al -- les in al -- len muss bre -- chen und fal -- len,
+      Him -- mel und Er -- den die müs -- sen das wer -- den,
+      was sie vor ih -- rer Er -- schaf -- fung ge -- west.
+  - type: lyrics
+    number: 8
+    content: |
+      Al -- les ver -- ge -- het, Gott a -- ber ste -- het
+      ohn al -- les Wan -- ken; sei -- ne Ge -- dan -- ken,
+      sein Wort und Wil -- le hat e -- wi -- gen Grund.
+      Sein Heil und Gna -- den, die neh -- men nicht Scha -- den,
+      hei -- len im Her -- zen die töd -- li -- chen Schmer -- zen,
+      hal -- ten uns zeit -- lich und e -- wig ge -- sund.
+  - type: lyrics
+    number: 9
+    content: |
+      Gott, mei -- ne Kro -- ne, ver -- gib und scho -- ne,
+      lass mei -- ne Schul -- den in Gnad und Hul -- den
+      aus _ deinen Au -- gen _ sein ab -- ge -- wandt.
+      Sons -- ten re -- gie -- re mich, len -- ke und füh -- re,
+      wie dir’s ge -- fäl -- let; ich ha -- be ge -- stel -- let
+      al -- les in dei -- ne Be -- lie -- bung und Hand.
+  - type: lyrics
+    number: 10
+    content: |
+      Willst du mir ge -- ben, wo -- mit mein Le -- ben
+      ich kann er -- näh -- ren, so lass mich hö -- ren
+      all -- zeit im Her -- zen dies hei -- li -- ge Wort:
+      "Gott ist das Größ -- te, das Schöns -- te und Bes -- te,
+      Gott ist das Süss -- te und All -- er -- ge -- wiss -- te,
+      aus al -- len Schät -- zen der e -- del -- ste Hort."
+  - type: lyrics
+    number: 11
+    content: |
+      Willst du mich krän -- ken, mit Gal -- le trän -- ken,
+      und soll von Pla -- gen ich auch was tra -- gen,
+      wohl -- an, so mach es, wie dir es be -- liebt.
+      Was gut und tüch -- tig, was schäd -- lich und nich -- tig
+      mei -- nem Ge -- bei -- ne, das weißt du al -- lei -- ne,
+      hast nie -- mals kei -- nen zu sehr noch be -- trübt.
+  - type: lyrics
+    number: 12
+    content: |
+      Kreuz und E -- len -- de, das nimmt ein En -- de;
+      nach Mee -- res -- brau -- sen und Win -- des -- sau -- sen
+      leuch -- tet der Son -- nen ge -- wünsch -- tes Ge -- sicht.
+      Freu -- de die Fül -- le und se -- li -- ge Stil -- le
+      wird mich er -- war -- ten im himm -- li -- schen Gar -- ten;
+      da -- hin sind mei -- ne Ge -- dan -- ken ge -- richt’.

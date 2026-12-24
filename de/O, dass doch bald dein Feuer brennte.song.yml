@@ -1,0 +1,96 @@
+version: 0.1
+title: "O, dass doch bald dein Feuer brennte"
+default_language: de
+tags:
+  author: "Georg Friedrich Fickert (1812)"
+  composer: "Louis Bourgeois (1547)"
+  reference.de-eg: "255"
+  reference.de-gl: "235"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 176 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 e4:m d4 g2 e4:m c2 a4:m g2 d2 |
+      g2 c4 g4 d4 e4:m b2:m g2 d2 |
+      d2 c4 g4 a2:m b2:m g4 d4 a2 d2 |
+      g2 c4 g4 a4:m e4:m g2 d2 g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 a b2 b4 c2 c4 b2 a |
+      b c4 b a g fis2 g a |
+      d c4 b a2 fis g4 fis e2 d |
+      b' c4 b a g b2 a g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O dass doch bald dein Feu -- er brenn -- te,
+      du un -- aus -- sprech -- lich Lie -- ben -- der,
+      und bald die gan -- ze Welt er -- kenn -- te,
+      dass du bist Kö -- nig, Gott und Herr!
+  - type: lyrics
+    number: 2
+    content: |
+      Zwar brennt es schon in hel -- ler Flam -- me,
+      jetzt hier, jetzt dort, in Ost und West,
+      dir, dem für uns er -- würg -- ten Lam -- me,
+      ein herr -- lich Pfingst- und Freu -- den -- fest.
+  - type: lyrics
+    number: 3
+    content: |
+      Und noch ent -- zün -- den Him -- mels -- fun -- ken
+      so man -- ches kal -- te, to -- te Herz
+      und ma -- chen Durst -- ge freu -- de -- trun -- ken
+      und hei -- len Sünd und Höl -- len -- schmerz.
+  - type: lyrics
+    number: 4
+    content: |
+      Ver -- zeh -- re Stolz und Ei -- gen -- lie -- be
+      und sond -- re ab, was un -- rein ist,
+      und meh -- re je -- ner Flam -- me Trie -- be,
+      die nur auf dich ge -- rich -- tet ist.
+  - type: lyrics
+    number: 5
+    content: |
+      Er -- we -- cke, läu -- tre und ver -- ei -- ne
+      des gan -- zen Chris -- ten -- vol -- kes Schar
+      und mach in dei -- nem Gna -- den -- schei -- ne
+      dein Heil noch je -- dem of -- fen -- bar.
+  - type: lyrics
+    number: 6
+    content: |
+      Du un -- er -- schöpf -- ter Quell des Le -- bens,
+      all -- mäch -- tig star -- ker Got -- tes -- hauch,
+      dein Feu -- er -- meer ström nicht ver -- ge -- bens,
+      ach zünd in un -- sern Her -- zen auch.
+  - type: lyrics
+    number: 7
+    content: |
+      Schmilz al -- les, was sich trennt zu -- sam -- men
+      und bau -- e dei -- nen Tem -- pel aus;
+      lass leuch -- ten dei -- ne heil -- gen Flam -- men
+      durch dei -- nes Va -- ters gan -- zes Haus.
+  - type: lyrics
+    number: 8
+    content: |
+      Be -- leb, er -- leucht, er -- wärm, ent -- flam -- me
+      doch bald die gan -- ze wei -- te Welt
+      und zeig dich je -- dem Völ -- ker -- stam -- me
+      als Hei -- land, Frie -- de -- fürst und Held.
+  - type: lyrics
+    number: 9
+    content: |
+      Dann tö -- nen dir von Mil -- li -- o -- nen
+      der Lie -- be Ju -- bel -- har -- mo -- nien,
+      und al -- le, die auf Er -- den woh -- nen,
+      knien vor den Thron des Lam -- mes hin.

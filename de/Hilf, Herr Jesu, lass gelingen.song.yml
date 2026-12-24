@@ -1,0 +1,91 @@
+version: 0.1
+title: "Hilf, Herr Jesu, lass gelingen"
+default_language: de
+tags:
+  author: "Johann Rist (1642)"
+  composer: "Johann Schop (1642), Joachim Neander (1680)"
+  reference.de-eg: "61"
+  reference.de-gl: "467"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 103 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m c4 | g2. d2 e4:m | b2.:m
+      g2. | c2 g4 d2. | g2.
+      d2 e4:m | a2 d4 e2:m a4:m | b2:m b4
+      e2.:m | a2:m e4:m b2:m b4 | e2.:m
+      e2:m c4 | g2 c4 a2:m b4:m | a2 d4
+      fis2:m b4:m | e2:m a2.:m b4 | e2.:m
+  - type: voice
+    number: 1
+    content: |
+      e2 e4 | b'2 b4 a2 g4 | fis2 fis4
+      b2 d4 | c2 b4 a2 a4 | g2.
+      fis2 g4 | a2 a4 g2 a4 | fis2 fis4
+      b2 b4 | a2 g4 fis2 fis4 | e2.
+      g2 g4 | g2 g4 c2 b4 | a2 a4
+      a2 b4 | g2 a4 fis2 fis4 | e2 e4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Hilf, Herr Je -- sus, lass ge -- lin -- gen,
+      hilf, das neu -- e Jahr geht an;
+      lass es neu -- e Kräf -- te brin -- gen,
+      dass aufs Neu ich wan -- deln kann.
+      Neu -- es Glück und neu -- es Le -- ben
+      wol -- lest du aus Gna -- den ge -- ben.
+  - type: lyrics
+    number: 2
+    content: |
+      Was ich sin -- ne, was ich ma -- che,
+      das ge -- scheh in dir al -- lein;
+      wenn ich schla -- fe, wenn ich wa -- che,
+      wol -- lest du, Herr, bei mir sein;
+      geh ich aus, wollst du mich lei -- ten;
+      komm ich heim, steh mir zur Sei -- ten.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass dies sein ein Jahr der Gna -- den,
+      lass mich bü -- ßen mei -- ne Sünd’,
+      hilf, dass sie mir nim -- mer scha -- den,
+      und ich bald Ver -- zei -- hung find,
+      Herr, in dir; denn du, mein Le -- ben,
+      kannst die Sünd’ al -- lein ver -- ge -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Herr, du wol -- lest Gna -- de ge -- ben,
+      dass dies Jahr mir hei -- lig sei
+      und ich christ -- lich kön -- ne le -- ben
+      o -- hne Trug und Heu -- che -- lei,
+      dass ich noch all -- hier auf Er -- den
+      fromm und se -- lig mö -- ge wer -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Je -- sus rich -- te mein Be -- gin -- nen,
+      Je -- sus blei -- be stets bei mir,
+      Je -- sus zäu -- me mir die Sin -- nen,
+      Je -- sus sei nur mein Be -- gier,
+      Je -- sus sei mir in Ge -- dan -- ken,
+      Je -- sus las -- se nie mich wan -- ken!
+  - type: lyrics
+    number: 6
+    content: |
+      Je -- su, lass mich fröh -- lich en -- den
+      die -- ses an -- ge -- fang -- ne Jahr.
+      Tra -- ge stets mich auf den Hän -- den,
+      ste -- he bei mir in Ge -- fahr.
+      Freu -- dig will ich dich um -- fas -- sen,
+      wenn ich soll die Welt ver -- las -- sen.

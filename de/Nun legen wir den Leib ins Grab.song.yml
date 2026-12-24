@@ -1,0 +1,89 @@
+version: 0.1
+title: "Nun legen wir den Leib ins Grab"
+default_language: de
+tags:
+  author: "Michael Weiße (1531), Martin Luther (1540)"
+  composer: "Wittenberg (1544)"
+  melody: "Nun laßt uns den Leib begraben"
+  reference.de-eg: "520"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 168 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 d4 e4:m | d4 g4 a4:m g4 | c4.
+      s8 d4 g4 | c4 b4:m e4:m a4:m | b4.
+      s8 a4:m d4 | g4 d4 e4:m b4 | c4.
+      s8 g4 d4 | e4:m c4 g4 d4 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 a4 g | fis g a b | g r8
+      g a4 b | c b g a | b r8
+      g a4 a | b a g fis | e r8
+      a b4 a | g e g a | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun le -- gen wir den Leib ins Grab
+      und zwei -- feln nicht: Durch Got -- tes Gab
+      wird, was wir hier ver -- wes -- lich sä’n,
+      einst un -- ver -- wes -- lich auf -- er -- stehn.
+  - type: lyrics
+    number: 2
+    content: |
+      Was Er -- de ist und von der Erd
+      und sich zur Er -- de wie -- drum kehrt,
+      wird aus der Er -- de auf -- er -- stehn,
+      wenn der Po -- sau -- ne Schall wird gehn.
+  - type: lyrics
+    number: 3
+    content: |
+      Sein Seel lebt e -- wig -- lich in Gott,
+      der sie aus Gnad von Not und Tod,
+      von al -- ler Sünd und Miss -- e -- tat
+      durch sei -- nen Sohn er -- lö -- set hat.
+  - type: lyrics
+    number: 4
+    content: |
+      Sein Jam -- mer, Trüb -- sal und E -- lend
+      ist kom -- men an ein sel’ -- ges End;
+      er hat ge -- tra -- gen Chris -- ti Joch;
+      und starb er gleich, so lebt er doch.
+  - type: lyrics
+    number: 5
+    content: |
+      Die See -- le lebt ohn al -- le Klag,
+      der Leib schläft bis zum Jüngs -- ten Tag,
+      an wel -- chem Gott den Leib ver -- klärt
+      und ew -- ge Freu -- de ihm ge -- währt.
+  - type: lyrics
+    number: 6
+    content: |
+      Hier war er krank in Angst und Not;
+      dort wird er leuch -- ten frei vom Tod
+      in lau -- ter Wonn und lau -- ter Freud
+      hell wie die Son -- ne al -- le -- zeit.
+  - type: lyrics
+    number: 7
+    content: |
+      Wir las -- sen ihn im Gra -- be ruhn
+      und ge -- hen uns -- re Stra -- ßen nun
+      und fü -- gen uns des Herrn Ge -- bot:
+      Uns kommt in glei -- cher Weis der Tod.
+  - type: lyrics
+    number: 8
+    content: |
+      Das helf uns Chris -- tus, un -- ser Trost,
+      der uns durch sein Blut hat er -- löst
+      von Sa -- tans Macht und ew -- ger Pein.
+      Ihm sei Lob, Preis und Ehr al -- lein.

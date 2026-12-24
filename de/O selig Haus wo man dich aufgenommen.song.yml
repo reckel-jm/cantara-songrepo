@@ -1,0 +1,96 @@
+version: 0.1
+title: "O selig Haus wo man dich aufgenommen"
+default_language: de
+tags:
+  author: "Philipp Spitta (1826)"
+  composer: "Friedrich Schneider (1829)"
+  reference.de-gl: "224"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 154 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | s4 c4 g2 | d4:7 g4 d4:7 g4 | s2 d4
+      d4 | g4 b4:7 e4:m d4 | g2. d4 | g2.
+      g4 | d4 g4 a4 d4 | g4 d4 g4 d4 | s2 a4
+      a4 | d4 g4 d4 g4 | d4 g2 a4:7 | d2.
+      d4 | b4 b4:7 e2:m | s4 d4:m c4 g4 | d2.
+      d4 | e4:m d4:7 g4 g4:7 | c4 f4 c4 g4:7 | c2.
+      c4 | f4 g4 c2 | s4 e4 a2:m | g2 d4
+      d4 | g2 a2:m | e4:m a2:m d4:7 | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 | b c d g, | fis g c b | b2 a4
+      a | b a g a | b d8( c) b4 a | b2.
+      g4 | fis g a d, | b' a g fis | fis2 e4
+      e | fis g a g | fis e8( fis) g4 e | d2.
+      fis4 | b a g e | g g c b | a2 a4
+      a | d c b g | c d e d | c2.
+      g4 | a b c g | a b c8( b) a( g) | b2 a4
+      a | b g a e8( fis) | g4 a8( b) c4 a | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O se -- lig Haus, wo man dich auf -- ge -- nom -- men,
+      du wah -- rer See -- len -- freund, Herr Je -- su Christ;
+      wo un -- ter al -- len Gäs -- ten, die da kom -- men,
+      du der ge -- fei -- erts -- te und liebs -- te bist;
+      wo al -- ler Her -- zen dir ent -- ge -- gen -- schla -- gen
+      und al -- ler Au -- gen freu -- dig auf dich sehn;
+      wo al -- ler Lip -- pen dein Ge -- bot er -- fra -- gen
+      und al -- le dei -- nes Winks ge -- wär -- tig stehn.
+  - type: lyrics
+    number: 2
+    content: |
+      O se -- lig Haus, wo Mann und Weib in ei -- ner,
+      in dei -- ner Lie -- be ei -- nes Geis -- tes sind,
+      als bei -- de ei -- nes Heils ge -- wür -- digt, kei -- ner
+      im Glau -- bens -- grun -- de an -- ders ist ge -- sinnt;
+      wo bei -- de un -- zer -- trenn -- bar an dir han -- gen
+      in Lieb und Leid, Ge -- mach und Un -- ge -- mach
+      und nur bei dir zu blei -- ben stets ver -- lan -- gen
+      an je -- dem gu -- ten wie am bö -- sen Tag.
+  - type: lyrics
+    number: 3
+    content: |
+      O se -- lig Haus, wo man die lie -- ben Klei -- nen
+      mit Hän -- den des Ge -- bets ans Herz dir legt,
+      du Freund der Kin -- der, der sie als die Sei -- nen
+      mit mehr als Mut -- ter -- lie -- be hegt und pflegt;
+      wo sie zu dei -- nen Fü -- ßen gern sich sam -- meln
+      und hor -- chen dei -- ner sü -- ßen Re -- de zu
+      und ler -- nen früh dein Lob auf Er -- den stam -- meln,
+      sich dei -- ner freun, du lie -- ber Hei -- land, du.
+  - type: lyrics
+    number: 4
+    content: |
+      O se -- lig Haus, wo Knecht und Magd dich ken -- nen
+      und wis -- send, wes -- sen Au -- gen auf sie sehn,
+      bei al -- lem Werk in ei -- nem Ei -- fer bren -- nen,
+      dass es nach dei -- nem Wil -- len mag ge -- schehn;
+      als dei -- ne Die -- ner, dei -- ne Haus -- ge -- nos -- sen
+      in De -- mut wil -- lig und in Lie -- be frei
+      das Ih -- re schaf -- fen froh und un -- ver -- dros -- sen,
+      in klei -- nen Din -- gen zei -- gen gro -- ße Treu.
+  - type: lyrics
+    number: 5
+    content: |
+      O se -- lig Haus, wo du die Freu -- de tei -- lest,
+      wo man bei kei -- ner Freu -- de dein ver -- gisst;
+      o se -- lig Haus, wo du die Wun -- den hei -- lest
+      und al -- ler Arzt und al -- ler Trös -- ter bist,
+      bis je -- der einst sein Ta -- ge -- werk voll -- en -- det
+      und bis sie end -- lich al -- le zie -- hen aus,
+      wo -- her _ der _ Va -- ter dich ge -- sen -- det,
+      ins gro -- ße, frei -- e, schö -- ne Va -- ter -- haus.

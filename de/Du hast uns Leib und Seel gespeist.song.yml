@@ -1,0 +1,52 @@
+version: 0.1
+title: "Du hast uns Leib und Seel gespeist"
+default_language: de
+tags:
+  author: "Thomas Blarer (1533)"
+  composer: "Claudin de Sermisy (1529), Antwerpen (1540)"
+  melody: "Was mein Gott will, das g'scheh allzeit"
+  reference.de-eg: "216"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 218 (CC BY 4.0)"
+score:
+  key: a dorian
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a4:m e2:m a2:m g4 c4 | g2 c2.
+      a4:m e4:m a4:m | g2 a2:m e4:m d2:7 e4 | a2.:m |
+      a4:m e2:m a2:m g4 c4 | g2 c2.
+      a4:m e4:m a4:m | g2 a2:m e4:m d2:7 e4 | a2.:m
+      a4:m d2 g2 | a4:m g2 d4 g2.
+      e4:m | d4 g4 c4 g4 a2:m e2 | s4
+      a4:m e2:m a2:m e4:m a4:m | g2 c2.
+      a4:m e4:m a4:m | g2 a2:m d2. e4 | a1:m
+  - type: voice
+    number: 1
+    content: |
+      e4 g2 a g4 c | c b c2 r4
+      c b a | d2 c b4( a2 gis4) | a2 r4 |
+      e g2 a g4 c | c b c2 r4
+      c b a | d2 c b4( a2 gis4) | a2 r4
+      a a a b2 | a4 g2 fis4 g2 r4
+      g | a b c b a2 b | r4
+      e, g2 a g4 c | c b c2 r4
+      c b a | d2 c b4( a2 gis4) | a1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du hast uns Leib und Seel ge -- speist;
+      nun gib uns, so zu le -- ben,
+      dass un -- ser Glaub und Lieb dich preist,
+      die uns dein Gnad will ge -- ben;
+      dass durch dein Treu die Sünd uns reu,
+      für die dein Sohn ver -- gos -- sen
+      sein teu -- res Blut, das uns zu -- gut
+      den Him -- mel hat er -- schlos -- sen.

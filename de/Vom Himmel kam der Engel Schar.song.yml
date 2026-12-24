@@ -1,0 +1,75 @@
+version: 0.1
+title: "Vom Himmel kam der Engel Schar"
+default_language: de
+tags:
+  author: "Martin Luther (1543)"
+  composer: "Martin Luther (1539)"
+  melody: "Vom Himmel hoch da komm ich her"
+  reference.de-eg: "25"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 211 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8 a4 e4 | a4 d4 g4 e4:m | d4.
+      s8 b4:m fis4:m | a4 d4 a4 e4:m | b4.:m
+      s8 g4 e4:m | fis4:m e4:m d4 e4 | fis4.:m
+      s8 fis4:m g4 | d2 e4:m a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      d'8 cis4 b | cis a b cis | d r8
+      d d4 a | a fis a g | fis r8
+      fis b4 b | a cis d b | a r8
+      d cis4 b | a a g8( fis) e4 | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Vom Him -- mel kam der En -- gel Schar,
+      er -- schien den hir -- ten of -- fen -- bar;
+      sie sag -- ten ihn’: "Ein Kind -- lein zart,
+      das liegt dort in der Krip -- pen hart.
+  - type: lyrics
+    number: 2
+    content: |
+      Zu Beth -- le -- hem, in Da -- vids Stadt,
+      wie Mi -- cha das ver -- kün -- det hat,
+      es ist der her -- re Je -- sus Christ,
+      der eu -- er al -- ler Hei -- land ist.
+  - type: lyrics
+    number: 3
+    content: |
+      Des sollt ihr al -- le fröh -- lich sein,
+      dass Gott mit euch ist wor -- den ein.
+      Er ist ge -- born eu’r Fleisch und Blut,
+      eu’r Bru -- der ist das e -- wig Gut.
+  - type: lyrics
+    number: 4
+    content: |
+      Was kann euch tun die Sünd und Tod?
+      Ihr habt mit euch den wah -- ren Gott;
+      lasst zür -- nen Teu -- fel und die Höll,
+      Got -- tes Sohn ist wor -- den eu’r Gsell.
+  - type: lyrics
+    number: 5
+    content: |
+      Er will und kann euch las -- sen nicht,
+      setzt ihr auf ihn eu’r Zu -- ver -- sicht;
+      es mö -- gen euch viel fech -- ten an:
+      dem sei Trotz, der’s nicht las -- sen kann.
+  - type: lyrics
+    number: 6
+    content: |
+      Zu -- letzt müsst ihr doch ha -- ben recht,
+      ihr seid nun wor -- den Gotts Ge -- schlecht.
+      Des dan -- ket Gott in E -- wig -- keit,
+      ge -- dul -- dig, fröh -- lich al -- le -- zeit.

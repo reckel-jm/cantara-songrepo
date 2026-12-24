@@ -1,0 +1,62 @@
+version: 0.1
+title: "Der Herr ist König, hoch erhöht"
+default_language: de
+tags:
+  author: "Matthias Jorissen (1793)"
+  composer: "Louis Bourgeois (1551)"
+  melody: "Old 100Th"
+  reference.de-gl: "414"
+  copyright: "Public Domain"
+  source: "freehymns, Old 100Th (Public Domain)"
+score:
+  key: g major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 | s4 d4 c4 b4:m | e2:m d2 | g2
+      g2 | s2 d4 e4:m | c2 g2 | d2
+      e2:m | d4 g4 d4 g4 | c2 a2:m | g2
+      d2 | g4 e4:m d4 a4:m | g2 d2:7 | g2
+  - type: voice
+    number: 1
+    content: |
+      g'2 | g4 fis e d | g2 a | b
+      b | b4 b a g | c2 b | a
+      g | a4 b a g | e2 fis | g
+      d' | b4 g a c | b2 a | g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der Herr ist Kö -- nig, hoch er -- höht,
+      er gür -- tet sich mit Ma -- jes -- tät,
+      er herrscht, und vor ihm steht die Welt
+      un -- wan -- del -- bar, da er sie hält.
+  - type: lyrics
+    number: 2
+    content: |
+      Dein Thron steht fest zu al -- ler Zeit,
+      du lebst in al -- ler E -- wig -- keit.
+      O Herr, du siehst von dei -- nem Thron
+      der _ Strö -- me Ver -- der -- ben drohn.
+  - type: lyrics
+    number: 3
+    content: |
+      Wenn sich das Meer er -- hebt und brüllt,
+      was lebt, mit To -- des -- schre -- cken füllt,
+      siehts, Herr dich ü -- ber sich er -- höht,
+      sinkt hin vor dei -- ner Ma -- jes -- tät.
+  - type: lyrics
+    number: 4
+    content: |
+      Wenn al -- les wankt, dein Zeug -- nis nicht,
+      du hältst, was dei -- ne Schuld ver -- spricht,
+      drum sucht dein Volk, das dir sich weiht,
+      hier sei -- nen Schmuck in Hei -- lig -- keit.

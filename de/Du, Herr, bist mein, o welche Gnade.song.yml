@@ -1,0 +1,82 @@
+version: 0.1
+title: "Du, Herr, bist mein, o welche Gnade"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus (1858)"
+  composer: "Christian Gregor (1784)"
+  melody: "Mein Jesu, der du vor dem Scheiden"
+  reference.de-gl: "106"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 271 (CC BY 4.0)"
+score:
+  key: f major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 c4 | d4:m f4 bes4 c4 | g2:m f4
+      f4 bes4 f4 | c4 d4:m a4 d4:m | c2. |
+      f2 c4 | d4:m f4 bes4 c4 | g2:m f4
+      f4 bes4 f4 | c4 d4:m a4 d4:m | c2. |
+      c2. | f2 bes4 f4 | c2.
+      c4 f4 d4:m | c4 f4 bes4 f4 | c2 f4
+  - type: voice
+    number: 1
+    content: |
+      a'4 a g | f c' d c | bes2 a4
+      f bes a | g f e f | g2 r4 |
+      a a g | f c' d c | bes2 a4
+      f bes a | g f e f | g2 r4 |
+      g g g | a f bes a | g2 g4
+      c c f, | g a bes a | g2 f4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du, Herr, bist mein, o wel -- che Gna -- de!
+      O wel -- che Huld, ich bin jetzt Dein!
+      Was könnt’ auf mei -- nem Pil -- ger -- pfa -- de
+      Noch köst -- li -- cher, noch hö -- her sein?
+      Was mich er -- freut, was mich er -- qui -- cket,
+      In Dir mein Glau -- be stets er -- bli -- cket.
+  - type: lyrics
+    number: 2
+    content: |
+      Du bist am Kreuz für mich ge -- stor -- ben,
+      Dort nahmst Du mei -- ne Stel -- le ein.
+      Dein Blut hat völ -- lig mich er -- wor -- ben,
+      Mit Leib und See -- le bin ich Dein.
+      Dein Skla -- ve sein ist größ -- re Eh -- re,
+      Als Kö -- nig ü -- ber Land und Hee -- re.
+  - type: lyrics
+    number: 3
+    content: |
+      Ich hab’ ge -- nug, weil Dich ich ha -- be,
+      Mein Geist froh -- lo -- cket in -- nig -- lich.
+      Wo fin -- det ei -- ne sol -- che Ga -- be
+      Auf Er -- den und im Him -- mel sich?
+      Mein Herz, zu groß für al -- le Din -- ge,
+      Zu klein, als dass es Dich um -- fin -- ge.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich ru -- he jetzt in Dei -- ner Lie -- be,
+      Die all’ Er -- kennt -- nis ü -- ber -- steigt,
+      Ge -- nie -- ße ih -- re sü -- ßen Trie -- be,
+      Die mein Ver -- stand hier nie be -- greift.
+      Doch ob ihr Meer ich nicht er -- grün -- de,
+      Du bist der Fels, wo Ruh’ ich fin -- de.
+  - type: lyrics
+    number: 5
+    content: |
+      O Dank Dir, Je -- su, Ruhm und Eh -- re
+      Ge -- büh -- ren Dir, nur Dir al -- lein.
+      Dir ganz zu le -- ben ich be -- geh -- re,
+      Mein gan -- zes Herz nur Dir zu weihn,
+      Da -- mit selbst in den schwers -- ten Pro -- ben
+      An mir Dein Na -- me werd’ er -- ho -- ben.

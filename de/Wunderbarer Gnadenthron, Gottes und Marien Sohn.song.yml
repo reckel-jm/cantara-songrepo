@@ -1,0 +1,69 @@
+version: 0.1
+title: "Wunderbarer Gnadenthron, Gottes und Marien Sohn"
+default_language: de
+tags:
+  author: "Johannes Olearius (1665)"
+  composer: "15. Jahrhundert Böhmische Brüder (1544), Frankfurt / Main (1589)"
+  melody: "Da Christus geboren war"
+  reference.de-eg: "38"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 030 (CC BY 4.0)"
+score:
+  key: e dorian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m g4 d2 e4:m | b2:m e4:m d2. |
+      b2:m e4:m d2 b4:m | e4:m b2 e2.:m |
+      d2 g4 a2 b4:m | a2. d2. |
+      d2 b4:m a2 fis4:m | b2:m fis4 b2.:m |
+      g2 b4:m a2 d4 | e2:m a4 d2. |
+      g2 e4:m fis2:m b4:m | e2.:m fis2. |
+      b2:m e4:m d2 b4:m | e4:m b2 e2.:m
+  - type: voice
+    number: 1
+    content: |
+      e2 g4 fis2 e4 | d2 e4 fis2 r4 |
+      fis2 g4 a2 b4 | g fis2 e r4 |
+      fis2 g4 a2 fis4 | e2 e4 d2 r4 |
+      a'2 b4 cis2 cis4 | b2 ais4 b2 r4 |
+      b2 b4 a2 fis4 | g2 e4 fis2 r4 |
+      b2 b4 a2 fis4 | g2 e4 fis2 r4 |
+      fis2 g4 a2 b4 | g fis2 e2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wun -- der -- ba -- rer Gna -- den -- thron,
+      Got -- tes und Ma -- ri -- en Sohn,
+      Gott und Mensch, ein klei -- nes Kind,
+      das man in der Krip -- pen find’t,
+      gro -- ßer Held von E -- wig -- keit,
+      des -- sen Macht und Herr -- lich -- keit
+      rühmt die gan -- ze Chris -- ten -- heit:
+  - type: lyrics
+    number: 2
+    content: |
+      Du bist arm und machst zu -- gleich
+      uns an Leib und See -- le reich.
+      Du wirst klein, du gro -- ßer Gott,
+      und machst Höll und Tod zu Spott.
+      Al -- ler Welt wird of -- fen -- bar,
+      ja auch dei -- ner Fein -- de Schar,
+      dass du, Gott, bist wun -- der -- bar.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass mir dei -- ne Güt und Treu
+      täg -- lich wer -- den im -- mer neu.
+      Gott, mein Gott, ver -- lass mich nicht,
+      wenn mich Not und Tod an -- ficht.
+      Lass mich dei -- ne Herr -- lich -- keit,
+      dei -- ne Wun -- der -- gü -- tig -- keit
+      schau -- en in der E -- wig -- keit.

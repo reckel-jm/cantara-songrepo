@@ -1,0 +1,123 @@
+version: 0.1
+title: "Jesu, meine Freude, meines Herzens Weide"
+default_language: de
+tags:
+  author: "Johann Franck (1653)"
+  composer: "Johann Crüger (1653)"
+  reference.de-eg: "396"
+  reference.de-gl: "242"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 128 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2:m bes4 c4:m | g2 c2:m |
+      c2:m f4 d4:m | c2:m g2 |
+      c2:m g4:m g4 | c1:m |
+      c2:m bes4 c4:m | g2 c2:m |
+      c2:m f4 d4:m | c2:m g2 |
+      c2:m g4:m g4 | c1:m |
+      es4 c4:m as4
+      es4 | bes2 es2 |
+      c4:m es4 f4 bes4 c4:m g4:m | d2 g2 |
+      c2:m f4 c4:m | g2 c2:m
+  - type: voice
+    number: 1
+    content: |
+      g'4. g8 f4 es | d2 c |
+      g'4 g a b | c2 b |
+      c4 es d d | c1 |
+      g4. g8 f4 es | d2 c |
+      g'4 g a b | c2 b |
+      c4 es d d | c1 |
+      g4 g as
+      g | f4. f8 es2 |
+      g4 g a bes c bes | a2 g |
+      es4 es f es | d2 c \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- su, mei -- ne Freu -- de,
+      mei -- nes Her -- zens Wei -- de,
+      Je -- su, mei -- ne Zier,
+      ach wie lang, ach lan -- ge
+      ist dem Her -- zen ban -- ge
+      und ver -- langt nach dir!
+      Got -- tes Lamm,
+      mein Bräu -- ti -- gam,
+      au -- ßer dir soll mir auf Er -- den
+      nichts sonst lie -- ber wer -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Un -- ter dei -- nem Schir -- men
+      bin ich vor den Stür -- men
+      al -- ler Fein -- de frei.
+      Lass den Sa -- tan wet -- tern,
+      lass die Welt er -- zit -- tern,
+      mir steht Je -- sus bei.
+      Ob es jetzt
+      gleich kracht und blitzt,
+      ob gleich Sünd und Höl -- le schre -- cken,
+      Je -- sus will mich de -- cken.
+  - type: lyrics
+    number: 3
+    content: |
+      Trotz dem al -- ten Dra -- chen,
+      trotz dem To -- des -- ra -- chen,
+      trotz der Furcht da -- zu!
+      To -- be, Welt, und sprin -- ge;
+      ich steh hier und sin -- ge
+      in gar sich -- rer Ruh.
+      Got -- tes Macht
+      hält mich in acht;
+      Erd und Ab -- grund muss ver -- stum -- men,
+      ob sie noch so brum -- men.
+  - type: lyrics
+    number: 4
+    content: |
+      Weg mit al -- len Schät -- zen!
+      Du bist mein Er -- göt -- zen,
+      Je -- su, mei -- ne Lust.
+      Weg, ihr eit -- len Eh -- ren,
+      ich mag euch nicht hö -- ren,
+      bleibt mir un -- be -- wusst!
+      E -- lend, Not,
+      Kreuz, Schmach und Tod
+      soll mich, ob ich viel muss lei -- den,
+      nicht von Je -- su schei -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Gu -- te Nacht, o We -- sen,
+      das die Welt er -- le -- sen,
+      mir ge -- fällst du nicht!
+      Gu -- te Nacht, ihr Sün -- den,
+      blei -- bet weit da -- hin -- ten,
+      kommt nicht mehr ans Licht!
+      Gu -- te Nacht,
+      du Stolz und Pracht;
+      dir sei ganz, du Las -- ter -- le -- ben,
+      gu -- te Nacht ge -- ge -- ben!
+  - type: lyrics
+    number: 6
+    content: |
+      Weicht, ihr Trau -- er -- geis -- ter!
+      denn mein Freu -- den -- meis -- ter,
+      Je -- sus, tritt he -- rein.
+      De -- nen, die Gott lie -- ben,
+      muss auch ihr Be -- trü -- ben
+      lau -- ter Freu -- de sein.
+      Duld ich schon
+      hier Spott und Hohn,
+      den -- noch bleibst du auch im Lei -- de,
+      Je -- sus, mei -- ne Freu -- de.

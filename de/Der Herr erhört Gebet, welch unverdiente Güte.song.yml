@@ -1,0 +1,75 @@
+version: 0.1
+title: "Der Herr erhört Gebet, welch unverdiente Güte"
+default_language: de
+tags:
+  author: "Carl Bernhard Garve (1825)"
+  composer: "Braunschweig (1648)"
+  melody: "O Gott, du frommer Gott"
+  reference.de-gl: "296"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 181 (CC BY 4.0)"
+score:
+  key: a minor
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2:m | s4 e4 a4:m g4 | c2
+      a2:m | d4:m a4:m e4:m f4 | g2 c2 |
+      a2:m | s4 e4 a4:m g4 | c2
+      a2:m | d4:m a4:m e4:m f4 | g2 c2 |
+      e2:m | c4 g4 c4 a4:m | g2
+      c2 | f4 c4 g2 | c2
+      c2 | a4:m d4:m c4 a4:m | g2
+      d2:m | a4:m d4:m a4:m e4 | a2:m
+  - type: voice
+    number: 1
+    content: |
+      e2 | a4 gis a b | c2
+      c | d4 c b a | g2 e |
+      e | a4 gis a b | c2
+      c | d4 c b a | g2 e |
+      e | e4 d e fis | g2
+      e | f4 e d d | c2
+      e | e4 d e fis | g2
+      a | c4 d c b | a2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der Herr er -- hört Ge -- bet,
+      welch un -- ver -- dien -- te Gü -- te!
+      Auch ich darf früh und spät
+      Mit kind -- li -- chem Ge -- mü -- te
+      zum Thron der Lie -- be nahn,
+      die nie mein Flehn ver -- warf,
+      und stünd -- lich dort emp -- fahn,
+      was ich zum Heil be -- darf.
+  - type: lyrics
+    number: 2
+    content: |
+      Hört, was die Lie -- be spricht!
+      Sie selbst macht Mut zum Fle -- hen:
+      Kommt, bit -- tet, Zwei -- felt nicht,
+      die Bit -- te soll ge -- sche -- hen!
+      Ja, was ihr im Ge -- bet,
+      ob’s groß sei o -- der klein,
+      in mei -- nem Na -- men fleht,
+      glaubt mir: Ich will’s ver -- leihn.
+  - type: lyrics
+    number: 3
+    content: |
+      O Herr, mit fro -- hem Dank
+      glaub ich, was Du ver -- hei -- ßen,
+      und nichts soll le -- bens -- lang
+      mir die -- sen Trost ent -- rei -- ßen.
+      Im Glau -- ben o -- hne Scheu
+      schick ich mein Flehn Dir zu:
+      mach mich als Be -- ter treu!
+      Fürs A -- men sor -- gest Du.

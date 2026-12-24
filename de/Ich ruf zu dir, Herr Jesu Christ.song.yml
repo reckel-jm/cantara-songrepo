@@ -1,0 +1,102 @@
+version: 0.1
+title: "Ich ruf zu dir, Herr Jesu Christ"
+default_language: de
+tags:
+  author: "Johannes Agricola (1526), Nürnberg (1526)"
+  composer: "Hagenau (1526), Wittenberg (1529)"
+  reference.de-eg: "343"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 110 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2.:m g4:m f4 bes4 d4:m g4:m | a2
+      d2:m c4 f4 d4:m c4 | g2:m d2 |
+      d2.:m g4:m f4 bes4 d4:m g4:m | a2
+      d2:m c4 f4 d4:m c4 | g2:m d2
+      a2:m d4:m c4 | f4 d4:m f4 c4 f2
+      f2 | d4:m a4:m g4:m d4:m a2 d2:m |
+      d4:m c4 g2 c2.
+      a4:m | d4:m f4 c2 f2.
+      bes4 | f2 d4:m bes4 d4:m a4 d1:m
+  - type: voice
+    number: 1
+    content: |
+      a'2 f4 g f d f g | a2
+      a c4 a f g | bes2 a |
+      a f4 g f d f g | a2
+      a c4 a f g | bes2 a
+      c d4 c | a f a g f2
+      a | a4 a g f e2 d |
+      f4 e d2 c r4
+      c | f f g g a2 r4
+      bes | a4. g8 f4 d f( e) d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich ruf zu dir, Herr Je -- su Christ,
+      ich bitt, er -- hör mein Kla -- gen;
+      ver -- leih mir Gnad zu die -- ser Frist,
+      lass mich doch nicht ver -- za -- gen.
+      Den rech -- ten Glau -- ben, Herr, ich mein,
+      den wol -- lest du mir ge -- ben,
+      dir zu le -- ben,
+      meim Nächs -- ten nütz zu sein,
+      dein Wort zu hal -- ten e -- ben.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich bitt noch mehr, o Her -- re Gott
+      du kannst es mir wohl ge -- ben,
+      dass ich nicht wie -- der werd zu Spott;
+      die Hoff -- nung gib da -- ne -- ben;
+      vo -- raus, wenn ich muss hier da -- von,
+      dass ich dir mög ver -- trau -- en
+      und nicht bau -- en
+      auf all mein ei -- gen Tun,
+      sonst wird’s mich e -- wig reu -- en.
+  - type: lyrics
+    number: 3
+    content: |
+      Ver -- leih, dass ich aus Her -- zens -- grund
+      den Fein -- den mög ver -- ge -- ben;
+      ver -- zeih mir auch zu die -- ser Stund,
+      schaff mir ein neu -- es Le -- ben;
+      dein Wort mein Speis lass all -- weg sein,
+      da -- mit mein Seel zu näh -- ren,
+      mich zu weh -- ren,
+      wenn Un -- glück schlägt he -- rein,
+      das mich bald möcht ver -- keh -- ren.
+  - type: lyrics
+    number: 4
+    content: |
+      Lass mich kein Lust noch Furcht von dir
+      in die -- ser Welt ab -- wen -- den;
+      be -- stän -- dig sein ans End gib mir,
+      du hast’s al -- lein in Hän -- den;
+      und wem du’s gibst, der hat’s um -- sonst,
+      es mag nie -- mand er -- wer -- ben
+      noch er -- er -- ben
+      durch Wer -- ke dei -- ne Gunst,
+      die uns er -- rett’ vom Ster -- ben.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich lieg im Streit und wi -- der -- streb,
+      hilf, o Herr Christ, dem Schwa -- chen;
+      an dei -- ner Gnad al -- lein ich kleb,
+      du kannst mich stär -- ker ma -- chen.
+      Kommt nun An -- fech -- tung her, so wehr,
+      dass sie mich nicht um -- sto -- ße;
+      du kannst ma -- chen,
+      dass mir’s nicht bringt Ge -- fähr.
+      Ich weiß, du wirst’s nicht las -- sen.

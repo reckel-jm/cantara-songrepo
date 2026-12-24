@@ -1,0 +1,60 @@
+version: 0.1
+title: "Müde bin ich, geh zur Ruh"
+default_language: de
+tags:
+  author: "Luise Hensel (1817)"
+  composer: "Böhmische Brüder (1544)"
+  reference.de-eg: "484"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 316 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 g4:m d4:m f4 | bes4 g4:m f2 |
+      f2 c4 f4 | c4 d4:m c2 |
+      f4 bes4 c2 | f2 c2 |
+      f4 c4 bes2 | d4:m c4 f2
+  - type: voice
+    number: 1
+    content: |
+      f4 g f c | d e f2 |
+      a4 c c a | g8( a) b4 c2 |
+      c4 d c g | a c g2 |
+      a4 c bes g | f8( d) e4 f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mü -- de bin ich, geh zur Ruh,
+      schlie -- ße mei -- ne Au -- gen zu.
+      Va -- ter, lass die Au -- gen dein
+      ü -- ber mei -- nem Bet -- te sein.
+  - type: lyrics
+    number: 2
+    content: |
+      Hab ich Un -- recht heut ge -- tan,
+      sieh es, lie -- ber Gott, nicht an.
+      Dei -- ne Gnad und Je -- su Blut
+      ma -- chen al -- len Scha -- den gut.
+  - type: lyrics
+    number: 3
+    content: |
+      Al -- le, die mir sind ver -- wandt,
+      Gott, lass ruhn in dei -- ner Hand;
+      al -- le Men -- schen, groß und klein,
+      sol -- len dir be -- foh -- len sein.
+  - type: lyrics
+    number: 4
+    content: |
+      Mü -- den Her -- zen sen -- de Ruh,
+      nas -- se Au -- gen schlie -- ße zu.
+      Lass den Mond am Him -- mel stehn
+      und die stil -- le Welt be -- sehn.

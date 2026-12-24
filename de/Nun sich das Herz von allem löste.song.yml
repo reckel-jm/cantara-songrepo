@@ -1,0 +1,54 @@
+version: 0.1
+title: "Nun sich das Herz von allem löste"
+default_language: de
+tags:
+  author: "Jochen Klepper (1941)"
+  composer: "Louis Bourgeois (1547)"
+  melody: "O daß doch bald dein Feier brennte"
+  reference.de-eg: "532"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 176 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 e4:m d4 g2 e4:m c2 a4:m g2 d2 |
+      g2 c4 g4 d4 e4:m b2:m g2 d2 |
+      d2 c4 g4 a2:m b2:m g4 d4 a2 d2 |
+      g2 c4 g4 a4:m e4:m g2 d2 g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 a b2 b4 c2 c4 b2 a |
+      b c4 b a g fis2 g a |
+      d c4 b a2 fis g4 fis e2 d |
+      b' c4 b a g b2 a g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun sich das Herz von al -- lem lös -- te,
+      was es an Glück und Gut um -- schließt,
+      komm, Trös -- ter, Heil -- ger Geist, und trös -- te,
+      der du aus Got -- tes Her -- zen fließt.
+  - type: lyrics
+    number: 2
+    content: |
+      Nun sich das Herz in al -- les fin -- det,
+      was ihm an Schwe -- rem auf -- er -- legt,
+      komm, Hei -- land, der uns mild ver -- bin -- det,
+      die Wun -- den heilt, uns trägt und pflegt.
+  - type: lyrics
+    number: 3
+    content: |
+      Nun sich das Herz zu dir er -- ho -- ben
+      und nur von dir ge -- hal -- ten weiß,
+      bleib bei uns, Va -- ter. Und zum Lo -- ben
+      wird un -- ser Kla -- gen. Dir sei Preis!

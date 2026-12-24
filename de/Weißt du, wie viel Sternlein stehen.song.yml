@@ -1,0 +1,74 @@
+version: 0.1
+title: "Weißt du, wie viel Sternlein stehen"
+default_language: de
+tags:
+  author: "Johann Wilhelm Hey (1837)"
+  composer: "Volkslied, vor 1809"
+  reference.de-eg: "511"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 278 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | s2 g4:m | f2
+      f4 | d4:m g4:m c4:7 | f2
+      f4 | s2 g4:m | f2
+      f4 | d4:m g4:m c4:7 | f2
+      f4 | c2 c4:7 | f2
+      f4 | c2 c4:7 | f2
+      f4 | s4 d4:m g4:m | s4 f4
+      f4 | c2.:7 | f2
+  - type: voice
+    number: 1
+    content: |
+      f8( g) | a4 a bes8 g | d' c c4
+      a8( c) | c bes bes4 c8 bes | a2
+      f8( g) | a4 a bes8 g | d' c c4
+      a8( c) | c bes bes4 c8 bes | a2
+      c8( a) | a( g) g4 d'8 bes | bes a a4
+      c8( a) | a( g) g4 d'8 bes | bes a a4
+      f8 g | a4 a bes8 g | d'4( c)
+      a8( c) | c bes bes4 c8 bes | a2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Weißt du, wie -- viel Stern -- lein ste -- hen
+      an dem blau -- en Him -- mels -- zelt?
+      Weißt du, wie viel Wol -- ken ge -- hen
+      weit -- hin ü -- ber al -- le Welt?
+      Gott der Herr hat sie ge -- zäh -- let,
+      dass ihm auch nicht ei -- nes feh -- let
+      an der gan -- zen gro -- ßen Zahl,
+      an der gan -- zen gro -- ßen Zahl.
+  - type: lyrics
+    number: 2
+    content: |
+      Weißt du, wie viel Mück -- lein spie -- len
+      in der hei -- ßen Son -- nen -- glut,
+      wie viel Fisch -- lein auch sich küh -- len
+      in der hel -- len Was -- ser -- flut?
+      Gott der Herr rief sie mit Na -- men,
+      dass sie all ins Le -- ben ka -- men,
+      dass sie nun so fröh -- lich sind,
+      dass sie nun so fröh -- lich sind.
+  - type: lyrics
+    number: 3
+    content: |
+      Weißt du, wie viel Kin -- der frü -- he
+      stehn aus ih -- rem Bett -- lein auf,
+      dass sie o -- hne Sorg und Mü -- he
+      fröh -- lich sind im Ta -- ges -- lauf?
+      Gott im Him -- mel hat an al -- len
+      sei -- ne Lust, sein Wohl -- ge -- fal -- len;
+      kennt auch dich und hat dich lieb,
+      kennt auch dich und hat dich lieb.

@@ -1,0 +1,142 @@
+version: 0.1
+title: "O Haupt voll Blut und Wunden"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1656)"
+  composer: "Hans Leo Haßler (1601), Görlitz (1613)"
+  melody: "Herzlich tut mir verlangen"
+  reference.de-eg: "85"
+  reference.de-gl: "513"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 098 (CC BY 4.0)"
+score:
+  key: e phrygian
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2:m | f2 c4 d2:m a4:m | f2 e2
+      e2 | a2.:m e2:m e4 | a2:m |
+      a2:m | f2 c4 d2:m a4:m | f2 e2
+      e2 | a2.:m e2:m e4 | a2:m | s4
+      a4:m g4 c4 f4 d4:m | a2:m c4
+      c4 | f4 c4 a4:m d4:m | a1
+      a2:m | g2. c2 g4 | d2 g2
+      c2 | d2:m c4 g2 d4:m | e1
+  - type: voice
+    number: 1
+    content: |
+      e2 | a g4 f2 e4 | d2 e
+      b' | c c4 b2 b4 | a2 |
+      e | a g4 f2 e4 | d2 e
+      b' | c c4 b2 b4 | a2 | r4
+      c b g a b | c2 c4
+      g | a g a f | e1
+      c'2 | b d4 c2 b4 | a2 b
+      e, | f e4 d2 d4 | e1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Haupt voll Blut und Wun -- den,
+      voll Schmerz und vol -- ler Hohn,
+      o Haupt, zum Spott ge -- bun -- den
+      mit ei -- ner Dor -- nen -- kron,
+      o Haupt, sonst schön ge -- zie -- ret
+      mit höchs -- ter Ehr und Zier,
+      jetzt a -- ber hoch schimp -- fie -- ret:
+      ge -- grü -- ßet seist du mir!
+  - type: lyrics
+    number: 2
+    content: |
+      Du ed -- les An -- ge -- sich -- te,
+      da -- vor sonst schrickt und scheut
+      das gro -- ße Welt -- ge -- wich -- te:
+      wie bist du so be -- speit,
+      wie bist du so er -- blei -- chet!
+      Wer hat dein Au -- gen -- licht,
+      dem sonst kein Licht nicht glei -- chet,
+      so schänd -- lich zu -- ge -- richt’?
+  - type: lyrics
+    number: 3
+    content: |
+      Nun, was du, Herr, er -- dul -- det,
+      ist al -- les mei -- ne Last;
+      ich hab es selbst ver -- schul -- det,
+      was du ge -- tra -- gen hast.
+      Schau her, hier steh ich Ar -- mer,
+      der Zorn ver -- die -- net hat.
+      Gib mir, o mein Er -- bar -- mer,
+      den An -- blick dei -- ner Gnad.
+  - type: lyrics
+    number: 4
+    content: |
+      Er -- ken -- ne mich, mein Hü -- ter,
+      mein Hir -- te, nimm mich an.
+      Von dir, Quell al -- ler Gü -- ter,
+      ist mir viel Guts ge -- tan;
+      dein Mund hat mich ge -- la -- bet
+      mit Milch und sü -- ßer Kost,
+      dein Geist hat mich be -- ga -- bet
+      mit man -- cher Him -- mels -- lust.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich will hier bei dir ste -- hen,
+      ver -- ach -- te mich doch nicht;
+      von dir will ich nicht ge -- hen,
+      wenn dir dein Her -- ze bricht;
+      wenn dein Haupt wird erb -- las -- sen
+      im letz -- ten To -- dess -- toß,
+      als -- dann will ich dich fas -- sen
+      in mei -- nem Arm und Schoß.
+  - type: lyrics
+    number: 6
+    content: |
+      Es dient zu mei -- nen Freu -- den
+      und tut mir herz -- lich wohl,
+      wenn ich in dei -- nem Lei -- den,
+      mein Heil, mich fin -- den soll.
+      Ach möcht ich, o mein Le -- ben,
+      an dei -- nem Kreu -- ze hier
+      mein Le -- ben von mir ge -- ben,
+      wie wohl ge -- schä -- he mir!
+  - type: lyrics
+    number: 7
+    content: |
+      Ich dan -- ke dir von Her -- zen,
+      o Je -- su, liebs -- ter Freund,
+      für dei -- nes To -- des Schmer -- zen,
+      da du’s so gut ge -- meint.
+      Ach gib, dass ich mich hal -- te
+      zu dir und dei -- ner Treu
+      und, wenn ich einst er -- kal -- te,
+      in dir mein En -- de sei.
+  - type: lyrics
+    number: 8
+    content: |
+      Wenn ich ein -- mal soll schei -- den,
+      so schei -- de nicht von mir,
+      wenn ich den Tod soll lei -- den,
+      so tritt du dann her -- für;
+      wenn mir am al -- ler -- bängs -- ten
+      wird um das Her -- ze sein,
+      so reiß mich aus den Ängs -- ten
+      kraft dei -- ner Angst und Pein.
+  - type: lyrics
+    number: 9
+    content: |
+      Er -- schei -- ne mir zum Schil -- de,
+      zum Trost in mei -- nem Tod,
+      und lass mich sehn dein Bil -- de
+      in dei -- ner Kreu -- zes -- not.
+      Da will ich nach dir bli -- cken,
+      da will ich glau -- bens -- voll
+      dich fest an mein Herz drü -- cken.
+      Wer so stirbt, der stirbt wohl.

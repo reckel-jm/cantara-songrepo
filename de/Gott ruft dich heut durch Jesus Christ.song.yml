@@ -1,0 +1,69 @@
+version: 0.1
+title: "Gott ruft dich heut durch Jesus Christ"
+default_language: de
+tags:
+  author: "Gerhard Fritzsche (1936)"
+  composer: "vor 1643"
+  melody: "Herr Jesu Christ, dich zu uns wend"
+  reference.de-gl: "279"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 093 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | s2 c4 f2 c4 | f4 d4:m c2
+      bes2 | c2 d4:m g2:m f4 | bes4 c4 f2
+      c2 | f2 d4:m g2 c4 | f4 g4 c2
+      d2 | g2:m f4 c2 d4:m | bes4 c4 f2
+  - type: voice
+    number: 1
+    content: |
+      f2 | a c4 a2 g4 | a b c2
+      d | c a4 g2 f4 | f e f2
+      g | a a4 g2 c4 | c b c2
+      a | bes a4 g2 f4 | f e f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott ruft dich heut durch Je -- sus Christ,
+      der un -- ser al -- ler Hei -- land ist,
+      aus dei -- ner Got -- tes -- tren -- nung Not
+      zu sei -- nem heil -- gen Auf -- ge -- bot.
+  - type: lyrics
+    number: 2
+    content: |
+      Die Sün -- den dein hat Christ, der Herr,
+      ver -- senkt in sei -- ner Lie -- be Meer;
+      weil du ein Sün -- der vor Gott bist
+      starb auch für dich der Her -- re Christ.
+  - type: lyrics
+    number: 3
+    content: |
+      Wirf dich in sei -- ne Ar -- me nun,
+      ver -- dam -- me al -- len Ei -- gen -- ruhm.
+      Christ ist al -- lein der Frei -- heit Licht,
+      die Kraft, die al -- le Ket -- ten bricht.
+  - type: lyrics
+    number: 4
+    content: |
+      Christ ist al -- lein die rech -- te Strass;
+      die geh, mein Herz, ohn Un -- ter -- lass;
+      denn Wahr -- heit, Le -- ben, Se -- lig -- keit
+      ist nur bei Chris -- tus uns be -- reit.
+  - type: lyrics
+    number: 5
+    content: |
+      So neig dein Herz zu wah -- rer Buß.
+      Ver -- lass die Welt, setz dei -- nen Fuß
+      mit Got -- tes Hilf auf neu -- es Land.
+      Gott ruft dich heut, gib ihm die Hand!

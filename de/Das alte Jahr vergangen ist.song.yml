@@ -1,0 +1,75 @@
+version: 0.1
+title: "Das alte Jahr vergangen ist"
+default_language: de
+tags:
+  author: "Erfurt (1568), Johann Steuerlein (1588), Heinrich Bone (1847)"
+  composer: "Melchior Vulpius (1609), Wolfgang Carl Briegel (1687)"
+  reference.de-eg: "59"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 032 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m | a2:m g4 c2 f4 | g4 a4:m d2:m
+      d2:m | f2 d4:m c2 g4 | a4:m e4 a2:m
+      d2:m | e4:m c4 d2:m a4:m c4 | d4:m c4 f2
+      f2 | d4:m c4 f2 d4:m a4:m | g4 a4 d2
+  - type: voice
+    number: 1
+    content: |
+      a'2 | a g4 e2 a4 | g e f2
+      a | a b4 c2 b4 | a gis a2
+      a | g4 e f4.( g8 a4) g | f e f2
+      a | d4 c a4.( g8 f4) e | d cis d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Das al -- te Jahr ver -- gan -- gen ist;
+      wir dan -- ken dir, Herr Je -- su Christ,
+      dass du uns in so gro -- ßer G’fahr
+      so gnä -- dig -- lich be -- hüt’ dies Jahr.
+  - type: lyrics
+    number: 2
+    content: |
+      Wir bit -- ten dich, e -- wi -- gen Sohn
+      des Va -- ters in dem höchs -- ten Thron,
+      du wollst dein ar -- me Chris -- ten -- heit
+      be -- wah -- ren fer -- ner al -- le -- zeit.
+  - type: lyrics
+    number: 3
+    content: |
+      Ent -- zieh uns nicht dein heils -- am Wort,
+      das ist der See -- len Trost und Hort;
+      vor fal -- scher Lehr, Ab -- göt -- te -- rei
+      be -- hüt uns, Herr, und steh uns bei.
+  - type: lyrics
+    number: 4
+    content: |
+      Hilf, dass wir fliehn der Sün -- de Bahn
+      und fromm zu wer -- den fan -- gen an;
+      der Sünd’ im al -- ten Jahr nicht denk,
+      ein gna -- den -- rei -- ches Jahr uns schenk,
+  - type: lyrics
+    number: 5
+    content: |
+      christ -- lich zu le -- ben, se -- lig -- lich
+      zu ster -- ben und her -- nach fröh -- lich
+      am Jüngs -- ten Ta -- ge auf -- zu -- stehn,
+      mit dir in’ Him -- mel ein -- zu -- gehn,
+  - type: lyrics
+    number: 6
+    content: |
+      zu lo -- ben und zu prei -- sen dich
+      mit al -- len En -- geln e -- wig -- lich.
+      O Je -- su, un -- sern Glau -- ben mehr
+      zu dei -- nes Na -- mens Ruhm und Ehr.

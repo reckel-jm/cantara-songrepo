@@ -1,0 +1,69 @@
+version: 0.1
+title: "Großer Heiland der Verlornen"
+default_language: de
+tags:
+  author: "Rudolf Brockhaus (1908)"
+  composer: "Herrnhut (1735)"
+  melody: "Ringe recht, wenn Gottes Gnade"
+  reference.de-gl: "144"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 320 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 c4 | a4:m c4 f4 bes4 | c2 f2
+      bes4 f4 | g4:m f4 bes4 c4 | f2
+      a4:m f4 | c2 bes4 c4 | f2 c2
+      d4:m g4:m | f4 g4:m f4 c4 | f2
+  - type: voice
+    number: 1
+    content: |
+      f4 g | a g a bes | c2 a
+      d4 c | bes a g g | a2
+      c4 c | c g8( a) bes4 c | a2 g
+      f4 g | a bes a g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gro -- ßer Hei -- land der Ver -- lor -- nen,
+      Got -- tes heil’ -- ges Op -- fer -- lamm,
+      Dorn -- ge -- krönt, mit Fluch be -- la -- den,
+      Hingst Du an des Kreu -- zes Stamm!
+  - type: lyrics
+    number: 2
+    content: |
+      Dich, den Herrn, den Fürst des Le -- bens,
+      Traf der Men -- schen Spott und Hohn,
+      Dir, dem Rei -- nen, Fle -- cken -- lo -- sen,
+      Ward der Sün -- de bitt -- rer Lohn.
+  - type: lyrics
+    number: 3
+    content: |
+      Rings von To -- des -- nacht um -- ge -- ben,
+      Hast Du uns -- re Schuld ge -- sühnt,
+      Still und stumm, von Gott ver -- las -- sen,
+      Tru -- gest Du was wir ver -- dient.
+  - type: lyrics
+    number: 4
+    content: |
+      Aus den To -- ten auf -- er -- stan -- den,
+      Thronst Du als des Men -- schen Sohn
+      Jetzt zur Rech -- ten Got -- tes dro -- ben
+      Sün -- der gab Er Dir zum Lohn!
+  - type: lyrics
+    number: 5
+    content: |
+      Gro -- ßer Hei -- land der Ver -- lor -- nen!
+      Wer jetzt gläu -- big Dir ver -- traut,
+      Der wird nim -- mer -- mehr zu -- schan -- den,
+      Hat auf Fel -- sen -- grund ge -- baut.

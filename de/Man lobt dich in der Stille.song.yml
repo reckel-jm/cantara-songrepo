@@ -1,0 +1,95 @@
+version: 0.1
+title: "Man lobt dich in der Stille"
+default_language: de
+tags:
+  author: "Johann Rist (1651)"
+  composer: "Hans Kugelmann (1530)"
+  melody: "Nun lob, mein Seel, den Herren"
+  reference.de-eg: "323"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 170 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | e2:m b4:m c2 d4 | g2 d4 g2
+      g4 | e2:m b4:m g2 d4 | e2:m d4 g2
+      g4 | e2:m b4:m c2 d4 | g2 d4 g2
+      g4 | e2:m b4:m g2 d4 | e2:m d4 g2
+      g4 | c2 g4 d2 b4 | e2:m b4 e2:m
+      e4:m | a2 d4 g4 a2 | d1 s4
+      b4:m | e2:m g4 d2 a4:m | b2. c2
+      g4 | a2.:m e2:m e4 | a1:m s4
+      d4 | g2 e4:m a2:m f4 | d2.:m c2
+      g4 | a2 b4:m g4 a2 | d1 s4
+      b4:m | e2:m b4:m c2 d4 | a2. d2
+      g4 | c2 b4:m e4:m g4 d4 | g1 s4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g2 fis4 e2 d4 | g2( a4) b2
+      b4 | b2 b4 b2 a4 | g2 fis4 g2
+      g4 | g2 fis4 e2 d4 | g2( a4) b2
+      b4 | b2 b4 b2 a4 | g2 fis4 g2
+      g4 | g2 b4 a2 b4 | g2( fis4) e2
+      e4 | a2 fis4 g e2 | d2.~ d4 r4
+      d | g2 g4 a2 a4 | b2. g2
+      g4 | c2 c4 b2 b4 | a2.~ a4 r4
+      a | b2 b4 c2 c4 | d2. g,2
+      b4 | a2 fis4 g e2 | d2.~ d4 r4
+      d | g2 fis4 e2 d4 | a'2. a2
+      b4 | c2 b4 g( b) a | g2.~ g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Man lobt dich in der Stil -- le,
+      du hoch -- er -- hab -- ner Zi -- ons -- gott;
+      des Rüh -- mens ist die Fül -- le
+      vor dir, o Her -- re Ze -- ba -- oth.
+      Du bist doch, Herr, auf Er -- den
+      der From -- men Zu -- ver -- sicht,
+      in Trüb -- sal und Be -- schwer -- den
+      lässt du die Dei -- nen nicht.
+      Drum soll dich stünd -- lich eh -- ren
+      mein Mund vor je -- der -- mann
+      und dei -- nen Ruhm ver -- meh -- ren,
+      so lang er lal -- len kann.
+  - type: lyrics
+    number: 2
+    content: |
+      Es müs -- sen, Herr, sich freu -- en
+      von gan -- zer Seel und jauch -- zen hell,
+      die un -- auf -- hör -- lich schrei -- en:
+      "Ge -- lobt sei der Gott Is -- ra -- el’!"
+      Sein Na -- me sei ge -- prie -- sen,
+      der gro -- ße Wun -- der tut
+      und der auch mir er -- wie -- sen
+      das, was mir nütz und gut.
+      Nun, dies ist mei -- ne Freu -- de,
+      zu han -- gen fest an dir,
+      dass nichts von dir mich schei -- de,
+      so -- lang ich le -- be hier.
+  - type: lyrics
+    number: 3
+    content: |
+      Herr, du hast dei -- nen Na -- men
+      sehr herr -- lich in der Welt ge -- macht;
+      denn als die Schwa -- chen ka -- men,
+      hast du gar bald an sie ge -- dacht.
+      Du hast mir Gnad er -- zei -- get;
+      nun, wie ver -- gelt ich’s dir?
+      Ach blei -- be mir ge -- nei -- get,
+      so will ich für und für
+      den Kelch des Heils er -- he -- ben
+      und prei -- sen weit und breit
+      dich hier, mein Gott, im Le -- ben
+      und dort in E -- wig -- keit.

@@ -1,0 +1,76 @@
+version: 0.1
+title: "Herr, vor dein Antlitz treten zwei"
+default_language: de
+tags:
+  author: "Friedrich Viktor von Strauß und Torney (1843)"
+  composer: "Genf (1562), Johann Crüger (1653)"
+  melody: "Nun danket all und bringet Ehr"
+  reference.de-eg: "238"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 164 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | bes4 c4 f2 g2:m | f2 c2.
+      f4 | s4 bes4 f2 c2 | f1
+      c2 | f2 bes2 c2 | bes4 f4 c2.
+      c4 | d4:m g4:m f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | d4 c f2 g | a4 a g2 r4
+      a | c bes a2 g | f1
+      c'2 | a4 c d2 c | bes4 a g2 r4
+      c | f, bes a2 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, vor dein Ant -- litz tre -- ten zwei,
+      um künf -- tig eins zu sein
+      und so ein -- an -- der Lieb und Treu
+      bis in den Tod zu weihn.
+  - type: lyrics
+    number: 2
+    content: |
+      Sprich selbst das A -- men auf den Bund,
+      der sie vor dir ver -- eint;
+      hilf, dass ihr Ja von Her -- zens -- grund
+      für im -- mer sei ge -- meint.
+  - type: lyrics
+    number: 3
+    content: |
+      Zu -- sam -- men fü -- ge Herz und Herz,
+      dass nichts hin -- fort sie trennt;
+      er -- halt sie eins in Freud und Schmerz
+      bis an ihr Le -- ben -- send.
+  - type: lyrics
+    number: 4
+    content: |
+      Lass du ihr neu ge -- grün -- det Haus,
+      Herr, dei -- ne Woh -- nung sein;
+      was arg und falsch ist, flieh hi -- naus,
+      was hei -- lig ist, kehr ein.
+  - type: lyrics
+    number: 5
+    content: |
+      Gib Se -- gen ü -- ber die -- se Stund,
+      gib Se -- gen al -- le -- zeit,
+      gib Se -- gen, Herr, dass die -- ser Bund
+      dies Paar dir e -- wig weiht.
+  - type: lyrics
+    number: 6
+    content: |
+      Gott Va -- ter, Sohn und Heil -- ger Geist,
+      steh den Ver -- bund -- nen bei,
+      dass dich ihr gan -- zes Le -- ben preist
+      durch Glau -- ben, Lieb und Treu.

@@ -1,0 +1,82 @@
+version: 0.1
+title: "Preis sei Dir, o Lamm"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus (1870)"
+  composer: "Adam Drese (1698), Christian Friedrich Witt (1715)"
+  melody: "Jesu, geh voran"
+  reference.de-gl: "124"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 126 (CC BY 4.0)"
+score:
+  key: g major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 e4:m | d2. |
+      g2 d4 | g2. |
+      g4 d4 a4:m | g2 d4 |
+      e4:m g4 d4 | e2:m b4 |
+      e4:m d4 e4:m | d2. |
+      g2 d4 | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'8 g fis4 g | a2 r4 |
+      g8 a b4 a | g2 r4 |
+      b8 c d4 c | b8 a b4 a |
+      g8 a b4 a | g8 fis g4 fis |
+      g8 g fis4 g | a2 r4 |
+      g8 a b4 a | g2 r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Preis sei Dir, o Lamm,
+      Spross aus Da -- vids Stamm!
+      Uns -- re Schuld hast Du ge -- süh -- net,
+      Trugst den Fluch, den wir ver -- die -- net.
+      Preis sei Dir, o Lamm,
+      Spross aus Da -- vids Stamm!
+  - type: lyrics
+    number: 2
+    content: |
+      In welch tie -- fer Not
+      Schrie -- est Du zu Gott:
+      "Wa -- rum hast Du mich ver -- las -- sen?"
+      O wer kann Dein Weh er -- fas -- sen!
+      In welch tie -- fer Not
+      Schrie -- est Du zu Gott!
+  - type: lyrics
+    number: 3
+    content: |
+      Du, zur Sünd’ ge -- macht,
+      Sankst in To -- des -- nacht.
+      Du, der kei -- ne Sün -- de kann -- te,
+      Der sich selbst "das Le -- ben" nann -- te,
+      Du, zur Sünd’ ge -- macht,
+      Sankst in To -- des -- nacht.
+  - type: lyrics
+    number: 4
+    content: |
+      Nun ist Gott ge -- ehrt,
+      Sa -- tans Macht zer -- stört,
+      Frei -- ge -- macht un -- zähl’ -- ge Scha -- ren,
+      Die des To -- des Beu -- te wa -- ren.
+      Gott in Dir ge -- ehrt,
+      Sa -- tans Macht zer -- stört.
+  - type: lyrics
+    number: 5
+    content: |
+      O An -- be -- tung Dir,
+      Preis und Dank da -- für!
+      Ü -- ber al -- les hoch er -- ho -- ben,
+      Wei -- lest, Got -- tes Lamm, Du dro -- ben.
+      O An -- be -- tung Dir,
+      Preis und Dank da -- für!

@@ -1,0 +1,63 @@
+version: 0.1
+title: "Ewig soll er mir vor Augen stehen"
+default_language: de
+tags:
+  author: "Albert Knapp (1864)"
+  composer: "Herrnhut (1755)"
+  melody: "Herr und Ältster deiner Kreuzgemeine"
+  reference.de-gl: "159"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 263 (CC BY 4.0)"
+score:
+  key: g major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 c4 a4:m | g4 d4 e4:m d4 | g1 |
+      e4:m g4 c4 a4:m | g4 d4 g2 |
+      g2 c4 a4:m | g4 d4 e4:m d4 | g1 |
+      e4:m g4 c4 a4:m | g4 d4 g2 |
+      d4 g4 d2 | g4 c4 a4:m e4:m | s2 d2 |
+      d4 g4 d2 | g4 c4 a4:m e4:m | g2 d2 |
+      e4:m g4 c4 a4:m | b4 b4:7 e2:m |
+      c4 g4 c4 a4:m | g4 d4 g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 g e a | g fis g d' | b2 g |
+      g4 g e c' | b a g2 |
+      g4 g e a | g fis g d' | b2 g |
+      g4 g e c' | b a g2 |
+      fis4 g a d | d c c b | b2 a |
+      fis4 g a d | d c c b | b2 a |
+      g4 g e c' | b a g2 |
+      g4 g e c' | b a g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      E -- wig soll Er mir vor Au -- gen ste -- hen,
+      wie Er als ein stil -- les Lamm
+      dort so blu -- tig und so bleich zu se -- hen,
+      han -- gend an des Kreu -- zes Stamm;
+      wie er dürs -- tend rang um mei -- ne See -- le,
+      dass sie Ihm zu Sei -- nem Lohn nicht feh -- le,
+      und dann auch an mich ge -- dacht,
+      als Er rief: Es ist voll -- bracht!
+  - type: lyrics
+    number: 2
+    content: |
+      Ja, Herr Je -- sus, lass mich nie ver -- ges -- sen
+      mei -- ne Schuld und Dei -- ne Huld!
+      Als ich in der Fins -- ter -- nis ge -- ses -- sen,
+      trü -- gest Du mit mir Ge -- duld;
+      hat -- test längst nach Dei -- nem Schaf ge -- trach -- tet,
+      eh’ es auf des Hir -- ten Ruf ge -- ach -- tet,
+      und mit teu -- rem Lö -- se -- geld
+      mich er -- kauft von die -- ser Welt.

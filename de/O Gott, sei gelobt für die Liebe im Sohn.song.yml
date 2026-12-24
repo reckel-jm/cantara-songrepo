@@ -1,0 +1,72 @@
+version: 0.1
+title: "O Gott, sei gelobt für die Liebe im Sohn"
+default_language: de
+tags:
+  author: "Ernst Heinrich Gebhardt (1875)"
+  composer: "John Jenkins Husband (1815)"
+  melody: "Revive Us Again"
+  reference.de-gl: "252"
+  copyright: "Public Domain"
+  source: "freehymns, Revive Us Again (Public Domain)"
+score:
+  key: g major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | s2. | s2
+      g4 | s2. | s2
+      g4 | s2. | c4
+      g2 | s4 d2 | s2
+  - type: voice
+    number: 1
+    content: |
+      d4 | g g g | g2
+      g8 a | b4 b b | b2
+      g8 b | d4 d d | e
+      d b | b a a | a2
+  - type: lyrics
+    number: 1
+    content: |
+      O Gott, sei ge -- lobt
+      für die Lie -- be im Sohn,
+      der mit Blut uns er -- warb
+      und dann auf -- stieg zum Thron!
+  - type: lyrics
+    number: 2
+    content: |
+      O Gott, sei ge -- lobt
+      für den Hei -- li -- gen Geist,
+      der zum Hei -- land uns führt
+      und dann him -- mel -- wärts weist!
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | c4 g2 | s2
+      g4 | c4 g2 | d2
+      g4 | c4 g2 | s2
+      g4 | c4 g4 d4:7 | g2
+  - type: voice
+    number: 1
+    content: |
+      d'8. d16 | e4 d b8. a16 | g4 g
+      d'8 d | e4 d b | a2
+      d8. d16 | e4 d b8. a16 | g4 g
+      b | c b a | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Hal -- le -- lu -- ja, sei ge -- prie -- sen,
+      Hal -- le -- lu -- ja, A -- men!
+      Hal -- le -- lu -- ja, sei ge -- prie -- sen.
+      Herr, seg -- ne uns jetzt!

@@ -1,0 +1,61 @@
+version: 0.1
+title: "Wir danken dir, Herr Jesu Christ, dass du für uns gestorben bist"
+default_language: de
+tags:
+  author: "Christoph Fischer (1568)"
+  composer: "Nikolaus Herman (1551), Königsberg (1559), Leipzig (1625)"
+  reference.de-eg: "79"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 231 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m | s4 c4 d4 e2:m a4:m b2 |
+      b2 e4:m b4:m a4:m e4:m b4:m b4 | e2:m
+      e2:m d4 a4 b4:m d4 | g2 a2:m e2:m
+      c2 | a2.:m d4 g2 c2 | e4:m a4:m b2 e2:m
+  - type: voice
+    number: 1
+    content: |
+      e2 | g4 g fis e g a b2 |
+      b g4 b a g fis fis | e2
+      b' d4 cis b a | b2 a g
+      g | a2. a4 b2 e, | g4( a) fis2 e \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wir dan -- ken dir, Herr Je -- su Christ,
+      dass du für uns ge -- stor -- ben bist
+      und hast uns durch dein teu -- res Blut
+      ge -- macht vor Gott ge -- recht und gut
+  - type: lyrics
+    number: 2
+    content: |
+      und bit -- ten dich, wahr Mensch und Gott:
+      Durch dei -- ne Wun -- den, Schmach und Spott
+      er -- lös uns von dem ew -- gen Tod
+      und tröst uns in der letz -- ten Not.
+  - type: lyrics
+    number: 3
+    content: |
+      Be -- hüt uns auch vor Sünd und Schand
+      und reich uns dein all -- mäch -- tig Hand,
+      dass wir im Kreuz ge -- dul -- dig sein,
+      uns trös -- ten dei -- ner schwe -- ren Pein
+  - type: lyrics
+    number: 4
+    content: |
+      und schöp -- fen draus die Zu -- ver -- sicht,
+      dass du uns wirst ver -- las -- sen nicht,
+      son -- dern ganz treu -- lich bei uns stehn,
+      dass wir durchs Kreuz ins Le -- ben gehn.

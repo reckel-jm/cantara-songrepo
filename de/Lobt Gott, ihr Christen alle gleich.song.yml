@@ -5,6 +5,8 @@ tags:
   author: Nikolaus Herman
   composer: Nikolaus Herman
   hymnal: EG 27
+  reference.de-eg: "27"
+  reference.de-gl: "441"
   copyright: Public Domain
 score:
   key: e major

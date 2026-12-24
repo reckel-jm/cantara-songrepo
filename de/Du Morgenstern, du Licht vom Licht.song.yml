@@ -1,0 +1,61 @@
+version: 0.1
+title: "Du Morgenstern, du Licht vom Licht"
+default_language: de
+tags:
+  author: "Johann Gottfried Herder (1795), Richard Adelbert Lipsius (1878)"
+  composer: "Nikolaus Herman (1560)"
+  melody: "Steht auf, ihr lieben Kinderlein"
+  reference.de-eg: "74"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 202 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 g4 d4 | a4 fis4:m e4:m e4 a2.
+      a4 | d4 b4:m fis4:m a4 b4:m g4 d2 | s4
+      a4 b2:m g4 d4 g4 a4 | d2
+      d2 b2:m e2:m | fis2:m g2 a4 d4 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      d4 d d | a' a b b a2 r4
+      a | a d cis a b b a2 | r4
+      a d4. cis8 b4 a b a | fis2
+      fis b b | a g a4( fis) e2 | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du Mor -- gens -- tern, du Licht vom Licht,
+      das durch die Fins -- ter -- nis -- se bricht,
+      du gingst vor al -- ler Zei -- ten Lauf
+      in un -- er -- schaff -- ner Klar -- heit auf.
+  - type: lyrics
+    number: 2
+    content: |
+      Du Le -- bens -- quell, wir dan -- ken dir,
+      auf dich, Le -- bend’ -- ger, hof -- fen wir;
+      denn du durch -- drangst des To -- des Nacht,
+      hast Sieg und Le -- ben uns ge -- bracht.
+  - type: lyrics
+    number: 3
+    content: |
+      Du ew’ -- ge Wahr -- heit, Got -- tes Bild,
+      der du den Va -- ter uns ent -- hüllt,
+      du kamst he -- rab ins Er -- den -- tal
+      mit dei -- ner Got -- ter -- kennt -- nis Strahl.
+  - type: lyrics
+    number: 4
+    content: |
+      Bleib bei uns, Herr, ver -- lass uns nicht,
+      führ uns durch Fins -- ter -- nis zum Licht,
+      bleib auch am A -- bend die -- ser Welt
+      als Hilf und Hort uns zu -- ge -- sellt.

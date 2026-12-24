@@ -1,0 +1,118 @@
+version: 0.1
+title: "Der Tag ist seiner Höhe nah"
+default_language: de
+tags:
+  author: "Jochen Klepper (1938)"
+  composer: "Adam Krieger (1656), Meiningen (1693)"
+  melody: "Nun sich der Tag geendet hat"
+  reference.de-eg: "457"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 172 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4:m | s1 | c2:m bes4
+      bes4 | es4 bes4 f2 | d2.
+      d4 | g2.:m c4:m | d2.
+      a4 | d4 es4 d2 | g2.:m
+  - type: voice
+    number: 1
+    content: |
+      d'4 | g,4. a8 bes4 bes | c4. c8 d4
+      d | g, bes a4. g8 | fis2 r4
+      a | bes4. a8 g4 g | fis4. e8 d4
+      es | fis g a4. a8 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der Tag ist sei -- ner Hö -- he nah.
+      Nun blick zum Höchs -- ten auf,
+      der schüt -- zend auf dich nie -- der -- sah
+      in je -- des Ta -- ges Lauf.
+  - type: lyrics
+    number: 2
+    content: |
+      Wie laut dich auch der Tag um -- gibt,
+      jetzt hal -- te lau -- schend still,
+      weil er, der dich be -- schenkt und liebt,
+      die Ga -- be seg -- nen will.
+  - type: lyrics
+    number: 3
+    content: |
+      Der Mit -- tag kommt. So tritt zum Mahl,
+      denk an den Tisch des Herrn.
+      Er weiß die Be -- ter ü -- ber -- all
+      und kommt zu Gas -- te gern.
+  - type: lyrics
+    number: 4
+    content: |
+      Er seg -- net dich in Dorf und Stadt,
+      in Kel -- ler, Kam -- mer, Feld.
+      Was dir der Herr ge -- seg -- net hat,
+      bleibt fort -- an wohl -- be -- stellt.
+  - type: lyrics
+    number: 5
+    content: |
+      Er seg -- net dir auch Korb und Krug
+      und Tru -- he, Trog und Schrein.
+      Ihm kann es kei -- nen Tag ge -- nug
+      an Se -- gens -- fül -- le sein.
+  - type: lyrics
+    number: 6
+    content: |
+      Er seg -- net dei -- ner Bäu -- me Frucht,
+      dein Kind, dein Land, dein Vieh.
+      Er seg -- net, was den Se -- gen sucht.
+      Die Gna -- de schlum -- mert nie.
+  - type: lyrics
+    number: 7
+    content: |
+      Er seg -- net, wenn du kommst und gehst;
+      er seg -- net, was du planst.
+      Er weiß auch, dass du’s nicht ver -- stehst
+      und oft nicht ein -- mal ahnst.
+  - type: lyrics
+    number: 8
+    content: |
+      Und den -- noch bleibt er ohn Ver -- druss
+      zum Seg -- nen stets be -- reit,
+      gibt auch des Re -- gens mil -- den Fluss,
+      wenn Re -- gen an der Zeit.
+  - type: lyrics
+    number: 9
+    content: |
+      Sein gu -- ter Schatz ist auf -- ge -- tan,
+      des Him -- mels ew -- ges Reich.
+      Zu seg -- nen hebt er täg -- lich an
+      und bleibt sich im -- mer gleich.
+  - type: lyrics
+    number: 10
+    content: |
+      Wer sich nach sei -- nem Na -- men nennt,
+      hat er zu -- vor er -- kannt.
+      Er seg -- net, wel -- che Schuld auch trennt,
+      die Wer -- ke dei -- ner Hand.
+  - type: lyrics
+    number: 11
+    content: |
+      Die Hän -- de, die zum Be -- ten ruhn,
+      die macht er stark zur Tat.
+      Und was der Be -- ter Hän -- de tun,
+      ge -- schieht nach sei -- nem Rat.
+  - type: lyrics
+    number: 12
+    content: |
+      Der Tag ist sei -- ner Hö -- he nah.
+      Nun stär -- ke Seel und Leib,
+      dass, was an Se -- gen er er -- sah,
+      dir hier und dort ver -- bleib.

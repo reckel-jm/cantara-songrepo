@@ -1,0 +1,151 @@
+version: 0.1
+title: "Jesu Kreuz, Leiden und Pein"
+default_language: de
+tags:
+  author: "Petrus Herbert (1566)"
+  composer: "14. Jahrhundert Böhmische Brüder (1531)"
+  melody: "Christus, der uns selig macht"
+  reference.de-eg: "78"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 029 (CC BY 4.0)"
+score:
+  key: d phrygian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4:m d4:m bes4 f4 c4:m g4:m d2 |
+      g4:m d4:m es4 d4 c2.:m g4:m d2 |
+      es4 c4:m bes4 c4:m g4 c4:m g2 |
+      c4:m bes4 c4:m bes4 f2. c4:m g2:m |
+      es4 c4:m g4:m bes4 c4:m g4:m c2:m |
+      f4 bes4 es4 d4:m c2.:m g4:m d2 |
+      es4 c4:m bes4 c4:m g4 c4:m g2 |
+      c4:m g4:m c4:m bes4 f2. c4:m d1
+  - type: voice
+    number: 1
+    content: |
+      d'4 d d c c bes a2 |
+      g4 f g a c2.( bes4) a2 |
+      g4 a bes g g es d2 |
+      c4 bes c d f2.( es4) d2 |
+      g4 g g f es d c2 |
+      f4 f g a c2.( bes4) a2 |
+      g4 a bes g g es d2 |
+      c4 bes c d f2.( es4) d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- su Kreuz, Lei -- den und Pein,
+      deins Hei -- lands und Her -- ren,
+      be -- tracht, christ -- li -- che Ge -- mein,
+      ihm zu Lob und Eh -- ren.
+      Merk, was er ge -- lit -- ten hat,
+      bis er ist ge -- stor -- ben,
+      dich von dei -- ner Miss -- e -- tat
+      er -- löst, Gnad er -- wor -- ben.
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- sus, wah -- rer Got -- tes -- sohn,
+      auf Er -- den er -- schie -- nen,
+      fing bald in der Ju -- gend an,
+      als ein Knecht zu die -- nen;
+      äu -- ßert sich der gött -- lich G’walt
+      und ver -- barg ihr We -- sen,
+      lebt in mensch -- li -- cher Ge -- stalt;
+      da -- her wir ge -- ne -- sen.
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- sus rich -- tet aus sein Amt
+      an den Men -- schen -- kin -- dern,
+      eh er ward zum Tod ver -- dammt
+      für uns ar -- me Sün -- der,
+      lehrt und rüst’ die Jün -- ger sein,
+      wusch ihn’ ih -- re Fü -- ße,
+      setzt das hei -- lig Nacht -- mahl ein,
+      macht ihn’ das Kreuz sü -- ße.
+  - type: lyrics
+    number: 4
+    content: |
+      Je -- sus ging nach Got -- tes Will
+      in’ Gar -- ten zu be -- ten;
+      drei -- mal er da nie -- der -- fiel
+      in sein’ gro -- ßen Nö -- ten,
+      rief sein’ lie -- ben Va -- ter an
+      mit be -- trüb -- tem Her -- zen,
+      von ihm blu -- ti -- ger Schweiß rann
+      von Ängs -- ten und Schmer -- zen.
+  - type: lyrics
+    number: 5
+    content: |
+      Je -- sus da ge -- fan -- gen ward,
+      ge -- bun -- den ge -- füh -- ret
+      und im Rat be -- schwe -- ret hart
+      und zu Hohn ge -- zie -- ret;
+      ver -- deckt, ver -- spott und ver -- speit,
+      jäm -- mer -- lich ge -- schla -- gen,
+      auch ver -- dammt aus Hass und Neid
+      durch er -- dicht’ An -- kla -- gen.
+  - type: lyrics
+    number: 6
+    content: |
+      Je -- sus ward früh dar -- ge -- stellt
+      Pi -- la -- tus dem Hei -- den;
+      ob der wohl sein Un -- schuld meld’t,
+      den -- noch musst er lei -- den,
+      ward ge -- gei -- ßelt und ver -- kleid’t,
+      mit Dor -- nen ge -- krö -- net,
+      in seim gro -- ßen Her -- ze -- leid
+      aufs Schmäh -- lichst ge -- höh -- net.
+  - type: lyrics
+    number: 7
+    content: |
+      Je -- sus, ver -- ur -- teilt zum Tod,
+      musst sein Kreuz selbst tra -- gen
+      in gro -- ßer Ohn -- macht und Not,
+      ward da -- ran ge -- schla -- gen;
+      hing mehr denn drei gan -- ze Stund’
+      in groß Pein und Schmer -- zen;
+      bitt -- re Gal -- le schmeckt sein Mund.
+      O Mensch, nimm’s zu Her -- zen!
+  - type: lyrics
+    number: 8
+    content: |
+      Je -- sus rief am Kreu -- ze laut:
+      "Ach, ich bin ver -- las -- sen!
+      Hab dir doch, mein Gott, ver -- traut,
+      wollst mich nicht ver -- sto -- ßen.
+      Gnad dem, der mir Hohn be -- weist
+      jetzt in meim E -- len -- de.
+      Ich be -- fehl nun mei -- nen Geist
+      dir in dei -- ne Hän -- de."
+  - type: lyrics
+    number: 9
+    content: |
+      Je -- sus ist das Wei -- zen -- korn,
+      das im Tod er -- stor -- ben
+      und uns, die wir warn ver -- lorn,
+      das Le -- ben er -- wor -- ben;
+      bringt viel Frücht zu Got -- tes Preis,
+      de -- rer wir ge -- nie -- ßen,
+      gibt sein’ Leib zu ei -- ner Speis,
+      sein Blut zum Trank sü -- ße.
+  - type: lyrics
+    number: 10
+    content: |
+      Je -- su, weil du bist er -- höht
+      zu e -- wi -- gen Eh -- ren:
+      Un -- sern al -- ten A -- dam töt,
+      den Geist tu er -- näh -- ren;
+      zieh uns al -- le -- samt zu dir,
+      dass em -- por wir schwe -- ben;
+      be -- gnad un -- sers Geists Be -- gier
+      mit deim neu -- en Le -- ben.

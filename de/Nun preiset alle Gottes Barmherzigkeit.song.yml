@@ -1,0 +1,74 @@
+version: 0.1
+title: "Nun preiset alle Gottes Barmherzigkeit"
+default_language: de
+tags:
+  author: "Matthäus Apelles von Löwenstern (1644)"
+  composer: "Matthäus Apelles von Löwenstern (1644)"
+  reference.de-eg: "502"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 171 (CC BY 4.0)"
+score:
+  key: f major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m c4 | f2. c2 f4 | bes2.
+      f4 d4:m g4:m | c2. f2 g4 | c2.
+      c4 g4:m a4:m | g2.:m c2:m g4:m | d2 g4:m
+      bes2 g4:m | c2 d4:m g2:m f4 | c2 d4:m
+      bes2 g4:m | c2 d4:m g2:m f4 | c2. f2.
+  - type: voice
+    number: 1
+    content: |
+      f4 f g | a f2 g4. g8 a4 | bes4. bes8 bes4
+      a a bes | c g2 a4. a8 b4 | c4. c8 c4
+      g g a | bes2 d4 c2 bes4 | a2 g4
+      d'4. c8 bes4 | c4. bes8 a4 bes2 a4 | g2 f4
+      d'4. c8 bes4 | c4. bes8 a4 bes2 a4 | g2. f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun prei -- set al -- le Got -- tes Barm -- her -- zig -- keit!
+      Lob ihn mit Schal -- le, wer -- tes -- te Chris -- ten -- heit!
+      Er lässt dich freund -- lich zu sich la -- den;
+      freu -- e dich, Is -- ra -- el, sei -- ner Gna -- den,
+      freu -- e dich, Is -- ra -- el, sei -- ner Gna -- den!
+  - type: lyrics
+    number: 2
+    content: |
+      Der Herr re -- gie -- ret ü -- ber die gan -- ze Welt;
+      was sich nur rüh -- ret, al -- les zu Fuß ihm fällt.
+      Viel tau -- send En -- gel um ihn schwe -- ben,
+      Psal -- ter und Har -- fen ihm Eh -- re ge -- ben,
+      Psal -- ter und Har -- fen ihm Eh -- re ge -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Wohl -- auf, ihr Hei -- den, las -- set das Trau -- ern sein,
+      zur grü -- nen Wei -- den stel -- let euch wil -- lig ein;
+      da lässt er uns sein Wort ver -- kün -- den,
+      ma -- chet uns le -- dig von al -- len Sün -- den,
+      ma -- chet uns le -- dig von al -- len Sün -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Er gi -- bet Spei -- se reich -- lich und ü -- ber -- all,
+      nach Va -- ters Wei -- se sät -- tigt er all -- zu -- mal;
+      er schaf -- fet frühn und spä -- ten Re -- gen,
+      fül -- let uns al -- le mit sei -- nem Se -- gen,
+      fül -- let uns al -- le mit sei -- nem Se -- gen.
+  - type: lyrics
+    number: 5
+    content: |
+      Drum preis und eh -- re sei -- ne Barm -- her -- zig -- keit;
+      sein Lob ver -- meh -- re, wer -- tes -- te Chris -- ten -- heit!
+      Uns soll hin -- fort kein Un -- fall scha -- den;
+      freu -- e dich, Is -- ra -- el, sei -- ner Gna -- den,
+      freu -- e dich, Is -- ra -- el, sei -- ner Gna -- den!

@@ -1,0 +1,109 @@
+version: 0.1
+title: "Teures Wort aus Gottes Munde"
+default_language: de
+tags:
+  author: "Benjamin Schmolck (1723)"
+  composer: "Heinrich Albert (1642)"
+  melody: "Gott des Himmels und der Erden"
+  reference.de-gl: "490"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 063a (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 g4 d4 | e4:m b4:m c2 | g1 |
+      c4 a4:m e4:m d4 | g4 d4 g2 |
+      g4 d4 g4 d4 | e4:m b4:m c2 | g1 |
+      e4:m b4 e4:m a4:m | g4 d4:7 g2 |
+      g2 d4 g4 | c4 g4 d2 |
+      c4 a4:m g4 c4 | g4 d4:7 g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 a b d | g, fis e2 | d1 |
+      e4 fis g a | b a g2 |
+      g4 a b d | g, fis e2 | d1 |
+      e4 fis g a | b a g2 |
+      b4 b a b | c b a2 |
+      e4 fis g a | b a g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Teu -- res Wort aus Got -- tes Mun -- de,
+      das mir lau -- ter Se -- gen trägt,
+      Dich al -- lein hab ich zum Grun -- de
+      mei -- ner Se -- lig -- keit ge -- legt,
+      in Dir treff ich al -- les an,
+      was zu Gott mich füh -- ren kann.
+  - type: lyrics
+    number: 2
+    content: |
+      Will ich ei -- nen Vor -- schmack ha -- ben,
+      wel -- cher nach dem Him -- mel schmeckt,
+      so kannst Du mich herr -- lich la -- ben,
+      weil bei Dir ein Tisch ge -- deckt,
+      der mir lau -- ter Man -- na schenkt
+      und mit Le -- bens -- was -- ser tränkt.
+  - type: lyrics
+    number: 3
+    content: |
+      Du, mein Leit -- stern hier auf Er -- den,
+      schließ mich stets im Glau -- ben ein,
+      lass mich täg -- lich klü -- ger wer -- den,
+      dass dein hel -- ler Gna -- den -- schein
+      mir bis in die See -- le dringt
+      und die Frucht des Le -- bens bringt.
+  - type: lyrics
+    number: 4
+    content: |
+      Geist der Gna -- de, der im Wor -- te
+      mich an Got -- tes Her -- ze legt,
+      öff -- ne mir des Him -- mels Pfor -- te,
+      dass mein Geist hier recht er -- wägt,
+      was für Schät -- ze Got -- tes Hand
+      durch sein Wort ihm zu -- ge -- sandt.
+  - type: lyrics
+    number: 5
+    content: |
+      Gib dem Sam -- korn ei -- nen A -- cker,
+      der die Frucht nicht schul -- dig bleibt;
+      ma -- che mir die Au -- gen wa -- cker,
+      und was hier dein Fin -- ger schreibt,
+      prä -- ge mei -- nem Her -- zen ein,
+      lass den Zwei -- fel fer -- ne sein!
+  - type: lyrics
+    number: 6
+    content: |
+      Was ich le -- se, lass mich mer -- ken;
+      was du sa -- gest, lass mich tun!
+      Wird dein Wort den Glau -- ben stär -- ken,
+      lass es nicht da -- bei be -- ruhn,
+      son -- dern gib, dass auch da -- bei
+      ihm das Le -- ben ähn -- lich sei.
+  - type: lyrics
+    number: 7
+    content: |
+      Hilf, dass al -- le mei -- ne We -- ge
+      nur nach die -- ser Richt -- schnur gehn.
+      Was ich hier zum Grun -- de le -- ge,
+      müs -- se wie ein Fel -- sen stehn,
+      dass mein Geist auch Rat und Tat
+      in den größ -- ten Nö -- ten hat.
+  - type: lyrics
+    number: 8
+    content: |
+      Lass dein Wort mir ei -- nen Spie -- gel
+      in der Fol -- ge Je -- su sein,
+      drü -- cke drauf dein Gna -- den -- sie -- gel,
+      schließ den Schatz im Her -- zen ein,
+      dass ich fest im Glau -- ben steh,
+      bis ich dort zum Schau -- en geh.

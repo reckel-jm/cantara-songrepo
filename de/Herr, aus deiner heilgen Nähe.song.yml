@@ -1,0 +1,85 @@
+version: 0.1
+title: "Herr, aus deiner heilgen Nähe"
+default_language: de
+tags:
+  author: "Johanna Meyer"
+  composer: "Annie Harrison"
+  melody: "Gloaming"
+  reference.de-gl: "502"
+  copyright: "Public Domain"
+  source: "freehymns, Gloaming (Public Domain)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f1 | c2.:7 f4 |
+      g2:m f2 | c2 f2 |
+      f1 | c2.:7 f4 |
+      g2:m f4 c4 | s2 f2
+  - type: voice
+    number: 1
+    content: |
+      c'4. d8 c4 a | c4. bes8 bes4 a |
+      g d f a | c4. bes8 a2 |
+      c4. d8 c4 a | c4. bes8 bes4 a |
+      g d f e | a4. g8 f2
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, aus Dei -- ner heil -- gen Nä -- he
+      strömt mir lau -- ter Se -- gen zu;
+      in des Le -- bens Freud und We -- he
+      ist sie mei -- nes Her -- zens Ruh.
+  - type: lyrics
+    number: 2
+    content: |
+      Wer, o Herr, Dein Ant -- litz schau -- et,
+      dem geht auf ein gött -- lich Licht;
+      wer nur Dei -- ner Füh -- rung trau -- et,
+      der ver -- fehlt sein Le -- ben nicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Auch zum Die -- nen, Hel -- fen, Ret -- ten
+      brach ich Dei -- ner Nä -- he Macht;
+      sie nur bricht der Sün -- de Ket -- ten
+      und führt aus des Irr -- tums Nacht.
+  - type: lyrics
+    number: 4
+    content: |
+      Wenn Du einst aus Dei -- ner Hö -- he
+      wie -- der -- kehrst in Herr -- lich -- keit,
+      dann wird Dei -- ne heil -- ge Nä -- he
+      Frie -- den brin -- gen weit und breit.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2:7 bes2 | f2:7 bes2 |
+      g2:7 f2 | bes4 f4 c2 |
+      f1 | c2.:7 f4 |
+      g2:m f4 c4 | s2 f2
+  - type: voice
+    number: 1
+    content: |
+      f4. g8 g4 f | f g8( a) g4 f |
+      g4. g8 a4 c | d c8( a) g2 |
+      c4. d8 c4 a | c4. bes8 bes4 a |
+      g d f e | a4. g8 f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Bei Dir Gna -- den -- strö -- me flie -- ßen,
+      Got -- tes Sohn, mein Le -- bens -- quell.
+      Je -- sus, ja zu Dei -- nen Fü -- ßen
+      ist mein Him -- mel im -- mer hell.

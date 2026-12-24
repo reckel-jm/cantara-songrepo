@@ -1,0 +1,137 @@
+version: 0.1
+title: "Herzliebster Jesu, was hast du verbrochen"
+default_language: de
+tags:
+  author: "Johann Heermann (1630)"
+  composer: "Guillaume Franc (1543), Johann Crüger (1640)"
+  reference.de-eg: "81"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 099 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m es4 c4:m | d2:m g2:m | es4 d4 g4:m es4 | c2:m d2 |
+      d2 g4:m f4 | bes2 g2:m | c2:m g4:m bes4 | f2 bes2 |
+      g2:m d4:m es4 | f2 g2:m | d4:m bes4 es4 f4 | c2:m d2 |
+      g2:m c4:m g4:m | d2 g2:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 g | f2 d | g4 a bes bes | c2 a |
+      a bes4 c | d2 bes | es4 es d d | c2 bes |
+      bes a4 g | f2 d | f4 f g f | es2 d |
+      d' c4 bes | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herz -- liebs -- ter Je -- su, was hast du ver -- bro -- chen,
+      dass man ein solch hart Ur -- teil hat ge -- spro -- chen?
+      Was ist die Schuld, in was für Miss -- e -- ta -- ten
+      bist du ge -- ra -- ten?
+  - type: lyrics
+    number: 2
+    content: |
+      Du wirst ge -- gei -- ßelt und mit Dorn ge -- krö -- net,
+      ins An -- ge -- sicht ge -- schla -- gen und ver -- höh -- net;
+      du wirst mit Es -- sig und mit Gall ge -- trän -- ket,
+      ans Kreuz ge -- hen -- ket.
+  - type: lyrics
+    number: 3
+    content: |
+      Was ist doch wohl die Ur -- sach sol -- cher Pla -- gen?
+      Ach, mei -- ne Sün -- den ha -- ben dich ge -- schla -- gen;
+      ach mein Herr Je -- su, ich hab dies ver -- schul -- det,
+      was du er -- dul -- det.
+  - type: lyrics
+    number: 4
+    content: |
+      Wie wun -- der -- bar -- lich ist doch die -- se Stra -- fe!
+      Der gu -- te Hir -- te lei -- det für die Scha -- fe,
+      die Schuld be -- zahlt der Her -- re, der ge -- rech -- te,
+      für sei -- ne Knech -- te.
+  - type: lyrics
+    number: 5
+    content: |
+      Der From -- me stirbt, der recht und rich -- tig wan -- delt,
+      der Bö -- se lebt, der wi -- der Gott miß -- han -- delt;
+      der Mensch ver -- wirkt den Tod und ist ent -- gan -- gen,
+      Christ wird ge -- fan -- gen.
+  - type: lyrics
+    number: 6
+    content: |
+      Ich war von Fuß auf vol -- ler Schand und Sün -- den,
+      bis zu dem Schei -- tel war nichts Guts zu fin -- den;
+      da -- für hätt ich dort in der Höl -- le müs -- sen
+      e -- wig -- lich bü -- ßen.
+  - type: lyrics
+    number: 7
+    content: |
+      O gro -- ße Lieb, o Lieb ohn al -- le Ma -- ße,
+      die dich ge -- bracht auf die -- se Mar -- ter -- stra -- ße!
+      Ich leb -- te mit der Welt in Lust und Freu -- den,
+      und du musst lei -- den.
+  - type: lyrics
+    number: 8
+    content: |
+      Ach gro -- ßer Kö -- nig, groß zu al -- len Zei -- ten,
+      wie kann ich gnug -- sam sol -- che Treu aus -- brei -- ten?
+      Keins Men -- schen Herz ver -- mag es aus -- zu -- den -- ken,
+      was dir zu schen -- ken.
+  - type: lyrics
+    number: 9
+    content: |
+      Ich kann’s mit mei -- nen Sin -- nen nicht er -- rei -- chen,
+      wo -- mit doch dein Er -- bar -- mung zu ver -- glei -- chen.
+      Wie kann ich dir denn dei -- ne Lie -- bes -- ta -- ten
+      im Werk er -- stat -- ten?
+  - type: lyrics
+    number: 10
+    content: |
+      Doch ist noch et -- was, das dir an -- ge -- neh -- me:
+      wenn ich des Flei -- sches Lüs -- te dämpf und zäh -- me,
+      dass sie aufs neu mein Her -- ze nicht ent -- zün -- den
+      mit al -- ten Sün -- den.
+  - type: lyrics
+    number: 11
+    content: |
+      Weil’s a -- ber nicht be -- steht in eig -- nen Kräf -- ten,
+      fest die Be -- gier -- den an das Kreuz zu hef -- ten,
+      so gib mir dei -- nen Geist, der mich re -- gie -- re,
+      zum Gu -- ten füh -- re.
+  - type: lyrics
+    number: 12
+    content: |
+      Ach lass mich täg -- lich dei -- ne Huld be -- trach -- ten,
+      aus Lieb zu dir die Welt für gar nichts ach -- ten
+      und ger -- ne mich be -- mü -- hen, dei -- nen Wil -- len
+      stets zu er -- fül -- len.
+  - type: lyrics
+    number: 13
+    content: |
+      Ich wer -- de dir zu Eh -- ren al -- les wa -- gen,
+      kein Kreuz nicht ach -- ten, kei -- ne Schmach und Pla -- gen,
+      nichts von Ver -- fol -- gung, nichts von To -- des -- schmer -- zen
+      neh -- men zu Her -- zen.
+  - type: lyrics
+    number: 14
+    content: |
+      Dies al -- les, ob’s für schlecht zwar ist zu schät -- zen,
+      wirst du es doch nicht gar bei -- sei -- te set -- zen;
+      in Gna -- den wirst du dies von mir an -- neh -- men,
+      mich nicht be -- schä -- men.
+  - type: lyrics
+    number: 15
+    content: |
+      Wann, o Herr Je -- su, dort vor dei -- nem Thro -- ne
+      wird stehn auf mei -- nem Haupt die Eh -- ren -- kro -- ne,
+      da will ich dir, wenn al -- les wird wohl klin -- gen,
+      Lob und Dank sin -- gen.

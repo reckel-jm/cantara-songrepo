@@ -1,0 +1,130 @@
+version: 0.1
+title: "Sei Lob und Ehr dem höchsten Gut"
+default_language: de
+tags:
+  author: "Johann Jakob Schütz (1675)"
+  composer: "Mainz (1390), Nürnberg (1523), Wittenberg (1535), Guillaume Franc (1543), Loys Bourgeois (1551), Johann Crüger (1653)"
+  reference.de-eg: "326"
+  reference.de-gl: "496"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 198 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m | c4:m d4 g2:m c2:m | es4 g4:m d2.
+      d4 | g2:m es2 c4:m g4:m | d2 g2:m
+      g2:m | c4:m d4 g2:m c2:m | es4 g4:m d2.
+      d4 | g2:m es2 c4:m g4:m | d2 g2:m
+      d2 | g4:m a4:m d2 g4:m es4:7 | d2
+      d2 | es4 g4:m d4 es4 | c2:m a2:m | g2:m
+      g2:m | c4:m es4 a4:m es4 | d2 g2:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 | es4 d g2 c | bes4 bes a2 r4
+      d | bes2 g c4 bes | a2 g
+      g | es4 d g2 c | bes4 bes a2 r4
+      d | bes2 g c4 bes | a2 g
+      a | bes4 c a a bes cis | d2
+      d, | g4 g fis es | g2 a | bes
+      d | c4 bes a g | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Sei Lob und Ehr dem höchs -- ten Gut,
+      dem Va -- ter al -- ler Gü -- te,
+      dem Gott, der al -- le Wun -- der tut,
+      dem Gott, der mein Ge -- mü -- te
+      mit sei -- nem rei -- chen Trost er -- füllt,
+      dem Gott, der al -- len Jam -- mer stillt!
+      Gebt un -- serm Gott die Eh -- re!
+  - type: lyrics
+    number: 2
+    content: |
+      Es dan -- ken dir die Him -- mels -- heer,
+      o Herr -- scher al -- ler Thro -- nen,
+      und die auf Er -- den, Luft und Meer
+      in dei -- nem Schat -- ten woh -- nen,
+      die prei -- sen dei -- ne Schöp -- fer -- macht,
+      die al -- les al -- so wohl be -- dacht.
+      Gebt un -- serm Gott die Eh -- re!
+  - type: lyrics
+    number: 3
+    content: |
+      Was un -- ser Gott er -- schaf -- fen hat,
+      das will er auch er -- hal -- ten;
+      dar -- ü -- ber will er früh und spat
+      in sei -- ner Gü -- te wal -- ten.
+      In sei -- nem gan -- zen Kö -- nig -- reich
+      ist al -- les recht, ist al -- les gleich.
+      Gebt un -- serm Gott die Eh -- re!
+  - type: lyrics
+    number: 4
+    content: |
+      Ich rief zum Herrn in mei -- ner Not:
+      Ach Gott, ver -- nimm mein Schrei -- en!
+      Da half mein Hel -- fer mir vom Tod
+      und ließ mir Trost ge -- dei -- hen.
+      Drum dank, ach Gott, drum dank ich dir.
+      Ach dan -- ket, dan -- ket Gott mit mir,
+      gebt un -- serm Gott die Eh -- re!
+  - type: lyrics
+    number: 5
+    content: |
+      Der Herr ist noch und nim -- mer nicht
+      von sei -- nem Volk ge -- schie -- den.
+      Er blei -- bet ih -- re Zu -- ver -- sicht,
+      ihr Se -- gen, Heil und Frie -- den.
+      Mit Mut -- ter -- hän -- den lei -- tet er
+      die Sei -- nen ste -- tig hin und her.
+      Gebt un -- serm Gott die Eh -- re!
+  - type: lyrics
+    number: 6
+    content: |
+      Wenn Trost und Hilf er -- man -- geln muß,
+      die al -- le Welt er -- zei -- get,
+      so kommt, so hilft der Ü -- ber -- fluß,
+      der Schöp -- fer selbst, und nei -- get
+      die Va -- ter -- au -- gen de -- nen zu,
+      die sons -- ten nir -- gends fin -- den Ruh.
+      Gebt un -- serm Gott die Eh -- re!
+  - type: lyrics
+    number: 7
+    content: |
+      Ich will dich all mein Le -- ben lang,
+      o Gott, von nun an eh -- ren.
+      Man soll, Gott, dei -- nen Lob -- ge -- sang
+      an al -- len Or -- ten hö -- ren.
+      Mein gan -- zes Herz er -- mun -- tre sich,
+      mein Geist und Leib er -- freu -- e dich.
+      Gebt un -- serm Gott die Eh -- re!
+  - type: lyrics
+    number: 8
+    content: |
+      Ihr, die ihr Chris -- ti Na -- men nennt,
+      gebt un -- serm Gott die Eh -- re!
+      Ihr, die ihr Got -- tes Macht be -- kennt,
+      gebt un -- serm Gott die Eh -- re!
+      Die fal -- schen Göt -- zen macht zu Spott;
+      der Herr ist Gott, der Herr ist Gott!
+      Gebt un -- serm Gott die Eh -- re!
+  - type: lyrics
+    number: 9
+    content: |
+      So kom -- met vor sein An -- ge -- sicht,
+      mit Jauch -- zen Dank zu brin -- gen!
+      Be -- zah -- let die ge -- lob -- te Pflicht
+      und lasst uns fröh -- lich sin -- gen:
+      Gott hat das al -- les wohl be -- dacht
+      und al -- les, al -- les recht ge -- macht.
+      Gebt un -- serm Gott die Eh -- re!

@@ -1,0 +1,68 @@
+version: 0.1
+title: "Herr, unser Gott, lass nicht zuschanden werden"
+default_language: de
+tags:
+  author: "Johann Heermann (1630)"
+  composer: "Matthäus Apelles von Löwenstern (1644)"
+  melody: "Christe, du Beistand deiner Kreuzgemeine"
+  reference.de-eg: "247"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 020 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m g4 c4 | d2:m c2 | f2 e4:m a2:m d4:m | e2 a2:m |
+      a2:m e4:m f4 | g2 e2:m | a2:m c4 d2:m f4 | c2 f2 |
+      a2:m c4 d4:m | g2 c2 | f2 c4 d2.:m | e4:m e4 a2:m |
+      d2 g4 c4 | d4:m d4 g2 | c2 d4:m g4 | a4:m a4 d2
+  - type: voice
+    number: 1
+    content: |
+      d2 d4 e | f2 e | a b4 c2 d4 | b2 a |
+      c b4 a | g2 g | a g4 f2 f4 | e2 f |
+      e e4 f | g2 e | a c4 b2 a4 | a( gis) a2 |
+      fis g4 g | g( fis) g2 | e d4 d | d( cis) d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, un -- ser Gott, lass nicht zu -- schan -- den wer -- den
+      die, so in ih -- ren Nö -- ten und Be -- schwer -- den
+      bei Tag und Nacht auf dei -- ne Gü -- te hof -- fen
+      und zu dir ru -- fen, und zu dir ru -- fen.
+  - type: lyrics
+    number: 2
+    content: |
+      Mach _ zu -- schan -- den al -- le, die dich has -- sen,
+      die sich al -- lein auf ih -- re Macht ver -- las -- sen.
+      Ach keh -- re dich mit Gna -- den zu uns Ar -- men,
+      lass dich’s er -- bar -- men, lass dich’s er -- bar -- men,
+  - type: lyrics
+    number: 3
+    content: |
+      und schaff uns Bei -- stand wi -- der uns -- re Fein -- de!
+      Wenn du ein Wort sprichst, wer -- den sie bald Freun -- de.
+      Herr, weh -- re der Ge -- walt auf die -- ser Er -- de,
+      dass Frie -- de wer -- de, dass Frie -- de wer -- de.
+  - type: lyrics
+    number: 4
+    content: |
+      Wir ha -- ben nie -- mand, dem wir uns ver -- trau -- en,
+      ver -- ge -- bens ist’s auf Men -- schen -- hil -- fe bau -- en.
+      Wir traun auf dich, wir schrein in Je -- su Na -- men:
+      Hilf, Hel -- fer! A -- men. Hilf, Hel -- fer! A -- men.
+  - type: lyrics
+    number: 5
+    content: |
+      Du bist der Held, der sie kann un -- ter -- tre -- ten
+      und das be -- dräng -- te klei -- ne Häuf -- lein ret -- ten.
+      Wir traun auf dich, wir schrein in Je -- su Na -- men:
+      hilf, Hel -- fer! A -- men. Hilf, Hel -- fer! A -- men.

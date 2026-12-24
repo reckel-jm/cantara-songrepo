@@ -1,0 +1,108 @@
+version: 0.1
+title: "Es ist gewisslich an der Zeit"
+default_language: de
+tags:
+  author: "Bartholomäus Ringwaldt (1582)"
+  composer: "Martin Luther (1529)"
+  reference.de-eg: "149"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 066 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 c4 g4 | d4 e4:m a4:m d4 | g2
+      g2 | s4 c4 g2 | d2 g2 | s4
+      g4 c4 g4 | d4 e4:m a4:m d4 | g2
+      g2 | s4 c4 g2 | d2 g2 | s4
+      g4 e4:m a4:m | g4 d4 e4:m c4 | g2.
+      g4 | e4:m c4 g4 d4 | e4:m a4:m b2 |
+      e2:m b4:m c4 | g2 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'4 g b | a g a a | b2
+      g | b4 c d b | a2 g | r4
+      g g b | a g a a | b2
+      g | b4 c d b | a2 g | r4
+      b b a | g fis g e | d2 r4
+      d | g g g fis | g a b2 |
+      g b4 c | d b a2 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Es ist ge -- wiss -- lich an der Zeit,
+      dass Got -- tes Sohn wird kom -- men
+      in sei -- ner gro -- ßen Herr -- lich -- keit,
+      zu rich -- ten Bös und From -- me.
+      Da wird das La -- chen wer -- den teu’r,
+      wenn al -- les wird ver -- gehn im Feu’r,
+      wie Pe -- trus da -- von schrei -- bet.
+  - type: lyrics
+    number: 2
+    content: |
+      Po -- sau -- nen wird man hö -- ren gehn
+      an al -- ler Wel -- ten En -- de,
+      da -- rauf bald wer -- den auf -- er -- stehn
+      die To -- ten all be -- hän -- de;
+      die a -- ber noch das Le -- ben han,
+      die wird der Herr von Stun -- de an
+      ver -- wan -- deln und er -- neu -- en.
+  - type: lyrics
+    number: 3
+    content: |
+      Da -- nach wird man ab -- le -- sen bald
+      ein Buch, da -- rin ge -- schrie -- ben,
+      was al -- le Men -- schen, jung und alt,
+      auf Er -- den je ge -- trie -- ben;
+      da denn ge -- wiss ein je -- der -- mann
+      wird hö -- ren, was er hat ge -- tan
+      in sei -- nem gan -- zen Le -- ben
+  - type: lyrics
+    number: 4
+    content: |
+      O weh dem Men -- schen, wel -- cher hat
+      des Her -- ren Wort ver -- ach -- tet
+      und nur auf Er -- den früh und spat
+      nach gro -- ßem Gut ge -- trach -- tet!
+      Er wird für -- wahr gar schlecht be -- stehn
+      und mit dem Sa -- tan müs -- sen gehn
+      von Chris -- tus in die Höl -- le.
+  - type: lyrics
+    number: 5
+    content: |
+      O Je -- su, hilf zur sel -- ben Zeit
+      von we -- gen dei -- ner Wun -- den,
+      dass ich im Buch der Se -- lig -- keit
+      werd an -- ge -- zeich -- net fun -- den.
+      Da -- ran ich denn auch zweif -- le nicht,
+      denn du hast ja den Feind ge -- richt’
+      und mei -- ne Schuld be -- zah -- let.
+  - type: lyrics
+    number: 6
+    content: |
+      Der -- hal -- ben mein Für -- spre -- cher sei,
+      wenn du nun wirst er -- schei -- nen,
+      und lies mich aus dem Bu -- che frei,
+      dar -- in -- nen stehn die Dei -- nen,
+      auf dass ich samt den Brü -- dern mein
+      mit dir geh in den Him -- mel ein,
+      den du uns hast er -- wor -- ben.
+  - type: lyrics
+    number: 7
+    content: |
+      O Je -- su Christ, du machst es lang
+      mit dei -- nem Jüngs -- ten Ta -- ge;
+      den Men -- schen wird auf Er -- den bang
+      von we -- gen vie -- ler Pla -- ge.
+      Komm doch, komm doch, du Rich -- ter groß,
+      und mach uns bald in Gna -- den los
+      von al -- lem Ü -- bel. A -- men.

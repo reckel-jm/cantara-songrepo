@@ -1,0 +1,98 @@
+version: 0.1
+title: "Lasset uns mit Jesus ziehen"
+default_language: de
+tags:
+  author: "Sigmund von Birken (1653)"
+  composer: "Johann Schop (1641)"
+  melody: "Sollt ich meinem Gott nicht singen"
+  reference.de-eg: "384"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 200 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 6/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2:m | s2. g2 g4:m | c2.:m
+      c2:m g4:m | c2:m g4:m c4:m d2 | g1:m
+      c2:m | s2. g2 g4:m | c2.:m
+      c2:m g4:m | c2:m g4:m c4:m d2 | g2.:m
+      es2 c4:m | bes2 es4 bes2 c4:m | bes2.
+      f2. | bes2 f4:m c2:m c4 | f2.
+      c2:m g4 | c2:m es4 as2 es4 | bes2.
+      c2:m d4:m | c2:m g4 c2:m f4 | g4:m g2
+      c2:m f4 | es2 bes4 es2 c4:m | g2.
+      c2:m bes4 | es2 c4:m f2 g4 | c2.
+  - type: voice
+    number: 1
+    content: |
+      c4 c | g'2 c4 b2 bes4 | c c r4
+      es2 d4 | c2 bes4 c a2 | g r4 r4
+      c, c | g'2 c4 b2 bes4 | c c r4
+      es2 d4 | c2 bes4 c a2 | g r4
+      g2 g4 | bes2 es,4 d2 es4 | f f r4
+      f2 f4 | f2 as4 g2 g4 | f2 r4
+      g2 g4 | g2 bes4 as2 g4 | f2 r4
+      c2 d4 | es2 d4 es2 f4 | g g r4
+      es2 f4 | g2 f4 g2 a4 | b2 r4
+      c2 d4 | es2 c4 c2 b4 | c2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Las -- set uns mit Je -- sus zie -- hen,
+      sei -- nem Vor -- bild fol -- gen nach,
+      in der Welt der Welt ent -- flie -- hen,
+      auf der Bahn, die er uns brach,
+      im -- mer fort zum Him -- mel rei -- sen,
+      ir -- disch, doch schon himm -- lisch sein,
+      glau -- ben recht und le -- ben fein,
+      in der Lieb den Glau -- ben wei -- sen.
+      Treu -- er Je -- su! Bleib bei mir,
+      ge -- he für, ich fol -- ge dir.
+  - type: lyrics
+    number: 2
+    content: |
+      Las -- set uns mit Je -- sus lei -- den,
+      sei -- nem Vor -- bild wer -- den gleich.
+      Nach dem Lei -- de fol -- gen Freu -- den,
+      Ar -- mut hier macht dor -- ten reich.
+      Trä -- nen -- saat, die ern -- tet La -- chen,
+      Hoff -- nung trös -- tet mit Ge -- duld,
+      es kann leicht -- lich Got -- tes Huld
+      aus dem Re -- gen Son -- ne ma -- chen.
+      Je -- su! Hier leid ich mit dir,
+      dort teil dei -- ne Freud mit mir.
+  - type: lyrics
+    number: 3
+    content: |
+      Las -- set uns mit Je -- sus ster -- ben!
+      Sein Tod uns vom an -- dern Tod
+      Ret -- tet und vom Seel -- ver -- der -- ben
+      Von der ew -- gen Höl -- len -- not.
+      Lasst uns tö -- ten, weil wir le -- ben,
+      un -- ser Fleisch ihm ster -- ben ab,
+      so wird er uns aus dem Grab
+      in das ew -- ge Le -- ben he -- ben.
+      Je -- su, sterb ich, sterb ich dir,
+      dass ich le -- be für und für.
+  - type: lyrics
+    number: 4
+    content: |
+      Las -- set uns mit Je -- sus le -- ben,
+      weil er auf -- er -- stan -- den ist,
+      muss das Grab uns wie -- der -- ge -- ben.
+      Je -- su! Un -- ser Haupt du bist,
+      wir sind dei -- nes Lei -- bes -- glie -- der
+      wo du lebst, da le -- ben wir,
+      ach! er -- kenn uns für und für,
+      treu -- es Herz, für dei -- ne Brü -- der.
+      Je -- su, dir ich le -- be hier,
+      lass mich e -- wig sein bei dir!

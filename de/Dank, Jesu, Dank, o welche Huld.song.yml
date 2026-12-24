@@ -1,0 +1,79 @@
+version: 0.1
+title: "Dank, Jesu, Dank, o welche Huld"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus (1853)"
+  composer: "Wittenberg (1529)"
+  melody: "Es ist gewißlich an der Zeit"
+  reference.de-gl: "24"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 066 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 c4 g4 | d4 e4:m a4:m d4 | g2
+      g2 | s4 c4 g2 | d2 g2 | s4
+      g4 c4 g4 | d4 e4:m a4:m d4 | g2
+      g2 | s4 c4 g2 | d2 g2 | s4
+      g4 e4:m a4:m | g4 d4 e4:m c4 | g2.
+      g4 | e4:m c4 g4 d4 | e4:m a4:m b2 |
+      e2:m b4:m c4 | g2 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'4 g b | a g a a | b2
+      g | b4 c d b | a2 g | r4
+      g g b | a g a a | b2
+      g | b4 c d b | a2 g | r4
+      b b a | g fis g e | d2 r4
+      d | g g g fis | g a b2 |
+      g b4 c | d b a2 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dank, Je -- sus, Dank! O wel -- che Huld!
+      Nur Gna -- de uns be -- geg -- net
+      hast selbst ge -- tra -- gen uns -- re Schuld,
+      in dir sind wir ge -- seg -- net.
+      Am Kreu -- ze hast du durch dein Blut
+      er -- wor -- ben uns ein ew’ -- ges Gut,
+      zur Kinds -- chaft uns ge -- füh -- ret.
+  - type: lyrics
+    number: 2
+    content: |
+      Vor al -- ler Zeit sind wir er -- wählt
+      nach Got -- tes Wohl -- ge -- fal -- len,
+      dir, dem Ge -- lieb -- ten, zu -- ge -- zählt;
+      dein Geist wohnt in uns al -- len.
+      Wir wer -- den in der Füll’ der Zeit,
+      zum Lo -- be dei -- ner Herr -- lich -- keit,
+      mit dir, Herr, al -- les er -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Denn al -- le Din -- ge sind ja dein
+      im Him -- mel und auf Er -- den,
+      du bist von al -- lem Haupt al -- lein,
+      es muss dir al -- les wer -- den.
+      Du wirst zur Rech -- ten Got -- tes sein,
+      bis al -- le Fein -- de, groß und klein,
+      zu dei -- nen Fü -- ßen lie -- gen.
+  - type: lyrics
+    number: 4
+    content: |
+      Jetzt seufzt die gan -- ze Schöp -- fung noch
+      und har -- ret voll Ver -- lan -- gen.
+      Er -- lö -- se sie vom eit -- len Joch,
+      be -- frei sie von dem Ban -- gen!
+      Mit Seuf -- zen al -- les auf -- wärts schaut.
+      "Komm!" ruft der Geist und dei -- ne Braut
+      "komm, Je -- sus, uns be -- frei -- e!"

@@ -1,0 +1,75 @@
+version: 0.1
+title: "Lass mich, o Herr, in allen Dingen"
+default_language: de
+tags:
+  author: "Georg Joachim Zollikofer (1766)"
+  composer: "Hamburg (1690), Halle (1704), Johann Heinrich Egli (1787)"
+  melody: "Dir, dir, o Höchster, will ich singen"
+  reference.de-eg: "414"
+  reference.de-gl: "289"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 049 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 3/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | s2 es4 c4:m f2 | bes2.
+      f4 bes4 g4:m | d4:m c4 f4 g4:m f4 c4:m | f2. |
+      bes4 | s2 es4 c4:m f2 | bes2.
+      f4 bes4 g4:m | d4:m c4 f4 g4:m f4 c4:m | f2.
+      f4 bes4 c4:m | bes4 es4 c4:m bes4 f4 g4:m | f2.
+      bes4 f4 g4:m | d4:m es4 bes4 g4:m es4 f4 | bes1 s4
+  - type: voice
+    number: 1
+    content: |
+      f4 | bes f g g f4. es8 | d4 bes r4
+      c d e | f g a bes a g | f2 r4 |
+      f | bes f g g f4. es8 | d4 bes r4
+      c d e | f g a bes a g | f2 r4
+      f bes c | d bes es d c bes | c2 r4
+      d c bes | a g f bes bes a | bes1 r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lass mich, o Herr, in al -- len Din -- gen
+      auf dei -- nen Wil -- len sehn und dir mich weihn;
+      gib selbst das Wol -- len und Voll -- brin -- gen
+      und lass mein Herz dir ganz ge -- hei -- ligt sein.
+      Nimm mei -- nen Leib und Geist zum Op -- fer hin;
+      dein, Herr, ist al -- les, was ich hab und bin.
+  - type: lyrics
+    number: 2
+    content: |
+      Gib mei -- nem Glau -- ben Mut und Stär -- ke
+      und lass ihn in der Lie -- be tä -- tig sein,
+      dass man an sei -- nen Früch -- ten mer -- ke,
+      er sei kein eit -- ler Traum und fal -- scher Schein.
+      Er stär -- ke mich in mei -- ner Pil -- ger -- schaft
+      und ge -- be mir zum Kampf und Sie -- ge Kraft.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass mich, so -- lang ich hier soll le -- ben,
+      in gut und bö -- sen Ta -- gen sein ver -- gnügt
+      und dei -- nem Wil -- len mich er -- ge -- ben,
+      der mir zum Bes -- ten al -- les weis -- lich fügt;
+      gib Furcht und De -- mut, wann du mich be -- glückst,
+      Ge -- duld und Trost, wann du mir Trüb -- sal schickst.
+  - type: lyrics
+    number: 4
+    content: |
+      Ach, hilf mir be -- ten, wa -- chen, rin -- gen,
+      so will ich dir, wenn ich den Lauf voll -- bracht,
+      stets Dank und Ruhm und Eh -- re brin -- gen,
+      dir, der du al -- les hast so wohl ge -- macht.
+      Dann werd ich hei -- lig, rein und dir ge -- weiht,
+      dein Lob ver -- kün -- di -- gen in E -- wig -- keit.

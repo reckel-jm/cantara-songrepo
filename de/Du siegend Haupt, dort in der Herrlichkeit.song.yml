@@ -1,0 +1,71 @@
+version: 0.1
+title: "Du siegend Haupt, dort in der Herrlichkeit"
+default_language: de
+tags:
+  author: "Karl August Döring"
+  composer: "Melchior Franck (1663), Darmstadt (1698)"
+  melody: "Jerusalem, du hochgebaute Stadt"
+  reference.de-gl: "11"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 097 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 a2 | b2.:m
+      d4 | g4 d4 g2 | d2.
+      g4 | a2 d4 b4:m | a1 |
+      d2 a2 | b2.:m
+      b4:m | e4:m d4 g2 | d2.
+      g4 | a2 d4 b4:m | a1 | s4
+      g4 e4:m a4 | b4:m g4 a2 | d4
+      d4 g4 a4 | g4 d4 a2 |
+      d2 g4 d4 | e4:m d4 a4 d4 | a4
+      d4 g4 d4 | g4 a4 d2
+  - type: voice
+    number: 1
+    content: |
+      d'2 a4 fis8( e) | d2 r4
+      fis | g a b b | a2 r4
+      b | a e fis gis | a1 |
+      d2 a4 fis8( e) | d2 r4
+      fis | g a b b | a2 r4
+      b | a e fis gis | a1 | r4
+      b b cis | d b a2 | fis4
+      a b a | g fis e2 |
+      d' b4 a | g fis e( fis8 g) | a4
+      fis g fis | e e d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du sie -- gend Haupt,
+      dort in der Herr -- lich -- keit,
+      mit Ehr und Ruhm ge -- krönt!
+      Du schaust he -- rab,
+      er -- blickst uns hier im Streit,
+      siehst, wie die Welt uns höhnt.
+      Doch kämp -- fen wir hie -- nie -- den,
+      Dein Arm stärkt uns im Streit,
+      wir ruhn in Dei -- nem Frie -- den,
+      von Sünd’ und Tod be -- freit.
+  - type: lyrics
+    number: 2
+    content: |
+      Zieh uns hi -- nauf,
+      der Du die Stät -- te dort
+      für uns be -- reit ge -- macht.
+      Wir schaun em -- por
+      zu je -- nem sel’ -- gen Ort,
+      wo -- hin wir bald ge -- bracht.
+      Wir wer -- den nie ver -- der -- ben,
+      weil wir Ge -- lieb -- te sind.
+      Wir wer -- den mit Dir er -- ben,
+      wenn wir voll -- en -- det sind.

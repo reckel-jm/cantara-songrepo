@@ -1,0 +1,75 @@
+version: 0.1
+title: "Ach mein Herr Jesu"
+default_language: de
+tags:
+  author: "Christian Gregor (1767)"
+  composer: "Guillaume Franc (1543), Johann Crüger (1640)"
+  melody: "Herzliebster Jesu, was hast du verbrochen"
+  reference.de-gl: "157"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 099 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m es4 c4:m | d2:m g2:m | es4 d4 g4:m es4 | c2:m d2 |
+      d2 g4:m f4 | bes2 g2:m | c2:m g4:m bes4 | f2 bes2 |
+      g2:m d4:m es4 | f2 g2:m | d4:m bes4 es4 f4 | c2:m d2 |
+      g2:m c4:m g4:m | d2 g2:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 g | f2 d | g4 a bes bes | c2 a |
+      a bes4 c | d2 bes | es4 es d d | c2 bes |
+      bes a4 g | f2 d | f4 f g f | es2 d |
+      d' c4 bes | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ach mein Herr Je -- sus, wenn ich dich nicht hät -- te,
+      und wenn dein Blut nicht für die Sün -- der red -- t’e,
+      wo sollt ich Ärms -- ter un -- ter den E -- len -- den
+      mich sonst hin -- wen -- den?
+  - type: lyrics
+    number: 2
+    content: |
+      Ich wüss -- te nicht wo ich vor Jam -- mer blie -- be;
+      denn wo ist solch ein Herz wie deins voll Lie -- be?
+      Du; du bist mei -- ne Zu -- ver -- sicht al -- lei -- ne,
+      sonst weiß ich kei -- ne!
+  - type: lyrics
+    number: 3
+    content: |
+      Ich bin in Wahr -- heit eins der schlechts -- ten We -- sen,
+      das du dir lie -- ber Hei -- land aus -- er -- le -- sen,
+      und was du tust, das sind Barm -- her -- zig -- kei -- ten
+      auf al -- len Sei -- ten.
+  - type: lyrics
+    number: 4
+    content: |
+      Hättst du dich nicht zu -- erst an mich ge -- han -- gen,
+      ich wär von selbst dich wohl nicht su -- chen gan -- gen;
+      drum sucht’st du mich und nahmst mich voll Er -- bar -- men
+      in dei -- ne Ar -- me.
+  - type: lyrics
+    number: 5
+    content: |
+      Nun dank ich dir vom Grun -- de mei -- ner See -- len,
+      dass du nach dei -- nem e -- wi -- gen Er -- wäh -- len
+      auch mich zu dei -- ner Blut -- ge -- mei -- ne brach -- test
+      und se -- lig mach -- test.
+  - type: lyrics
+    number: 6
+    content: |
+      Hör nie -- mals auf, dich so zu of -- fen -- ba -- ren,
+      wie wir’s bis an den heut -- gen Tag er -- fah -- ren;
+      ver -- herr -- li -- che an uns, Herr, dei -- nen Na -- men
+      ohn En -- de! A -- men.

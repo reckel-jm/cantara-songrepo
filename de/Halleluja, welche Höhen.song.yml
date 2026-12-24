@@ -1,0 +1,64 @@
+version: 0.1
+title: "Halleluja, welche Höhen"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus, Nikolaus Ludwig Graf von Zinzendorf"
+  composer: "1688 Geistlich um (1735)"
+  melody: "Herz und Herz vereint zusammen"
+  reference.de-gl: "57"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 100 (CC BY 4.0)"
+score:
+  key: g major
+  time: 2/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 | g2 c4 g4 | d2
+      g4 a4:m | e4:m a4:m g4 d4 | g2
+      g4 d4 | g2 c4 g4 | d2
+      g4 a4:m | e4:m a4:m g4 d4 | g2
+      d4 e4:m | a4 d4 g4 d4 | a4:m a4
+      d4 g4 | a4:m g4 c4 g4 | d2
+      e4:m a4:m | g2 c4 g4 | d2
+      g4 a4:m | g4 a4:m e4:m d4 | g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 a | b d c b | a a
+      b a | g a g fis | g2
+      g4 a | b d c b | a a
+      b a | g a g fis | g2
+      fis4 g | a a g fis | e e
+      fis g | a b c b | a2
+      g4 a | b d c b | a a
+      b a | g a g fis | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Hal -- le -- lu -- ja, wel -- che Hö -- hen,
+      Wel -- che Tie -- fen ew’ -- ger Huld,
+      Dich, o Herr, am Kreuz zu se -- hen,
+      Im Ge -- richt für uns -- re Schuld!
+      Und Du gingst zum Va -- ter wie -- der,
+      Führst auch uns bald dro -- ben ein.
+      Erst -- ge -- bor -- ner vie -- ler Brü -- der,
+      Du bist un -- ser, wir sind Dein.
+  - type: lyrics
+    number: 2
+    content: |
+      In noch we -- nig Au -- gen -- bli -- cken
+      Wer -- den wir Dich kom -- men sehn,
+      Wird mit freu -- di -- gem Ent -- zü -- cken
+      Dir die Braut ent -- ge -- gen gehn.
+      Sel’ -- ge Hoff -- nung, sü -- ße Won -- ne!
+      Nacht ent -- flieht, der Mor -- gen graut,
+      Wo Dich, lich -- te Sie -- ges -- son -- ne,
+      Un -- ser Aug’ ver -- herr -- licht schaut.

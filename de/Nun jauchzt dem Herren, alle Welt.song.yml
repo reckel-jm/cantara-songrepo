@@ -1,0 +1,82 @@
+version: 0.1
+title: "Nun jauchzt dem Herren, alle Welt"
+default_language: de
+tags:
+  author: "Cornelius Becker (1602), David Denicke (1646)"
+  composer: "Ulm (1358), Hamburg (1598), Hannover (1646)"
+  reference.de-eg: "288"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 166 (CC BY 4.0)"
+score:
+  key: d major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | g2 cis4:m d2 a4 | d2 a4 b2:m
+      d4 | a2 e4 a2 d4 | g2 e4:m d2
+      b4:m | g2 b4:m fis2:m a4 | e2:m e4 a2
+      a4 | d2 g4 b2:m e4:m | a2. d2
+  - type: voice
+    number: 1
+    content: |
+      d4 | d2 e4 fis2 a4 | fis2 e4 d2
+      d4 | a'2 b4 cis2 a4 | b2 cis4 d2
+      d4 | d2 d4 cis2 a4 | b2 b4 a2
+      a4 | a2 g4 fis2 g4 | e2 e4 d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun jauchzt dem Her -- ren al -- le Welt!
+      Kommt her, zu sei -- nem Dienst euch stellt,
+      kommt mit Froh -- lo -- cken, säu -- met nicht,
+      kommt vor sein hei -- lig An -- ge -- sicht.
+  - type: lyrics
+    number: 2
+    content: |
+      Er -- kennt, dass Gott ist un -- ser Herr,
+      der uns er -- schaf -- fen ihm zur Ehr,
+      und nicht wir selbst: durch Got -- tes Gnad
+      ein je -- der Mensch sein Le -- ben hat.
+  - type: lyrics
+    number: 3
+    content: |
+      Wie reich hat uns der Herr be -- dacht,
+      der uns zu sei -- nem Volk ge -- macht;
+      als gu -- ter Hirt ist er be -- reit,
+      zu füh -- ren uns auf sei -- ne Weid.
+  - type: lyrics
+    number: 4
+    content: |
+      Die ihr nun wol -- let bei ihm sein,
+      kommt, geht zu sei -- nen To -- ren ein
+      mit Lo -- ben durch der Psal -- men Klang,
+      zu sei -- nem Vor -- hof mit Ge -- sang.
+  - type: lyrics
+    number: 5
+    content: |
+      Dankt un -- serm Gott, lob -- sin -- get ihm,
+      rühmt sei -- nen Namen mit lau -- ter Stimm;
+      lob -- singt und dan -- ket al -- le -- samt.
+      Gott lo -- ben, das ist un -- ser Amt.
+  - type: lyrics
+    number: 6
+    content: |
+      Er ist voll Güt und Freund -- lich -- keit,
+      voll Lieb und Treu zu je -- der Zeit.
+      Sein Gnad währt im -- mer dort und hier
+      und sei -- ne Wahr -- heit für und für.
+  - type: lyrics
+    number: 7
+    content: |
+      Gott Va -- ter in dem höchs -- ten Thron
+      und Je -- sus Chris -- tus, sei -- nen Sohn,
+      den Trös -- ter auch, den Heil -- gen Geist,
+      im Him -- mel und auf Er -- den preist.

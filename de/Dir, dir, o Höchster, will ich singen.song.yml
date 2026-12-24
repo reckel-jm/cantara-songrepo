@@ -1,0 +1,100 @@
+version: 0.1
+title: "Dir, dir, o Höchster, will ich singen"
+default_language: de
+tags:
+  author: "Bartholomäus Crasselius (1695)"
+  composer: "Hamburg (1690), Halle (1704), Johann Heinrich Egli (1787)"
+  reference.de-eg: "328"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 049 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 3/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | s2 es4 c4:m f2 | bes2.
+      f4 bes4 g4:m | d4:m c4 f4 g4:m f4 c4:m | f2. |
+      bes4 | s2 es4 c4:m f2 | bes2.
+      f4 bes4 g4:m | d4:m c4 f4 g4:m f4 c4:m | f2.
+      f4 bes4 c4:m | bes4 es4 c4:m bes4 f4 g4:m | f2.
+      bes4 f4 g4:m | d4:m es4 bes4 g4:m es4 f4 | bes1 s4
+  - type: voice
+    number: 1
+    content: |
+      f4 | bes f g g f4. es8 | d4 bes r4
+      c d e | f g a bes a g | f2 r4 |
+      f | bes f g g f4. es8 | d4 bes r4
+      c d e | f g a bes a g | f2 r4
+      f bes c | d bes es d c bes | c2 r4
+      d c bes | a g f bes bes a | bes1 r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dir, dir, o Höchs -- ter, will ich sin -- gen,
+      denn wo ist doch ein sol -- cher Gott wie du?
+      Dir will ich mei -- ne Lie -- der brin -- gen;
+      ach gib mir dei -- nes Geis -- tes Kraft da -- zu,
+      dass ich es tu im Na -- men Je -- su Christ,
+      so wie es dir durch ihn ge -- fäl -- lig ist.
+  - type: lyrics
+    number: 2
+    content: |
+      Zieh mich, o Va -- ter, zu dem Soh -- ne,
+      da -- mit dein Sohn mich wie -- der zieh zu dir;
+      dein Geist in mei -- nem Her -- zen woh -- ne
+      und mei -- ne Sin -- ne und Ver -- stand re -- gier,
+      dass ich den Frie -- den Got -- tes schmeck und fühl
+      und dir da -- rob im Her -- zen sing und spiel.
+  - type: lyrics
+    number: 3
+    content: |
+      Ver -- leih mir, Höchs -- ter, sol -- che Gü -- te,
+      so wird ge -- wiss mein Sin -- gen recht ge -- tan;
+      so klingt es schön in mei -- nem Lie -- de,
+      und ich bet dich im Geist und Wahr -- heit an;
+      so hebt dein Geist mein Herz zu dir em -- por,
+      dass ich dir Psal -- men sing im hö -- hern Chor.
+  - type: lyrics
+    number: 4
+    content: |
+      Denn der kann mich bei dir ver -- tre -- ten
+      mit Seuf -- zern, die ganz un -- aus -- sprech -- lich sind;
+      der leh -- ret mich recht gläu -- big be -- ten,
+      gibt Zeug -- nis mei -- nem Geist, dass ich dein Kind
+      und ein Mit -- er -- be Je -- su Chris -- ti sei,
+      da -- her ich "Ab -- ba, lie -- ber Va -- ter!" schrei.
+  - type: lyrics
+    number: 5
+    content: |
+      Was mich dein Geist selbst bit -- ten leh -- ret,
+      das ist nach dei -- nem Wil -- len ein -- ge -- richt’
+      und wird ge -- wiss von dir er -- hö -- ret,
+      weil es im Na -- men dei -- nes Sohns ge -- schicht,
+      durch wel -- chen ich dein Kind und Er -- be bin
+      und neh -- me von dir Gnad um Gna -- de hin.
+  - type: lyrics
+    number: 6
+    content: |
+      Wohl mir, dass ich dies Zeug -- nis ha -- be!
+      Drum bin ich vol -- ler Trost und Freu -- dig -- keit
+      und weiß, dass al -- le gu -- te Ga -- be,
+      die ich von dir ver -- lan -- get je -- der -- zeit,
+      die gibst du und tust ü -- ber -- schweng -- lich mehr,
+      als ich ver -- ste -- he, bit -- te und be -- gehr.
+  - type: lyrics
+    number: 7
+    content: |
+      Herr Gott, ich bitt in Je -- su Na -- men,
+      der mich zu dei -- ner Rech -- ten selbst ver -- tritt,
+      in ihm ist al -- les Ja und A -- men,
+      was ich von dir im Geist und Glau -- ben bitt.
+      Wohl mir, Lob dir jetzt und in E -- wig -- keit,
+      dass du mir schen -- kest sol -- che Se -- lig -- keit.

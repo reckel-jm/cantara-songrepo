@@ -1,0 +1,118 @@
+version: 0.1
+title: "Christ lag in Todesbanden"
+default_language: de
+tags:
+  author: "Martin Luther (1524)"
+  composer: "Martin Luther (1524), Michael Praetorius (1609)"
+  reference.de-eg: "101"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 021 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4:m | e4:m a2:m d4:m | a4:m e4:7 a4:m
+      a4:m | d4:m c4 f4 d4:m | a2:7 d4:m
+      d4:m | e4:m f4 c4 d4:m | a4:m e4 a4:m
+      f4 | d4:m c4:7 a4 d4:m | a2 d2:m |
+      d2:m g2:m | d4:m g4:m a4
+      a4 | d4:m a4 d4:m e4 | a4:m e4:7 a4:m d4:m |
+      c4 f2 c4:7 | d4:m a4:7 d4.:m
+      s8 | d4:m a4:7 d4:m
+  - type: voice
+    number: 1
+    content: |
+      a'4 | g a8 b c4( d) | c( b) a
+      a | f g a f | e2 d4
+      a' | g a8 b c4( d) | c( b) a
+      a | f g a f | e2 d4 r4 |
+      d f g d | f g a
+      a | d( cis) d( e) | c b a a |
+      c a c g | f( e) d a'8
+      g | f4 e d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Christ lag in To -- des Ban -- den,
+      für uns -- re Sünd ge -- ge -- ben,
+      der ist wie -- der er -- stan -- den
+      und hat uns bracht das Le -- ben.
+      Des wir sol -- len fröh -- lich sein,
+      Gott lo -- ben und dank -- bar sein
+      und sin -- gen Hal -- le -- lu -- ja.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Den Tod nie -- mand zwin -- gen konnt
+      bei al -- len Men -- schen -- kin -- dern;
+      das macht al -- les uns -- re Sünd,
+      kein Un -- schuld war zu fin -- den.
+      Da -- von kam der Tod so bald
+      und nahm ü -- ber uns Ge -- walt,
+      hielt uns in seim [Reich ge -- fan -- gen.]
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- sus Chris -- tus, Got -- tes Sohn,
+      an un -- ser Statt ist kom -- men
+      und hat die Sünd ab -- ge -- tan,
+      da -- mit dem Tod ge -- nom -- men
+      all sein Recht und sein Ge -- walt;
+      da bleibt nichts denn Tods Ge -- stalt,
+      den Sta -- chel hat [er ver -- lo -- ren.]
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 4
+    content: |
+      Es war ein wun -- der -- lich Krieg,
+      da Tod und Le -- ben ’run -- gen;
+      das Le -- ben be -- hielt den Sieg,
+      es hat den Tod ver -- schlun -- gen.
+      Die Schrift hat ver -- kün -- det das,
+      wie ein Tod den an -- dern fraß,
+      ein Spott aus dem [Tod ist] wor -- den.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 5
+    content: |
+      Hier ist das recht Os -- ter -- lamm,
+      da -- von wir sol -- len le -- ben,
+      das ist an des Kreu -- zes Stamm
+      in hei -- ßer Lieb ge -- ge -- ben.
+      Des Blut zeich -- net uns -- re Tür,
+      das hält der Glaub dem Tod für,
+      der Wür -- ger kann [uns nicht] rüh -- ren.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 6
+    content: |
+      So fei -- ern wir das hoh Fest
+      mit Her -- zens -- freud und Won -- ne,
+      das uns der Herr schei -- nen lässt.
+      Er ist sel -- ber die Son -- ne,
+      der durch sei -- ner Gna -- den Glanz
+      er -- leucht’ uns -- re Her -- zen ganz;
+      der Sün -- den Nacht [ist ver -- gan -- gen.]
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 7
+    content: |
+      Wir es -- sen und le -- ben wohl,
+      zum sü -- ßen Brot ge -- la -- den;
+      der al -- te Sau’r -- teig nicht soll
+      sein bei dem Wort der Gna -- den.
+      Chris -- tus will die Kost uns sein
+      und spei -- sen die Seel al -- lein;
+      der Glaub will keins andern le -- ben.
+      Hal -- le -- lu -- ja.

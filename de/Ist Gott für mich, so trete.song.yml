@@ -1,0 +1,207 @@
+version: 0.1
+title: "Ist Gott für mich, so trete"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "England (1590), Augsburg (1609), Melchior Teschner (1614)"
+  reference.de-eg: "351"
+  reference.de-gl: "231"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 121 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4:m | a2:m d4:m g4 | c2 f4
+      c4 | d2.:m g4 | a2.
+      d4:m | a2:m d4:m g4 | c2 f4
+      c4 | d2.:m g4 | a2.
+      d4:m | a2:m g4 c4 | f2 c4
+      e4:m | d4:m a4:m f4 g4 | c2.
+      a4:m | d2:m g4 e4:m | d2.:m
+      f4 | c2 a4:m a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 | a' a a d | c2 a4
+      c | d d, f g | a2 r4
+      d, | a' a a d | c2 a4
+      c | d d, f g | a2 r4
+      a | e4. f8 g4 g | a2 g4
+      g | a c c b | c2 r4
+      c | a4. a8 b4 cis | d2 a4
+      a | g4. f8 e4 e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ist Gott für mich, so tre -- te
+      gleich al -- les wi -- der mich!
+      So oft ich ruf und be -- te,
+      weicht al -- les hin -- ter sich.
+      Hab ich das Haupt zum Freun -- de
+      und bin ge -- liebt bei Gott,
+      was kann mir tun der Fein -- de
+      und Wi -- der -- sa -- cher Rott?
+  - type: lyrics
+    number: 2
+    content: |
+      Nun weiß und glaub ich fes -- te,
+      ich rühm’s auch o -- hne Scheu,
+      dass Gott, der Höchst und Bes -- te,
+      mein Freund und Va -- ter sei
+      und dass in al -- len Fäl -- len
+      er mir zur Rech -- ten steh
+      und dämp -- fe Sturm und Wel -- len
+      und was mir brin -- get Weh.
+  - type: lyrics
+    number: 3
+    content: |
+      Der Grund, da ich mich grün -- de,
+      ist Chris -- tus und sein Blut.
+      Das ma -- chet, dass ich fin -- de
+      das ew -- ge, wah -- re Gut.
+      An mir und mei -- nem Le -- ben
+      ist nichts auf die -- ser Erd;
+      was Chris -- tus mir ge -- ge -- ben,
+      das ist der Lie -- be wert.
+  - type: lyrics
+    number: 4
+    content: |
+      Mein Je -- sus ist mein Eh -- re,
+      mein Glanz und schö -- nes Licht.
+      Wenn der nicht in mir wä -- re,
+      so dürft’ und könnt’ ich nicht
+      vor Got -- tes Au -- gen ste -- hen
+      und vor dem Ster -- nen -- sitz,
+      ich müss -- te stracks ver -- ge -- hen
+      wie Wachs in Feu -- ers -- hitz.
+  - type: lyrics
+    number: 5
+    content: |
+      Der, der hat aus -- ge -- lö -- schet,
+      was mit sich führt den Tod;
+      der ists, der mich rein wä -- schet,
+      macht schnee -- weiß, was ist rot.
+      In ihm kann ich mich freu -- en,
+      hab ei -- nen Hel -- den -- mut,
+      darf kein Ge -- rich -- te scheu -- en,
+      wie sonst ein Sün -- der tut.
+  - type: lyrics
+    number: 6
+    content: |
+      Nichts, nichts kann mich ver -- dam -- men,
+      nichts nimmt mir mei -- nen Mut;
+      die Höll und ih -- re Flam -- men
+      löscht mei -- nes Hei -- lands Blut.
+      Kein Ur -- teil mich er -- schre -- cket,
+      kein Un -- heil mich be -- trübt,
+      weil mich mit Flü -- geln de -- cket
+      mein Hei -- land, der mich liebt.
+  - type: lyrics
+    number: 7
+    content: |
+      Sein Geist wohnt mir im Her -- zen,
+      re -- giert mir mei -- nen Sinn,
+      ver -- trei -- bet Sorg und Schmer -- zen,
+      nimmt al -- len Kum -- mer hin,
+      gibt Se -- gen und Ge -- dei -- hen
+      dem, was er in mir schafft,
+      hilft mir das Ab -- ba schrei -- en
+      aus al -- ler mei -- ner Kraft.
+  - type: lyrics
+    number: 8
+    content: |
+      Und wenn an mei -- nem Or -- te
+      sich Furcht und Schre -- cken findt,
+      so seufzt und spricht er Wor -- te,
+      die un -- aus -- sprech -- lich sind
+      mir zwar und mei -- nem Mun -- de,
+      Gott a -- ber wohl be -- wusst,
+      der an des Her -- zens Grun -- de
+      er -- sie -- het sei -- ne Lust.
+  - type: lyrics
+    number: 9
+    content: |
+      Sein Geist spricht mei -- nem Geis -- te
+      manch sü -- ßes Trost -- wort zu,
+      wie Gott dem Hil -- fe leis -- te,
+      der bei ihm su -- chet Ruh,
+      und wie er hab er -- bau -- et
+      ein e -- dle, neu -- e Stadt,
+      da Aug und Her -- ze schau -- et,
+      was es ge -- glau -- bet hat.
+  - type: lyrics
+    number: 10
+    content: |
+      Da ist mein Teil und Er -- be
+      mir präch -- tig zu -- ge -- richt’;
+      wenn ich gleich fall und ster -- be,
+      fällt doch mein Him -- mel nicht.
+      Muss ich auch gleich hier feuch -- ten
+      mit Trä -- nen mei -- ne Zeit,
+      mein Je -- sus und sein Leuch -- ten
+      durch -- sü -- ßet al -- les Leid.
+  - type: lyrics
+    number: 11
+    content: |
+      Wer sich mit dem ver -- bin -- det,
+      den Sa -- tan flieht und hasst,
+      der wird ver -- folgt und fin -- det
+      ein har -- te, schwe -- re Last
+      zu lei -- den und zu tra -- gen,
+      ge -- rät in Hohn und Spott;
+      das Kreuz und al -- le Pla -- gen,
+      die sind sein täg -- lich Brot.
+  - type: lyrics
+    number: 12
+    content: |
+      Das ist mir nicht ver -- bor -- gen,
+      doch bin ich un -- ver -- zagt.
+      Dich will ich las -- sen sor -- gen,
+      dem ich mich zu -- ge -- sagt.
+      Es kos -- te Leib und Le -- ben
+      und al -- les, was ich hab;
+      an dir will ich fest kle -- ben
+      und nim -- mer las -- sen ab.
+  - type: lyrics
+    number: 13
+    content: |
+      Die Welt, die mag zer -- bre -- chen,
+      du stehst mir e -- wig -- lich;
+      kein Bren -- nen, Hau -- en, Ste -- chen
+      soll tren -- nen mich und dich.
+      Kein Hun -- ger und kein Dürs -- ten,
+      kein Ar -- mut, kei -- ne Pein,
+      kein Zorn der gro -- ßen Fürs -- ten
+      soll mir ein Hin -- drung sein.
+  - type: lyrics
+    number: 14
+    content: |
+      Kein En -- gel, kei -- ne Freu -- den,
+      kein Thron, kein Herr -- lich -- keit,
+      kein Lie -- ben und kein Lei -- den,
+      kein Angst und Fähr -- lich -- keit,
+      was man nur kann er -- den -- ken,
+      es sei klein o -- der groß:
+      der kei -- nes soll mich len -- ken
+      aus dei -- nem Arm und Schoß.
+  - type: lyrics
+    number: 15
+    content: |
+      Mein Her -- ze geht in Sprün -- gen
+      und kann nicht trau -- rig sein,
+      ist vol -- ler Freud und Sin -- gen,
+      sieht lau -- ter Son -- nen -- schein.
+      Die Son -- ne, die mir la -- chet,
+      ist mein Herr Je -- su Christ;
+      das, was mich sin -- gen ma -- chet,
+      ist, was im Him -- mel ist.

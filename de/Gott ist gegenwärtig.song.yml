@@ -1,0 +1,150 @@
+version: 0.1
+title: "Gott ist gegenwärtig"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1729)"
+  composer: "Joachim Neander (1680), Johann Michael Müller (1719)"
+  melody: "Wunderbarer König"
+  reference.de-eg: "165"
+  reference.de-gl: "183"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 241 (CC BY 4.0)"
+score:
+  key: g major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e4:m b4:m g4 | d1 |
+      e2:m c4 e4:m | b2:m b2 |
+      c4 a4:m b4:m e4:m d4 g4 | d2:7 g2 |
+      g4 e4:m b4:m g4 | d1 |
+      e2:m c4 e4:m | b2:m b2 |
+      c4 a4:m b4:m e4:m d4 g4 | d2:7 g2 |
+      g2 e2:m | a1:m |
+      a2:m d2 | g1 |
+      d4 g4 c4 g4 | d2 g2 |
+      d4 g4 c4 g4 | d2 g2
+  - type: voice
+    number: 1
+    content: |
+      b'4 b b b | a2 a |
+      g4 g g g | fis2 fis |
+      e4 e d g a b | a2 g |
+      b4 b b b | a2 a |
+      g4 g g g | fis2 fis |
+      e4 e d g a b | a2 g |
+      b b | c1 |
+      a2 a | b1 |
+      d4 d c b | a2 b |
+      d4 d c b | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott ist ge -- gen -- wär -- tig,
+      las -- set uns an -- be -- ten
+      und in Ehr -- furcht vor ihn tre -- ten.
+      Gott ist in der Mit -- ten.
+      Al -- les in uns schwei -- ge
+      und sich in -- nigst vor ihm beu -- ge.
+      Wer ihn kennt,
+      wer ihn nennt,
+      schlag die Au -- gen nie -- der;
+      kommt, er -- gebt euch wie -- der!
+  - type: lyrics
+    number: 2
+    content: |
+      Gott ist ge -- gen -- wär -- tig,
+      dem die Che -- ru -- bi -- nen
+      Tag und Nacht ge -- bü -- cket die -- nen.
+      Hei -- lig, hei -- lig, hei -- lig!
+      sin -- gen ihm zur Eh -- re
+      al -- ler En -- gel ho -- he Chö -- re.
+      Herr, ver -- nimm
+      uns -- re Stimm,
+      da auch wir Ge -- rin -- gen
+      uns -- re Op -- fer brin -- gen.
+  - type: lyrics
+    number: 3
+    content: |
+      Wir ent -- sa -- gen wil -- lig
+      al -- len Er -- den -- freu -- den,
+      die dem Wor -- te wi -- der -- strei -- ten;
+      da liegt un -- ser Wil -- le,
+      See -- le, Leib und Le -- ben
+      dir zum Ei -- gen -- tum er -- ge -- ben.
+      Du al -- lein
+      sollst es sein,
+      un -- ser Gott und Her -- re,
+      dir ge -- bührt die Eh -- re.
+  - type: lyrics
+    number: 4
+    content: |
+      Ma -- je -- stä -- tisch We -- sen,
+      möcht ich recht dich prei -- sen
+      und im Geist dir Dienst er -- wei -- sen!
+      Möcht ich wie die En -- gel
+      im -- mer vor dir ste -- hen
+      und dich ge -- gen -- wär -- tig se -- hen!
+      Lass mich dir
+      für und für
+      trach -- ten zu ge -- fal -- len,
+      liebs -- ter Gott, in al -- lem.
+  - type: lyrics
+    number: 5
+    content: |
+      Luft, die al -- les fül -- let,
+      drin wir im -- mer schwe -- ben,
+      al -- ler Din -- ge Grund und Le -- ben,
+      Meer ohn Grund und En -- de,
+      Wun -- der al -- ler Wun -- der,
+      ich senk mich in dich hin -- un -- ter.
+      Ich in dir,
+      du in mir,
+      lass mich ganz ver -- schwin -- den,
+      dich nur sehn und fin -- den!
+  - type: lyrics
+    number: 6
+    content: |
+      Du durch -- drin -- gest al -- les;
+      lass dein schöns -- tes Lich -- te,
+      Herr, be -- rüh -- ren mein Ge -- sich -- te!
+      Wie die zar -- ten Blu -- men
+      wil -- lig sich ent -- fal -- ten
+      und der Son -- ne stil -- le hal -- ten,
+      lass mich so
+      still und froh
+      dei -- ne Strah -- len fas -- sen
+      und dich wir -- ken las -- sen!
+  - type: lyrics
+    number: 7
+    content: |
+      Ma -- che mich ein -- fäl -- tig,
+      in -- nig, ab -- ge -- schie -- den,
+      sanft und still in dei -- nem Frie -- den!
+      Mach mich rei -- nes Her -- zens,
+      dass ich dei -- ne Klar -- heit
+      schau -- en mag in Geist und Wahr -- heit.
+      Lass mein Herz
+      him -- mel -- wärts
+      wie ein Ad -- ler schwe -- ben
+      und in dir nur le -- ben!
+  - type: lyrics
+    number: 8
+    content: |
+      Herr, komm in mir woh -- nen,
+      lass mein’ Geist auf Er -- den
+      dir ein Hei -- lig -- tum noch wer -- den!
+      Komm, du na -- hes We -- sen,
+      dich in mir ver -- klä -- re,
+      dass ich dich stets lieb und eh -- re.
+      Wo ich geh,
+      sitz und steh,
+      lass mich dich er -- bli -- cken
+      und vor dir mich bü -- cken!

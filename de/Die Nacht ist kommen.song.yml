@@ -1,0 +1,98 @@
+version: 0.1
+title: "Die Nacht ist kommen"
+default_language: de
+tags:
+  author: "Petrus Herbert (1566)"
+  composer: "Böhmische Brüder (1566), Johann Hermann Schein (1627)"
+  reference.de-eg: "471"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 046 (CC BY 4.0)"
+score:
+  key: f major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 c4 f4 | bes2 d2:m |
+      g2:m c4:m d2 g4:m | d2:7 g2:m |
+      g2:m bes2 | c2 a2:m |
+      d2:m bes4 c2 f4 | c2 f2 |
+      c2. f4 | g2:m c2 |
+      bes2 g4:m f2 bes4 | c1 |
+      f2 bes4 f4 | c2 f2
+  - type: voice
+    number: 1
+    content: |
+      f2 g4 a | bes2 a |
+      g g4 fis2 g4 | a2 g |
+      bes bes4 bes | g2 c |
+      a bes4 g2 a4 | g2 f |
+      c' c4 c | bes2 g |
+      bes bes4 a2 bes4 | g2 g |
+      c bes4 a | g2 f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Die Nacht ist kom -- men,
+      drin wir ru -- hen sol -- len;
+      Gott walt’s zu From -- men
+      nach seim Wohl -- ge -- fal -- len,
+      dass wir uns le -- gen,
+      in seim G’leit und Se -- gen
+      der Ruh zu pfle -- gen.
+  - type: lyrics
+    number: 2
+    content: |
+      Treib, Herr, von uns fern
+      die un -- rei -- nen Geis -- ter;
+      halt die Nacht -- wach gern,
+      sei selbst un -- ser Schutz -- herr;
+      schirm beid, Leib und Seel,
+      un -- ter dei -- ne Flü -- gel;
+      send uns dein En -- gel.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass uns ein -- schla -- fen
+      mit gu -- ten Ge -- dan -- ken,
+      fröh -- lich auf -- wa -- chen
+      und von dir nicht wan -- ken.
+      Lass uns mit Züch -- ten
+      un -- ser Tun und Dich -- ten
+      zu deim Preis rich -- ten.
+  - type: lyrics
+    number: 4
+    content: |
+      Pfleg auch der Kran -- ken
+      durch dei -- nen Ge -- lieb -- ten;
+      hilf den Ge -- fang -- nen;
+      trös -- te die Be -- trüb -- ten;
+      pfleg auch der Kin -- der,
+      sei selbst ihr Vor -- mün -- der;
+      des Feinds Neid hin -- der.
+  - type: lyrics
+    number: 5
+    content: |
+      Denn wir kein and -- re
+      Zu -- flucht kön -- nen ha -- ben
+      als zu dir, o Herr,
+      in dem Him -- mel dro -- ben.
+      Du ver -- lässt kei -- nen,
+      gibst Acht auf die Dei -- nen,
+      die zu dir schrei -- en.
+  - type: lyrics
+    number: 6
+    content: |
+      Va -- ter, dein Na -- me
+      werd von uns ge -- prei -- set,
+      dein Reich zu -- kom -- me,
+      dein Will werd be -- wei -- set,
+      frist un -- ser Le -- ben,
+      wollst die Schuld ver -- ge -- ben,
+      er -- lös uns. A -- men.

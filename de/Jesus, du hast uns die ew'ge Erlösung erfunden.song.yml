@@ -1,0 +1,59 @@
+version: 0.1
+title: "Jesus, du hast uns die ew'ge Erlösung erfunden"
+default_language: de
+tags:
+  author: "Karl August Döring (1832)"
+  composer: "Stralsund (1665), Halle (1741)"
+  melody: "Lobe den Herren, den mächtigen König der Ehren"
+  reference.de-gl: "146"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 145 (CC BY 4.0)"
+score:
+  key: g major
+  time: 9/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e4:m d4 | g2 e4:m b4:m c4 g4 c4 a4:m e4:m | d2. g2.
+      g4 e4:m d4 | g2 e4:m b4:m c4 g4 c4 a4:m e4:m | d2. g2.
+      g4 d4 g4 | c2.
+      g4 c4 d4 g2. | d2.
+      g4 c4 a4:m e4:m d4 g4 | d2. g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 g d' | b4. a8 g4 fis e d e fis g | a2. g
+      g4 g d' | b4. a8 g4 fis e d e fis g | a2. g
+      d'4 d d | e2.
+      b4 c d d4. c8 b4 | a2.
+      d,4 e fis g a b | a2. g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus, Du hast uns die ew’ -- ge Er -- lö -- sung er -- fun -- den,
+      Fried’ und Ge -- rech -- tig -- keit hast Du am Kreu -- ze ver -- bun -- den.
+      O wie Dein Blut
+      Wun -- der der Gna -- de nun tut!
+      Le -- ben ent -- strömt Dei -- nen Wun -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Preis Dir, o gro -- ßer Er -- ret -- ter, Du hast es voll -- en -- det,
+      Wer nun in Reu -- e und Glau -- ben zu Dir, Herr, sich wen -- det,
+      Der wird ver -- söhnt,
+      der wird mit Gna -- den ge -- krönt!
+      Frie -- den Dein Wort ihm nun spen -- det.
+  - type: lyrics
+    number: 3
+    content: |
+      Wenn auch die Son -- ne er -- lischt an dem Him -- mels -- ge -- wöl -- be,
+      Stür -- zen die Ber -- ge ins Meer auch, Du blei -- best der -- sel -- be.
+      Du wan -- kest nicht,
+      hältst, was Dein Wort uns ver -- spricht!
+      Treu bist Du, e -- wig der -- sel -- be.

@@ -1,0 +1,68 @@
+version: 0.1
+title: "Näher, mein Gott, zu dir"
+default_language: de
+tags:
+  author: "Erhard Friedrich Wunderlich (1875)"
+  composer: "Lowell Mason (1856)"
+  melody: "Bethany"
+  reference.de-gl: "381"
+  copyright: "Public Domain"
+  source: "freehymns, Bethany (Public Domain)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 c4:7 d4:m | bes1 | f1 | c1 |
+      f2 c4:7 d4:m | bes1 | f2 c4 c4:7 | f1 |
+      f2 bes4 f4 | s1 | s2 bes4 f4 | c1 |
+      f2 c4:7 d4:m | bes1 | f2 c4 c4:7 | f1
+  - type: voice
+    number: 1
+    content: |
+      a'2 g4 f | f4. d8 d2 | c f4 a | g1 |
+      a2 g4 f | f4. d8 d2 | c4( f) e g | f1 |
+      c'2 d4 c | c4. a8 c2 | c d4 c | c4. a8 g2 |
+      a g4 f | f4. d8 d2 | c4( f) e g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nä -- her, mein Gott, zu dir, nä -- her zu dir!
+      Drückt mich auch Kum -- mer hier, dro -- het man mir,
+      soll doch trotz Kreuz und Pein dies mei -- ne Lo -- sung sein:
+      Nä -- her, mein Gott, zu dir, nä -- her zu dir.
+  - type: lyrics
+    number: 2
+    content: |
+      Bricht mir, wie Ja -- kob dort, Nacht auch he -- rein,
+      find ich zum Ru -- he -- ort nur ei -- nen Stein;
+      ist selbst im Trau -- me hier mein Seh -- nen für und für:
+      Nä -- her, mein Gott, zu dir, nä -- her zu dir!
+  - type: lyrics
+    number: 3
+    content: |
+      Geht auch die schma -- le Bahn auf -- wärts gar steil,
+      führt sie doch him -- mel -- an zu mei -- nem Heil.
+      En -- gel, so licht und schön, win -- ken aus sel -- gen Höhn:
+      Nä -- her, mein Gott, zu dir, nä -- her zu dir.
+  - type: lyrics
+    number: 4
+    content: |
+      Ist dann die Nacht vor -- bei, leuch -- tet die Sonn,
+      weih ich mich dir aufs neu vor dei -- nem Thron;
+      bau -- e mein Be -- thel dir und jauchz mit Freu -- den hier:
+      Nä -- her, mein Gott, zu dir, nä -- her zu dir!
+  - type: lyrics
+    number: 5
+    content: |
+      Ist mir auch ganz ver -- hüllt dein Weg all -- hier,
+      wird nur mein Wunsch er -- füllt: Nä -- her zu dir!
+      Schließt dann mein Pil -- ger -- lauf, schwing ich mich freu -- dig auf:
+      Nä -- her, mein Gott, zu dir, nä -- her zu dir!

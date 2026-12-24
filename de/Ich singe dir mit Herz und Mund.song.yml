@@ -1,0 +1,161 @@
+version: 0.1
+title: "Ich singe dir mit Herz und Mund"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "Genf (1562), Johann Crüger (1653)"
+  melody: "Nun danket all und bringet Ehr"
+  reference.de-eg: "324"
+  reference.de-gl: "246"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 164 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | bes4 c4 f2 g2:m | f2 c2.
+      f4 | s4 bes4 f2 c2 | f1
+      c2 | f2 bes2 c2 | bes4 f4 c2.
+      c4 | d4:m g4:m f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | d4 c f2 g | a4 a g2 r4
+      a | c bes a2 g | f1
+      c'2 | a4 c d2 c | bes4 a g2 r4
+      c | f, bes a2 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich sin -- ge dir mit Herz und Mund,
+      Herr, mei -- nes Her -- zens Lust;
+      ich sing und mach auf Er -- den kund,
+      was mir von dir be -- wusst.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich weiß, dass du der Brunn der Gnad
+      und ew -- ge Quel -- le bist,
+      da -- raus uns al -- len früh und spat
+      viel Heil und Gu -- tes fließt.
+  - type: lyrics
+    number: 3
+    content: |
+      Was sind wir doch? Was ha -- ben wir
+      auf die -- ser gan -- zen Erd,
+      das uns, o Va -- ter, nicht von dir
+      al -- lein ge -- ge -- ben werd?
+  - type: lyrics
+    number: 4
+    content: |
+      Wer hat das schö -- ne Him -- mels -- zelt
+      hoch ü -- ber uns ge -- setzt?
+      Wer ist es, der uns un -- ser Feld
+      mit Tau und Re -- gen netzt?
+  - type: lyrics
+    number: 5
+    content: |
+      Wer wär -- met uns in Kält und Frost?
+      Wer schützt uns vor dem Wind?
+      Wer macht es, dass man Öl und Most
+      zu sei -- nen Zei -- ten find’t?
+  - type: lyrics
+    number: 6
+    content: |
+      Wer gibt uns Le -- ben und Geb -- lüt?
+      Wer hält mit sei -- ner Hand
+      den güld -- nen, wer -- ten, ed -- len Fried
+      in un -- serm Va -- ter -- land?
+  - type: lyrics
+    number: 7
+    content: |
+      Ach Herr, mein Gott, das kommt von dir,
+      du, du musst al -- les tun,
+      du hältst die Wach an uns -- rer Tür
+      und lässt uns si -- cher ruhn.
+  - type: lyrics
+    number: 8
+    content: |
+      Du näh -- rest uns von Jahr zu Jahr,
+      bleibst im -- mer fromm und treu
+      und stehst uns, wenn wir in Ge -- fahr
+      ge -- ra -- ten, treu -- lich bei.
+  - type: lyrics
+    number: 9
+    content: |
+      Du strafst uns Sün -- der mit Ge -- duld
+      und schlägst nicht all -- zu -- sehr,
+      ja end -- lich nimmst du uns -- re Schuld
+      und wirfst sie in das Meer.
+  - type: lyrics
+    number: 10
+    content: |
+      Wenn un -- ser Her -- ze seufzt und schreit,
+      wirst du gar leicht er -- weicht
+      und gibst uns, was uns hoch er -- freut
+      und dir zur Ehr ge -- reicht.
+  - type: lyrics
+    number: 11
+    content: |
+      Du zählst, wie oft ein Chri -- ste wein
+      und was sein Kum -- mer sei;
+      kein Zähr- und Trän -- lein ist so klein,
+      du hebst und legst es bei.
+  - type: lyrics
+    number: 12
+    content: |
+      Du füllst des Le -- bens Man -- gel aus
+      mit dem, was e -- wig steht,
+      und führst uns in des Him -- mels Haus,
+      wenn uns die Erd ent -- geht.
+  - type: lyrics
+    number: 13
+    content: |
+      Wohl -- auf, mein Her -- ze, sing und spring
+      und ha -- be gu -- ten Mut!
+      Dein Gott, der Ur -- sprung al -- ler Ding,
+      ist selbst und bleibt dein Gut.
+  - type: lyrics
+    number: 14
+    content: |
+      Er ist dein Schatz, dein Erb und Teil,
+      dein Glanz und Freu -- den -- licht,
+      dein Schirm und Schild, dein Hilf und Heil,
+      schafft Rat und lässt dich nicht.
+  - type: lyrics
+    number: 15
+    content: |
+      Was kränkst du dich in dei -- nem Sinn
+      und grämst dich Tag und Nacht?
+      Nimm dei -- ne Sorg und wirf sie hin
+      auf den, der dich ge -- macht.
+  - type: lyrics
+    number: 16
+    content: |
+      Hat er dich nicht von Ju -- gend auf
+      ver -- sor -- get und er -- nährt?
+      Wie man -- ches schwe -- ren Un -- glücks Lauf
+      hat er zu -- rück -- ge -- kehrt!
+  - type: lyrics
+    number: 17
+    content: |
+      Er hat noch nie -- mals was ver -- sehn
+      in sei -- nem Re -- gi -- ment,
+      nein, was er tut und lässt ge -- schehn,
+      das nimmt ein gu -- tes End.
+  - type: lyrics
+    number: 18
+    content: |
+      Ei nun, so lass ihn fer -- ner tun
+      und red ihm nicht dar -- ein,
+      so wirst du hier im Frie -- den ruhn
+      und e -- wig fröh -- lich sein.

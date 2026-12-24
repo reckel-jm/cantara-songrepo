@@ -1,0 +1,97 @@
+version: 0.1
+title: "Die Gnade sei mit allen"
+default_language: de
+tags:
+  author: "Philipp Friedrich Hiller (1767)"
+  composer: "Melchior Vulpius (1609)"
+  melody: "Christus, der ist mein Leben"
+  reference.de-gl: "187"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 028 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s4 a4 d4 g4 | a2 d4
+      g4 | a4 e4:m d4 a4 | d2.
+      d4 | g4 e4:m a4 d4 | e2 a4
+      d4 | a4 b4:m g4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis4 e fis g | a2 fis4
+      b | a g fis e | fis2.
+      a4 | b b cis d | b2 a4
+      fis | e d d cis | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Die Gna -- de sei mit al -- len,
+      die Gna -- de un -- sers Herrn,
+      des Herrn, dem wir hier wal -- len
+      und sehn sein Kom -- men gern.
+  - type: lyrics
+    number: 2
+    content: |
+      Auf dem so schma -- len Pfa -- de
+      ge -- lingt uns ja kein Tritt,
+      es ge -- he sei -- ne Gna -- de
+      denn bis zum En -- de mit.
+  - type: lyrics
+    number: 3
+    content: |
+      Auf Gna -- de darf man trau -- en,
+      man traut ihr o -- hne Reu;
+      und wenn uns je will grau -- en,
+      so bleibt’s: Der Herr ist treu!
+  - type: lyrics
+    number: 4
+    content: |
+      Die Gna -- de, die den Al -- ten
+      ihr Weh half ü -- ber -- stehn,
+      wird uns ja auch er -- hal -- ten,
+      die wir in un -- serm flehn.
+  - type: lyrics
+    number: 5
+    content: |
+      Wird stets der Jam -- mer grö -- ßer,
+      so glaubt und ruft man noch:
+      Du mäch -- ti -- ger Er -- lö -- ser,
+      du kommst; so kom -- me doch!
+  - type: lyrics
+    number: 6
+    content: |
+      Da -- mit wir nicht er -- lie -- gen,
+      muss Gna -- de mit uns sein;
+      denn sie flößt zu den Sie -- gen
+      Ge -- duld und Glau -- ben ein.
+  - type: lyrics
+    number: 7
+    content: |
+      So scheint uns nichts ein Scha -- de,
+      was man um Je -- sus misst;
+      der Herr hat sei -- ne Gna -- de,
+      die ü -- ber al -- les ist.
+  - type: lyrics
+    number: 8
+    content: |
+      Bald ist es ü -- ber -- wun -- den
+      nur durch des Lam -- mes Blut,
+      das in den schwers -- ten Stun -- den
+      die größ -- ten Ta -- ten tut.
+  - type: lyrics
+    number: 9
+    content: |
+      Herr, lass es dir ge -- fal -- len,
+      noch im -- mer ru -- fen wir:
+      Die Gna -- de sei mit al -- len,
+      die Gna -- de sei mit mir!

@@ -1,0 +1,102 @@
+version: 0.1
+title: "Jesus Christus, unser Heiland, der von uns den Gotteszorn wandt"
+default_language: de
+tags:
+  author: "Martin Luther (1524)"
+  composer: "Erfurt (1524)"
+  reference.de-eg: "215"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 132 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d1:m a4:m c4 f4 g4 | d1:m f4 c4 d2:m |
+      d1:m c2 g2 | f2 d4:m a4 d1:m |
+      d4:m f4 d2:m g2 c2 | f2 d2:m
+      a4:m d4:m c2 | d2:m g2 a2:m d4:m a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      d2 a' a4( g a) d, | f2 f f4( e) d2 |
+      f4 f f f g2 g | a4.( g8 f4 e) d1 |
+      f4 f f f g2 g | a4.( g8 f2)
+      c'4( d) c a | f2 g a4.( g8 f4) e | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus Chris -- tus, un -- ser Hei -- land,
+      der von uns den Got -- tes -- zorn wandt,
+      durch das bit -- ter Lei -- den sein
+      half er uns aus der Höl -- len Pein.
+  - type: lyrics
+    number: 2
+    content: |
+      Dass wir nie -- mals dies ver -- ges -- sen,
+      gab er uns sein’ Leib zu es -- sen,
+      ver -- bor -- gen im Brot so klein,
+      und zu trin -- ken sein Blut im Wein.
+  - type: lyrics
+    number: 3
+    content: |
+      Wer zu die -- sem Tisch kom -- men will,
+      der ge -- be wohl Acht auf sein Ziel.
+      Wer un -- wür -- dig hin -- zu -- geht,
+      statt des Le -- bens den Tod emp -- fängt.
+  - type: lyrics
+    number: 4
+    content: |
+      Du sollst Gott den Va -- ter prei -- sen,
+      dass er dich so wohl wollt spei -- sen
+      und für dei -- ne Miss -- e -- tat
+      in den Tod sein’ Sohn ge -- ben hat.
+  - type: lyrics
+    number: 5
+    content: |
+      Du sollst glau -- ben und nicht wan -- ken,
+      dass es Spei -- se sei den Kran -- ken,
+      de -- ren Herz von Sün -- den schwer
+      und vor Angst ist be -- trü -- bet sehr.
+  - type: lyrics
+    number: 6
+    content: |
+      Solch groß Gnad und Barm -- her -- zig -- keit
+      sucht ein Herz in Müh -- sal all -- zeit;
+      ist dir wohl, so bleib da -- von,
+      dass du nicht krie -- gest bö -- sen Lohn.
+  - type: lyrics
+    number: 7
+    content: |
+      Er spricht sel -- ber: „Kommt, ihr Ar -- men,
+      lasst mich ü -- ber euch er -- bar -- men;
+      kein Arzt ist dem Star -- ken not,
+      sein Kunst wird an ihm gar ein Spott.
+  - type: lyrics
+    number: 8
+    content: |
+      Könn -- test du dir was er -- wer -- ben,
+      was braucht ich für dich zu ster -- ben?
+      Die -- ser Tisch auch dir nicht gilt,
+      wenn du dir sel -- ber hel -- fen willst.“
+  - type: lyrics
+    number: 9
+    content: |
+      Glaubst du das von Her -- zens -- grun -- de
+      und be -- kennst es mit dem Mun -- de,
+      dann bist du recht wohl -- ge -- schickt,
+      und die Spei -- se dein Seel er -- quickt.
+  - type: lyrics
+    number: 10
+    content: |
+      Die Frucht wird auch nicht aus -- blei -- ben:
+      Dei -- nen Nächs -- ten sollst du lie -- ben,
+      dass er dich er -- tra -- gen kann,
+      wie dein Gott hat an dir ge -- tan.

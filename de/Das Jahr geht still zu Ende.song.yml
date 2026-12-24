@@ -1,0 +1,109 @@
+version: 0.1
+title: "Das Jahr geht still zu Ende"
+default_language: de
+tags:
+  author: "Eleonore zu Stolberg-Wernigerode (1867)"
+  composer: "Bartholomäus Gesius (1603), Georg Philipp Telemann (1730)"
+  melody: "Befiehl du deine Wege"
+  reference.de-eg: "63"
+  reference.de-gl: "476"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 017 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4:m | s4 a4 d4:m g4 | a2 d4:m
+      c4 | g4 a4:m d4:m e4 | a2.:m
+      d4:m | s4 a4 d4:m g4 | a2 d4:m
+      c4 | g4 a4:m d4:m e4 | a2.:m
+      a4:m | g4 c4 d4:m g4 | c2 f4
+      f4 | c4 d4:m f4 c4 | f2.
+      f4 | d4:m c4 f4 c4 | d2:m a4
+      d4:m | g4 a4 d4:m a4 | d2.:m
+  - type: voice
+    number: 1
+    content: |
+      d4 | f e f g | a2 a4
+      c | b a a gis | a2 r4
+      d, | f e f g | a2 a4
+      c | b a a gis | a2 r4
+      a | b c d b | c2 a4
+      a | g f f e | f2 r4
+      a | f g a g | f2 e4
+      f | g a f e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Das Jahr geht still zu En -- de,
+      nun sei auch still, mein Herz.
+      In Got -- tes treu -- e Hän -- de
+      leg ich nun Freud und Schmerz
+      und was dies Jahr um -- schlos -- sen,
+      was Gott der Herr nur weiß,
+      die Trä -- nen, die ge -- flos -- sen,
+      die Wun -- den bren -- nend heiß.
+  - type: lyrics
+    number: 2
+    content: |
+      Wa -- rum es so viel Lei -- den,
+      so kur -- zes Glück nur gibt?
+      Wa -- rum denn im -- mer schei -- den,
+      wo wir so sehr ge -- liebt?
+      So man -- ches Aug ge -- bro -- chen
+      und man -- cher Mund nun stumm,
+      der erst noch hold ge -- spro -- chen:
+      du ar -- mes Herz, wa -- rum?
+  - type: lyrics
+    number: 3
+    content: |
+      Dass nicht ver -- ges -- sen wer -- de,
+      was man so gern ver -- gisst:
+      dass die -- se ar -- me Er -- de
+      nicht uns -- re Hei -- mat ist.
+      Es hat der Herr uns al -- len,
+      die wir auf ihn ge -- tauft,
+      in Zi -- ons gold -- nen Hal -- len
+      ein Hei -- mat -- recht er -- kauft.
+  - type: lyrics
+    number: 4
+    content: |
+      Hier ge -- hen wir und streu -- en
+      die Trä -- nen -- saat ins Feld,
+      dort wer -- den wir uns freu -- en
+      im sel’ -- gen Him -- mels -- zelt;
+      wir seh -- nen uns hie -- nie -- den
+      dort -- hin ins Va -- ter -- haus
+      und wis -- sen’s: die ge -- schie -- den,
+      die ru -- hen dort schon aus.
+  - type: lyrics
+    number: 5
+    content: |
+      O das ist sich -- res Ge -- hen
+      durch die -- se Er -- den -- zeit:
+      nur im -- mer vor -- wärts se -- hen
+      mit sel’ -- ger Freu -- dig -- keit;
+      wird uns durch Gra -- bes -- hü -- gel
+      der kla -- re Blick ver -- baut,
+      Herr, gib der See -- le Flü -- gel,
+      dass sie hin -- ü -- ber -- schaut.
+  - type: lyrics
+    number: 6
+    content: |
+      Hilf du uns durch die Zei -- ten
+      und ma -- che fest das Herz,
+      geh sel -- ber uns zur Sei -- ten
+      und führ uns hei -- mat -- wärts.
+      Und ist es uns hie -- nie -- den
+      so ö -- de, so al -- lein,
+      o lass in dei -- nem Frie -- den
+      uns hier schon se -- lig sein.

@@ -1,0 +1,130 @@
+version: 0.1
+title: "Wie wird uns sein"
+default_language: de
+tags:
+  author: "Philipp Spitta (1827)"
+  composer: "Friedrich Schneider (1829)"
+  melody: "O sellig Haus, wo man dich aufgenommen"
+  reference.de-gl: "399"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 154 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | s4 c4 g2 | d4:7 g4 d4:7 g4 | s2 d4
+      d4 | g4 b4:7 e4:m d4 | g2. d4 | g2.
+      g4 | d4 g4 a4 d4 | g4 d4 g4 d4 | s2 a4
+      a4 | d4 g4 d4 g4 | d4 g2 a4:7 | d2.
+      d4 | b4 b4:7 e2:m | s4 d4:m c4 g4 | d2.
+      d4 | e4:m d4:7 g4 g4:7 | c4 f4 c4 g4:7 | c2.
+      c4 | f4 g4 c2 | s4 e4 a2:m | g2 d4
+      d4 | g2 a2:m | e4:m a2:m d4:7 | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 | b c d g, | fis g c b | b2 a4
+      a | b a g a | b d8( c) b4 a | b2.
+      g4 | fis g a d, | b' a g fis | fis2 e4
+      e | fis g a g | fis e8( fis) g4 e | d2.
+      fis4 | b a g e | g g c b | a2 a4
+      a | d c b g | c d e d | c2.
+      g4 | a b c g | a b c8( b) a( g) | b2 a4
+      a | b g a e8( fis) | g4 a8( b) c4 a | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wie wird uns sein, wenn end -- lich nach dem schwe -- ren,
+      doch nach dem letz -- ten, aus -- ge -- kämpf -- ten Streit
+      wir aus der Frem -- de in die Hei -- mat keh -- ren
+      und ein -- ziehn in das Tor der E -- wig -- keit
+      Wie wird uns sein! Oh, das was kein Aug ge -- sehn,
+      kein Öhr ge -- hört, kein Men -- schen -- sinn emp -- fand,
+      das wird uns wer -- den, wird an uns ge -- sche -- hen,
+      wenn wir hin -- ein -- ziehn ins ge -- lob -- te Land.
+  - type: lyrics
+    number: 2
+    content: |
+      Wie wird uns sein, wenn wir vom hel -- len Strah -- le
+      des ew -- gen Lich -- tes ganz er -- leuch -- tet stehn
+      und- wel -- che Won -- ne- dann zum ers -- ten Ma -- le
+      uns frei und rein von al -- ler Sün -- de sehn!
+      Wenn wir, durch kei -- nen Ma -- kel aus -- ge -- schlos -- sen
+      und nicht zu -- rück -- ge -- schreckt von Schuld und Pein,
+      als Him -- mels -- bür -- ger, Got -- tes Haus -- ge -- nos -- sen,
+      ein -- tre -- ten dür -- fen in der Sel -- gen Reihn.
+  - type: lyrics
+    number: 3
+    content: |
+      Wie wird uns sein, wenn wir mit Be -- ben lau -- schen
+      dem hö -- hern Chor, der uns ent -- ge -- gen -- tönt;
+      wenn gold -- ne Har -- fen durch den Him -- mel rau -- schen
+      das Lob des Lam -- mes, das die Welt ver -- söhnt;
+      wenn weit und breit die heil -- ge Got -- tess -- tät -- te
+      vom Hal -- le -- lu -- ja der Er -- lös -- ten schallt
+      und dort der heil -- ge Weih -- rauch der Ge -- be -- te
+      em -- por zum Thron des Al -- ler -- höchs -- ten wallt!
+  - type: lyrics
+    number: 4
+    content: |
+      Wie wird uns sein, wenn nun dem Lie -- bes -- zu -- ge
+      zu dem, der uns den Him -- mel auf -- ge -- tan,
+      mit un -- ge -- halt -- nem, sehn -- suchts -- vol -- lem Flu -- ge
+      die frei -- gew -- ord’ -- ne See -- le fol -- gen kann;
+      wenn nun vom Aug des Glau -- bens lich -- te Hül -- le
+      wie Ne -- bel vor der Mor -- gen -- son -- ne fällt
+      und wir den Sohn in sei -- ner Got -- tes- fül -- le
+      er -- bli -- cken auf dem Thron als Herrn der Welt!
+  - type: lyrics
+    number: 5
+    content: |
+      Wie wird uns sein, wenn wir Ihn hö -- ren ru -- fen:
+      "Kommt Ihr Ge -- seg -- ne -- ten!"- Wenn wir im Licht,
+      da -- ste -- hend an des Got -- tes -- thro -- nes Stu -- fen,
+      Ihm schau -- en in Sein gnä -- dig An -- ge -- sicht;
+      die Au -- gen sehn, die einst von Trä -- nen flos -- sen
+      um Men -- schen -- not und Her -- zens -- här -- tig -- keit,
+      die Wun -- den, die das teu -- re Blut ver -- gos -- sen,
+      das uns vom ew -- gen To -- de hat be -- freit!
+  - type: lyrics
+    number: 6
+    content: |
+      Wie wird uns sein, wenn durch die Him -- mels -- räu -- me
+      wir Hand in Hand mit Sel -- gen uns er -- gehn
+      am Strom des Le -- bens, wo die Le -- bens -- bäu -- me
+      frisch wie am drit -- ten Schöp -- fungs -- ta -- ge wehn;
+      da, wo in ew -- ger Ju -- gend nichts ver -- al -- tet,
+      nicht mehr die Zeit mit schar -- fem Zah -- ne nagt;
+      da, wo kein Au -- ge bricht, kein Herz er -- kal -- tet,
+      kein Leid, kein Schmerz, kein Tod die Sel -- gen plagt!
+  - type: lyrics
+    number: 7
+    content: |
+      Wie wird uns sein, wenn je -- der Blick zur Er -- de,
+      ins dunk -- le Tal, das uns zu Fü -- ßen liegt,
+      und je -- der Blick auf jeg -- li -- che Be -- schwer -- de,
+      die wir, im Glau -- ben wal -- lend, einst be -- siegt,
+      die Herr -- lich -- keit des Him -- mels uns ver -- klä -- ret
+      und den Ge -- nuss des Frie -- dens sel -- ger macht,
+      die Freu -- de wür -- zet und die Lie -- be näh -- ret
+      zu dem, der herr -- lich uns hin -- durch -- ge -- bracht!
+  - type: lyrics
+    number: 8
+    content: |
+      Wie wird uns sein! O was kein Aug’ ge -- se -- hen,
+      kein Ohr ge -- hört, kein Men -- schen -- sinn emp -- fand,
+      das wird uns wer -- den, wird an uns ge -- sche -- hen,
+      wenn wir hin -- ein -- ziehn ins ge -- lob -- te Land.
+      Wohl -- an, den stei -- len Pfad hin -- an -- ge -- klom -- men!
+      Es ist der Mü -- he und des Schwei -- ßes wert,
+      da -- hin zu ei -- len und dort an -- zu -- kom -- men,
+      wo mehr, als wir ver -- stehn, der Herr be -- schert.

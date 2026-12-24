@@ -1,0 +1,61 @@
+version: 0.1
+title: "Du gabst, o Herr, dein teures Blut"
+default_language: de
+tags:
+  author: "Julius Anton von Poseck, Johann Michael Seiler, Elberfeld (1858)"
+  composer: "Martin Luther (1539), Johann Heinrich Egli (1775)"
+  melody: "Vom Himmel hoch da komm ich her"
+  reference.de-gl: "14"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 211 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8 a4 e4 | a4 d4 g4 e4:m | d4.
+      s8 b4:m fis4:m | a4 d4 a4 e4:m | b4.:m
+      s8 g4 e4:m | fis4:m e4:m d4 e4 | fis4.:m
+      s8 fis4:m g4 | d2 e4:m a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      d'8 cis4 b | cis a b cis | d r8
+      d d4 a | a fis a g | fis r8
+      fis b4 b | a cis d b | a r8
+      d cis4 b | a a g8( fis) e4 | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du gabst, o Herr, Dein teu -- res Blut,
+      Du tru -- gest still der Fein -- de Wut,
+      Be -- frei -- test uns von Sünd’ und Tod
+      Und wur -- dest un -- ser Weg zu Gott.
+  - type: lyrics
+    number: 2
+    content: |
+      Dein Lie -- ben, Herr, ist gren -- zen -- los,
+      Und was Du gibst, so gött -- lich groß!
+      Doch grö -- ßer noch als al -- les ist,
+      Dass Du, Herr, sel -- ber un -- ser bist.
+  - type: lyrics
+    number: 3
+    content: |
+      Und völ -- lig wird das Herz ge -- stillt
+      Und uns -- re Freu -- de ganz er -- füllt,
+      Wenn wir, Herr, Dir ent -- ge -- gen gehn
+      Und in der Herr -- lich -- keit Dich sehn.
+  - type: lyrics
+    number: 4
+    content: |
+      Du bist’s, den uns -- re See -- le liebt,
+      Der Le -- ben uns und al -- les gibt.
+      Drum komm, er -- füll’ das hei -- ße Flehn
+      Und lass uns dort Dein Ant -- litz sehn!

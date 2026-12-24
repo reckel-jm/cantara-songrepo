@@ -1,0 +1,88 @@
+version: 0.1
+title: "Das Feld ist weiß"
+default_language: de
+tags:
+  author: "Bernhard Rostock (1738), Wilhelm Gortzitza (1858)"
+  composer: "unbekannt"
+  reference.de-eg: "513"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 033 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 a2 | d2. b4:m | g4 d4 e4:m b4:m | a2:7 d2 |
+      d2 a2 | d2. b4:m | g4 d4 e4:m b4:m | a2:7 d2 |
+      d2 b4:m d4 | g4 d4 a2 | d4 fis4:m g4 d4 | g2 d2 |
+      fis2:m d4 a4 | e4:m d4 a2 | fis2:m g4 d4 | a2 d2
+  - type: voice
+    number: 1
+    content: |
+      d2 a'4 a | a2. d4 | b a g fis | e2 d |
+      d a'4 a | a2. d4 | b a g fis | e2 d |
+      fis fis4 a | g( fis) e2 | fis4 a g fis | b2 a |
+      fis fis4 a | g( fis) e2 | fis4 a g fis | e2 d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Das Feld ist weiß; vor ih -- rem Schöp -- fer nei -- gen
+      die Äh -- ren sich, ihm Eh -- re zu be -- zei -- gen.
+      Sie ru -- fen: "Kom -- met, lasst die Si -- cheln klin -- gen,
+      ver -- gesst auch nicht, das Lob des Herrn zu sin -- gen!"
+  - type: lyrics
+    number: 2
+    content: |
+      Ein Jahr, All -- güt’ -- ger, lie -- ßest du es wäh -- ren,
+      bis uns ge -- reift die Saat, die uns soll näh -- ren.
+      Nun du sie gi -- best, sam -- meln wir die Ga -- be;
+      von dei -- ner Huld kommt al -- le uns -- re Ha -- be.
+  - type: lyrics
+    number: 3
+    content: |
+      Wenn du, Herr, sprichst dein gött -- li -- ches "Es wer -- de",
+      füllt sich mit rei -- chen Ga -- ben bald die Er -- de.
+      Wenn du dich ab -- kehrst, müs -- sen wir mit Be -- ben
+      in Staub uns wan -- deln, kön -- nen wir nicht le -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Herr, wir sind dein und wol -- len gern er -- tra -- gen
+      im Schweiß des An -- ge -- sichts der Ar -- beit Pla -- gen;
+      nur seg -- ne, Va -- ter, uns -- rer Hän -- de Wer -- ke,
+      schenk uns Ge -- sund -- heit, neu -- e Kraft und Stär -- ke.
+  - type: lyrics
+    number: 5
+    content: |
+      Wir wol -- len kind -- lich zu Gott Hoff -- nung he -- gen
+      und auch den Ar -- men spen -- den von dem Se -- gen;
+      gab er uns we -- nig, uns da -- bei be -- schei -- den,
+      gab er uns reich -- lich, un -- nütz nichts ver -- geu -- den.
+  - type: lyrics
+    number: 6
+    content: |
+      Sein sind die Gü -- ter, wir nur die Ver -- wal -- ter.
+      "Tu Rech -- nung", spricht der Ew -- ge zum Haus -- hal -- ter.
+      Wie rei -- fe Gar -- ben wird nach kur -- zen Ta -- gen
+      der Tod uns mä -- hen und zu Gra -- be tra -- gen.
+  - type: lyrics
+    number: 7
+    content: |
+      Zur Ern -- te reift der Leib. Hilf vom Ver -- der -- ben,
+      lass täg -- lich, Herr, durch Bu -- ße in uns ster -- ben
+      Lust und Be -- gier -- de. Mehr in uns den Glau -- ben,
+      lass nicht den Feind uns Lieb’ und Hoff -- nung rau -- ben.
+  - type: lyrics
+    number: 8
+    content: |
+      Am End nimm, Je -- su, in die Him -- mels -- scheu -- ern
+      auch uns -- re See -- len, Sab -- bat dort zu fei -- ern.
+      Die hier mit Trä -- nen streu -- en ed -- len Sa -- men,
+      wer -- den mit Freu -- den dro -- ben ern -- ten. A -- men.

@@ -1,0 +1,86 @@
+version: 0.1
+title: "Ich weiß nicht, was der Tag mir bringt"
+default_language: de
+tags:
+  author: "Hedwig von Redern"
+  composer: "James McGranahan (1840–1907)"
+  melody: "El Nathan"
+  reference.de-gl: "377"
+  copyright: "Public Domain"
+  source: "freehymns, El Nathan (Public Domain)"
+score:
+  key: d major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | s1 | g4 d2
+      d4 | s2. a4 | s2.
+      a4:7 | d1 | g4 d2
+      d4 | a2. a4:7 | d2.
+      d4 | g1 | s4 d4.
+      s8 d4 | fis4:m a2.:7 | d4
+      d2. | g1 | s4
+      d2. | a1:7 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 | fis4. fis8 g( fis) e( d) | b'4 a a
+      fis | a4. a8 b( a) g( fis) | e2.
+      g4 | fis4. fis8 g( fis) e( d) | b'4 a a
+      fis | a4. a8 b( a) g( e) | d2.
+      d8( d) | d'4 d4. d8 cis b | b4 a4.
+      a8 b( a) | a4 g4. g8 a g | g4
+      fis2 d4 | d' d4. d8 cis b | b4
+      a2 a8 a | cis4. b8 cis4 a | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich weiß nicht, was der Tag mir bringt;
+      doch soll mir drum nicht graun,
+      denn mei -- ne See -- le hat ge -- lernt,
+      Dir, Je -- sus, zu ver -- traun.
+      Und so er -- wart ich froh und still,
+      was, Herr, Dein Wil -- le von mir will.
+      Ge -- wiss, Du führst mich durch die Zeit
+      auf sich -- rem Weg zur Herr -- lich -- keit.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich weiß nicht, was der Tag mir bringt,
+      doch das ist mir be -- wusst:
+      Dein Wort, und was es mir ver -- heißt,
+      bleibt mei -- nes Her -- zens Lust.
+      Und so er -- wart ich froh und still,
+      was, Herr, Dein Wil -- le von mir will.
+      Ge -- wiss, Du führst mich durch die Zeit
+      auf sich -- rem Weg zur Herr -- lich -- keit.
+  - type: lyrics
+    number: 3
+    content: |
+      Ich weiß nicht, was der Tag mir bringt,
+      ob Freu -- de o -- der Harm;
+      ich ruh bei al -- lem wie ein Kind
+      in mei -- nes Va -- ters Arm.
+      Und so er -- wart ich froh und still,
+      was, Herr, Dein Wil -- le von mir will.
+      Ge -- wiss, Du führst mich durch die Zeit
+      auf sich -- rem Weg zur Herr -- lich -- keit.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich weiß nicht, was der Tag mir bringt;
+      viel -- leicht, Herr, bringt er Dich.
+      Ja, Dich, den Kö -- nig, an -- zu -- schaun,
+      da -- zu be -- rei -- te mich!
+      Und so er -- wart ich froh und still,
+      was, Herr, Dein Wil -- le von mir will.
+      Ge -- wiss, Du führst mich durch die Zeit
+      auf sich -- rem Weg zur Herr -- lich -- keit.

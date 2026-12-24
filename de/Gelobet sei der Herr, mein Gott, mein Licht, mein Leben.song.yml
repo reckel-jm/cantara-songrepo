@@ -1,0 +1,98 @@
+version: 0.1
+title: "Gelobet sei der Herr, mein Gott, mein Licht, mein Leben"
+default_language: de
+tags:
+  author: "Johannes Olearius (1665)"
+  composer: "Johann Crüger (1647)"
+  melody: "Nun danket alle Gott"
+  reference.de-eg: "139"
+  reference.de-gl: "484"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 163b (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | c2 d4:m bes4 | f2.
+      f4 | bes4 d4:m g4:m f4 | c2 f2 |
+      f2 | c2 d4:m bes4 | f2.
+      f4 | bes4 d4:m g4:m f4 | c2 f2 |
+      c2 | g2 a2:m | c2.
+      c4 | f4 c4 d4:m g4 | c2.
+      f4 | bes4 f4 g4:m d4 | g2:m
+      f2 | c4 d4:m bes4 c4 | f2
+  - type: voice
+    number: 1
+    content: |
+      c'2 | c4. c8 d4 d | c2 r4
+      a | bes a g f | e2 f |
+      c' | c4. c8 d4 d | c2 r4
+      a | bes a g f | e2 f |
+      g | g4. g8 a4. a8 | g2 r4
+      g | a c c b | c2 r4
+      c | d c bes a | bes2
+      a | g4 f f e | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ge -- lo -- bet sei der Herr,
+      mein Gott, mein Licht, mein Le -- ben,
+      mein Schöp -- fer, der mir hat
+      mein Leib und Seel ge -- ge -- ben,
+      mein Va -- ter, der mich schützt
+      von Mut -- ter -- lei -- be an,
+      der al -- le Au -- gen -- blick
+      viel Guts an mir ge -- tan.
+  - type: lyrics
+    number: 2
+    content: |
+      Ge -- lo -- bet sei der Herr,
+      mein Gott, mein Heil, mein Le -- ben,
+      des Va -- ters liebs -- ter Sohn,
+      der sich für mich ge -- ge -- ben,
+      der mich er -- lö -- set hat
+      mit sei -- nem teu -- ren Blut,
+      der mir im Glau -- ben schenkt
+      das al -- ler -- höchs -- te Gut.
+  - type: lyrics
+    number: 3
+    content: |
+      Ge -- lo -- bet sei der Herr,
+      mein Gott, mein Trost, mein Le -- ben,
+      des Va -- ters wer -- ter Geist,
+      den mir der Sohn ge -- ge -- ben,
+      der mir mein Herz er -- quickt,
+      der mir gibt neu -- e Kraft,
+      der mir in al -- ler Not
+      Rat, Trost und Hil -- fe schafft.
+  - type: lyrics
+    number: 4
+    content: |
+      Ge -- lo -- bet sei der Herr,
+      mein Gott, der e -- wig le -- bet,
+      den al -- les lo -- bet, was
+      in al -- len Lüf -- ten schwe -- bet.
+      Ge -- lo -- bet sei der Herr,
+      des Na -- me hei -- lig heißt,
+      Gott Va -- ter, Gott der Sohn
+      und Gott der wer -- te Geist,
+  - type: lyrics
+    number: 5
+    content: |
+      Dem wir das Hei -- lig jetzt
+      mit Freu -- den las -- sen klin -- gen
+      und mit der En -- gels -- char
+      das Hei -- lig, Hei -- lig sin -- gen,
+      den herz -- lich lobt und preist
+      die gan -- ze Chris -- ten -- heit:
+      Ge -- lo -- bet sei mein Gott
+      in al -- le E -- wig -- keit!

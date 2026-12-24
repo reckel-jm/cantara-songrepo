@@ -1,0 +1,82 @@
+version: 0.1
+title: "Christus, der ist mein Leben"
+default_language: de
+tags:
+  author: "Jena (1608)"
+  composer: "Melchior Vulpius (1609)"
+  reference.de-eg: "516"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 028 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s4 a4 d4 g4 | a2 d4
+      g4 | a4 e4:m d4 a4 | d2.
+      d4 | g4 e4:m a4 d4 | e2 a4
+      d4 | a4 b4:m g4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis4 e fis g | a2 fis4
+      b | a g fis e | fis2.
+      a4 | b b cis d | b2 a4
+      fis | e d d cis | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Chris -- tus, der ist mein Le -- ben,
+      Ster -- ben ist mein Ge -- winn;
+      dem tu ich mich er -- ge -- ben,
+      mit Fried fahr ich da -- hin.
+  - type: lyrics
+    number: 2
+    content: |
+      Mit Freud fahr ich von dan -- nen
+      zu Christ, dem Bru -- der mein,
+      auf dass ich zu ihm kom -- me
+      und e -- wig bei ihm sei.
+  - type: lyrics
+    number: 3
+    content: |
+      Ich hab nun ü -- ber -- wun -- den
+      Kreuz, Lei -- den, Angst und Not;
+      durch sei -- ne heil -- gen Wun -- den
+      bin ich ver -- söhnt mit Gott.
+  - type: lyrics
+    number: 4
+    content: |
+      Wenn mei -- ne Kräf -- te bre -- chen,
+      mein A -- tem geht schwer aus
+      und kann kein Wort mehr spre -- chen:
+      Herr, nimm mein Seuf -- zen auf!
+  - type: lyrics
+    number: 5
+    content: |
+      Wenn mein Herz und Ge -- dan -- ken
+      zer -- gehn als wie ein Licht,
+      das hin und her tut wan -- ken,
+      wenn ihm die Flamm ge -- bricht:
+  - type: lyrics
+    number: 6
+    content: |
+      Als -- dann fein sanft und stil -- le
+      lass mich, Herr, schla -- fen ein
+      nach dei -- nem Rat und Wil -- len,
+      wann kommt mein Stün -- de -- lein.
+  - type: lyrics
+    number: 7
+    content: |
+      An dir lass gleich den Re -- ben
+      mich blei -- ben al -- le -- zeit
+      und e -- wig bei dir le -- ben
+      in Him -- mels -- wonn und Freud.

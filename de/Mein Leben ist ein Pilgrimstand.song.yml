@@ -1,0 +1,119 @@
+version: 0.1
+title: "Mein Leben ist ein Pilgrimstand"
+default_language: de
+tags:
+  author: "Friedrich Adolf Lampe (1719)"
+  composer: "Pierre Davantés (1562)"
+  melody: "Wie lieblich schön, Herr Zebaoth"
+  reference.de-gl: "111"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 227 (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es2 | s4 as4 es4 f4:m c2:m bes2 | es2
+      c2.:m as4 bes4 c4:m | g2:m as2 c2:m
+      es2 | as4 es4 bes2 f4:m es4 bes2 | es2
+      es2 c4:m f4:m g2:m | c2:m bes4 f4 bes2
+      c2:m | s4 f4:m g2:m c2:m bes4 f4 | bes2
+      c2:m g4:m as4 es2 | g2:m as4 es4 as2 es2 |
+      g2:m es4 f4:m c1:m | bes2 f2:m es2
+      es2 | c4:m bes4 f4:m as4 es2 bes2 | es1
+  - type: voice
+    number: 1
+    content: |
+      es2 | bes'4 as g f es2 f | g
+      g c4 c bes g | bes2 as g
+      bes | as4 g f bes as g f2 | es
+      es g4 as bes2 | c bes4 a bes2
+      es, | g4 as bes2 c bes4 a | bes2
+      es d4 c bes2 | g as4 bes c2 bes |
+      bes bes4 as g2 c | bes as g
+      es | g4 bes f as g2 f | es1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mein Le -- ben ist ein Pil -- grim -- stand;
+      Ich rei -- se nach dem Va -- ter -- land,
+      Zu Dir, zu mei -- nem Je -- sus dro -- ben.
+      Du mach -- test mir die Stätt’ be -- reit,
+      Wo ich, nach al -- lem Kampf und Leid,
+      Stets ru -- hen soll und Dich, Herr, lo -- ben.
+      Mein Le -- ben ist ein Pil -- grim -- stand,
+      Ich rei -- se nach dem Va -- ter -- land.
+  - type: lyrics
+    number: 2
+    content: |
+      So schnell ich Land und Sand ver -- lass,
+      so schnell läuft auch mein Stun -- den -- glas,
+      und was vor -- bei ist, kommt nicht wie -- der.
+      Ich ei -- le zu der E -- wig -- keit:
+      Herr Je -- su, mach mich nur be -- reit,
+      er -- öff -- ne mei -- ne Au -- gen -- li -- der,
+      dass ich, was zeit -- lich ist, ver -- acht’,
+      und nur nach dem, was e -- wig, tracht’!
+  - type: lyrics
+    number: 3
+    content: |
+      Kein Rei -- sen ist ohn Un -- ge -- mach;
+      der Le -- bens -- weg hat auch sein Ach.
+      Man wan -- delt nicht auf wei -- chen Ro -- sen;
+      der Steg ist eng, der Fein -- de viel,
+      die mich ab -- drän -- gen von dem Ziel;
+      ich muss mich oft an Dor -- nen sto -- ßen;
+      ich muss durch dür -- re Wüs -- ten gehn
+      und kann selbst kei -- nen Aus -- weg sehn.
+  - type: lyrics
+    number: 4
+    content: |
+      Der Son -- ne Glanz mir oft ge -- bricht,
+      der Son -- ne, die mit Gna -- den -- licht
+      in un -- ver -- fälsch -- te Her -- zen strah -- let;
+      Wind, Re -- gen stür -- men auf mich zu,
+      mein mat -- ter Geist findt nir -- gends Ruh;
+      doch al -- le Müh ist schon be -- zah -- let,
+      wenn ich die güld -- ne Him -- mels -- tür
+      mir stell in Glaub und Hoff -- nung für.
+  - type: lyrics
+    number: 5
+    content: |
+      Is -- ra -- els Hü -- ter, Je -- su Christ,
+      der du ein Pil -- grim wor -- den bist,
+      da du mein Fleisch hast an -- ge -- nom -- men,
+      zeig mir im Wor -- te dei -- ne Tritt,
+      lass mich bei ei -- nem je -- den Schritt
+      zu dei -- nem Heil stets nä -- her kom -- men.
+      Mein Le -- ben flieht; ach ei -- le du
+      mit dei -- ner Gnad und Hilf her -- zu.
+  - type: lyrics
+    number: 6
+    content: |
+      Durch Dei -- nen Geist, o Herr, mich leit’,
+      Gib mir im Kampf Be -- stän -- dig -- keit,
+      Vor Strau -- cheln mei -- nen Fuß be -- schüt -- ze.
+      Ich kann ja nichts hier o -- hne Dich,
+      Drum stär -- ke und be -- wah -- re mich,
+      Sei mir ein Schirm in Trüb -- sals -- hit -- ze.
+      Lass Dei -- nen sü -- ßen Gna -- den -- schein
+      Mich auf dem ö -- den Pfad er -- freun.
+  - type: lyrics
+    number: 7
+    content: |
+      Bin ich in die -- sem frem -- den Land
+      Der blin -- den Welt auch un -- be -- kannt,
+      O Trost! Du bist es, der mich ken -- net.
+      Ich eil’ zu Dir, um mit der Schar
+      Der Heil’ -- gen Dich dort im -- mer -- dar
+      Zu prei -- sen– dort, wo nichts uns tren -- net.
+      Mein Je -- sus, komm, o bleib’ nicht lang!
+      In die -- ser Frem -- de ist mir bang.

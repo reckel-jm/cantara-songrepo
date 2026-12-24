@@ -1,0 +1,79 @@
+version: 0.1
+title: "Herr, dein Wort ist Geist und Leben"
+default_language: de
+tags:
+  author: "Rudolf Brockhaus (1908)"
+  composer: "Philipp Nicolai (1599)"
+  melody: "Wachet auf, ruft uns die Stimme"
+  reference.de-gl: "147"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 214 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2 |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2.
+      c4 | g2. d4:m c4 g4 c2 | s4
+      c4 g2. f4 c4 g4 | a2:m
+      d4:m c4 f2 c2 |
+      c2 f4 d4:m a2:m
+      f4 c4 | g2 c2
+      e2:m a4:m e4:m | f4 c4 f4 g4 c1
+  - type: voice
+    number: 1
+    content: |
+      c2 e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 |
+      c e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 r4
+      g' | g2. f4 e d c2 | r4
+      g' g2. f4 e d | c2
+      d4 e f2 e |
+      g a4 b c2
+      c4 e | d2 c
+      g c4 g | a e f d c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, Dein Wort ist Geist und Le -- ben,
+      zum Licht und Hei -- le uns ge -- ge -- ben,
+      wie ha -- ben wir’s so oft ver -- spürt!
+      Bist auch heu -- te uns be -- geg -- net,
+      hast mild und gnä -- dig -- lich ge -- seg -- net,
+      auf grü -- ne Au -- en uns ge -- führt.
+      Du schließt Dein Wort uns auf,
+      stärkst uns im Pil -- ger -- lauf,
+      Bis zum Zie -- le,
+      zu je -- der Frist.
+      Wie se -- lig ist,
+      dass Du selbst un -- ser Hir -- te bist!
+  - type: lyrics
+    number: 2
+    content: |
+      Als die Schäf -- lein Dei -- ner Her -- de,
+      die Du er -- kauft von die -- ser Er -- de,
+      sind wir nun Dein in E -- wig -- keit.
+      Lass das Wort aus Dei -- nem Mun -- de,
+      das neu Du gabst in die -- ser Stun -- de,
+      auch mit uns ge -- hen durch die Zeit!
+      Herr, lehr’ uns wa -- chend stehn,
+      und war -- tend auf Dich sehn,
+      treu im Klei -- nen!
+      Bald ru -- hen wir,
+      o Herr, bei Dir,
+      und prei -- sen dann Dich für und für.

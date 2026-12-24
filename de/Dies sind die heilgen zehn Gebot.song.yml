@@ -1,0 +1,131 @@
+version: 0.1
+title: "Dies sind die heilgen zehn Gebot"
+default_language: de
+tags:
+  author: "Martin Luther (1524)"
+  composer: "13. Jahrhundert Erfurt (1527)"
+  melody: "In Gottes Namen fahren wir"
+  reference.de-eg: "231"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 120 (CC BY 4.0)"
+score:
+  key: g mixolydian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g8 e4:m c4 | g4 c4 f4 d4:m | c4.
+      s8 d4:m g4 | a4:m e4:m f4 d4:m | c4.
+      s8 d4:m g4 | a4:m c4 f4 c4 | f4.
+      s8 f4 d4:m | c2 bes4 c4 | g4:m
+      f4 g4 c4 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'8 g4 g | g g a b | c r8
+      c d4 d | c g a b | c r8
+      c d4 d | c g a g | f r8
+      f a4 b | c~ c bes g | bes
+      a g g | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dies sind die heil -- gen Zehn Ge -- bot,
+      die uns gab un -- ser Her -- re Gott
+      durch Mo -- se, sei -- nen Die -- ner treu,
+      hoch auf dem Berg Si -- na -- i.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich bin al -- lein dein Gott, der Herr,
+      kein Göt -- ter sollst du ha -- ben mehr;
+      du sollst mir ganz ver -- trau -- en dich,
+      von Her -- zens -- grund lie -- ben mich.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 3
+    content: |
+      Du sollst nicht brau -- chen zu Un -- ehrn
+      den Na -- men Got -- tes, dei -- nes Herrn;
+      du sollst nicht prei -- sen recht noch gut,
+      ohn was Gott selbst red’t und tut.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 4
+    content: |
+      Du sollst heil -- gen den sieb -- ten Tag,
+      dass du und dein Haus ru -- hen mag;
+      du sollst von deim Tun las -- sen ab,
+      dass Gott sein Werk in dir hab.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 5
+    content: |
+      Du sollst ehrn und ge -- hor -- sam sein
+      dem Va -- ter und der Mut -- ter dein
+      und wo dein Hand ihn’ die -- nen kann;
+      so wirst du langs Le -- ben han.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 6
+    content: |
+      Du sollst nicht tö -- ten zor -- nig -- lich,
+      nicht has -- sen noch selbst rä -- chen dich,
+      Ge -- duld ha -- ben und sanf -- ten Mut
+      und auch dem Feind tun das Gut.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 7
+    content: |
+      Dein Eh’ sollst du be -- wah -- ren rein,
+      dass auch dein Herz kein’ an -- dern mein,
+      und hal -- ten keusch das Le -- ben dein
+      mit Zucht und Mä -- ßig -- keit fein.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 8
+    content: |
+      Du sollst nicht steh -- len Geld noch Gut,
+      nicht wu -- chern je -- mands Schweiß und Blut;
+      du sollst auf -- tun dein mil -- de Hand
+      den Ar -- men in dei -- nem Land.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 9
+    content: |
+      Du sollst kein fal -- scher Zeu -- ge sein,
+      nicht lü -- gen auf den Nächs -- ten dein;
+      sein Un -- schuld sollst auch ret -- ten du
+      und sei -- ne Schand de -- cken zu.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 10
+    content: |
+      Du sollst deins Nächs -- ten Weib und Haus
+      be -- geh -- ren nicht, noch et -- was draus;
+      du sollst ihm wün -- schen al -- les Gut,
+      wie dir dein Herz sel -- ber tut.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 11
+    content: |
+      All die Ge -- bot uns ge -- ben sind,
+      dass du dein Sünd, o Men -- schen -- kind,
+      er -- ken -- nen sollst und ler -- nen wohl,
+      wie man vor Gott le -- ben soll.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 12
+    content: |
+      Das helf uns der Herr Je -- sus Christ,
+      der un -- ser Mitt -- ler wor -- den ist;
+      es ist mit un -- serm Tun ver -- lorn,
+      ver -- die -- nen doch ei -- tel Zorn.
+      Ky -- ri -- e -- leis.

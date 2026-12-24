@@ -1,0 +1,155 @@
+version: 0.1
+title: "Ich weiß, mein Gott, dass all mein Tun"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "bei Johann Hermann Schein (1627)"
+  reference.de-eg: "497"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 093 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4 | s4 d4:7 g4 c4 | f4 d4:m c4
+      a4:m | d2 g4 c4 | f4 g4 c4
+      a4:m | d4 c4 g4 c4 | d2 g4
+      g4 | a4:m e4:m f4 c4 | f4 g4:7 c4
+      g4 | c4 f4 c4:7 f4 | c4 g4:7 c4
+  - type: voice
+    number: 1
+    content: |
+      c'4 | c c b g | a b c
+      c | d d b g | a b c
+      c | d c b c | a2 g4
+      g | c b a g | a g8( f) e4
+      d | e f g f | e( d) c \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich weiß, mein Gott, dass all mein Tun
+      und Werk in dei -- nem Wil -- len ruhn,
+      von dir kommt Glück und Se -- gen;
+      was du re -- gierst, das geht und steht
+      auf rech -- ten, gu -- ten We -- gen.
+  - type: lyrics
+    number: 2
+    content: |
+      Es steht in kei -- nes Men -- schen Macht,
+      dass sein Rat werd ins Werk ge -- bracht
+      und sei -- nes Gangs sich freu -- e;
+      des Höchs -- ten Rat, der machts al -- lein,
+      dass Men -- schen -- rat ge -- dei -- he.
+  - type: lyrics
+    number: 3
+    content: |
+      Oft denkt ein Mensch in sei -- nem Mut,
+      dies o -- der je -- nes sei ihm gut,
+      und ist doch weit ge -- feh -- let;
+      oft sieht er auch für schäd -- lich an,
+      was Gott selbst hat er -- wäh -- let.
+  - type: lyrics
+    number: 4
+    content: |
+      Es fängt so man -- cher wei -- se Mann
+      ein gu -- tes Werk zwar fröh -- lich an
+      und bringts doch nicht zum Stan -- de;
+      er baut ein Schloss und fes -- tes Haus,
+      doch nur auf lau -- term San -- de.
+  - type: lyrics
+    number: 5
+    content: |
+      Ver -- lei -- he mir das e -- dle Licht,
+      das sich von dei -- nem An -- ge -- sicht
+      in from -- me See -- len stre -- cket
+      und da der rech -- ten Weis -- heit Kraft
+      durch dei -- ne Kraft er -- we -- cket.
+  - type: lyrics
+    number: 6
+    content: |
+      Gib mir Ver -- stand aus dei -- ner Höh,
+      auf dass ich ja nicht ruh und steh
+      auf mei -- nem eig -- nen Wil -- len;
+      sei du mein Freund und treu -- er Rat,
+      was recht ist, zu er -- fül -- len.
+  - type: lyrics
+    number: 7
+    content: |
+      Prüf al -- les wohl, und was mir gut,
+      das gib mir ein; was Fleisch und Blut
+      er -- wäh -- let, das ver -- weh -- re.
+      Der höchs -- te Zweck, das bes -- te Teil
+      sei dei -- ne Lieb und Eh -- re.
+  - type: lyrics
+    number: 8
+    content: |
+      Was dir ge -- fällt, das lass auch mir,
+      o mei -- ner See -- len Sonn und Zier,
+      ge -- fal -- len und be -- lie -- ben;
+      was dir zu -- wi -- der, lass mich nicht
+      in Werk und Tat ver -- ü -- ben.
+  - type: lyrics
+    number: 9
+    content: |
+      Ists Werk von dir, so hilf zu Glück;
+      ists Men -- schen -- tun, so treib zu -- rück
+      und änd -- re mei -- ne Sin -- nen.
+      Was du nicht wirkst, das pflegt von selbst
+      in kur -- zem zu zer -- rin -- nen.
+  - type: lyrics
+    number: 10
+    content: |
+      Tritt du zu mir und ma -- che leicht,
+      was mir sonst fast un -- mög -- lich deucht,
+      und bring zum gu -- ten En -- de,
+      was du selbst an -- ge -- fan -- gen hast
+      durch Weis -- heit dei -- ner Hän -- de.
+  - type: lyrics
+    number: 11
+    content: |
+      Ist ja der An -- fang et -- was schwer
+      und muss ich auch ins tie -- fe Meer
+      der bit -- tern Sor -- gen tre -- ten,
+      so treib mich nur, ohn Un -- ter -- lass
+      zu seuf -- zen und zu be -- ten.
+  - type: lyrics
+    number: 12
+    content: |
+      Wer flei -- ßig be -- tet und dir traut,
+      wird al -- les, da -- vor sonst ihm graut,
+      mit tap -- ferm Mut be -- zwin -- gen;
+      sein Sor -- gen -- stein wird in der Eil
+      in tau -- send Stü -- cke sprin -- gen.
+  - type: lyrics
+    number: 13
+    content: |
+      Der Weg zum Gu -- ten ist gar wild,
+      mit Dorn und He -- cken aus -- ge -- füllt;
+      doch wer ihn freu -- dig ge -- het,
+      kommt end -- lich, Herr, durch dei -- nen Geist,
+      wo Freud und Won -- ne ste -- het.
+  - type: lyrics
+    number: 14
+    content: |
+      Du bist mein Va -- ter, ich dein Kind;
+      was ich bei mir nicht hab noch find,
+      hast du zu al -- ler Gnü -- ge.
+      So hilf nur, dass ich mei -- nen Stand
+      wohl halt und herr -- lich sie -- ge.
+  - type: lyrics
+    number: 15
+    content: |
+      Dein soll sein al -- ler Ruhm und Ehr;
+      ich will dein Tun je mehr und mehr
+      aus hoch er -- freu -- ter See -- len
+      vor dei -- nem Volk und al -- ler Welt,
+      so -- lang ich leb, er -- zäh -- len.

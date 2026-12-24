@@ -1,0 +1,89 @@
+version: 0.1
+title: "Wohl einem Haus, da Jesus Christ"
+default_language: de
+tags:
+  author: "Christoph Karl Ludwig von Pfeil"
+  composer: "Wittenberg (1533)"
+  melody: "Wo Gott zum Haus nicht gibt sein Gunst"
+  reference.de-gl: "415"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 238 (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es2 bes2 | es4 f4:m c4:m f4:m | bes4.
+      s8 es4 g4:m | as4 bes4 es4 bes4 | es4.
+      s8 c4:m as4 | c4:m g4:m as4 f4:m | es4.
+      s8 g4:m as4 | es4 c4:m bes2 | es1
+  - type: voice
+    number: 1
+    content: |
+      es2 bes'4 bes | g f g as | bes r8
+      bes g4 bes | as bes g f | es r8
+      bes' c4 c | g bes as as | g r8
+      es' d4 c | bes c bes8( g) f4 | es1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wohl ei -- nem Haus, da Je -- sus Christ
+      al -- lein das Ein und Al -- les ist.
+      Ja, wenn Er nicht dar -- in -- nen war,
+      wie e -- lend wärs, wie arm und leer.
+  - type: lyrics
+    number: 2
+    content: |
+      Wohl, wenn sich Mann und Frau und Kind
+      in ei -- nem Glau -- bens -- sinn ver -- bindt,
+      zu die -- nen ih -- rem Herrn und Gott
+      nach Sei -- nem Wil -- len und Ge -- bot.
+  - type: lyrics
+    number: 3
+    content: |
+      Wohl, wenn ein sol -- ches Haus der Welt
+      ein Vor -- bild vor die Au -- gen stellt,
+      dass o -- hne Got -- tes -- dienst im Geist
+      das äuß -- re Werk nichts ist und heißt.
+  - type: lyrics
+    number: 4
+    content: |
+      Wohl, wenn das Räuch -- werk im Ge -- bet
+      be -- stän -- dig in die Hö -- he geht,
+      und man nichts trei -- bet fort und fort
+      als Got -- tes Werk, als Got -- tes Wort.
+  - type: lyrics
+    number: 5
+    content: |
+      Wohl, wenn im äu -- ßer -- li -- chen Stand
+      mit flei -- ßi -- ger, ge -- schick -- ter Hand
+      ein jeg -- li -- cher nach sei -- ner Art,
+      was ihm ver -- traut ist, treu be -- wahrt.
+  - type: lyrics
+    number: 6
+    content: |
+      Wohl, wenn die El -- tern gläu -- big sind,
+      und wenn sie Kind und Kin -- des -- kind
+      ver -- säu -- men nicht am ew -- gen Glück;
+      dann blei -- bet ih -- rer kein’s zu -- rück.
+  - type: lyrics
+    number: 7
+    content: |
+      Wohl sol -- chem Haus! denn es ge -- deiht:
+      die El -- tern wer -- den hoch -- er -- freut,
+      und ih -- ren Kin -- dern sieht mans an,
+      wie Gott die Sei -- nen seg -- nen kann.
+  - type: lyrics
+    number: 8
+    content: |
+      So mach ich denn zu die -- ser Stund
+      samt mei -- nem Hau -- se die -- sen Bund:
+      Wenn al -- les Volk vom Herrn ab -- wich,
+      doch die -- nen wir Ihm e -- wig -- lich.

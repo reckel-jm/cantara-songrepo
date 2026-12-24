@@ -1,0 +1,90 @@
+version: 0.1
+title: "In dich hab ich gehoffet, Herr"
+default_language: de
+tags:
+  author: "Adam Reißner (1533)"
+  composer: "15. Jahrhundert Straßburg (1560)"
+  reference.de-eg: "275"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 118 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8:m g4 d4:m | a4:m g4 f4 c4 | d4.:m
+      s8 f4 d4:m | c4 d2:m e4:m | a4.:m
+      s8 d4:m g4 | a4:m f4 c4 d4:m | e4.:m
+      s8 g4 d4:m | a4:m g4 f4 c4 | g4.:7
+      s8 a4:m g4 | f4 c4 d4:m a4 | d1:m
+  - type: voice
+    number: 1
+    content: |
+      d8 d4 a' | e g f e | d r8
+      d a'4 b | c b a g | a r8
+      a d4 b | c a g( f) | e r8
+      e d4 a' | e g f e | d r8
+      d c4 d | f g f( e) | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      In dich hab ich ge -- hof -- fet, Herr;
+      hilf, dass ich nicht zu -- schan -- den wird
+      noch e -- wig -- lich zu Spot -- te.
+      Das bitt ich dich: Er -- hal -- te mich
+      in dei -- ner Treu, mein Got -- te.
+  - type: lyrics
+    number: 2
+    content: |
+      Dein gnä -- dig Ohr neig her zu mir,
+      er -- hör mein Bitt, tu dich her -- für,
+      eil, bald mich zu er -- ret -- ten.
+      In Angst und Weh ich lieg und steh;
+      hilf mir in mei -- nen Nö -- ten.
+  - type: lyrics
+    number: 3
+    content: |
+      Mein Gott und Schir -- mer, steh mir bei;
+      sei mir ein Burg, da -- rin ich frei
+      und rit -- ter -- lich mög strei -- ten,
+      ob mich gar sehr der Fein -- de Heer
+      an -- ficht auf bei -- den Sei -- ten.
+  - type: lyrics
+    number: 4
+    content: |
+      Du bist mein Stärk, mein Fels, mein Hort,
+      mein Schild, mein Kraft- sagt mir dein Wort-,
+      mein Hilf, mein Heil, mein Le -- ben,
+      mein star -- ker Gott in al -- ler Not;
+      wer mag mir wi -- der -- stre -- ben?
+  - type: lyrics
+    number: 5
+    content: |
+      Mir hat die Welt trüg -- lich ge -- richt’
+      mit Lü -- gen und fal -- schem Ge -- dicht
+      viel Netz und heim -- lich Stri -- cke;
+      Herr, nimm mein wahr in die -- ser G’fahr,
+      b’hüt mich vor fal -- scher Tü -- cke.
+  - type: lyrics
+    number: 6
+    content: |
+      Herr, mei -- nen Geist be -- fehl ich dir;
+      mein Gott, mein Gott, weich nicht von mir,
+      nimm mich in dei -- ne Hän -- de.
+      O wah -- rer Gott, aus al -- ler Not
+      hilf mir am letz -- ten En -- de.
+  - type: lyrics
+    number: 7
+    content: |
+      Preis, Eh -- re, Ruhm und Herr -- lich -- keit
+      sei Va -- ter, Sohn und Geist be -- reit’,
+      Lob sei -- nem heil -- gen Na -- men.
+      Die gött -- lich Kraft mach uns sieg -- haft
+      durch Je -- sus Chris -- tus. A -- men.

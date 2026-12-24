@@ -1,0 +1,100 @@
+version: 0.1
+title: "Ein lieblich Los ist uns gefallen"
+default_language: de
+tags:
+  author: "Philipp Spitta (1833)"
+  composer: "Georg Neumark (1641), Johann Sebastian Bach (1724)"
+  melody: "Wer nur den lieben Gott läßt walten"
+  reference.de-gl: "241"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 224 (CC BY 4.0)"
+score:
+  key: g dorian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m d4 | g2:m d4:m es2 c4:m | d2.
+      bes4 f4 c4 | d2:m g4:m c2 d4 | g2.:m
+      g2:m d4 | g2:m d4:m es2 c4:m | d2.
+      bes4 f4 c4 | d2:m g4:m c2 d4 | g2.:m
+      d4 g4:m f4 | bes2 d4:m c2:m f4 | bes2.
+      g4:m c2:m | d2 g4:m c2 d4 | g2.:m
+  - type: voice
+    number: 1
+    content: |
+      d4 g a | bes2 a4 g2 a4 | fis d r4
+      f f e | d2 g4 g2 fis4 | g2 r4
+      d g a | bes2 a4 g2 a4 | fis d r4
+      f f e | d2 g4 g2 fis4 | g2 r4
+      a bes c | d2 d4 c2 c4 | bes2.
+      bes4 a g | fis2 g4 g2 fis4 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ein lieb -- lich Los ist uns ge -- fal -- len,
+      ein schö -- nes Erb -- teil uns be -- schert;
+      lasst Lob und Preis dem Herrn er -- schal -- len,
+      Er ist es wert, dass man Ihn ehrt;
+      aus Gna -- den hat Er uns er -- wählt
+      und uns zu Sei -- nem Volk ge -- zählt.
+  - type: lyrics
+    number: 2
+    content: |
+      Er hat sich un -- ser an -- ge -- nom -- men,
+      Ihn jam -- mert un -- ser gar zu sehr.
+      Weil wir zu Ihm nicht konn -- ten kom -- men,
+      kam Er zu uns von o -- ben her;
+      es war die wun -- der -- volls -- te Lieb’,
+      die Ihn zu uns ins E -- lend trieb.
+  - type: lyrics
+    number: 3
+    content: |
+      Er sah an uns nichts Eh -- ren -- wer -- tes,
+      nicht Tu -- gend und nicht Wür -- dig -- keit,
+      nein, nur Ent -- stell -- tes und Ver -- kehr -- tes,
+      nur Sün -- de, Krank -- heit, Schmach und Leid
+      und kei -- nen, der in sol -- cher Not
+      uns Hil -- fe und Er -- lö -- sung bot.
+  - type: lyrics
+    number: 4
+    content: |
+      Da nahm der Lei -- den un -- sers Fal -- les
+      Er selbst, der Herr, Sich hilf -- reich an,
+      gab selbst Sich uns und da -- mit al -- les,
+      was sich ein Herz nur wün -- schen kann,
+      die Kinds -- chaft und das Kin -- des -- teil,
+      im ew’ -- gen Le -- ben ew’ -- ges Heil.
+  - type: lyrics
+    number: 5
+    content: |
+      O Herr, wir sind viel zu ge -- rin -- ge
+      der Gü -- te, die Du uns ge -- tan;
+      wir stehn und schau -- en sol -- che Din -- ge
+      be -- schämt und mit Er -- stau -- nen an.
+      Die Lie -- be, die mit Gna -- de krönt,
+      hat e -- wig uns mit Gott ver -- söhnt.
+  - type: lyrics
+    number: 6
+    content: |
+      Wir hof -- fen nichts als lau -- ter Gu -- tes
+      aus Dei -- ner rei -- chen Lie -- bes -- hand
+      und ge -- hen nun ge -- tros -- ten Mu -- tes
+      durch die -- ses trü -- be Ne -- bel -- land,
+      als Kin -- der hier, als Er -- ben einst
+      dort, wo Du uns mit Dir ver -- einst.
+  - type: lyrics
+    number: 7
+    content: |
+      Solch’ lieb -- lich’ Los ist uns ge -- fal -- len,
+      solch’ schö -- nes Erb -- teil uns be -- schert.
+      Ach, teil es aus den Men -- schen al -- len,
+      was dein Er -- bar -- men uns ge -- währt
+      und füh -- re sie mit uns zu -- gleich
+      voll Huld in dei -- nes Va -- ters Reich!

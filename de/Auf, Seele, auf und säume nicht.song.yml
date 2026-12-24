@@ -1,0 +1,244 @@
+version: 0.1
+title: "Auf, Seele, auf und säume nicht"
+default_language: de
+tags:
+  author: "Michael Müller (1700)"
+  composer: "Nikolaus Herman (1554)"
+  melody: "Lobt Gott, ihr Christen, alle gleich"
+  reference.de-eg: "73"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 114 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | c2 f2 | bes4 c4:7 f4
+      c4 | f4 c4 f4 g4:7 | c2.
+      f4 | c4:7 f4 c4 d4:m | c4:7 f4 c4
+      f4 | bes4 f4 bes4 c4:7 | d2:m a4:m
+      d4:m | g4:m f4 bes4 c4:7 | f2.
+  - type: voice
+    number: 1
+    content: |
+      f4 | c' c c c | d c8( bes) a4
+      g | a c d d | c2.
+      c4 | c c c a | c8( bes) a4 g
+      c | bes a g g | f( a c)
+      a | bes a g g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Auf, See -- le, auf und säu -- me nicht!
+      Es bricht das Licht her -- für.
+      Der Wun -- ders -- tern gibt dir Be -- richt,
+      der Held sei vor der Tür,
+      der Held sei vor der Tür.
+  - type: lyrics
+    number: 2
+    content: |
+      Geh weg aus dei -- nem Va -- ter -- land
+      zu su -- chen sol -- chen Herrn
+      lass dei -- ne Au -- gen sein ge -- wandt
+      auf die -- sen Mor -- gens -- tern,
+      auf die -- sen Mor -- gens -- tern.
+  - type: lyrics
+    number: 3
+    content: |
+      Gib acht auf die -- sen hel -- len Schein,
+      der dir auf -- gan -- gen ist!
+      Er füh -- ret dich zum Kin -- de -- lein,
+      das hei -- ßet Je -- sus Christ,
+      das hei -- ßet Je -- sus Christ.
+  - type: lyrics
+    number: 4
+    content: |
+      Er ist der Held aus Da -- vids Stamm,
+      die teu -- re Sa -- rons- -- Blum,
+      das rech -- te ech -- te Got -- tes -- lamm,
+      Is -- ra -- els Preis und Ruhm,
+      Is -- ra -- els Preis und Ruhm
+  - type: lyrics
+    number: 5
+    content: |
+      Drum hö -- re, mer -- ke, sei be -- reit,
+      ver -- lass des Va -- ters Haus,
+      die Freund -- schaft, dei -- ne Ei -- gen -- heit,
+      geh von dir selbs -- ten aus,
+      geh von dir selbs -- ten aus.
+  - type: lyrics
+    number: 6
+    content: |
+      Und ma -- che dich be -- hän -- de auf,
+      be -- freit von al -- ler Last,
+      und lass nicht ab von dei -- nem Lauf,
+      bis du dies Kind -- lein hast,
+      bis du dies Kind -- lein hast.
+  - type: lyrics
+    number: 7
+    content: |
+      Du, du bist selbst das Beth -- le -- hem,
+      die rech -- te Da -- vids- -- Stadt,
+      wenn er dein Her -- ze macht be -- quem
+      zu sol -- cher gro -- ßen Gnad’.
+      Zu sol -- cher gro -- ßen Gnad’.
+  - type: lyrics
+    number: 8
+    content: |
+      Da fin -- dest du das Le -- bens -- brot,
+      das dich er -- la -- ben kann,
+      für dei -- ner See -- len Hun -- gers -- not
+      das al -- ler -- bes -- te Man.
+      Das al -- ler -- bes -- te Man.
+  - type: lyrics
+    number: 9
+    content: |
+      Nimm wahr, mein Herz, doch dei -- ner Sach’,
+      ob gingst du ganz al -- lein
+      und for -- sche wei -- ter flei -- ßig nach
+      und such das Kin -- de -- lein,
+      und such das Kin -- de -- lein.
+  - type: lyrics
+    number: 10
+    content: |
+      Halt dich im Glau -- ben an das Wort,
+      das fest ist und ge -- wiss,
+      das füh -- ret dich zum Lich -- te fort
+      aus al -- ler Fins -- ter -- nis,
+      aus al -- ler Fins -- ter -- nis.
+  - type: lyrics
+    number: 11
+    content: |
+      In sol -- chem Lich -- te sie -- het man
+      das wah -- re Licht al -- lein.
+      Ein ar -- mes Men -- schen -- kind das kann
+      nur da -- von Zeu -- ge sein,
+      nur da -- von Zeu -- ge sein.
+  - type: lyrics
+    number: 12
+    content: |
+      Jo -- han -- nes selbst, der’s treu -- lich meint,
+      der zeu -- get ja von sich,
+      dass er sei nur des Bräut’ -- gams Freund,
+      zu sol -- chen na -- he dich,
+      zu sol -- chen na -- he dich.
+  - type: lyrics
+    number: 13
+    content: |
+      Er -- sin -- ke du vor sei -- nem Glanz
+      in tiefs -- te De -- mut ein
+      und lass dein Herz er -- leuch -- ten ganz
+      von sol -- chem Freu -- den -- schein,
+      von sol -- chem Freu -- den -- schein.
+  - type: lyrics
+    number: 14
+    content: |
+      Gib dich ihm selbst zum Op -- fer dar
+      mit Geis -- te, Leib und Seel’
+      und sin -- ge mit der En -- gel Schar:
+      hier ist Im -- ma -- nu -- el,
+      hier ist Im -- ma -- nu -- el.
+  - type: lyrics
+    number: 15
+    content: |
+      O wun -- der -- ba -- re Sü -- ßig -- keit,
+      die die -- ser An -- blick gibt
+      dem, des -- sen Herz da -- zu be -- reit
+      und die -- ses Kind -- lein liebt,
+      und die -- ses Kind -- lein liebt.
+  - type: lyrics
+    number: 16
+    content: |
+      Die En -- gel in des Him -- mels Saal,
+      die freu -- en sich da -- rob,
+      die Kin -- der Got -- tes all -- zu -- mal,
+      die brin -- gen hier ihr Lob,
+      die brin -- gen hier ihr Lob.
+  - type: lyrics
+    number: 17
+    content: |
+      So sieh und schmeck, wie süß die Lust,
+      die hier ver -- bor -- gen liegt
+      in dei -- nes Je -- su Lie -- bes -- brust,
+      die al -- les Leid be -- siegt,
+      die al -- les Leid be -- siegt.
+  - type: lyrics
+    number: 18
+    content: |
+      Ge -- nie -- ße hier das En -- gelb -- rot,
+      die sü -- ße Him -- mels -- kost
+      und lo -- be herz -- lich dei -- nen Gott
+      bei die -- sem Nekt -- ar -- most,
+      bei die -- sem Nekt -- ar -- most.
+  - type: lyrics
+    number: 19
+    content: |
+      Hier ist das Ziel, hier ist der Ort,
+      wo man zum Le -- ben geht.
+      Hier ist des Pa -- ra -- die -- ses Pfort,
+      die wie -- der of -- fen steht,
+      die wie -- der of -- fen steht.
+  - type: lyrics
+    number: 20
+    content: |
+      Hier fal -- len al -- le Sor -- gen hin,
+      zur Lust wird al -- le Pein.
+      Es wird er -- freu -- et Herz und Sinn
+      in die -- sem Je -- su -- lein,
+      in die -- sem Je -- su -- lein.
+  - type: lyrics
+    number: 21
+    content: |
+      Hier ist in al -- lem Ü -- ber -- fluss,
+      was ei -- nem nur be -- hagt,
+      da ist kein Kum -- mer, noch ver -- druss,
+      der dir dein Herz zer -- nagt,
+      der dir dein Herz zer -- nagt.
+  - type: lyrics
+    number: 22
+    content: |
+      Mit Gott und al -- len Se -- li -- gen
+      hast du Ge -- mein -- schaft hier,
+      der Ort ist wohl am glück -- lichs -- ten,
+      da woh -- net Gott in dir,
+      da woh -- net Gott in dir.
+  - type: lyrics
+    number: 23
+    content: |
+      Der zeigt dir ei -- nen an -- dern Weg,
+      als du vor -- her er -- kannt,
+      den stil -- len Ruh- und Frie -- dens -- steg
+      zum ew’ -- gen Va -- ter -- land,
+      zum ew’ -- gen Va -- ter -- land.
+  - type: lyrics
+    number: 24
+    content: |
+      Den -- sel -- ben geh in Frie -- den dann
+      und keh -- re nicht zu -- rück,
+      He -- ro -- des es zu zei -- gen an,
+      der he -- get ei -- ne Tück’,
+      der he -- get ei -- ne Tück’.
+  - type: lyrics
+    number: 25
+    content: |
+      Er will das Kind -- lein brin -- gen um,
+      die e -- dle Got -- tes -- frucht,
+      den teu -- ren Schatz, dein Ei -- gen -- tum,
+      er dir zu rau -- ben sucht,
+      er dir zu rau -- ben sucht.
+  - type: lyrics
+    number: 26
+    content: |
+      Lass to -- ben, wür -- gen, wie er will,
+      dir wie -- der -- fährt kein Leid,
+      geh du die Le -- bens -- bahn in Still
+      zur fro -- hen E -- wig -- keit,
+      zur fro -- hen E -- wig -- keit.

@@ -1,0 +1,76 @@
+version: 0.1
+title: "Gottes Führung fordert Stille"
+default_language: de
+tags:
+  author: "Nikolaus Ludwig Graf von Zinzendorf (1722)"
+  composer: "Herrnhut (1737)"
+  melody: "Ringe recht, wenn Gottes Gnade"
+  reference.de-gl: "265"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 320 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 c4 | a4:m c4 f4 bes4 | c2 f2
+      bes4 f4 | g4:m f4 bes4 c4 | f2
+      a4:m f4 | c2 bes4 c4 | f2 c2
+      d4:m g4:m | f4 g4:m f4 c4 | f2
+  - type: voice
+    number: 1
+    content: |
+      f4 g | a g a bes | c2 a
+      d4 c | bes a g g | a2
+      c4 c | c g8( a) bes4 c | a2 g
+      f4 g | a bes a g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Got -- tes Füh -- rung for -- dert Stil -- le.
+      Wo der Fuß noch sel -- ber rauscht,
+      wird des ew -- gen Va -- ters Wil -- le
+      mit der eig -- nen Wahl ver -- tauscht.
+  - type: lyrics
+    number: 2
+    content: |
+      Wer da le -- ben will, der ster -- be;
+      wer nicht stirbt, der le -- bet nicht.
+      E -- he denn das Fleisch ver -- der -- be,
+      schei -- net uns kein Gna -- den -- licht.
+  - type: lyrics
+    number: 3
+    content: |
+      Al -- le mensch -- li -- chen Ge -- schäf -- te
+      ge -- hen ü -- ber -- haupt nicht gut,
+      wenn man sie durch eig -- ne Kräf -- te
+      und nicht aus der Gna -- de tut.
+  - type: lyrics
+    number: 4
+    content: |
+      Gött -- li -- che und inn -- re Din -- ge
+      las -- sen voll -- ends gar nicht zu,
+      dass man sie mit Sturm er -- zwin -- ge,
+      son -- dern wei -- sen uns zur Ruh.
+  - type: lyrics
+    number: 5
+    content: |
+      Lass uns im -- mer al -- so han -- deln,
+      in der kurz be -- mess -- nen Frist,
+      dass wir in dem Lich -- te wan -- deln,
+      Herr, wie Du im Lich -- te bist.
+  - type: lyrics
+    number: 6
+    content: |
+      Un -- sern Stand lass mit dem Glan -- ze
+      Dei -- ner Kraft um -- ge -- ben sein
+      und ein je -- des Kind zur Pflan -- ze
+      der Ge -- rech -- tig -- keit ge -- deihn.

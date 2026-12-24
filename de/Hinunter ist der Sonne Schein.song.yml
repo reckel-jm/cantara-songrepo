@@ -1,0 +1,81 @@
+version: 0.1
+title: "Hinunter ist der Sonne Schein"
+default_language: de
+tags:
+  author: "Nikolaus Herman (1560)"
+  composer: "Melchior Vulpius (1609)"
+  reference.de-eg: "467"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 104 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m f4 g4 | d2:m f4 c4 | d2:m a2 | d2.:m
+      f4 | d4:m g4 f2 | a4:m d4:m g4 a4 | d2.:m
+      g4 | a4 d4:m a4:m g4 | c2 g2 | a2.
+      f4 | g4 a4:m d4:m c4 | a4 d4:m g4 a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'2 a4 d, | f4.( g8 a4) g | f2 e | d r4
+      a' | f d f8( g a b | c4) d d cis | d2 r4
+      d | cis d a d | c2 b | a r4
+      a | g e f( e8 d | cis4) d d cis | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Hin -- un -- ter ist der Son -- ne Schein,
+      die fin -- stre Nacht bricht stark he -- rein;
+      leucht uns, Herr Christ, du wah -- res Licht,
+      lass uns im Fins -- tern tap -- pen nicht.
+  - type: lyrics
+    number: 2
+    content: |
+      Dir sei Dank, dass du uns den Tag
+      vor Scha -- den, G’fahr und man -- cher Plag
+      durch dei -- ne En -- gel hast be -- hüt
+      aus Gnad und vä -- ter -- li -- cher Güt.
+  - type: lyrics
+    number: 3
+    content: |
+      Wo -- mit wir heut er -- zür -- net dich,
+      das -- selb ver -- zeih uns gnä -- dig -- lich
+      und rechn es uns -- rer Seel nicht zu;
+      lass schla -- fen uns mit Fried und Ruh.
+  - type: lyrics
+    number: 4
+    content: |
+      Dein En -- gel uns zur Wach be -- stell,
+      dass uns der bö -- se Feind nicht fäll.
+      Vor Schre -- cken, Angst und Feu -- ers -- not
+      be -- hü -- te uns, o lie -- ber Gott.
+  - type: lyrics
+    number: 5
+    content: |
+      Die See -- le samt dem Leib’ und Leb’n,
+      und al -- les, was du uns ge -- geb’n,
+      be -- feh -- len wir jetzt in dein’ Macht,
+      o Herr, halt drü -- ber gu -- te Wacht.
+  - type: lyrics
+    number: 6
+    content: |
+      Kommst du heint mit Po -- sau -- nen -- schall
+      und weckst zum G’richt die Men -- schen all,
+      so sind wir dein und blei -- ben dein,
+      und gehn mit dir zum Le -- ben ein.
+  - type: lyrics
+    number: 7
+    content: |
+      Wohl -- an, wir ruhn und schla -- fen wohl,
+      der Teu -- fel uns nicht scha -- den soll,
+      drauf walt’s Gott Va -- ter und Gott Sohn,
+      samt Heil’ -- gem Geist ins Him -- mel Thron.

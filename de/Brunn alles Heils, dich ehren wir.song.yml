@@ -1,0 +1,68 @@
+version: 0.1
+title: "Brunn alles Heils, dich ehren wir"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1745)"
+  composer: "Genf (1551)"
+  melody: "Herr Gott, dich loben alle wir"
+  reference.de-eg: "140"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 091 (CC BY 4.0)"
+score:
+  key: g major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 e4:m b4:m c4 d4 | g2 a2:m g2 |
+      g2 e4:m g4 d4 e4:m | c2 g2 d2 |
+      e2:m d4 g4 a4:m g4 | e2:m d2 g2 |
+      d2 g1 | d4 a4:m g2 d2 | g1.
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 fis e d | g2 a b |
+      b b4 b a g | c2 b a |
+      g a4 b a g | e2 fis g |
+      d' b g | a4 c b2 a | g1. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Brunn al -- les Heils dich eh -- ren wir
+      und öff -- nen un -- sern Mund vor dir;
+      aus dei -- ner Gott -- heit Hei -- lig -- tum
+      dein ho -- her Se -- gen auf uns komm.
+  - type: lyrics
+    number: 2
+    content: |
+      Der Herr, der Schöp -- fer, bei uns bleib,
+      er seg -- ne uns nach Seel und Leib,
+      und uns be -- hü -- te sei -- ne Macht
+      vor al -- lem Ü -- bel Tag und Nacht.
+  - type: lyrics
+    number: 3
+    content: |
+      Der Herr, der Hei -- land, un -- ser Licht,
+      uns leuch -- ten lass sein An -- ge -- sicht,
+      dass wir ihn schaun und glau -- ben frei,
+      dass er uns e -- wig gnä -- dig sei.
+  - type: lyrics
+    number: 4
+    content: |
+      Der Herr, der Trös -- ter, ob uns schweb,
+      sein Ant -- litz ü -- ber uns er -- heb,
+      dass uns sein Bild wird ein -- ge -- drückt,
+      und geb uns Frie -- den un -- ver -- rückt.
+  - type: lyrics
+    number: 5
+    content: |
+      Gott Va -- ter, Sohn und Heil -- ger Geist,
+      o Se -- gens -- brunn, der e -- wig fleußt:
+      durch -- fließ Herz, Sinn und Wan -- del wohl,
+      mach uns deins Lobs und Se -- gens voll!

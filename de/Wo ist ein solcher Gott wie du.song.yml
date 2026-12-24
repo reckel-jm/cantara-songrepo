@@ -1,0 +1,75 @@
+version: 0.1
+title: "Wo ist ein solcher Gott wie du"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus (1858)"
+  composer: "Severus Gastorius (1675)"
+  melody: "Was Gott tut, das ist wohl getan"
+  reference.de-gl: "2"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 217 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | d4:m c4 f4 bes4 | c2:7 f4
+      bes4 | c4 bes4 f2 | c2:7
+      f2 | d4:m c4 f4 bes4 | c2:7 f4
+      bes4 | c4 bes4 f2 | c2:7
+      f2 | d4:m bes4
+      c2 | a4:m f4 bes4
+      f4 | g4 f4 c2 | g2 c4
+      f4 | bes4 d4:m g4:m f4 | c2 f4
+  - type: voice
+    number: 1
+    content: |
+      c4 | f g a bes | c4. bes8 a4
+      d | c bes a8 g a4 | g2
+      f4 c | f g a bes | c4.( bes8) a4
+      d | c bes a8 g a4 | g2
+      f4 c' | d d
+      g,( g) | c c f,
+      a | g f e e | d2 c4
+      c' | bes a g a | g2 f4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wo ist ein sol -- cher Gott wie Du,
+      Voll Lang -- mut, Macht und Gna -- de!
+      Führst Sün -- der ein in Dei -- ne Ruh’
+      Von des Ver -- der -- bens Pfa -- de.
+      Durch -- drangst mit Macht
+      Der Sün -- de Nacht,
+      Gabst hin den Ein -- ge -- bor -- nen
+      Zur Ret -- tung der Ver -- lor -- nen.
+  - type: lyrics
+    number: 2
+    content: |
+      Wo ist ein sol -- cher Gott wie Du,
+      Wer kann Dein Lie -- ben fas -- sen!
+      Für Dei -- ne Fein -- de lie -- ßest Du
+      Den Sohn im Tod erb -- las -- sen.
+      Ge -- rech -- tig -- keit
+      Ward un -- ser Kleid;
+      Er -- ret -- tung, Licht und Le -- ben
+      Ward uns im Sohn ge -- ge -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Wo ist ein sol -- cher Gott wie Du,
+      So treu in je -- der La -- ge!
+      Wer hilft in Not, wer sorgt wie Du
+      Ohn’ Rast von Tag zu Ta -- ge!
+      O treu -- er Hort,
+      Lass hier wie dort
+      Von Dei -- ner Lieb’ uns sin -- gen,
+      Lob, Ehr’ und Dank Dir brin -- gen!

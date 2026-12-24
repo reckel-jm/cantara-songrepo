@@ -1,0 +1,117 @@
+version: 0.1
+title: "Jauchzt, alle Lande, Gott zu Ehren"
+default_language: de
+tags:
+  author: "Matthias Jorissen (1798)"
+  composer: "Lyon (1547)"
+  reference.de-eg: "279"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 123 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 c4 d4 g4 e4:m d4 c4 | g2 d2
+      d2 g4 b4:m | e4:m c4 g2 d2 g2 |
+      g2 c4 d4 g4 e4:m d4 c4 | g2 d2
+      d2 c4 g4 | d4 e4:m c4 d4 g2
+      g2 | d4 a4:m e2:m a2:m g4 d4 | a2 d2
+      b2:m e4:m g4 | d4 e4:m c2 a2:m g2 |
+      g2 e4:m a4:m g2 c4 a4:m | g2 d2
+      g2 c4 g4 | a4:m e4:m c4 d4 g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 e4 d g g a c | b2 a
+      d b4 b | g c b2 a g |
+      g e4 d g g a c | b2 a
+      d c4 b | a g g fis g2
+      d' | d4 c b2 a g4 fis | e2 d
+      d g4 g | fis e g2 a b |
+      g g4 a b g c c | b2 a
+      d c4 b | a g g fis g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Jauchzt, al -- le Lan -- de, Gott zu Eh -- ren,
+      rühmt sei -- nes Na -- mens Herr -- lich -- keit,
+      und fei -- er -- lich ihn zu ver -- klä -- ren,
+      sei Stimm und Sai -- te ihm ge -- weiht.
+      Sprecht: Wun -- der -- bar sind dei -- ne Wer -- ke,
+      o Gott, die du her -- vor -- ge -- bracht;
+      auch Fein -- de füh -- len dei -- ne Stär -- ke
+      und zit -- tern, Herr, vor dei -- ner Macht.
+  - type: lyrics
+    number: 2
+    content: |
+      Dir beu -- ge sich der Kreis der Er -- de,
+      dich be -- te je -- der wil -- lig an,
+      dass laut dein Ruhm be -- sun -- gen wer -- de
+      und al -- les dir bleib un -- ter -- tan.
+      Kommt al -- le her, schaut Got -- tes Wer -- ke,
+      die er an Men -- schen -- kin -- dern tat!
+      Wie wun -- der -- bar ist sei -- ne Stär -- ke,
+      die er an uns ver -- herr -- licht hat!
+  - type: lyrics
+    number: 3
+    content: |
+      Rühmt, Völ -- ker, un -- sern Gott; lob -- sin -- get,
+      jauchzt ihm, der uns sich of -- fen -- bart,
+      der uns vom Tod zum Le -- ben brin -- get,
+      vor Strau -- cheln un -- sern Fuß be -- wahrt.
+      Du läu -- terst uns durch hei -- ßes Lei -- den
+      das Sil -- ber rei -- ni -- get die Glut
+      durch Lei -- den führst du uns zu Freu -- den;
+      ja, al -- les, was du tust ist gut.
+  - type: lyrics
+    number: 4
+    content: |
+      Du hast uns oft ver -- strickt in Schlin -- gen,
+      den Len -- den Las -- ten an -- ge -- hängt;
+      du lie -- ßest Men -- schen auf uns drin -- gen,
+      hast rings um -- her uns ein -- ge -- engt.
+      Oft woll -- ten wir den Mut ver -- lie -- ren
+      im Feu -- er und in Was -- sers -- not,
+      doch kamst du, uns her -- aus -- zu -- füh -- ren,
+      und speis -- test uns mit Him -- mels -- brot.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich will zu dei -- nem Tem -- pel wal -- len,
+      dort bring ich dir mein Op -- fer dar,
+      be -- zahl mit fro -- hem Wohl -- ge -- fal -- len
+      Ge -- lüb -- de, die ich schul -- dig war,
+      Ge -- lüb -- de, die in ban -- ger Stun -- de
+      an al -- lem, nicht an dir ver -- zagt
+      ich dir, o Gott, mit mei -- nem Mun -- de
+      so fei -- er -- lich hab zu -- ge -- sagt.
+  - type: lyrics
+    number: 6
+    content: |
+      Die Gott ihr fürch -- tet, ich er -- zäh -- le:
+      kommt, hört und be -- tet mit mir an!
+      Hört, was der Herr an mei -- ner See -- le
+      für gro -- ße Din -- ge hat ge -- tan.
+      Rief ich ihn an mit mei -- nem Mun -- de,
+      wenn Not von al -- len Sei -- ten drang,
+      so war oft zu der -- sel -- ben Stun -- de
+      auf mei -- ner Zung ein Lob -- ge -- sang.
+  - type: lyrics
+    number: 7
+    content: |
+      Ge -- lobt sei Gott und hoch -- ge -- prie -- sen,
+      denn mein Ge -- bet ver -- wirft er nicht;
+      er hat noch nie mich ab -- ge -- wie -- sen
+      und ist in Fins -- ter -- nis mein Licht.
+      Zwar e -- lend, dürf -- tig bin ich im -- mer
+      und schutz -- los un -- ter Fein -- den hier;
+      doch er, der Herr, ver -- lässt mich nim -- mer,
+      wendt sei -- ne Gü -- te nicht von mir.

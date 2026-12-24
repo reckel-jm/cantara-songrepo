@@ -1,0 +1,129 @@
+version: 0.1
+title: "O gläubig Herz, gebenedei"
+default_language: de
+tags:
+  author: "Michael Weiße (1531)"
+  composer: "Michael Praetorius (1609)"
+  reference.de-eg: "318"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 180 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 6/4
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2.:m c4 | g2 d4 g4 d4 b4:m | e2:m
+      d4 g2. | e2:m a4:m e4:m d2 | g2
+      d4 e2:m c4 | b2:m g4 b4:m d4 g4 | e2:m
+      a4:m g2 d4 | e2:m a4:m b2. | e2:m
+      e4:m g2 b4:m | e2:m a4 d2 fis4:m | b2:m
+      b4:m g2 b4:m | e2:m a4:m e4:m d2 | g2
+      d4 e2:m a4:m | g2 d4 b4:m e4:m b4 | e2:m
+  - type: voice
+    number: 1
+    content: |
+      e4 g2 g4 | b2 d4 b( a) b | g2
+      d'4 d2 b4 | b2( a4) g a2 | b
+      d,4 g2 g4 | b2 d4 b( a) b | g2
+      a4 b2 a4 | g2 a4 fis2. | e2
+      b'4 b4.( a8) b4 | g2 a4 fis4.( e8) fis4 | d2
+      d'4 d2 b4 | b2 a4 g a2 | g
+      d4 g2 a4 | b2 a8( g) fis4( e fis) | e2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O gläu -- big Herz, ge -- be -- ne -- dei
+      Und gib Lob dei -- nem Her -- ren!
+      Ge -- denk, dass er dein Va -- ter sei,
+      den du all -- zeit sollst eh -- ren,
+      die weil du kei -- ne Stund ohn ihn
+      mit al -- ler Sorg in dei -- nem Sinn
+      dein Le -- ben kannst er -- näh -- ren.
+  - type: lyrics
+    number: 2
+    content: |
+      Er ist’s, der dich von Her -- zen liebt
+      und sein Gut mit dir tei -- let,
+      dir dei -- ne Miss -- e -- tat ver -- gibt
+      und dei -- ne Wun -- den hei -- let,
+      dich waff -- net zum geist -- li -- chen Krieg,
+      dass dir der Feind nicht o -- ben -- lieg
+      und dei -- nen Schatz zer -- tei -- le.
+  - type: lyrics
+    number: 3
+    content: |
+      Er ist barm -- her -- zig und sehr gut
+      den Ar -- men und E -- len -- den,
+      die sich von al -- lem Ü -- ber -- mut
+      zu sei -- ner Wahr -- heit wen -- den;
+      er nimmt sie als ein Va -- ter auf
+      und gibt, dass sie den rech -- ten Lauf
+      zur Se -- lig -- keit voll -- en -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Wie sich ein treu -- er Va -- ter neigt
+      und Guts tut sei -- nen Kin -- dern,
+      al -- so hat sich auch Gott er -- zeigt
+      all -- zeit uns ar -- men Sün -- dern;
+      er hat uns lieb und ist uns hold,
+      ver -- gibt uns gnä -- dig al -- le Schuld,
+      macht uns zu Ü -- ber -- win -- dern.
+  - type: lyrics
+    number: 5
+    content: |
+      Er gibt uns sei -- nen gu -- ten Geist,
+      er -- neu -- et uns -- re Her -- zen,
+      dass wir voll -- brin -- gen, was er heißt,
+      ob’s auch das Fleisch mag schmer -- zen.
+      Er hilft uns hier mit Gnad und Heil,
+      ver -- heißt uns auch ein herr -- lich Teil
+      von den e -- wi -- gen Schät -- zen.
+  - type: lyrics
+    number: 6
+    content: |
+      Nach uns -- rer Un -- ge -- rech -- tig -- keit
+      hat er uns nicht ver -- gol -- ten,
+      son -- dern er -- zeigt Barm -- her -- zig -- keit,
+      da wir ver -- der -- ben soll -- ten.
+      Mit sei -- ner Gnad und Gü -- tig -- keit
+      ist uns und al -- len er be -- reit,
+      die ihm von Her -- zen hul -- den.
+  - type: lyrics
+    number: 7
+    content: |
+      Was er nun an -- ge -- fan -- gen hat,
+      das will er auch voll -- en -- den;
+      nur ge -- ben wir uns sei -- ner Gnad,
+      op -- fern uns sei -- nen Hän -- den
+      und tun da -- ne -- ben un -- sern Fleiß,
+      hof -- fend, er werd zu sei -- nem Preis
+      all un -- sern Wan -- del wen -- den.
+  - type: lyrics
+    number: 8
+    content: |
+      O Va -- ter, steh uns gnä -- dig bei,
+      weil wir sind im E -- len -- de,
+      dass un -- ser Tun auf -- rich -- tig sei
+      und nehm ein löb -- lich En -- de;
+      o leucht uns mit deim hel -- len Wort,
+      dass uns an die -- sem dunk -- len Ort
+      kein fal -- scher Schein ver -- blen -- de.
+  - type: lyrics
+    number: 9
+    content: |
+      O Gott, nimm an zu Lob und Dank,
+      was wir ein -- fäl -- tig sin -- gen,
+      und gib dein Wort mit frei -- em Klang,
+      lass’s durch die Her -- zen drin -- gen.
+      O hilf, dass wir mit dei -- ner Kraft
+      durch recht geist -- li -- che Rit -- ter -- schaft
+      des Le -- bens Kron er -- rin -- gen.

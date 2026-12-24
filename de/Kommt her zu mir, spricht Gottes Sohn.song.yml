@@ -1,0 +1,127 @@
+version: 0.1
+title: "Kommt her zu mir, spricht Gottes Sohn"
+default_language: de
+tags:
+  author: "Georg Grünwald (1530)"
+  composer: "Nürnberg (1534)"
+  reference.de-eg: "363"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 140 (CC BY 4.0)"
+score:
+  key: g dorian
+  time: 3/2
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2.:m c4 | d2.:m f4 bes4 g4:m | d2.
+      g4:m bes4 f4 | bes1 f4 g4:m | d2.
+      d4:m g2:m | f2. bes2. | f2.
+      d4:m g4:m f4 | bes1 f4 g4:m | d2.
+      g4:m bes4 f4 | bes1 c4 g4:m | f2.
+      c4 d4:m g4:m | f4 c4 d2:m g4:m c4 | d2 g1:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 g | d'2. c4 d bes | a2 r4
+      g bes a | bes2. d4 c bes | a2 r4
+      a g g | c4.( bes8 a4) bes g2 | f r4
+      f bes a | bes2. d4 c bes | a2 r4
+      g bes a | bes2. d4 c bes | a2 r4
+      g f g | a g d'4.( c8 bes4 c | a2) g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Kommt her zu mir, spricht Got -- tes Sohn,
+      all die ihr seid be -- schwe -- ret nun,
+      mit Sün -- den hart be -- la -- den,
+      ihr Jun -- gen, Al -- ten, Frau und Mann,
+      ich will euch ge -- ben, was ich han,
+      will hei -- len eu -- ren Scha -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Mein Joch ist sanft, leicht mei -- ne Last,
+      ein je -- der, der sie wil -- lig fasst,
+      der wird der Höll ent -- rin -- nen.
+      Ich helf ihm tra -- gen, was zu schwer;
+      mit mei -- ner Hilf und Kraft wird er
+      das Him -- mel -- reich ge -- win -- nen.
+  - type: lyrics
+    number: 3
+    content: |
+      Gern wollt die Welt auch se -- lig sein,
+      wenn nur nicht wär die schwe -- re Pein,
+      die al -- le Chris -- ten lei -- den,
+      nun a -- ber kanns nicht an -- ders sein,
+      da -- rum er -- geb sich nur dar -- ein,
+      wer e -- wig Pein will mei -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Heut ist der Mensch schön, jung und rank,
+      sieh, mor -- gen ist er schwach und krank,
+      bald muss er auch gar ster -- ben;
+      gleich -- wie die Blu -- men auf dem Feld,
+      al -- so wird die -- se schö -- ne Welt
+      in ei -- nem Nu ver -- der -- ben.
+  - type: lyrics
+    number: 5
+    content: |
+      Die Welt er -- zit -- tert ob dem Tod;
+      liegt ei -- ner in der letz -- ten Not,
+      dann will er gleich fromm wer -- den;
+      ei -- ner schafft’ dies, der and -- re das,
+      sein ar -- me Seel er ganz ver -- gaß,
+      die -- weil er lebt’ auf Er -- den.
+  - type: lyrics
+    number: 6
+    content: |
+      Und wenn er nicht mehr le -- ben kann,
+      hebt ei -- ne gro -- ße Klag er an,
+      will sich nun Gott er -- ge -- ben;
+      ich fürcht für -- wahr, die gött -- lich Gnad,
+      die er all -- zeit ver -- spot -- tet hat,
+      wird schwer -- lich ob ihm schwe -- ben.
+  - type: lyrics
+    number: 7
+    content: |
+      Dem Rei -- chen hilft doch nicht sein Gut,
+      dem Jun -- gen nicht sein stol -- zer Mut,
+      er muss aus die -- sem Mai -- en;
+      wenn ei -- ner hätt die gan -- ze Welt,
+      Sil -- ber und Gold und al -- les Geld,
+      doch muss er an den Rei -- hen.
+  - type: lyrics
+    number: 8
+    content: |
+      Dem G’lehr -- ten hilft doch nicht sein Kunst,
+      die welt -- lich Pracht ist gar um -- sonst,
+      wir müs -- sen al -- le ster -- ben.
+      Wer sich in Chris -- to nicht be -- reit’,
+      so -- lan -- ge es noch Gna -- den -- zeit,
+      e -- wig muss er ver -- der -- ben.
+  - type: lyrics
+    number: 9
+    content: |
+      Hö -- ret und merkt, ihr lie -- ben Kind,
+      die jet -- zo Gott er -- ge -- ben sind:
+      lasst euch die Müh nicht reu -- en,
+      halt’ fest am heil -- gen Got -- tes -- wort,
+      das ist eur Trost und höchs -- ter Hort,
+      Gott wird euch schon er -- freu -- en.
+  - type: lyrics
+    number: 10
+    content: |
+      Und was der e -- wig gü -- tig Gott
+      in sei -- nem Wort ver -- spro -- chen hat,
+      ge -- schworn bei sei -- nem Na -- men,
+      das hält und gibt er gwiss für -- wahr.
+      Der helf uns zu der En -- gel Schar
+      durch Je -- sum Chris -- tum! A -- men.

@@ -1,0 +1,96 @@
+version: 0.1
+title: "Nun sich der Tag geendet hat"
+default_language: de
+tags:
+  author: "Adam Krieger (1665), Johann Friedrich Herzog (1692), Leipzig (1693)"
+  composer: "Adam Krieger (1656), Meiningen (1693)"
+  reference.de-eg: "478"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 172 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4:m | s1 | c2:m bes4
+      bes4 | es4 bes4 f2 | d2.
+      d4 | g2.:m c4:m | d2.
+      a4 | d4 es4 d2 | g2.:m
+  - type: voice
+    number: 1
+    content: |
+      d'4 | g,4. a8 bes4 bes | c4. c8 d4
+      d | g, bes a4. g8 | fis2 r4
+      a | bes4. a8 g4 g | fis4. e8 d4
+      es | fis g a4. a8 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun sich der Tag ge -- en -- det hat
+      und kei -- ne Sonn mehr scheint,
+      schläft al -- les, was sich ab -- ge -- matt’
+      und was zu -- vor ge -- weint.
+  - type: lyrics
+    number: 2
+    content: |
+      Nur du, mein Gott, hast kei -- ne Rast,
+      du schläfst noch schlum -- merst nicht;
+      die Fins -- ter -- nis ist dir ver -- hasst,
+      weil du bist selbst das Licht.
+  - type: lyrics
+    number: 3
+    content: |
+      Ge -- den -- ke, Herr, doch auch an mich
+      in die -- ser schwar -- zen Nacht
+      und schen -- ke du mir gnä -- dig -- lich
+      den Schutz von dei -- ner Wacht.
+  - type: lyrics
+    number: 4
+    content: |
+      Zwar fühl ich wohl der Sün -- den Schuld,
+      die mich bei dir klagt an;
+      ach, a -- ber dei -- nes Soh -- nes Huld
+      hat g’nug für mich ge -- tan.
+  - type: lyrics
+    number: 5
+    content: |
+      Den setz ich dir zum Bür -- gen ein,
+      wenn ich muss vors Ge -- richt;
+      ich kann ja nicht ver -- lo -- ren sein
+      in sol -- cher Zu -- ver -- sicht.
+  - type: lyrics
+    number: 6
+    content: |
+      Weicht, nich -- ti -- ge Ge -- dan -- ken, hin,
+      wo ihr habt eu -- ren Lauf,
+      ich bau -- e jetzt in mei -- nem Sinn
+      Gott ei -- nen Tem -- pel auf.
+  - type: lyrics
+    number: 7
+    content: |
+      Drauf tu ich mei -- ne Au -- gen zu
+      und schla -- fe fröh -- lich ein,
+      mein Gott wacht jetzt in mei -- ner Ruh;
+      wer wollt doch trau -- rig sein?
+  - type: lyrics
+    number: 8
+    content: |
+      Soll die -- se Nacht die letz -- te sein
+      in die -- sem Jam -- mer -- tal,
+      so führ mich, Herr, in’ Him -- mel ein
+      zur Aus -- er -- wähl -- ten Zahl.
+  - type: lyrics
+    number: 9
+    content: |
+      Und al -- so leb und sterb ich dir,
+      du Her -- re Ze -- ba -- oth;
+      im Tod und Le -- ben hilfst du mir
+      aus al -- ler Angst und Not.

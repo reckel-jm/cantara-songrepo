@@ -1,0 +1,127 @@
+version: 0.1
+title: "Komm, o komm, du Geist des Lebens"
+default_language: de
+tags:
+  author: "Heinrich Held (1658)"
+  composer: "Meiningen (1693)"
+  reference.de-eg: "134"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 138 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m | c2 d4:m g4 | c2
+      bes4 g4:m | d4:m f4 c2 | f2
+      f4 d4:m | c2 d4:m g4 | c2
+      bes4 g4:m | d4:m f4 c2 | f2
+      f4 d4:m | c2 f4 g4 | c2
+      bes4 f4 | g4:m f4 c2 | f2
+  - type: voice
+    number: 1
+    content: |
+      a'4 f | g c f, g | e c
+      d e | f f g c | a2
+      a4 f | g c f, g | e c
+      d e | f f g c | a2
+      a4 f | g c c b | c2
+      d4 c | bes a g g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Komm, o komm, du Geist des Le -- bens,
+      wah -- rer Gott von E -- wig -- keit!
+      Dei -- ne Kraft sei nicht ver -- ge -- bens,
+      sie er -- füll uns je -- der -- zeit;
+      so wird Le -- ben, Licht und Schein
+      in dem dunk -- len Her -- zen sein.
+  - type: lyrics
+    number: 2
+    content: |
+      Gib in un -- ser Herz und Sin -- nen
+      Weis -- heit, Rat, Ver -- stand und Zucht,
+      dass wir an -- der’s nichts be -- gin -- nen
+      als nur, was dein Wil -- le sucht;
+      dein Er -- kennt -- nis wer -- de groß
+      und mach uns vom Irr -- tum los.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass uns auf dein Zeug -- nis bau -- en,
+      dass wir Got -- tes Kin -- der sind,
+      die auf ihn al -- lein ver -- trau -- en,
+      wenn sich Not und Drang -- sal findt;
+      denn des Va -- ters Lieb und Zucht
+      ein -- zig un -- ser Bes -- tes sucht.
+  - type: lyrics
+    number: 4
+    content: |
+      Lass uns vor den Va -- ter tre -- ten,
+      ihn zu eh -- ren stets be -- reit;
+      seufz auch in uns, wenn wir be -- ten,
+      und ver -- tritt uns al -- le -- zeit,
+      so wird uns -- re Bitt er -- hört
+      und die Zu -- ver -- sicht ver -- mehrt.
+  - type: lyrics
+    number: 5
+    content: |
+      Ist uns auch um Trost wohl ban -- ge,
+      ruft das Herz in Trau -- rig -- keit:
+      Ach, mein Gott, mein Gott, wie lan -- ge?
+      O so wen -- de un -- ser Leid,
+      sprich der See -- le tröst -- lich zu
+      und gib Mut, Ge -- duld und Ruh.
+  - type: lyrics
+    number: 6
+    content: |
+      Reiz uns, dass wir zu ihm tre -- ten
+      frei mit al -- ler Freu -- dig -- keit;
+      seufz auch in uns, wenn wir be -- ten,
+      und ver -- tritt uns al -- le -- zeit;
+      so wird uns -- re Bitt er -- hört
+      und die Zu -- ver -- sicht ver -- mehrt.
+  - type: lyrics
+    number: 7
+    content: |
+      Wird uns auch nach Tros -- te ban -- ge,
+      dass das Herz oft ru -- fen muß:
+      Ach mein Gott, mein Gott, wie lan -- ge?
+      o so ma -- che den Be -- schluss;
+      sprich der See -- le tröst -- lich zu
+      und gib Mut, Ge -- duld und Ruh.
+  - type: lyrics
+    number: 8
+    content: |
+      O du Geist der Kraft und Stär -- ke,
+      du ge -- wis -- ser, neu -- er Geist,
+      förd -- re in uns dei -- ne Wer -- ke,
+      wenn des Sa -- tans Macht sich weist;
+      schenk uns Waf -- fen in dem Krieg
+      und er -- halt in uns den Sieg!
+  - type: lyrics
+    number: 9
+    content: |
+      Herr, be -- wahr auch un -- sern Glau -- ben,
+      dass kein Teu -- fel, Tod noch Spott
+      die Ge -- wiss -- heit mö -- ge rau -- ben:
+      du bist un -- ser Schutz und Gott;
+      sagt das Ich be -- harr -- lich nein,
+      lass dein Wort ge -- wis -- ser sein.
+  - type: lyrics
+    number: 10
+    content: |
+      Wenn wir end -- lich sol -- len ster -- ben,
+      so ver -- sich -- re uns je mehr
+      als des Him -- mel -- rei -- ches Er -- ben
+      je -- ner Herr -- lich -- keit und Ehr,
+      die Gott gib durch Je -- sus Christ
+      und die un -- aus -- sprech -- lich ist.

@@ -1,0 +1,67 @@
+version: 0.1
+title: "Gen Himmel aufgefahren ist"
+default_language: de
+tags:
+  author: "Bartholomäus Gesius (1601)"
+  composer: "Melchior Franck (1627)"
+  reference.de-eg: "119"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 080 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 c4 a4:m | e2:m d4 g2 e4:m | d2
+      c4 g4 a2:m | g2.
+      g4 c4 d4 | g2 a4:m e2:m d4 | e2:m
+      d4 e4:m d2 | g2.
+  - type: voice
+    number: 1
+    content: |
+      d4 e fis | g2 a4 b2 cis4 | d2
+      e4 d c4.( d8) | b2 r4
+      d c a | b2 a4 g2 fis4 | e2
+      d4 g a2 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gen Him -- mel auf -- ge -- fah -- ren ist,
+      Hal -- le -- lu -- ja,
+      der Eh -- ren -- kö -- nig Je -- sus Christ.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Er sitzt zu Got -- tes rech -- ter Hand,
+      Hal -- le -- lu -- ja,
+      herrscht ü -- ber Himml und al -- le Land.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      Nun ist er -- füllt, was gschrie -- ben ist,
+      Hal -- le -- lu -- ja,
+      in Psal -- men von dem Her -- ren Christ.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 4
+    content: |
+      Drum jauch -- zen wir mit gro -- ßem Schalln,
+      Hal -- le -- lu -- ja,
+      dem Her -- ren Christ zum Wohl -- ge -- falln.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 5
+    content: |
+      Der Hei -- li -- gen Drei -- ei -- nig -- keit,
+      Hal -- le -- lu -- ja,
+      sei Lob und Preis in E -- wig -- keit.
+      Hal -- le -- lu -- ja.

@@ -1,0 +1,78 @@
+version: 0.1
+title: "Komm, Heiliger Geist, Herre Gott"
+default_language: de
+tags:
+  author: "Ebersberg (1480), Martin Luther (1524)"
+  composer: "Ebersberg (1480), Erfurt (1524)"
+  reference.de-eg: "125"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 137 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 bes4 c4 | d4:m f4 c2 | f4 d4:m c4.
+      s8 | d4:m f4 c4 g4:m | f4 c4 f4.
+      s8 | c4 bes4 d4:m f4 | c4 d4:m c4.
+      s8 | d4:m c4 f2 | d4:m g4:m f4.
+      s8 | f4 bes4 c2 | f4 d4:m c4.
+      s8 | bes4 f4 c4 g4:m | f4 c4 f4.
+      s8 | c4 bes4 d4:m f4 | c4 d4:m c4.
+      s8 | d4:m g4:m f2 | s4 c4 d4:m c4 | f4.
+      s8 a4:m d4:m | g2:m f4 c4 | f1
+  - type: voice
+    number: 1
+    content: |
+      c'2 d4( c) | a c g2 | a4 b c r8
+      c | d4 c g bes | a g f r8
+      f | g4 bes a8( bes) c4 | g f8( d) c4 r8
+      c | f4 g a8( c4) bes8 | a4 g a r8
+      a | c4 d c g | a b c r8
+      c | d4 c g bes | a g f r8
+      f | g4 bes a8( bes) c4 | g f8( d) c4 r8
+      c | f4 g a8( c4) bes8 | a4 g d( e) | f r8
+      g a4 f | d g a g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Komm, Hei -- li -- ger Geist, Her -- re Gott,
+      er -- füll mit dei -- ner Gna -- den Gut
+      dei -- ner Gläub’ -- gen Herz, Mut und Sinn,
+      dein bren -- nend Lieb ent -- zünd in ihn’.
+      O Herr, durch dei -- nes Lich -- tes Glanz
+      zum Glau -- ben du ver -- sam -- melt hast
+      das Volk aus al -- ler Welt Zun -- gen.
+      Das sei dir, Herr, zu Lob ge -- sun -- gen.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Du hei -- li -- ges Licht, ed -- ler Hort,
+      lass leuch -- ten uns des Le -- bens Wort
+      und lehr uns Gott recht er -- ken -- nen,
+      von Her -- zen Va -- ter ihn nen -- nen.
+      O Herr, be -- hüt vor frem -- der Lehr,
+      dass wir nicht Meis -- ter su -- chen mehr
+      denn Je -- sus mit rech -- tem Glau -- ben
+      und ihm aus gan -- zer Macht ver -- trau -- en.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      Du hei -- li -- ge Glut, sü -- ßer Trost,
+      nun hilf uns, fröh -- lich und ge -- trost
+      in deim Dienst be -- stän -- dig blei -- ben,
+      die Trüb -- sal uns nicht weg -- trei -- ben.
+      O Herr, durch dein Kraft uns be -- reit
+      und wehr des Flei -- sches Ängst -- lich -- keit,
+      dass wir hier rit -- ter -- lich rin -- gen,
+      durch Tod und Le -- ben zu dir drin -- gen.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.

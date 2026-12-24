@@ -1,0 +1,146 @@
+version: 0.1
+title: "O Heilger Geist, kehr bei uns ein"
+default_language: de
+tags:
+  author: "Michael Schirmer (1640)"
+  composer: "Straßburg (1538), Philipp Nicolai (1597)"
+  melody: "Wie schön leuchtet der Morgenstern"
+  reference.de-eg: "130"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 192a (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | bes4 es4 c4:m bes4 | es4 f4 bes4
+      bes4 | f4 bes4 es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es4
+      es4 | bes4 es4 c4:m es4 | as2 es4
+      es4 | as4 f4:m es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es2 |
+      bes2 es2 | bes2 es2 |
+      as4 es4 bes4 es4 |
+      bes4:7 es4 bes4:7 es4 |
+      f4:m es4 bes2:7 | es2
+      c4:m g4:m | as4 es4 as4 es4 | bes2 es4
+  - type: voice
+    number: 1
+    content: |
+      es4 | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es4
+      es | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es |
+      bes' g | bes g |
+      as4 g f g |
+      as g f g |
+      as g f2 | es
+      es'4 d | c bes as g | f2 es4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Heil’ -- ger Geist, kehr bei uns ein
+      und lass uns dei -- ne Woh -- nung sein,
+      o komm du Her -- zens Son -- ne.
+      Du Him -- mels -- licht, lass dei -- nen Schein
+      bei uns und in uns kräf -- tig sein
+      zu ste -- ter Freud und Won -- ne.
+      Son -- ne, Won -- ne,
+      himm -- lisch Le -- ben
+      willst du ge -- ben,
+      wenn wir be -- ten
+      zu dir kom -- men wir ge -- tre -- ten.
+  - type: lyrics
+    number: 2
+    content: |
+      Du Quell, draus al -- le Weis -- heit fließt,
+      die sich in from -- me See -- len gießt,
+      lass dei -- nen Trost uns hö -- ren,
+      dass wir in Glau -- bens -- ei -- nig -- keit
+      auch kön -- nen al -- le Chris -- ten -- heit
+      dein wah -- res Zeug -- nis leh -- re.
+      Hö -- re, leh -- re,
+      dass wir kön -- nen
+      Herz und Sin -- nen
+      dir er -- ge -- ben,
+      dir zum Lob und uns zum Le -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Steh uns stets bei mit dei -- nem Rat
+      und führ uns selbst auf rech -- tem Pfad,
+      die wir den Weg nicht wis -- sen.
+      Gib uns Be -- stän -- dig -- keit, dass wir
+      ge -- treu dir blei -- ben für und für,
+      auch wenn wir lei -- den müs -- sen.
+      Schau -- e, bau -- e,
+      was zer -- ris -- sen
+      und be -- flis -- sen,
+      dich zu schau -- en
+      und auf dei -- nen Trost zu bau -- en.
+  - type: lyrics
+    number: 4
+    content: |
+      Lass uns dein e -- dle Bal -- sam -- kraft
+      emp -- fin -- den und zur Rit -- ter -- schaft
+      da -- durch ge -- stär -- ket wer -- den,
+      auf dass wir un -- ter dei -- nem Schutz
+      be -- geg -- nen al -- ler Fein -- de Trutz
+      mit freu -- di -- gen Ge -- bär -- den.
+      Lass dich reich -- lich
+      auf uns nie -- der,
+      dass wir wie -- der
+      Trost emp -- fin -- den,
+      al -- les Un -- glück ü -- ber -- win -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      O star -- ker Fels und Le -- bens -- hort,
+      lass uns dein him -- mels -- ü -- ßes Wort
+      in un -- sern Her -- zen bren -- nen,
+      dass wir uns mö -- gen nim -- mer -- mehr
+      von dei -- ner weis -- heits -- rei -- chen Lehr
+      und treu -- en Lie -- be tren -- nen.
+      Flie -- ße, gie -- ße
+      dei -- ne Gü -- te
+      ins Ge -- mü -- te,
+      dass wir kön -- nen
+      Chris -- tum un -- sern Hei -- land nen -- nen.
+  - type: lyrics
+    number: 6
+    content: |
+      Du sü -- ßer Him -- mels -- tau, lass dich
+      in uns -- re Her -- zen kräf -- tig -- lich
+      und schenk uns dei -- ne Lie -- be,
+      dass un -- ser Sinn ver -- bun -- den sei
+      dem Nächs -- ten stehts mit Lie -- bes -- treu
+      und sich dar -- in -- nen ü -- be.
+      Kein Neid, kein Streit
+      dich be -- trü -- be,
+      Fried und Lie -- be
+      müs -- sen schwe -- ben,
+      Fried und Freu -- de wirst du ge -- ben.
+  - type: lyrics
+    number: 7
+    content: |
+      Gib, dass in rei -- ner Hei -- lig -- keit
+      wir füh -- ren uns -- re Le -- bens -- zeit,
+      sei un -- sers Geis -- tes Stär -- ke,
+      dass uns fort -- hin sei un -- be -- wusst
+      die Ei -- tel -- keit, des Flei -- sches Lust
+      und sei -- ne to -- ten Wer -- ke.
+      Rüh -- re, füh -- re
+      un -- ser Sin -- nen
+      und Be -- gin -- nen
+      von der Er -- den,
+      dass wir Him -- mels -- er -- ben wer -- den.

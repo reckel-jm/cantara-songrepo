@@ -1,0 +1,118 @@
+version: 0.1
+title: "Vater unser im Himmelreich"
+default_language: de
+tags:
+  author: "Martin Luther (1539)"
+  composer: "Leipzig (1539), Martin Luther (1539)"
+  reference.de-eg: "344"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 208 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2:m | g4 c4:m bes4 g4:m | c4:m g4 c2:m |
+      c2:m es4 bes4 | g2:m c4:m f4 | g2
+      c2:m | g4:m f4 es4 bes4 | c4:m g4 c2:m |
+      f2 bes4 c4:m | bes4 f4 c4:m d4 | g2:m
+      f2 | g4:m d4:m bes4 c4:m | es4 bes4 es2 |
+      c2:m f4:m g4:m | as4 f4:m c4:m g4 | c1:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 | g4 es f g | es d c2 |
+      g' g4 f | bes g es f | g2
+      g | bes4 c es d | c b c2 |
+      c d4 c | bes a g fis | g2
+      c | bes4 a bes g | g f es2 |
+      g as4 g | es f es d | c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Va -- ter un -- ser im Him -- mel -- reich,
+      der du uns al -- le hei -- ßest gleich
+      Brü -- der sein und dich ru -- fen an
+      und willst das Be -- ten von uns han:
+      Gib, dass nicht bet al -- lein der Mund,
+      hilf, dass es geh von Her -- zens -- grund.
+  - type: lyrics
+    number: 2
+    content: |
+      Ge -- hei -- ligt werd der Na -- me dein,
+      dein Wort bei uns hilf hal -- ten rein,
+      dass auch wir le -- ben hei -- lig -- lich,
+      nach dei -- nem Na -- men wür -- dig -- lich.
+      Be -- hüt uns, Herr, vor fal -- scher Lehr,
+      das arm ver -- füh -- ret Volk be -- kehr.
+  - type: lyrics
+    number: 3
+    content: |
+      Es komm dein Reich zu die -- ser Zeit
+      und dort her -- nach in E -- wig -- keit.
+      Der Hei -- lig Geist uns woh -- ne bei
+      mit sei -- nen Ga -- ben man -- cher -- lei;
+      des Sa -- tans Zorn und groß Ge -- walt
+      zer -- brich, vor ihm dein Kirch er -- halt.
+  - type: lyrics
+    number: 4
+    content: |
+      Dein Will ge -- scheh, Herr Gott, zu -- gleich
+      auf Er -- den wie im Him -- mel -- reich.
+      Gib uns Ge -- duld in Lei -- dens -- zeit,
+      ge -- hor -- sam sein in Lieb und Leid;
+      wehr und steu’r al -- lem Fleisch und Blut,
+      das wi -- der dei -- nen Wil -- len tut.
+  - type: lyrics
+    number: 5
+    content: |
+      Gib uns heut un -- ser täg -- lich Brot
+      und was man b’darf zur Lei -- bes -- not;
+      be -- hüt uns, Herr, vor Un -- fried, Streit,
+      vor Seu -- chen und vor teu -- rer Zeit,
+      dass wir in gu -- tem Frie -- den stehn,
+      der Sorg und Gei -- zens mü -- ßig gehn.
+  - type: lyrics
+    number: 6
+    content: |
+      All uns -- re Schuld ver -- gib uns, Herr,
+      dass sie uns nicht be -- trü -- be mehr,
+      wie wir auch un -- sern Schul -- di -- gern
+      ihr Schuld und Fehl ver -- ge -- ben gern.
+      Zu die -- nen mach uns all be -- reit
+      in rech -- ter Lieb und Ei -- nig -- keit.
+  - type: lyrics
+    number: 7
+    content: |
+      Führ uns, Herr, in Ver -- su -- chung nicht,
+      wenn uns der bö -- se Geist an -- ficht;
+      zur lin -- ken und zur rech -- ten Hand
+      hilf uns tun star -- ken Wi -- der -- stand
+      im Glau -- ben fest und wohl -- ge -- rüst’
+      und durch des Heil -- gen Geis -- tes Trost.
+  - type: lyrics
+    number: 8
+    content: |
+      Von al -- lem Ü -- bel uns er -- lös;
+      es sind die Zeit und Ta -- ge bös.
+      Er -- lös uns vom e -- wi -- gen Tod
+      und tröst uns in der letz -- ten Not.
+      Be -- scher uns auch ein se -- ligs End,
+      nimm uns -- re Seel in dei -- ne Händ.
+  - type: lyrics
+    number: 9
+    content: |
+      A -- men, das ist: Es wer -- de wahr.
+      Stärk un -- sern Glau -- ben im -- mer -- dar,
+      auf dass wir ja nicht zwei -- feln dran,
+      was wir hier -- mit ge -- be -- ten han
+      auf dein Wort, in dem Na -- men dein.
+      So spre -- chen wir das A -- men fein.

@@ -1,0 +1,79 @@
+version: 0.1
+title: "Es wolle Gott uns gnädig sein"
+default_language: de
+tags:
+  author: "Martin Luther (1524)"
+  composer: "Ludwig Senfl (1522), Matthäus Greiter (1524)"
+  reference.de-eg: "280"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 071 (CC BY 4.0)"
+score:
+  key: e phrygian
+  time: 8/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2 | a4:m e4:m f4 e4:m d2:m c2 | g2 e2
+      d2:m c4 g4 | a4:m f4 g2 d2:m e2 |
+      e2 | a4:m e4:m f4 e4:m d2:m c2 | g2 e2
+      d2:m c4 g4 | a4:m f4 g2 d2:m e2 |
+      c2 d4:m c4 g4 e4:m f4 d4:m | c2
+      g2 c4 d4:m g4 f4 | a2:m g2
+      c2 d4:m e4:m | g4 a4:m e4:m d4:m a2:m
+      e2:m | a4:m e4:m a4:m d4:m e2 a2:m |
+      a2:m e4:m f4 g2 d4:m g4 | e1
+  - type: voice
+    number: 1
+    content: |
+      b'2 | c4 b a b d2 e | d4.( c8 b2)
+      d c4 b | c a g( d f g) e2 |
+      b' | c4 b a b d2 e | d4.( c8 b2)
+      d c4 b | c a g( d f g) e2 |
+      g f4 e d e c d | e2
+      b' c4 a g a | c2 b
+      e d4 b | d a g f e2
+      g | a4 g c d b2 a |
+      c b4 a g d f( g) | e1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Es wol -- le Gott uns gnä -- dig sein
+      und sei -- nen Se -- gen ge -- ben,
+      sein Ant -- litz uns mit hel -- lem Schein
+      er -- leucht zum ew -- gen Le -- ben,
+      dass wir er -- ken -- nen sei -- ne Werk
+      und was ihm lieb auf Er -- den,
+      und Je -- sus Chris -- tus, Heil und Stärk,
+      be -- kannt den Hei -- den wer -- den
+      und sie zu Gott be -- keh -- ren.
+  - type: lyrics
+    number: 2
+    content: |
+      So dan -- ken, Gott, und lo -- ben dich
+      die Hei -- den ü -- ber -- al -- le,
+      und al -- le Welt, die freu -- e sich
+      und singt mit gro -- ßem Schal -- le,
+      dass du auf Er -- den Rich -- ter bist
+      und lässt die Sünd nicht wal -- ten;
+      dein Wort die Hut und Wei -- de ist,
+      die al -- les Volk er -- hal -- ten,
+      in rech -- ter Bahn zu wal -- len.
+  - type: lyrics
+    number: 3
+    content: |
+      Es dan -- ke, Gott, und lo -- be dich
+      das Volk in gu -- ten Ta -- ten;
+      das Land bringt Frucht und bes -- sert sich,
+      dein Wort ist wohl -- ge -- ra -- ten.
+      Uns seg -- ne Va -- ter und der Sohn,
+      uns seg -- ne Gott der Heilig Geist,
+      dem al -- le Welt die Eh -- re tu,
+      vor ihm sich fürch -- te al -- lermeist.
+      Nun sprecht von Her -- zen: A -- men.

@@ -1,0 +1,98 @@
+version: 0.1
+title: "Ach wie flüchtig, ach wie nichtig"
+default_language: de
+tags:
+  author: "Michael Franck (1652)"
+  composer: "Michael Franck (1652), Johann Crüger (1661), Johann Sebastian Bach (1724)"
+  reference.de-eg: "528"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 003 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e1:m | d4 a4:m b4 e4:m |
+      c4 g4 d4 e4:m | b2 e2:m |
+      e4:m g4 c4 a4:m | e4:m e4 a2:m |
+      d2 g2 | a4:m d4 g2 |
+      c2 g2 | b4:m b4 e2:m
+  - type: voice
+    number: 1
+    content: |
+      e4. fis8 g4 g | a a b b |
+      c b a g | fis2 e |
+      b'4 b c c | b b a a |
+      a a b b | a a g g |
+      g4. a8 b4 g | fis fis e e \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ach wie flüch -- tig, ach wie nich -- tig
+      ist der Men -- schen Le -- ben!
+      Wie ein Ne -- bel bald ent -- ste -- het
+      und auch wie -- der bald ver -- ge -- het,
+      so ist un -- ser Le -- ben, se -- het!
+  - type: lyrics
+    number: 2
+    content: |
+      Ach wie nich -- tig, ach wie flüch -- tig
+      sind der Men -- schen Ta -- ge!
+      Wie ein Strom be -- ginnt zu rin -- nen
+      und mit Lau -- fen nicht hält in -- nen,
+      so fährt uns -- re Zeit von hin -- nen.
+  - type: lyrics
+    number: 3
+    content: |
+      Ach wie flüch -- tig, ach wie nich -- tig
+      ist der Men -- schen Freu -- de!
+      Wie sich wech -- seln Stund und Zei -- ten,
+      Licht und Dun -- kel, Fried und Strei -- ten,
+      so sind uns -- re Fröh -- lich -- kei -- ten.
+  - type: lyrics
+    number: 4
+    content: |
+      Ach wie nich -- tig, ach wie flüch -- tig
+      ist der Men -- schen Schö -- ne!
+      Wie ein Blüm -- lein bald ver -- ge -- het,
+      wenn ein rau -- hes Lüft -- lein we -- het,
+      so ist uns -- re Schö -- ne, se -- het!
+  - type: lyrics
+    number: 5
+    content: |
+      Ach wie flüch -- tig, ach wie nich -- tig
+      ist der Men -- schen Glü -- cke!
+      Wie sich ei -- ne Ku -- gel dre -- het,
+      die bald da, bald dor -- ten ste -- het,
+      so ist un -- ser Glü -- cke, se -- het!
+  - type: lyrics
+    number: 6
+    content: |
+      Ach wie nich -- tig, ach wie flüch -- tig
+      sind der Men -- schen Schät -- ze!
+      Es kann Glut und Flut ent -- ste -- hen,
+      da -- durch, eh wir uns ver -- se -- hen,
+      al -- les muss zu Trüm -- mern ge -- hen.
+  - type: lyrics
+    number: 7
+    content: |
+      Ach wie flüch -- tig, ach wie nich -- tig
+      ist der Men -- schen Pran -- gen!
+      Der in Pur -- pur hoch ver -- mes -- sen
+      ist als wie ein Gott ge -- ses -- sen,
+      des -- sen wird im Tod ver -- ges -- sen.
+  - type: lyrics
+    number: 8
+    content: |
+      Ach wie nich -- tig, ach wie flüch -- tig
+      sind der Men -- schen Sa -- chen!
+      Al -- les, al -- les, was wir se -- hen,
+      das muss fal -- len und ver -- ge -- hen.
+      Wer Gott fürcht’, wird e -- wig ste -- hen.

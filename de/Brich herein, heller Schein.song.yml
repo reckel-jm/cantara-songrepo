@@ -1,0 +1,60 @@
+version: 0.1
+title: "Brich herein, heller Schein"
+default_language: de
+tags:
+  author: "Marie Schmalenbach (1875)"
+  composer: "Karl Kuhlo (1877)"
+  reference.de-gl: "193"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 305 (CC BY 4.0)"
+score:
+  key: g major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2. | e4:m b2:m | a4:m g4 d4:7 | g2
+      g4 | a4:m e4:m b4:m e4:m | a2:m d4
+      g4 | d2 g4 d4 | a2 d4
+      g4 | s4 a4:m g2 | s2 c4 a4:m | g1
+  - type: voice
+    number: 1
+    content: |
+      g'8. g16 g2 | g8. a16 b2 | c8. b16 b4 a | g2
+      b8 b | c4 b b g | a2 a4
+      b8 b | a4 fis g fis | e2 d4
+      g8 g | g4 a b2 | r4 d,8 d e4 fis | g2. r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Brich he -- rein, hel -- ler Schein sel -- ger E -- wig -- keit!
+      Leucht in un -- ser ar -- mes Le -- ben,
+      un -- sern Fü -- ßen Kraft zu ge -- ben,
+      uns -- rer See -- le Freud, uns -- rer See -- le Freud.
+  - type: lyrics
+    number: 2
+    content: |
+      Hier ist Müh mor -- gens früh und des A -- bends spät,
+      Angst, da -- von die Au -- gen spre -- chen,
+      Not, da -- von die Her -- zen bre -- chen;
+      kal -- ter Wind oft weht, kal -- ter Wind oft weht.
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- sus Christ, du nur bist uns -- rer Hoff -- nung Licht.
+      Stell uns vor und lass uns schau -- en
+      je -- ne im -- mer grü -- nen Au -- en,
+      die dein Wort ver -- spricht, die dein Wort ver -- spricht.
+  - type: lyrics
+    number: 4
+    content: |
+      E -- wig -- keit, in die Zeit leuch -- te hell he -- rein,
+      dass uns wer -- de klein das Klei -- ne
+      und das Gro -- ße groß er -- schei -- ne,
+      sel -- ge E -- wig -- keit, sel -- ge E -- wig -- keit.

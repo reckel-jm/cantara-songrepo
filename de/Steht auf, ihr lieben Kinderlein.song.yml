@@ -1,0 +1,95 @@
+version: 0.1
+title: "Steht auf, ihr lieben Kinderlein"
+default_language: de
+tags:
+  author: "Erasmus Alber (1550)"
+  composer: "Nikolaus Herman (1560)"
+  reference.de-eg: "442"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 202 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 g4 d4 | a4 fis4:m e4:m e4 a2.
+      a4 | d4 b4:m fis4:m a4 b4:m g4 d2 | s4
+      a4 b2:m g4 d4 g4 a4 | d2
+      d2 b2:m e2:m | fis2:m g2 a4 d4 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      d4 d d | a' a b b a2 r4
+      a | a d cis a b b a2 | r4
+      a d4. cis8 b4 a b a | fis2
+      fis b b | a g a4( fis) e2 | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Steht auf, ihr lie -- ben Kin -- der -- lein!
+      Der Mor -- gens -- tern mit hel -- lem Schein
+      lässt sich frei se -- hen wie ein Held
+      und leuch -- tet in die gan -- ze Welt.
+  - type: lyrics
+    number: 2
+    content: |
+      Sei uns will -- kom -- men, schö -- ner Stern,
+      du bringst uns Chris -- tus, un -- sern Herrn,
+      der un -- ser lie -- ber Hei -- land ist,
+      da -- rum du hoch zu lo -- ben bist.
+  - type: lyrics
+    number: 3
+    content: |
+      Ihr Kin -- der sollt bei die -- sem Stern
+      er -- ken -- nen Chris -- tus, un -- sern Herrn,
+      Ma -- ri -- en Sohn, den treu -- en Hort,
+      der uns leuch -- tet mit sei -- nem Wort.
+  - type: lyrics
+    number: 4
+    content: |
+      Gotts Wort, du bist der Mor -- gens -- tern,
+      wir kön -- nen dein gar nicht ent -- behrn,
+      du musst uns leuch -- ten im -- mer -- dar,
+      sonst sit -- zen wir im Fins -- tern gar.
+  - type: lyrics
+    number: 5
+    content: |
+      Leucht uns mit dei -- nem Glän -- zen klar
+      und Je -- sus Chris -- tus of -- fen -- bar’,
+      jag aus der Fins -- ter -- nis Ge -- walt,
+      dass nicht die Lieb in uns er -- kalt.
+  - type: lyrics
+    number: 6
+    content: |
+      Sei uns will -- kom -- men, lie -- ber Tag,
+      vor dir die Nacht nicht blei -- ben mag.
+      Leucht uns in uns -- re Her -- zen fein
+      mit dei -- nem him -- me -- li -- schen Schein.
+  - type: lyrics
+    number: 7
+    content: |
+      O Je -- su Christ, wir war -- ten dein,
+      dein hei -- lig Wort leucht uns so fein.
+      Am End der Welt bleib nicht lang aus
+      und führ uns in deins Va -- ters Haus.
+  - type: lyrics
+    number: 8
+    content: |
+      Du bist die lie -- be Son -- ne klar,
+      wer an dich glaubt, der ist für -- wahr
+      ein Kind der ew -- gen Se -- lig -- keit,
+      die dei -- nen Chris -- ten ist be -- reit’.
+  - type: lyrics
+    number: 9
+    content: |
+      Wir dan -- ken dir, wir lo -- ben dich
+      hier zeit -- lich und dort e -- wig -- lich
+      für dei -- ne groß Barm -- her -- zig -- keit
+      von nun an bis in E -- wig -- keit.

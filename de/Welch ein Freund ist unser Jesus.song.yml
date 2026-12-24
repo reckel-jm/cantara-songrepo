@@ -1,0 +1,74 @@
+version: 0.1
+title: "Welch ein Freund ist unser Jesus"
+default_language: de
+tags:
+  author: "Ernst Heinrich Gebhardt (1875)"
+  composer: "Charles Crozat Converse (1868)"
+  melody: "Erie"
+  reference.de-gl: "313"
+  copyright: "Public Domain"
+  source: "freehymns, Erie (Public Domain)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f1 | bes1 |
+      f1 | c1 |
+      f2 bes4 f4 | bes1 |
+      f1 | s1 |
+      c1 | f1 |
+      bes2 f4 c4 | s1 |
+      f1 | bes1 |
+      f1 | s1
+  - type: voice
+    number: 1
+    content: |
+      c'4. c8 d c a f | f2 d |
+      c4. f8 a f c' a | g1 |
+      c4. c8 d c a f | f2 d |
+      c4. f8 a g f e | f1 |
+      g4. fis8 g a bes g | a2 c |
+      d4. d8 c a bes a | g1 |
+      c4. c8 d c a f | f2 d |
+      c4. f8 a g f e | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Welch ein Freund ist un -- ser Je -- sus,
+      o wie hoch ist Er er -- höht!
+      Er hat uns mit Gott ver -- söh -- net
+      und ver -- tritt uns im Ge -- bet.
+      Wer mag sa -- gen und er -- mes -- sen,
+      wie viel Heil ver -- lo -- ren geht,
+      wenn wir nicht zu Ihm uns wen -- den
+      und Ihn su -- chen im Ge -- bet!
+  - type: lyrics
+    number: 2
+    content: |
+      Wenn des Fein -- des Macht uns dro -- het
+      und manch Sturm rings um uns weht,
+      brau -- chen wir uns nicht zu fürch -- ten,
+      stehn wir gläu -- big im Ge -- bet.
+      Da er -- weist sich Je -- su Treu -- e,
+      wie Er uns zur Sei -- te steht
+      als ein mäch -- ti -- ger Er -- ret -- ter,
+      der er -- hört ein ernst Ge -- bet.
+  - type: lyrics
+    number: 3
+    content: |
+      Sind mit Sor -- gen wir be -- la -- den,
+      sei es frü -- he o -- der spät,
+      hilft uns si -- cher un -- ser Je -- sus,
+      fliehn zu Ihm wir im Ge -- bet.
+      Sind von Freun -- den wir ver -- las -- sen
+      und wir ge -- hen ins Ge -- bet,
+      o, so ist uns Je -- sus al -- les:
+      Kö -- nig, Pries -- ter und Pro -- phet.

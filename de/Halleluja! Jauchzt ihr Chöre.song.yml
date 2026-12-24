@@ -1,0 +1,117 @@
+version: 0.1
+title: "Halleluja! Jauchzt ihr Chöre"
+default_language: de
+tags:
+  author: "Gottfried Benedict Funk (1766)"
+  composer: "Hans Sachs (1513), Philipp Nicolai (1599)"
+  melody: "Wachet auf, ruft uns die Stimme"
+  reference.de-gl: "455"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 214 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2 |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2.
+      c4 | g2. d4:m c4 g4 c2 | s4
+      c4 g2. f4 c4 g4 | a2:m
+      d4:m c4 f2 c2 | s2 f4 d4:m a2:m
+      f4 c4 | g2 c2
+      e2:m a4:m e4:m | f4 c4 f4 g4 c1
+  - type: voice
+    number: 1
+    content: |
+      c2 e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 |
+      c e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 r4
+      g' | g2. f4 e d c2 | r4
+      g' g2. f4 e d | c2
+      d4 e f2 e | g a4 b c2
+      c4 e | d2 c
+      g c4 g | a e f d c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Hal -- le -- lu -- ja! Jauchzt ihr Chö -- re,
+      singt Je -- sus Chris -- tus Lob und Eh -- re!
+      Wie groß, wie herr -- lich ist Sein Tag!
+      Er, der Held, zer -- riss die Ban -- den
+      des To -- des und ist auf -- er -- stan -- den,
+      Er, der für uns im Gra -- be lag.
+      Sein ist Ge -- walt und Macht!
+      Preis Ihm, Er hats voll -- bracht.
+      Hal -- le -- lu -- ja, Er hats voll -- bracht,
+      Er, der die Macht
+      des To -- des und des Gra -- bes hat.
+  - type: lyrics
+    number: 2
+    content: |
+      Glor -- reich hat der Held ge -- run -- gen,
+      der Höl -- le fin -- stre Macht be -- zwun -- gen
+      und uns von Straf und Schuld be -- freit.
+      Wir, die tief ge -- fal -- len Sün -- der,
+      sind nun durch Chris -- tus Got -- tes Kin -- der
+      und Er -- ben sei -- ner Se -- lig -- keit.
+      Wir sind durch Ihn ver -- söhnt,
+      den Gott mit Preis ge -- krönt.
+      Hal -- le -- lu -- ja! Wir sind nun Sein,
+      und Ihm al -- lein
+      soll un -- ser gan -- zes Herz sich weihn.
+  - type: lyrics
+    number: 3
+    content: |
+      Un -- sern Staub mag Staub be -- de -- cken,
+      du wirst ihn herr -- lich auf -- er -- we -- cken,
+      der du des Stau -- bes Schöp -- fer bist.
+      Du wirst un -- ver -- gäng -- lich Le -- ben
+      und Kraft und Herr -- lich -- keit ihm ge -- ben,
+      dem Stau -- be, der dir teu -- er ist.
+      Wir wer -- den e -- wig dein,
+      ge -- recht und se -- lig sein.
+      Hal -- le -- lu -- ja! Tod und Ge -- richt
+      er -- schreckt uns nicht;
+      denn Je -- sus, un -- ser Mitt -- ler, lebt.
+  - type: lyrics
+    number: 4
+    content: |
+      Nun kann uns der Tod nicht schre -- cken;
+      einst wird der Herr uns auf -- er -- we -- cken
+      durch sei -- ner Stim -- me Wun -- der -- macht.
+      Er wird un -- ver -- gäng -- lich Le -- ben
+      und Herr -- lich -- keit den Sei -- nen ge -- ben,
+      die ih -- ren Lauf in Ihm voll -- bracht.
+      Wir wer -- den auf -- er -- stehn,
+      zu sei -- ner Freud ein -- gehn.
+      Hal -- le -- lu -- ja! O Sie -- ges -- held,
+      in je -- ne Welt
+      zieh uns Dir nach, wann Dir’s ge -- fällt!
+  - type: lyrics
+    number: 5
+    content: |
+      Tag des Le -- bens, Tag der Won -- ne!
+      Wie wird uns sein, wenn Got -- tes Son -- ne
+      durch uns -- res Gra -- bes Dun -- kel bricht!
+      O was wer -- den wir emp -- fin -- den,
+      wenn Nacht und Fins -- ter -- nis ver -- schwin -- den,
+      und uns um -- strahlt des Him -- mels Licht!
+      Voll -- en -- der, füh -- re Du
+      uns die -- sem Ta -- ge zu,
+      uns, die Dei -- nen; die To -- des -- bahn
+      gingst Du vo -- ran:
+      wir fol -- gen froh Dir him -- mel -- an!

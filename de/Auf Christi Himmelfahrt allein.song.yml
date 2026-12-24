@@ -1,0 +1,69 @@
+version: 0.1
+title: "Auf Christi Himmelfahrt allein"
+default_language: de
+tags:
+  author: "Josua Wegelin (1636), Ernst Sonnemann (1661)"
+  composer: "Martin Luther (1529)"
+  melody: "Es ist gewißlich an der Zeit"
+  reference.de-eg: "122"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 066 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 c4 g4 | d4 e4:m a4:m d4 | g2
+      g2 | s4 c4 g2 | d2 g2 | s4
+      g4 c4 g4 | d4 e4:m a4:m d4 | g2
+      g2 | s4 c4 g2 | d2 g2 | s4
+      g4 e4:m a4:m | g4 d4 e4:m c4 | g2.
+      g4 | e4:m c4 g4 d4 | e4:m a4:m b2 |
+      e2:m b4:m c4 | g2 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'4 g b | a g a a | b2
+      g | b4 c d b | a2 g | r4
+      g g b | a g a a | b2
+      g | b4 c d b | a2 g | r4
+      b b a | g fis g e | d2 r4
+      d | g g g fis | g a b2 |
+      g b4 c | d b a2 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Auf Chris -- ti Him -- mel -- fahrt al -- lein
+      ich mei -- ne Nach -- fahrt grün -- de
+      und al -- len Zwei -- fel, Angst und Pein
+      hier -- mit stets ü -- ber -- win -- de.
+      Denn weil das Haupt im Him -- mel ist,
+      wird sei -- ne Glie -- der Je -- sus Christ
+      zur rech -- ten Zeit nach -- ho -- len.
+  - type: lyrics
+    number: 2
+    content: |
+      Weil er ge -- zo -- gen him -- mel -- an
+      und gro -- ße Gab emp -- fan -- gen,
+      mein Herz auch nur im Him -- mel kann,
+      sonst nir -- gends, Ruh er -- lan -- gen;
+      denn wo mein Schatz ge -- kom -- men hin,
+      da ist auch stets mein Herz und Sinn,
+      nach ihm mich sehr ver -- lan -- get.
+  - type: lyrics
+    number: 3
+    content: |
+      Ach Herr, lass die -- se Gna -- de mich
+      von dei -- ner Auf -- fahrt spü -- ren,
+      dass mit dem wah -- ren Glau -- ben ich
+      mag mei -- ne Nach -- fahrt zie -- ren
+      und dann ein -- mal, wenn’s dir ge -- fällt,
+      mit Freu -- den schei -- den aus der Welt.
+      Herr, hö -- re doch mein Fle -- hen!

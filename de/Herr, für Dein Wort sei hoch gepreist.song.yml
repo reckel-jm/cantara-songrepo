@@ -1,0 +1,109 @@
+version: 0.1
+title: "Herr, für Dein Wort sei hoch gepreist"
+default_language: de
+tags:
+  author: "David Denicke (1659)"
+  composer: "Wittenberg (1524)"
+  melody: "Es spricht der Unweisen Mund wohl"
+  reference.de-eg: "196"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 070 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 c4 d4 | g4 e4:m d4 b4:m | e4.:m
+      s8 e4:m a4:m | g4 c4 d2 | g2 |
+      g2 c4 d4 | g4 e4:m d4 b4:m | e4.:m
+      s8 e4:m a4:m | g4 c4 d2 | g4.
+      s8 a4 d4 | e4:m a4 b4:m e4:m | d4.
+      s8 e4:m d4 | g4 c4 g4 d4 | g4.
+      s8 g4 c4 | d4 g4 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 fis | d g a b | g r8
+      fis g4 a | b c a2 | g |
+      g g4 fis | d g a b | g r8
+      fis g4 a | b c a2 | g4 r8
+      g e4 fis | g e d cis | d r8
+      d g4 a | b c b a | b r8
+      a b4( c) | d b a8( g) a4 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, für dein Wort sei hoch ge -- preist;
+      lass uns da -- bei ver -- blei -- ben
+      und gib uns dei -- nen Heil -- gen Geist,
+      dass wir dem Wor -- te glau -- ben,
+      das -- selb an -- neh -- men je -- der -- zeit
+      mit Sanft -- mut, Eh -- re, Lieb und Freud
+      als Got -- tes, nicht der Men -- schen.
+  - type: lyrics
+    number: 2
+    content: |
+      Öffn’ uns die Oh -- ren und das Herz,
+      dass wir das Wort recht fas -- sen,
+      in Lieb und Leid, in Freud und Schmerz
+      es aus der Acht nicht las -- sen;
+      dass wir nicht Hö -- rer nur al -- lein
+      des Wor -- tes, son -- dern Tä -- ter sein,
+      Frucht hun -- dert -- fäl -- tig brin -- gen.
+  - type: lyrics
+    number: 3
+    content: |
+      Am Weg der Sa -- me wird so -- fort
+      vom Teu -- fel hin -- ge -- nom -- men;
+      in Fels und Stei -- nen kann das Wort
+      die Wur -- zel nicht be -- kom -- men;
+      der Sa -- me, der in Dor -- nen fällt,
+      von Sorg und Lüs -- ten die -- ser Welt
+      ver -- dir -- bet und er -- sti -- cket.
+  - type: lyrics
+    number: 4
+    content: |
+      Ach hilf, Herr, dass wir wer -- den gleich
+      dem gu -- ten, frucht -- barn Lan -- de
+      und sein an gu -- ten Wer -- ken reich
+      in un -- serm Amt und Stan -- de,
+      viel Früch -- te brin -- gen in Ge -- duld,
+      be -- wah -- ren dei -- ne Lehr und Huld
+      in fei -- nem, gu -- tem Her -- zen.
+  - type: lyrics
+    number: 5
+    content: |
+      Lass uns, so -- lang wir le -- ben hier,
+      den Weg der Sün -- der mei -- den.
+      Gib, dass wir hal -- ten fest an dir
+      in An -- fech -- tung und Lei -- den.
+      Rott aus die Dor -- nen all -- zu -- mal,
+      hilf uns die Welts -- org ü -- ber -- all
+      und bö -- se Lust be -- kämp -- fen.
+  - type: lyrics
+    number: 6
+    content: |
+      Dein Wort, o Herr, lass all -- weg sein
+      die Leuch -- te un -- sern Fü -- ßen;
+      er -- halt es bei uns klar und rein;
+      hilf, dass wir draus ge -- nie -- ßen
+      Kraft, Rat und Trost in al -- ler Not,
+      dass wir im Le -- ben und im Tod
+      be -- stän -- dig da -- rauf trau -- en.
+  - type: lyrics
+    number: 7
+    content: |
+      Gott Va -- ter, lass zu dei -- ner Ehr
+      dein Wort sich weit aus -- brei -- ten.
+      Hilf, Je -- su, dass uns dei -- ne Lehr
+      er -- leuch -- ten mög und lei -- ten.
+      O Heil -- ger Geist, dein gött -- lich Wort
+      lass in uns wir -- ken fort und fort
+      Glaub, Lieb, Ge -- duld und Hoff -- nung.

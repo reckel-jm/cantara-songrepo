@@ -1,0 +1,98 @@
+version: 0.1
+title: "Er weckt mich alle Morgen"
+default_language: de
+tags:
+  author: "Jochen Klepper (1938)"
+  composer: "Melchior Teschner (1614)"
+  melody: "Valet will ich dir geben"
+  reference.de-eg: "452"
+  reference.de-gl: "403"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 207 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes2 | f4 bes4 es4 c4:m | bes2.
+      bes4 | c4:m bes4 es4 c4:m | bes2
+      bes2 | f4 bes4 es4 c4:m | bes2.
+      bes4 | c4:m bes4 es4 c4:m | bes2.
+      bes4 | s4 d4:m c4 g4:m | f2.
+      d4:m | g4:m f4 c2:m | f2.
+      f4 | bes2 es4 bes4 | f2 bes4
+      g4:m | es4 bes4 f2 | bes2
+  - type: voice
+    number: 1
+    content: |
+      bes2 | f'4 f g a | bes2 bes4
+      d | c bes g a | bes2
+      bes, | f'4 f g a | bes2 bes4
+      d | c bes g a | bes2 r4
+      bes | d d c bes | a2 f4
+      f | bes a g g | f2 r4
+      f | d f g f | f2 d4
+      d | es d c c | bes2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Er weckt mich al -- le Mor -- gen,
+      Er weckt mir selbst das Ohr.
+      Gott hält sich nicht ver -- bor -- gen,
+      führt mir den Tag em -- por,
+      dass ich mit Sei -- nem Wor -- te
+      be -- grüß das neu -- e Licht.
+      Schon an der Dämm -- rung Pfor -- te
+      ist Er mir nah und spricht.
+  - type: lyrics
+    number: 2
+    content: |
+      Er spricht wie an dem Ta -- ge,
+      da Er die Welt er -- schuf.
+      Da schwei -- gen Angst und Kla -- ge;
+      nichts gilt mehr als Sein Ruf.
+      Das Wort der ew -- gen Treu -- e,
+      die Gott uns Men -- schen schwört,
+      er -- fah -- re ich aufs neu -- e
+      so, wie ein Jün -- ger hört.
+  - type: lyrics
+    number: 3
+    content: |
+      Er will, dass ich mich fü -- ge.
+      Ich ge -- he nicht zu -- rück.
+      Hab nur in Ihm Ge -- nü -- ge,
+      in Sei -- nem Wort mein Glück.
+      Ich wer -- de nicht zu -- schan -- den,
+      wenn ich nur Ihn ver -- nehm.
+      Gott löst mich aus den Ban -- den.
+      Gott macht mich Ihm ge -- nehm.
+  - type: lyrics
+    number: 4
+    content: |
+      Er ist mir täg -- lich na -- he
+      und spricht mich selbst ge -- recht.
+      Was ich von Ihm emp -- fa -- he,
+      gibt sonst kein Herr dem Knecht.
+      Wie wohl hat’s hier der Skla -- ve,
+      der Herr hält sich be -- reit,
+      dass Er ihn aus dem Schla -- fe
+      zu sei -- nem Dienst ge -- leit.
+  - type: lyrics
+    number: 5
+    content: |
+      Er will mich früh um -- hül -- len
+      mit Sei -- nem Wort und Licht,
+      ver -- hei -- ßen und er -- fül -- len,
+      da -- mit mir nichts ge -- bricht;
+      will vol -- len Lohn mir zah -- len,
+      fragt nicht, ob ich ver -- sag.
+      Sein Wort will hel -- le strah -- len,
+      wie dun -- kel auch der Tag.

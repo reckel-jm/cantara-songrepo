@@ -1,0 +1,73 @@
+version: 0.1
+title: "Wer nur mit seinem Gott verreiset"
+default_language: de
+tags:
+  author: "Benjamin Schmolck"
+  composer: "Johann Balthasar König (1738)"
+  melody: "O daß ich tausend Zungen hätte"
+  reference.de-gl: "482"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 177 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      g4 e4:m c4 | f4 a4:m f4 g4 | c2.
+      c4 f2 | bes4 g4:m f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      c a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      g g g | a c c b | c2 r4
+      c a f | d' bes a g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wer nur mit sei -- nem Gott ver -- rei -- set,
+      der fin -- det im -- mer Bahn ge -- macht,
+      weil Er ihn lau -- ter We -- ge wei -- set,
+      auf wel -- chen stets Sein Au -- ge wacht.
+      Hier gilt die Lo -- sung früh und spät:
+      Wohl dem, der Ihn zum Füh -- rer hat!
+  - type: lyrics
+    number: 2
+    content: |
+      Er lei -- tet uns mit sei -- nen Au -- gen,
+      er gän -- gelt uns mit sei -- ner Hand;
+      wenn Luft und Wet -- ter nicht mehr tau -- gen,
+      so ü -- ber -- deckt uns sein Ge -- wand.
+      Er kann bei Sturm und Son -- nen -- schein
+      der bes -- te Schirm und Schat -- ten sein.
+  - type: lyrics
+    number: 3
+    content: |
+      Wir rei -- sen, Herr, in Dei -- nem Na -- men.
+      Sei Du Ge -- fähr -- te, Weg und Stab!
+      Die En -- gel, die zu Ja -- kob ka -- men,
+      send’ auch zu un -- serm Schutz he -- rab!
+      So zie -- hen wir im Frie -- den fort;
+      Gott ist mit uns, Gott un -- ser Hort.
+  - type: lyrics
+    number: 4
+    content: |
+      Bleib bei uns, wenn’s will A -- bend wer -- den,
+      gib Licht durch Dei -- ne Ge -- gen -- wart!
+      Sei un -- ser Leit -- stern hier auf Er -- den,
+      bis zu der sel’ -- gen Him -- mel -- fahrt!
+      Mein Gott, bis zu der o -- bern Stadt
+      ge -- langt, wer Dich zum Füh -- rer hat.

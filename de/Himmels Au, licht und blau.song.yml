@@ -1,0 +1,81 @@
+version: 0.1
+title: "Himmels Au, licht und blau"
+default_language: de
+tags:
+  author: "Dresden (1766)"
+  composer: "Luxemburg (1847), Paderborn (1852)"
+  reference.de-eg: "507"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 264 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m c2 | f2 c2 |
+      c2 f2 | s4 c4 f2
+  - type: voice
+    number: 1
+    content: |
+      f4 f g2 | a4 c8( bes) g2 |
+      c4 c c4. bes8 | a4( g) f2
+  - type: lyrics
+    number: 1
+    content: |
+      Him -- mels -- au, licht und blau,
+      wie viel zählst du Stern -- lein?
+  - type: lyrics
+    number: 2
+    content: |
+      Got -- tes Welt, wohl be -- stellt,
+      wie viel zählst du Stäub -- lein?
+  - type: lyrics
+    number: 3
+    content: |
+      Som -- mer -- feld, uns auch meld,
+      wie viel zählst du Gräs -- lein?
+  - type: lyrics
+    number: 4
+    content: |
+      Dunk -- ler Wald, grün ge -- stalt’,
+      wie viel zählst du Zweig -- lein?
+  - type: lyrics
+    number: 5
+    content: |
+      Tie -- fes Meer, weit um -- her,
+      wie viel zählst du Tröpf -- lein?
+  - type: lyrics
+    number: 6
+    content: |
+      Son -- nen -- schein, klar und rein,
+      wie viel zählst du Fünk -- lein?
+  - type: lyrics
+    number: 7
+    content: |
+      E -- wig -- keit, lan -- ge Zeit,
+      wie viel zählst du Stünd -- lein?
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m c2 | s2 f2 |
+      f4 d4:m f4 bes4 | c2 f2
+  - type: voice
+    number: 1
+    content: |
+      f4 f g2 | g4 g a2 |
+      a4 a c bes8( a) | g4 a8( g) f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O -- hne Zahl, so -- viel -- mal
+      soll mein Gott ge -- lo -- bet sein.

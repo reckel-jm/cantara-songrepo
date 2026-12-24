@@ -1,0 +1,96 @@
+version: 0.1
+title: "Ich lobe dich von ganzer Seelen"
+default_language: de
+tags:
+  author: "Friedrich Konrad Hiller (1711)"
+  composer: "Lyon (1547)"
+  melody: "Jauchzt, alle Lande, Gott zu Ehren"
+  reference.de-eg: "250"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 123 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 c4 d4 g4 e4:m d4 c4 | g2 d2
+      d2 g4 b4:m | e4:m c4 g2 d2 g2 |
+      g2 c4 d4 g4 e4:m d4 c4 | g2 d2
+      d2 c4 g4 | d4 e4:m c4 d4 g2
+      g2 | d4 a4:m e2:m a2:m g4 d4 | a2 d2
+      b2:m e4:m g4 | d4 e4:m c2 a2:m g2 |
+      g2 e4:m a4:m g2 c4 a4:m | g2 d2
+      g2 c4 g4 | a4:m e4:m c4 d4 g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 e4 d g g a c | b2 a
+      d b4 b | g c b2 a g |
+      g e4 d g g a c | b2 a
+      d c4 b | a g g fis g2
+      d' | d4 c b2 a g4 fis | e2 d
+      d g4 g | fis e g2 a b |
+      g g4 a b g c c | b2 a
+      d c4 b | a g g fis g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich lo -- be dich von gan -- zer See -- len,
+      dass du auf die -- sem Er -- den -- kreis
+      dir wol -- len ei -- ne Kirch er -- wäh -- len
+      zu dei -- nes Na -- mens Lob und Preis,
+      dar -- in -- nen sich viel Men -- schen fin -- den
+      in ei -- ner hei -- li -- gen Ge -- mein,
+      die da von al -- len ih -- ren Sün -- den
+      durch Chris -- ti Blut ge -- wa -- schen sein.
+  - type: lyrics
+    number: 2
+    content: |
+      Du ru -- fest auch noch heut -- zu -- ta -- ge,
+      dass je -- der -- mann er -- schei -- nen soll;
+      man hö -- ret im -- mer dei -- ne Kla -- ge,
+      dass nicht dein Haus will wer -- den voll.
+      Des -- we -- gen schickst du auf die Stra -- ßen,
+      zu la -- den al -- le, die man find’t;
+      du willst auch die be -- ru -- fen las -- sen,
+      die blind und lahm und e -- lend sind
+  - type: lyrics
+    number: 3
+    content: |
+      Du, Gott, hast dir aus vie -- len Zun -- gen
+      der Völ -- ker ei -- ne Kirch ge -- macht,
+      da -- rin dein Lob dir wird ge -- sun -- gen
+      in ei -- ner wun -- der -- schö -- nen Pracht,
+      die sämt -- lich un -- ter Chris -- tus ste -- hen
+      als ih -- rem kö -- nig -- li -- chen Haupt
+      und in Ge -- mein -- schaft dies be -- ge -- hen,
+      was je -- der Christ von Her -- zen glaubt.
+  - type: lyrics
+    number: 4
+    content: |
+      Wir wolln uns nicht auf Wer -- ke grün -- den,
+      weil doch kein Mensch vor Gott ge -- recht;
+      und will sich et -- was Gu -- tes fin -- den,
+      so sind wir den -- noch bö -- se Knecht.
+      Mit Glau -- ben müs -- sen wir emp -- fan -- gen,
+      was Chris -- ti Lei -- den uns be -- reit’;
+      im Glau -- ben müs -- sen wir er -- lan -- gen
+      der See -- len Heil und Se -- lig -- keit.
+  - type: lyrics
+    number: 5
+    content: |
+      Er -- halt uns, Herr, im rech -- ten Glau -- ben
+      noch fer -- ner -- hin bis an das End;
+      ach lass uns nicht die Schät -- ze rau -- ben:
+      dein hei -- lig Wort und Sa -- kra -- ment.
+      Er -- füll die Her -- zen dei -- ner Chris -- ten
+      mit Gna -- de, Se -- gen, Fried und Freud,
+      durch Lie -- bes -- feu’r sie aus -- zu -- rüs -- ten
+      zur un -- ge -- färb -- ten Ei -- nig -- keit.

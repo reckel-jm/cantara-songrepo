@@ -1,0 +1,82 @@
+version: 0.1
+title: "Schönster Herr Jesu"
+default_language: de
+tags:
+  author: "Münster (1677), August Heinrich Hoffmann von Fallersleben (1842)"
+  composer: "Christian Ernst Graf (1766), Schlesien (1842)"
+  reference.de-eg: "403"
+  reference.de-gl: "426"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 159 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f1 | c4:7 c4 f2 |
+      f1 | c4:7 c4 f2 |
+      f2 bes2 | f2 c4:7 f4 | c2:7 f2 | c1 |
+      f2 bes4 f4 | s2 c2:7 |
+      c2:7 a4:m c4:7 | s4 c4 f4
+      f4 | s4 d4:m f4 g4:m | f2 c2:7 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 f4 f | g( e) f r4 |
+      a a a a | bes( g a) r4 |
+      c2( f4) d | c2( bes4) a | bes2 a | g r2 |
+      c d4 c | c( a) bes r4 |
+      bes2 c4 bes | bes( g) a
+      a | a a c bes | a2 g | f1 \bar "|."
+  - type: lyrics
+    number: 2
+    content: |
+      Schön sind die Fel -- der,
+      schön sind die Wäl -- der
+      in der schö -- nen Früh -- lings -- zeit;
+      Je -- sus ist schö -- ner,
+      Je -- sus ist rei -- ner,
+      der un -- ser trau -- rig Herz er -- freut.
+  - type: lyrics
+    number: 3
+    content: |
+      Schön leucht die Son -- ne,
+      schön leucht der Mon -- de
+      und die Stern -- lein all -- zu -- mal.
+      Je -- sus leucht schö -- ner,
+      Je -- sus leucht rei -- ner
+      als all En -- gel im Him -- mels -- saal.
+  - type: lyrics
+    number: 4
+    content: |
+      Schön sind die Blu -- men,
+      schön sind die Men -- schen
+      in der fri -- schen Ju -- gend -- zeit;
+      sie müs -- sen ster -- ben,
+      müs -- sen ver -- der -- ben,
+      doch Je -- sus lebt in E -- wig -- keit.
+  - type: lyrics
+    number: 5
+    content: |
+      Al -- le die Schön -- heit
+      Him -- mels und der Erden
+      ist ver -- fasst in Dir al -- lein.
+      Nichts soll mir wer -- den
+      lie -- ber auf Er -- den
+      als Du, der schöns -- te Je -- sus mein.
+  - type: lyrics
+    number: 6
+    content: |
+      Du bist wahr -- haf -- tig
+      bei uns ge -- gen -- wärtig
+      durch dein Wort und Sa -- kra -- ment.
+      Je -- sus, dich bitt ich,
+      sei du uns gnä -- dig
+      jetzt und an un -- serm letz -- ten End.
