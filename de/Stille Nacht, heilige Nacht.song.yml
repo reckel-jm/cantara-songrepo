@@ -1,0 +1,59 @@
+version: 0.1
+title: Stille Nacht, heilige Nacht
+default_language: de
+tags:
+  author: Joseph Mohr
+  composer: Franz Xaver Gruber
+  hymnal: EG 46
+  copyright: Public Domain
+score:
+  key: d major
+  time: 6/8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2. | d | a:7 | d |
+      g | d | g | d |
+      a:7 | d | d4. a:7 | d2.
+  - type: voice
+    number: 1
+    content: |
+      a'8.( b16) a8 fis4. | a8. b16 a8 fis4. |
+      e'4 e8 cis4. | d4 d8 a4. |
+      b4 b8 d8.( cis16) b8 | a8.( b16) a8 fis4. |
+      b4 b8 d8.( cis16) b8 | a8.( b16) a8 fis4. |
+      e'4 e8 g8. e16 cis8 | d4.( fis4.) |
+      d8.( a16) fis8 a8. g16 e8 | d4.~ d4 r8 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Stil -- le Nacht, hei -- li -- ge Nacht!
+      Al -- les schläft, ein -- sam wacht
+      nur das [trau -- te,] hoch -- [hei -- li] -- ge Paar.
+      Hol -- der [Kna -- be] im [lo -- cki] -- gen Haar,
+      schlaf in himm -- li -- scher Ruh,
+      schlaf in himm -- li -- scher Ruh.
+  - type: lyrics
+    number: 2
+    content: |
+      Stil -- le Nacht, hei -- li -- ge Nacht!
+      Hir -- ten erst kund -- ge -- macht,
+      durch der En -- gel [Hal -- le] -- lu -- ja
+      tönt es laut von fern und nah:
+      Christ, der Ret -- ter, ist da,
+      Christ, der Ret -- ter, ist da!
+  - type: lyrics
+    number: 3
+    content: |
+      Stil -- le Nacht, hei -- li -- ge Nacht!
+      Got -- tes Sohn, o wie lacht
+      Lieb aus dei -- nem [gött -- li] -- chen Mund,
+      da uns schlägt die [ret -- ten] -- de Stund,
+      Christ, in dei -- ner Ge -- burt,
+      Christ, in dei -- ner Ge -- burt.

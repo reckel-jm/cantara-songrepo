@@ -8,3 +8,10 @@ This repository contains public domain Christian songs which can be importet int
 1. Download Repo (e.g. as Zip or tar.gz) and extract it if necessary
 2. Copy the content of the song folder into your local Cantara song directory or set Cantara's song directory to the extracted song folder.
 3. The songs should now appear in Cantara
+
+## File formats
+- `.song`: lyrics only (classic Cantara format).
+- `.song.yml`: lyrics together with the melody and guitar chords. Cantara can show these as sheet music.
+
+## Sources of the melodies
+Most melodies and chords of the Christmas songs in `.song.yml` format are based on the scores of [Musikpiraten/public-domain-season-songs](https://github.com/Musikpiraten/public-domain-season-songs), which are released into the public domain (Unlicense). Some have been transposed or corrected.

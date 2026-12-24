@@ -1,0 +1,84 @@
+version: 0.1
+title: Hark! The Herald Angels Sing
+default_language: en
+tags:
+  author: Charles Wesley, George Whitefield
+  composer: Felix Mendelssohn Bartholdy
+  copyright: Public Domain
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g1 | g2. d4 | g1 | g4 d g2 |
+      g1 | g2 e:m | d1 | d4 a:7 d2 |
+      g1 | d4:7 g g d | g1 | d4:7 g g d |
+      c2. g4 | a4:m e:7 a2:m | d:7 g | g4 d g2
+  - type: voice
+    number: 1
+    content: |
+      d4 g g4. fis8 | g4 b b( a) |
+      d d d4. c8 | b4 a b2 |
+      d,4 g g4. fis8 | g4 b b( a) |
+      d a a4. fis8 | fis4 e d2 |
+      d'4 d d g, | c b b( a) |
+      d d d g, | c b b( a) |
+      e' e e d | c b c2 |
+      a4 b8( c) d4. g,8 | g4 a b2
+  - type: lyrics
+    number: 1
+    content: |
+      Hark! the her -- ald an -- gels sing,
+      “Glo -- ry to the new -- born King;
+      Peace on earth, and mer -- cy mild,
+      God and sin -- ners re -- con -- ciled!”
+      Joy -- ful, all ye na -- tions, rise,
+      Join the tri -- umph of the skies;
+      With th’an -- gel -- ic host pro -- claim,
+      “Christ is born in Beth -- le -- hem!”
+  - type: lyrics
+    number: 2
+    content: |
+      Christ, by high -- est heav’n a -- dored;
+      Christ, the ev -- er -- last -- ing Lord;
+      Late in time be -- hold him come,
+      Off -- spring of a vir -- gin’s womb.
+      Veiled in flesh the God -- head see;
+      Hail th’in -- car -- nate De -- i -- ty,
+      Pleased as man with man to dwell,
+      Je -- sus, our Em -- man -- u -- el.
+  - type: lyrics
+    number: 3
+    content: |
+      Hail the heav’n -- born Prince of Peace!
+      Hail the Sun of Right -- eous -- ness!
+      Light and life to all he brings,
+      Ris’n with heal -- ing in his wings.
+      Mild he lays his glo -- ry by,
+      Born that man no more may die,
+      Born to raise the sons of earth,
+      Born to give them sec -- ond birth.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2. g4 | a4:m e:7 a2:m | d:7 g | g4 d:7 g2
+  - type: voice
+    number: 1
+    content: |
+      e'4 e e d | c b c2 |
+      a4 b8( c) d4. g,8 | g4 a g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Hark! the her -- ald an -- gels sing,
+      “Glo -- ry to the new -- born King!”

@@ -1,0 +1,57 @@
+version: 0.1
+title: Kommet, ihr Hirten
+default_language: de
+tags:
+  author: Karl Riedel
+  composer: Olmütz, 1847
+  hymnal: EG 48
+  bible: Lukas 2,8-20
+  copyright: Public Domain
+score:
+  key: f major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 bes4 | f2 bes4 | f2 c4 | f2. |
+      f2 bes4 | f2 bes4 | f2 c4 | f2. |
+      f2. | f2 c4 | f2. | f2 c4 |
+      f2 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 c8( a) d( bes) | c4 c8( a) d( bes) | c4 a8( c) g( a) | f2. |
+      c'4 c8( a) d( bes) | c4 c8( a) d( bes) | c4 a8( c) g( a) | f2. |
+      f4 a8 f a c | f,4 a8 f g c, |
+      f4 a8 f a c | f,4 a8 f g c, |
+      c'4 a8( c) g( a) | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Kom -- met, ihr Hir -- ten, ihr Män -- ner und Fraun,
+      kom -- met, das lieb -- li -- che Kind -- lein zu schaun,
+      Chris -- tus, der Herr, ist heu -- te ge -- bo -- ren,
+      den Gott zum Hei -- land euch hat er -- ko -- ren.
+      Fürch -- tet euch nicht!
+  - type: lyrics
+    number: 2
+    content: |
+      Las -- set uns se -- hen in Beth -- le -- hems Stall,
+      was uns ver -- hei -- ßen der himm -- li -- sche Schall;
+      was wir dort fin -- den, las -- set uns kün -- den,
+      las -- set uns prei -- sen in from -- men Wei -- sen.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 3
+    content: |
+      Wahr -- lich, die En -- gel ver -- kün -- di -- gen heut
+      Beth -- le -- hems Hir -- ten -- volk gar gro -- ße Freud:
+      Nun soll es wer -- den Frie -- de auf Er -- den,
+      den Men -- schen al -- len ein Wohl -- ge -- fal -- len.
+      Eh -- re sei Gott!

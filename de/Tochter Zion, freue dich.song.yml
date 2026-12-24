@@ -1,0 +1,59 @@
+version: 0.1
+title: Tochter Zion, freue dich
+default_language: de
+tags:
+  author: Friedrich Heinrich Ranke
+  composer: Georg Friedrich Händel
+  hymnal: EG 13
+  copyright: Public Domain
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d1 | d | a2 d | a1 | d1 | b2:m fis:m | g a | d1 |
+      b1:m | fis2:7 b:m | e1:m7 | fis | b:m | e2/gis e | fis4:m d e2 | a1 |
+      d1 | d | a2 d | a1 | d1 | b2:m fis:m | g a | d1
+  - type: voice
+    number: 1
+    content: |
+      a'2 fis4.( g8) | a2 d, | e8( fis g a g4) fis | e1 \breathe |
+      fis8( g a b a4) a | d2 a | g4( fis e4.) d8 | d1 \breathe |
+      fis8( e fis g fis4) fis | e2 d | g4( fis e) d | cis1 \breathe |
+      d8( cis d e d4) d | b'2 gis | a4( b8 a gis4.) a8 | a1 \breathe |
+      a2 fis4.( g8) | a2 d, | e8( fis g a g4) fis | e1 \breathe |
+      fis8( g a b a4) a | d2 a | g4( fis e4.) d8 | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Toch -- ter Zi -- on, freu -- e dich,
+      jauch -- ze laut, Je -- ru -- sa -- lem!
+      Sieh, dein Kö -- nig kommt zu dir,
+      ja, er kommt, der Frie -- de -- fürst.
+      Toch -- ter Zi -- on, freu -- e dich,
+      jauch -- ze laut, Je -- ru -- sa -- lem!
+  - type: lyrics
+    number: 2
+    content: |
+      Ho -- si -- an -- na, Da -- vids Sohn,
+      sei ge -- seg -- net dei -- nem Volk!
+      Grün -- de nun dein ew -- ges Reich,
+      Ho -- si -- an -- na in der Höh!
+      Ho -- si -- an -- na, Da -- vids Sohn,
+      sei ge -- seg -- net dei -- nem Volk!
+  - type: lyrics
+    number: 3
+    content: |
+      Ho -- si -- an -- na, Da -- vids Sohn,
+      sei ge -- grü -- ßet, Kö -- nig mild!
+      E -- wig steht dein Frie -- dens -- thron,
+      du, des ew -- gen Va -- ters Kind.
+      Ho -- si -- an -- na, Da -- vids Sohn,
+      sei ge -- grü -- ßet, Kö -- nig mild!

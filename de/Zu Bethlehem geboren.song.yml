@@ -1,0 +1,78 @@
+version: 0.1
+title: Zu Bethlehem geboren
+default_language: de
+tags:
+  author: Friedrich Spee
+  composer: Volksweise; geistlich Köln 1638
+  hymnal: EG 32
+  copyright: Public Domain
+score:
+  key: f major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | f2 c | f c4 f | c2 f4 c:7 | f1 |
+      f1 | bes | f | c |
+      f2 c | f c | f c:7 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c4 | f4. g8 a4 g | f2 e4
+      f | g f8( g) a4 g | f2 r4
+      c' | c a bes c | d2 bes4
+      bes | a bes c bes8( a) | g2. r4 |
+      c2 g | a g4 \breathe
+      a8( bes) | c4 f,8( g) a4 g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Zu Beth -- le -- hem ge -- bo -- ren
+      ist uns ein Kin -- de -- lein,
+      das hab ich aus -- er -- ko -- ren,
+      sein ei -- gen will ich sein.
+      Ei -- a, ei -- a,
+      sein ei -- gen will ich sein.
+  - type: lyrics
+    number: 2
+    content: |
+      In sei -- ne Lieb ver -- sen -- ken
+      will ich mich ganz hin -- ab;
+      mein Herz will ich ihm schen -- ken
+      und al -- les, was ich hab.
+      Ei -- a, ei -- a,
+      und al -- les, was ich hab.
+  - type: lyrics
+    number: 3
+    content: |
+      O Kin -- de -- lein, von Her -- zen
+      dich will ich lie -- ben sehr
+      in Freu -- den und in Schmer -- zen,
+      je län -- ger mehr und mehr.
+      Ei -- a, ei -- a,
+      je län -- ger mehr und mehr.
+  - type: lyrics
+    number: 4
+    content: |
+      Da -- zu dein Gnad mir ge -- be,
+      bitt ich aus Her -- zens -- grund,
+      dass dir al -- lein ich le -- be
+      jetzt und zu al -- ler Stund.
+      Ei -- a, ei -- a,
+      jetzt und zu al -- ler Stund.
+  - type: lyrics
+    number: 5
+    content: |
+      Lass mich von dir nicht schei -- den,
+      knüpf zu, knüpf zu das Band
+      der Lie -- be zwi -- schen bei -- den,
+      nimm hin mein Herz zum Pfand.
+      Ei -- a, ei -- a,
+      nimm hin mein Herz zum Pfand.

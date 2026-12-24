@@ -1,0 +1,68 @@
+version: 0.1
+title: Süßer die Glocken nie klingen
+default_language: de
+tags:
+  author: Friedrich Wilhelm Kritzinger
+  composer: Volksweise, 1826
+  copyright: Public Domain
+score:
+  key: f major
+  time: 6/8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. | c | c | f |
+      f4. f:7 | bes2. | f4. c:7 | f2. |
+      c4. f | g4:m c8:7 f4. |
+      c4. f | g4:m c8:7 f4. |
+      f4. f:7 | bes2. | f4. c:7 | f2.
+  - type: voice
+    number: 1
+    content: |
+      a'8. a16 a8 a g a | c4. g |
+      g8. g16 g8 g( f) g | a4.~ a4 r8 |
+      c8. c16 c8 c a f | f'4. d |
+      c8. d16 c8 c( bes) g | f4.~ f4 r8 |
+      g8. g16 g8 a a a | c8. bes16 g8 a4. |
+      g8. g16 g8 a a a | c8. bes16 g8 a4. |
+      c8. bes16 a8 a g f | f'4.( d) |
+      c8. d16 c8 c bes g | f4.~ f4 r8 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Sü -- ßer die Glo -- cken nie klin -- gen
+      als zu der Weih -- nachts -- zeit:
+      s’ist, als ob En -- ge -- lein sin -- gen
+      wie -- der von [Frie -- den] und Freud,
+      wie sie ge -- sun -- gen in se -- li -- ger Nacht,
+      wie sie ge -- sun -- gen in se -- li -- ger Nacht.
+      Glo -- cken mit hei -- li -- gem Klang,
+      klin -- get die Er -- de ent -- lang!
+  - type: lyrics
+    number: 2
+    content: |
+      O, wenn die Glo -- cken er -- klin -- gen,
+      schnell sie das [Christ -- kind] -- lein hört:
+      Tut sich vom Him -- mel dann schwin -- gen
+      ei -- lig her -- [nie -- der] zur Erd.
+      Seg -- net den Va -- ter, die Mut -- ter, das Kind,
+      seg -- net den Va -- ter, die Mut -- ter, das Kind.
+      Glo -- cken mit hei -- li -- gem Klang,
+      klin -- get die Er -- de ent -- lang!
+  - type: lyrics
+    number: 3
+    content: |
+      Klin -- get mit lieb -- li -- chem Schal -- le
+      ü -- ber die [Mee -- re] noch weit,
+      dass sich er -- freu -- en doch al -- le
+      se -- li -- ger Weih -- nachts -- zeit.
+      Al -- le auf -- jauch -- zen mit herr -- li -- chem Sang,
+      al -- le auf -- jauch -- zen mit herr -- li -- chem Sang.
+      Glo -- cken mit hei -- li -- gem Klang,
+      klin -- get die Er -- de ent -- lang!

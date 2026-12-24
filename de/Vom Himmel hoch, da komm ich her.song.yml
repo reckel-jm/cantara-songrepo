@@ -1,0 +1,82 @@
+version: 0.1
+title: Vom Himmel hoch, da komm ich her
+default_language: de
+tags:
+  author: Martin Luther
+  composer: Martin Luther
+  hymnal: EG 24
+  bible: Lukas 2,8-14
+  copyright: Public Domain
+score:
+  key: c major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4 | g d g c/e | f g c2 |
+      a4:m g/b e:m a:m | g d:m a2:m |
+      f4 d:m g2 | c4 d g a:m |
+      e4:m f c g/b | f/a g c
+  - type: voice
+    number: 1
+    content: |
+      c'4 | b a b g | a b c \breathe
+      c | c g g e | g f e \breathe
+      e | a a g b | c a g \breathe
+      c | b a g g | f8( e) d4 c \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Vom Him -- mel hoch, da komm ich her,
+      ich bring euch gu -- te neu -- e Mär;
+      der gu -- ten Mär bring ich so viel,
+      da -- von ich singn und sa -- gen will.
+  - type: lyrics
+    number: 2
+    content: |
+      Euch ist ein Kind -- lein heut ge -- born
+      von ei -- ner Jung -- frau aus -- er -- korn,
+      ein Kin -- de -- lein so zart und fein,
+      das soll eu’r Freud und Won -- ne sein.
+  - type: lyrics
+    number: 3
+    content: |
+      Es ist der Herr Christ, un -- ser Gott,
+      der will euch führn aus al -- ler Not,
+      er will eu’r Hei -- land sel -- ber sein,
+      von al -- len Sün -- den ma -- chen rein.
+  - type: lyrics
+    number: 4
+    content: |
+      Er bringt euch al -- le Se -- lig -- keit,
+      die Gott der Va -- ter hat be -- reit’,
+      dass ihr mit uns im Him -- mel -- reich
+      sollt le -- ben nun und e -- wig -- lich.
+  - type: lyrics
+    number: 5
+    content: |
+      So mer -- ket nun das Zei -- chen recht:
+      die Krip -- pe, Win -- de -- lein so schlecht,
+      da fin -- det ihr das Kind ge -- legt,
+      das al -- le Welt er -- hält und trägt.
+  - type: lyrics
+    number: 6
+    content: |
+      Des lasst uns al -- le fröh -- lich sein
+      und mit den Hir -- ten gehn hin -- ein,
+      zu sehn, was Gott uns hat be -- schert,
+      mit sei -- nem lie -- ben Sohn ver -- ehrt.
+  - type: lyrics
+    number: 7
+    content: |
+      Lob, Ehr sei Gott im höchs -- ten Thron,
+      der uns schenkt sei -- nen ein -- gen Sohn.
+      Des freu -- et sich der En -- gel Schar
+      und sin -- get uns solch neu -- es Jahr.

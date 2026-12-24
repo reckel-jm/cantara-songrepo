@@ -1,0 +1,92 @@
+version: 0.1
+title: Macht hoch die Tür
+default_language: de
+tags:
+  author: Georg Weissel
+  composer: Johann Anastasius Freylinghausen (Gesangbuch, Halle 1704)
+  bible: Psalm 24
+  hymnal: EG 1
+  copyright: Public Domain
+score:
+  key: d major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | d1. | g2. a | g d | a d |
+      a2. d | b2:m e4 a2. | d b:m | e a |
+      g2 d4 g2 d4 | g2. d | b2:m a4 b2:m fis4:m | g2. d |
+      b2.:m e:m | a1. | g2. a | d d2
+  - type: voice
+    number: 1
+    content: |
+      fis4 | a2 g4 fis2 e4 | d( e) fis e2
+      a4 | g2 g4 fis2 fis4 | e( d) e d2 \breathe
+      fis4 | e2 e4 fis( gis) a | a( b) gis a2
+      e4 | fis2 e4 fis( gis) a | a( b) gis a2 \breathe
+      a4 | b2 a4 b2 a4 | b( a) g fis2
+      a4 | b2 a4 b2 a4 | b( a) g fis2 \breathe
+      a4 | d,2 d4 g2 fis4 | e2.~ e2
+      a4 | g2 fis4 e( d) e | d2.~ d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Macht hoch die Tür, die Tor macht weit;
+      es kommt der Herr der Herr -- lich -- keit,
+      ein Kö -- nig al -- ler Kö -- nig -- reich,
+      ein Hei -- land al -- ler Welt zu -- gleich,
+      der Heil und Le -- ben mit sich bringt;
+      der -- hal -- ben jauchzt, mit Freu -- den singt:
+      Ge -- lo -- bet sei mein Gott,
+      mein Schöp -- fer reich von Rat.
+  - type: lyrics
+    number: 2
+    content: |
+      Er ist ge -- recht, ein Hel -- fer wert;
+      Sanft -- mü -- tig -- keit ist sein Ge -- fährt,
+      sein Kö -- nigs -- kron ist Hei -- lig -- keit,
+      sein Zep -- ter ist Barm -- her -- zig -- keit;
+      all uns -- re Not zum End er bringt,
+      der -- hal -- ben jauchzt, mit Freu -- den singt:
+      Ge -- lo -- bet sei mein Gott,
+      mein Hei -- land groß von Tat.
+  - type: lyrics
+    number: 3
+    content: |
+      O wohl dem Land, o wohl der Stadt,
+      so die -- sen Kö -- nig bei sich hat.
+      Wohl al -- len Her -- zen ins -- ge -- mein,
+      da die -- ser Kö -- nig zie -- het ein.
+      Er ist die rech -- te Freu -- den -- sonn,
+      bringt mit sich lau -- ter Freud und Wonn.
+      Ge -- lo -- bet sei mein Gott,
+      mein Trös -- ter früh und spat.
+  - type: lyrics
+    number: 4
+    content: |
+      Macht hoch die Tür, die Tor macht weit,
+      eu’r Herz zum Tem -- pel zu -- be -- reit’.
+      Die Zweig -- lein der Gott -- se -- lig -- keit
+      steckt auf mit An -- dacht, Lust und Freud;
+      so kommt der Kö -- nig auch zu euch,
+      ja, Heil und Le -- ben mit zu -- gleich.
+      Ge -- lo -- bet sei mein Gott,
+      voll Rat, voll Tat, voll Gnad.
+  - type: lyrics
+    number: 5
+    content: |
+      Komm, o mein Hei -- land Je -- su Christ,
+      meins Her -- zens Tür dir of -- fen ist.
+      Ach zieh mit dei -- ner Gna -- de ein;
+      dein Freund -- lich -- keit auch uns er -- schein.
+      Dein Heil -- ger Geist uns führ und leit
+      den Weg zur ew -- gen Se -- lig -- keit.
+      Dem Na -- men dein, o Herr,
+      sei e -- wig Preis und Ehr.
