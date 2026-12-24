@@ -15,3 +15,5 @@ This repository contains public domain Christian songs which can be importet int
 
 ## Sources of the melodies
 Most melodies and chords of the Christmas songs in `.song.yml` format are based on the scores of [Musikpiraten/public-domain-season-songs](https://github.com/Musikpiraten/public-domain-season-songs), which are released into the public domain (Unlicense). Some have been transposed or corrected.
+
+Other melodies follow the chorales of J. S. Bach (as noted in the `composer` tag) or, for "Wie soll ich dich empfangen", the [German Wikipedia](https://de.wikipedia.org/wiki/Wie_soll_ich_dich_empfangen).

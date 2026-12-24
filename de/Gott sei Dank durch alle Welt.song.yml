@@ -1,0 +1,59 @@
+version: 0.1
+title: Gott sei Dank durch alle Welt
+default_language: de
+tags:
+  author: Heinrich Held
+  composer: Martin Luther (Melodie „Nun komm, der Heiden Heiland“); Fassung nach Johann Sebastian Bach (BWV 36)
+  hymnal: EG 12 (Text), EG 4 (Melodie)
+  copyright: Public Domain
+score:
+  key: a minor
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2:m g4 c | e2 a:m |
+      a2:m g4 c | g c a2:m |
+      c4 g c a:m | g e a2:m |
+      a2:m g4 c | e2 a:m
+  - type: voice
+    number: 1
+    content: |
+      a'4 a g c | b8( a) b4 a2 \breathe |
+      a8( b) c4 d c | d e c2 \breathe |
+      c4 d e8( d) c4 | d8( c) b4 a2 \breathe |
+      a4 a g c | b8( a) b4 a2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott sei Dank durch al -- le Welt,
+      der sein Wort be -- stän -- dig hält
+      und der Sün -- der Trost und Rat
+      zu uns her -- ge -- sen -- det hat.
+  - type: lyrics
+    number: 2
+    content: |
+      Was der al -- ten Vä -- ter Schar
+      höchs -- ter Wunsch und Seh -- nen war
+      und was sie ge -- pro -- phe -- zeit,
+      ist er -- füllt in Herr -- lich -- keit.
+  - type: lyrics
+    number: 3
+    content: |
+      Zi -- ons Hilf und Ab -- rams Lohn,
+      Ja -- kobs Heil, der Jung -- fraun Sohn,
+      der wohl zwei -- ge -- stamm -- te Held
+      hat sich treu -- lich ein -- ge -- stellt.
+  - type: lyrics
+    number: 4
+    content: |
+      Sei will -- kom -- men, o mein Heil!
+      Ho -- si -- an -- na, dir, mein Teil!
+      Rich -- te du auch ei -- ne Bahn
+      dir in mei -- nem Her -- zen an.
