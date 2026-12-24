@@ -3,12 +3,12 @@ title: Fröhlich soll mein Herze springen
 default_language: de
 tags:
   author: Paul Gerhardt
-  composer: Johann Georg Ebeling (Melodie „Warum sollt ich mich denn grämen“); Fassung nach Johann Sebastian Bach (BWV 248)
-  hymnal: EG 36 (Text), EG 370 (Melodie)
+  composer: Johann Crüger (1653)
+  hymnal: EG 36
   copyright: Public Domain
 score:
-  key: g major
-  time: 4/4
+  key: c major
+  time: 2/2
 orders:
   - stanza-refrain-stanza
 parts:
@@ -18,17 +18,19 @@ parts:
   - type: chords
     number: 1
     content: |
-      g2 d4:7 g | a:m c c g | c2 g4 c | a2:m g | d g | c4 g d2:7 | g g |
-      d4:7 g a:m c | c g c2 | g4 c a2:m | g d | g c4 g | d2:7 g
+      c2 g2 | c1 f4 c4 | g2 c2 | d2:m g2 |
+      c4 d4 e2:m | d1:m | a2 d2:m | g2 c2 |
+      f2 d2:m | e2 a2:m | g2 c2 | g2 a2:m |
+      f2 d2:m7 | g2 c2
   - type: voice
     number: 1
     content: |
-      g'4 g a g | a8( b) c4 c( b) | c2
-      d4 e | c2 b8( c) d4 | a2
-      d4 d | c b8( a) a2 | g2 \breathe
-      g4 g | a g a8( b) c4 | c( b) c2 |
-      d4 e c2 | b8( c) d4 a2 |
-      d4 d c b8( a) | a2 g \bar "|."
+      c2 d | \time 3/2 e2. g4 f e | \time 2/2 d2 c |
+      f4 e d2 | e4 fis g2 |
+      f4 g a d, | e2 d |
+      g2 e | f4 g a a | gis2 a |
+      b4 b c2 | g4 f e2 |
+      a4 g f e | d2 c \bar "|."
   - type: lyrics
     number: 1
     content: |

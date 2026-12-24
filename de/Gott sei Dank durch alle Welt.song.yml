@@ -3,11 +3,11 @@ title: Gott sei Dank durch alle Welt
 default_language: de
 tags:
   author: Heinrich Held
-  composer: Martin Luther (Melodie „Nun komm, der Heiden Heiland“); Fassung nach Johann Sebastian Bach (BWV 36)
-  hymnal: EG 12 (Text), EG 4 (Melodie)
+  composer: Felix Mendelssohn Bartholdy (Melodie „Hark! The Herald Angels Sing“)
+  hymnal: EG 12 (Text)
   copyright: Public Domain
 score:
-  key: a minor
+  key: f major
   time: 4/4
 orders:
   - stanza-refrain-stanza
@@ -18,17 +18,24 @@ parts:
   - type: chords
     number: 1
     content: |
-      a2:m g4 c | e2 a:m |
-      a2:m g4 c | g c a2:m |
-      c4 g c a:m | g e a2:m |
-      a2:m g4 c | e2 a:m
+      f2. c4 | f4/a f4 f4/c c4 | f4/a f4:7/a bes4 g4:m | f4/c c4 f2 |
+      f2. c4 | d4:m f4/c g2:7/b | a4:m g4/b c4 c4/e | f4:maj7 g4 c2 |
+      c2/e f2 | bes4 f4 f4/c c4 | c2/e f2 | bes4 f4 f4/c c4 |
+      bes2. f4 | g4:m d4 g2:m | c4 c4/bes f2/a | bes4 c4 f2 |
+      d2. d4:7 | g4:m d4 g2:m | c2/bes f2/a | bes4 c4 f2
   - type: voice
     number: 1
     content: |
-      a'4 a g c | b8( a) b4 a2 \breathe |
-      a8( b) c4 d c | d e c2 \breathe |
-      c4 d e8( d) c4 | d8( c) b4 a2 \breathe |
-      a4 a g c | b8( a) b4 a2 \bar "|."
+      c4 f f4. e8 | f4 a a( g) |
+      c c c4. bes8 | a4 g a2 |
+      c,4 f f4. e8 | f4 a a( g) |
+      c g g4. e8 | e4 d c2 |
+      c'4 c c f, | bes a a( g) |
+      c c c f, | bes a a( g) |
+      d'4. d8 d4 c | bes a bes2 |
+      g4 a8( bes) c4. f,8 | f4 g a2 |
+      d4. d8 d4 c | bes a bes2 |
+      g4 a8( bes) c4. f,8 | f4 g f2 \bar "|."
   - type: lyrics
     number: 1
     content: |
@@ -36,24 +43,35 @@ parts:
       der sein Wort be -- stän -- dig hält
       und der Sün -- der Trost und Rat
       zu uns her -- ge -- sen -- det hat.
-  - type: lyrics
-    number: 2
-    content: |
       Was der al -- ten Vä -- ter Schar
       höchs -- ter Wunsch und Seh -- nen war
       und was sie ge -- pro -- phe -- zeit,
       ist er -- füllt in Herr -- lich -- keit.
+      und was sie ge -- pro -- phe -- zeit,
+      ist er -- füllt in Herr -- lich -- keit.
   - type: lyrics
-    number: 3
+    number: 2
     content: |
       Zi -- ons Hilf und Ab -- rams Lohn,
       Ja -- kobs Heil, der Jung -- fraun Sohn,
       der wohl zwei -- ge -- stamm -- te Held
       hat sich treu -- lich ein -- ge -- stellt.
-  - type: lyrics
-    number: 4
-    content: |
       Sei will -- kom -- men, o mein Heil!
       Ho -- si -- an -- na, dir, mein Teil!
       Rich -- te du auch ei -- ne Bahn
       dir in mei -- nem Her -- zen an.
+      Rich -- te du auch ei -- ne Bahn
+      dir in mei -- nem Her -- zen an.
+  - type: lyrics
+    number: 3
+    content: |
+      Tritt der Schlan -- ge Kopf ent -- zwei,
+      dass ich, al -- ler Ängs -- te frei,
+      dir im Glau -- ben um und an
+      se -- lig blei -- be zu -- ge -- tan,
+      dass, wenn du, o Le -- bens -- fürst,
+      präch -- tig wie -- der -- kom -- men wirst,
+      ich dir mög ent -- ge -- gen -- gehn
+      und vor dir ge -- recht be -- stehn.
+      ich dir mög ent -- ge -- gen -- gehn
+      und vor dir ge -- recht be -- stehn.

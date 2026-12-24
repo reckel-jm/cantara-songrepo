@@ -19,10 +19,10 @@ parts:
   - type: chords
     number: 1
     content: |
-      e4 | a1:m | g2/b c | a:m f | e:sus4 e |
-      a1:m | g2/b c | a:m f | e:sus4 e4 c |
-      c2 f4 c/e | d:m g:7 c2 | c f4 c/e | d:m g:7 c a:m |
-      d4 e:7/d a:m/c d:m6 | e2 a4:m
+      e4 | a1:m | g2 c2 | f2 a2:m | e1 |
+      a1:m | g2 c2 | f1 | e2. g4 |
+      c2 f4 c4 | d4:m g4 c4 g4 | c2 f4 c4 | d4:m g4 c2 |
+      d4 e4 a2:m | e2 a2:m | a2.:m
   - type: voice
     number: 1
     content: |
@@ -32,7 +32,7 @@ parts:
       g | c,4. b8 c4 d | e2 e4 \breathe
       g | c g a g | f4. g8 e4 \breathe
       g | c g a g | f4. g8 e4 \breathe
-      e | fis gis a8( c) b( a) | gis2 a4 \bar "|."
+      e | fis gis a8( c) b( a) | gis2 a2~ | a2. \bar "|."
   - type: lyrics
     number: 1
     content: |

@@ -19,18 +19,18 @@ parts:
   - type: chords
     number: 1
     content: |
-      f4 | f2 c | f c4 f | c2 f4 c:7 | f1 |
-      f1 | bes | f | c |
-      f2 c | f c | f c:7 | f2.
+      c4 | f2. c4 | d2:m c4 f4 | c2 f4 c4 | f2. c4 |
+      f2 bes4 f4 | bes2 g2:m | d2:m f2 | c1 |
+      a2:m c2 | f2 c4 f4 | a4:m bes4 f4 c4 | f2.
   - type: voice
     number: 1
     content: |
       c4 | f4. g8 a4 g | f2 e4
       f | g f8( g) a4 g | f2 r4
       c' | c a bes c | d2 bes4
-      bes | a bes c bes8( a) | g2. r4 |
-      c2 g | a g4 \breathe
-      a8( bes) | c4 f,8( g) a4 g | f2. \bar "|."
+      bes | a bes c bes8( a) | g2 r |
+      c2 g | a g4
+      a | c f,8( g) a4 g | f2. \bar "|."
   - type: lyrics
     number: 1
     content: |

@@ -19,17 +19,17 @@ parts:
   - type: chords
     number: 1
     content: |
-      d8 | d2 | d | a:7 | d |
-      d2 | d | a:7 | d |
-      a2 | a:7 | d | g |
-      a2 | d | a:7 | d4.
+      d8 | d2 | d2 | a2:7 | d2 |
+      d2 | d2 | a2:7 | d2 |
+      a2 | a2:7 | d2 | g2 |
+      d2 | b2:m | a2:7 | d4.
   - type: voice
     number: 1
     content: |
       a'8 | a4 fis8 a | a4 fis8 a | g4 e8 g | fis4 r8
       a | a4 fis8 a | a4 fis8 a | g4 e8 g | fis4 r8
-      fis | e4 e8 e | g4 g8 g | fis4 fis8 fis | b4 r8
-      b | a4 a8 a | d4 a8 fis | a4 g8 e | d4. \bar "|."
+      fis | e4 e8 e | g4 g8 g | fis4 fis8 fis | b4. \breathe
+      b8 | a4 a8 a | d4 a8 fis | g4 e8 cis | d4. \bar "|."
   - type: lyrics
     number: 1
     content: |
