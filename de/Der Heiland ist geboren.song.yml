@@ -1,0 +1,80 @@
+version: 0.1
+title: "Der Heiland ist geboren"
+default_language: de
+tags:
+  author: Oberösterreich, bei Wilhelm Pailler (1881)
+  composer: Volksweise aus Oberösterreich
+  hymnal: EG 49
+  copyright: Public Domain
+score:
+  key: d major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      r4 | d1. | g2. d2. | a2. d2. | a1. |
+      d1. | g2. d2. | a2. d2. | a1 a4
+  - type: voice
+    number: 1
+    content: |
+      d4 | d( a) fis' d( a) fis' | d( d' cis8 b) a2
+      a4 | g( e) g fis( d) fis | e2.~ e2 \breathe
+      d4 | d( a) fis' d( a) fis' | d( d' cis8 b) a2
+      a4 | g( e) g fis( d) fis | e2.~ e2
+  - type: lyrics
+    number: 1
+    content: |
+      Der Hei -- land ist ge -- bo -- ren!
+      Freu dich, o Chris -- ten -- heit!
+      Sonst wärn wir gar ver -- lo -- ren
+      in al -- le E -- wig -- keit.
+  - type: lyrics
+    number: 2
+    content: |
+      Das Kind -- lein aus -- er -- ko -- ren,
+      freu dich, o Chris -- ten -- heit,
+      das in dem Stall ge -- bo -- ren,
+      hat [Him -- mel] und Erd er -- freut.
+  - type: lyrics
+    number: 3
+    content: |
+      Die En -- gel lieb -- lich sin -- gen,
+      freu dich, o Chris -- ten -- heit,
+      tun gu -- te Bot -- schaft brin -- gen,
+      [ver -- kün -- di -- gen] gro -- ße Freud.
+  - type: lyrics
+    number: 4
+    content: |
+      Den Frie -- den sie ver -- kün -- den!
+      Freu dich, o Chris -- ten -- heit!
+      Ver -- zei -- hung al -- ler Sün -- den
+      ist uns im Stall be -- reit.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a4 | a2. d2. | d4 a4 d4 a2. | a2. d2. | d4 a4 d4 a2. |
+      d1. | g2. d2. | a2. d2. | a2. d2
+  - type: voice
+    number: 1
+    content: |
+      a'4 | a( e) a a fis a | a( g) fis e2 \breathe
+      a4 | a( e) a a( fis) a | a( g) fis e2 \breathe
+      d4 | d( a) fis' d a fis' | d( d') cis8( b) a2 \breathe
+      a4 | g( e) a fis( d) a'8( b) | a4( g) e d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Freut euch von Her -- zen, ihr Chris -- ten all,
+      kommt her zum Kind -- lein in dem Stall.
+      Freut euch von Her -- zen, ihr Chris -- ten all,
+      kommt her zum Kind -- lein in dem Stall.

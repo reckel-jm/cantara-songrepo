@@ -1,0 +1,67 @@
+version: 0.1
+title: "O Come, All Ye Faithful"
+default_language: en
+tags:
+  author: Frederick Oakeley (1841), William Mercer
+  composer: John Francis Wade
+  copyright: Public Domain
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      r4 | g1 | d1 | g4 d4 g4 c4 | g2 d2 |
+      e2:m b4:7 e4:m | d2. g4 | d2 a2 | d1 |
+      g2 c4 g4 | c2 g2 | d4 g4 e4:m a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g2 d4 g | a2 d, | b'4 a b c | b2 a4
+      g | g2 fis4 e | fis( g) a b | fis2( e4.) d8 | d1 \breathe |
+      d'2 c4 b | c2 b | a4 b g a | fis4.( e8) d4
+  - type: lyrics
+    number: 1
+    content: |
+      O come, all ye faith -- ful, joy -- ful and tri -- um -- phant,
+      O come ye, O come ye to Beth -- le -- hem.
+      Come and be -- hold Him, born the King of an -- gels;
+  - type: lyrics
+    number: 2
+    content: |
+      O sing, choirs of an -- gels, sing in ex -- ul -- ta -- tion,
+      _ sing all that [hear in] heav -- en [God’s ho -- ly] word.
+      Give to our Fa -- ther glo -- ry in the high -- est;
+  - type: lyrics
+    number: 3
+    content: |
+      All hail! Lord, we greet Thee, born this hap -- py morn -- ing,
+      O Je -- sus! for [ev -- er -- more] be [Thy name] a -- dored.
+      Word of the Fa -- ther, now in flesh ap -- pear -- ing;
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | g1 | g1 | g4 d4 g4 c4 | g2 d4 e4:7 |
+      a2.:m c4 | d2 g4 c4 | g2 d2 | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g fis g a | g2 d4
+      b' | b a b c | b2 a4
+      b | c b a g | fis2 g4( c) | b2( a4.) g8 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O come, let us a -- dore Him,
+      O come, let us a -- dore Him,
+      O come, let us a -- dore Him, Christ the Lord.
