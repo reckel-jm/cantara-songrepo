@@ -1,0 +1,75 @@
+version: 0.1
+title: "Lobet den Herren, denn er ist sehr freundlich"
+default_language: de
+tags:
+  author: "Nürnberg (1560)"
+  composer: "Johann Crüger (1653)"
+  melody: "Lobet den Herren alle, die ihn ehren"
+  reference.de-eg: "304"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 147 (CC BY 4.0)"
+score:
+  key: d major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 b4:m fis4:m | g2 a2 | b2:m a4 d4 | e2:m d2 |
+      fis2:m e4 a4 | d2 e2 | a4 d4 e4 a4 | e2 a2 |
+      d2 e4:m b4:m | a2 d2 | g4 b4:m e2:m | fis4:m fis4 b2:m |
+      d2 g4 d4 | a2 d2
+  - type: voice
+    number: 1
+    content: |
+      a'2 d4 cis | b2 a | fis4 g a a | g2 fis |
+      a b4 cis | d2 b | cis4 d e a, | b2 a |
+      fis e4 d | a'2 a | b4 d cis b | b( ais) b2 |
+      a g4 fis | e2 d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lo -- bet den Her -- ren, denn er ist sehr freund -- lich;
+      es ist sehr köst -- lich, un -- sern Gott zu lo -- ben,
+      sein Lob ist schön und lieb -- lich an -- zu -- hö -- ren.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 2
+    content: |
+      Singt um -- ein -- an -- der dem Her -- ren mit Dan -- ken,
+      lobt ihn mit Har -- fen, un -- sern Gott, mit Psal -- men,
+      denn er ist mäch -- tig und von gro -- ßen Kräf -- ten.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 3
+    content: |
+      Er kann den Him -- mel mit Wol -- ken be -- de -- cken
+      und gi -- bet Re -- gen, wann er will, auf Er -- den;
+      er lässt Gras wach -- sen hoch auf dür -- ren Ber -- gen.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 4
+    content: |
+      Der al -- lem Flei -- sche gi -- bet sei -- ne Spei -- se,
+      dem Vieh sein Fut -- ter vä -- ter -- li -- cher -- wei -- se,
+      den jun -- gen Ra -- ben, die ihn tun an -- ru -- fen.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 5
+    content: |
+      Dan -- ket dem Her -- ren, Schöp -- fer al -- ler Din -- ge;
+      der Brunn des Le -- bens tut aus ihm ent -- sprin -- gen
+      gar hoch vom Him -- mel her aus sei -- nem Her -- zen.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 6
+    content: |
+      O Je -- su Chri -- ste, Sohn des Al -- ler -- höchs -- ten,
+      gib du die Gna -- de al -- len from -- men Chris -- ten,
+      dass sie dein’ Na -- men e -- wig prei -- sen. A -- men.
+      Lo -- bet den Her -- ren!

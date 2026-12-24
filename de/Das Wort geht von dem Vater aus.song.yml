@@ -1,0 +1,76 @@
+version: 0.1
+title: "Das Wort geht von dem Vater aus"
+default_language: de
+tags:
+  author: "Otto Riethmüller (1934)"
+  composer: "Nikolaus Herman (1551), Königsberg (1559), Leipzig (1625)"
+  melody: "Wir danken dir, Herr Jesu Christ"
+  reference.de-eg: "223"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 231 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m | s4 c4 d4 e2:m a4:m b2 |
+      b2 e4:m b4:m a4:m e4:m b4:m b4 | e2:m
+      e2:m d4 a4 b4:m d4 | g2 a2:m e2:m
+      c2 | a2.:m d4 g2 c2 | e4:m a4:m b2 e2:m
+  - type: voice
+    number: 1
+    content: |
+      e2 | g4 g fis e g a b2 |
+      b g4 b a g fis fis | e2
+      b' d4 cis b a | b2 a g
+      g | a2. a4 b2 e, | g4( a) fis2 e \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Das Wort geht von dem Va -- ter aus,
+      und bleibt doch e -- wig -- lich zu Haus,
+      geht zu der Wel -- ten A -- bend -- zeit,
+      das Werk zu tun, das uns be -- freit.
+  - type: lyrics
+    number: 2
+    content: |
+      Da von dem eig -- nen Jün -- ger gar,
+      der Herr zum Tod ver -- ra -- ten war,
+      gab er als neu -- es Tes -- ta -- ment,
+      den Sei -- nen sich im Sa -- kra -- ment
+  - type: lyrics
+    number: 3
+    content: |
+      gab zwie -- fach sich in Wein und Brot,
+      sein Fleisch und Blut, ge -- trennt im Tod,
+      macht durch des Mah -- les dop -- pelt Teil,
+      den gan -- zen Men -- schen satt und heil.
+  - type: lyrics
+    number: 4
+    content: |
+      Der sich als Bru -- der zu uns stellt,
+      gibt sich als Brot zum Heil der Welt,
+      be -- zahlt im Tod das Lö -- se -- geld,
+      geht heim zum Thron als Sie -- ges -- held.
+  - type: lyrics
+    number: 5
+    content: |
+      Der du am Kreuz das Heil voll -- bracht,
+      des Him -- mels Tür uns auf -- ge -- macht:
+      gib dei -- ner Schar im Kampf und Krieg
+      Mut, Kraft und Hilf aus dei -- nem Sieg.
+  - type: lyrics
+    number: 6
+    content: |
+      Dir, Herr, der drei in Ei -- nig -- keit,
+      sei e -- wig al -- le Herr -- lich -- keit.
+      Führ uns nach Haus mit star -- ker Hand
+      zum Le -- ben in das Va -- ter -- land.

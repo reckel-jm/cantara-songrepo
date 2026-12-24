@@ -1,0 +1,92 @@
+version: 0.1
+title: "Jesus lebt, mit ihm auch ich"
+default_language: de
+tags:
+  author: "Christian Fürchtegott Gellert (1757)"
+  composer: "Johann Crüger (1653)"
+  melody: "Jesus, meine Zuversicht"
+  reference.de-eg: "115"
+  reference.de-gl: "462"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 134a (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c4 a4:m b4:m a4:m | d4:m e4 a2:m |
+      g4 c4 d4:m c4 | g2 c2
+  - type: voice
+    number: 1
+    content: |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      e4 fis gis a | a gis a2 |
+      b4 c d e | d d c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus lebt, mit ihm auch ich!
+      Tod, wo sind nun dei -- ne Schre -- cken?
+      Er, er lebt und wird auch mich
+      von den To -- ten auf -- er -- we -- cken.
+      Er ver -- klärt mich in sein Licht,
+      dies ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- sus lebt! Ihm ist das Reich
+      ü -- ber al -- le Welt ge -- ge -- ben;
+      mit ihm werd auch ich zu -- gleich
+      e -- wig herr -- schen, e -- wig le -- ben.
+      Gott er -- füllt, was er ver -- spricht;
+      dies ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- sus lebt! Wer nun ver -- zagt,
+      läs -- tert ihn und Got -- tes Eh -- re.
+      Gna -- de hat er zu -- ge -- sagt,
+      dass der Sün -- der sich be -- keh -- re.
+      Gott ver -- stößt in Chris -- to nicht;
+      dies ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 4
+    content: |
+      Je -- sus lebt! Sein Heil ist mein,
+      sein sei auch mein gan -- zes Le -- ben;
+      rei -- nes Her -- zens will ich sein
+      und den Lüs -- ten wi -- der -- stre -- ben.
+      Er ver -- lässt die Schwa -- chen nicht;
+      dies ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 5
+    content: |
+      Je -- sus lebt! Ich bin ge -- wiss,
+      nichts soll mich von Je -- su schei -- den,
+      kei -- ne Macht der Fins -- ter -- nis,
+      kei -- ne Herr -- lich -- keit, kein Lei -- den.
+      Er gibt Kraft zu die -- ser Pflicht;
+      dies ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 6
+    content: |
+      Je -- sus lebt! Nun ist der Tod
+      mir der Ein -- gang in das Le -- ben.
+      Wel -- chen Trost in To -- des -- not
+      wird er mei -- ner See -- le ge -- ben,
+      wenn sie gläu -- big zu ihm spricht:
+      Herr, Herr, mei -- ne Zu -- ver -- sicht!

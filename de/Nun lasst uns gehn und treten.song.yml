@@ -1,0 +1,133 @@
+version: 0.1
+title: "Nun lasst uns gehn und treten"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "Nikolaus Selnecker (1587), Johann Crüger (1649)"
+  melody: "Nun laßt uns Gott dem Herren"
+  reference.de-eg: "58"
+  reference.de-gl: "471"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 169 (CC BY 4.0)"
+score:
+  key: a major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2 | fis2:m cis4:m d2 fis4:m | e2 a2
+      fis2:m | a2 b4 e2. | fis2:m e2
+      cis2:m | fis2:m a4 e2 a4 | b2 e2
+      a2 | d2 a4 b2:m fis4:m | e2 a2
+  - type: voice
+    number: 1
+    content: |
+      a'2 | a gis4 fis2 a4 | b2 a
+      a | a b4 gis2 e4 | a2 gis
+      gis | a a4 b2 cis4 | b2 b
+      cis | d cis4 b2 a4 | b2 a \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun lasst uns gehn und tre -- ten
+      mit Sin -- gen und mit Be -- ten
+      zum Herrn, der un -- serm Le -- ben
+      bis hier -- her Kraft ge -- ge -- ben.
+  - type: lyrics
+    number: 2
+    content: |
+      Wir gehn da -- hin und wan -- dern
+      von ei -- nem Jahr zum an -- dern,
+      wir le -- ben und ge -- dei -- hen
+      vom al -- ten bis zum neu -- en
+  - type: lyrics
+    number: 3
+    content: |
+      durch so viel Angst und Pla -- gen,
+      durch Zit -- tern und durch Za -- gen,
+      durch Krieg und gro -- ße Schre -- cken,
+      die al -- le Welt be -- de -- cken.
+  - type: lyrics
+    number: 4
+    content: |
+      Denn wie von treu -- en Müt -- tern
+      in schwe -- ren Un -- ge -- wit -- tern
+      die Kind -- lein hier auf Er -- den
+      mit Fleiß be -- wah -- ret wer -- den,
+  - type: lyrics
+    number: 5
+    content: |
+      al -- so auch und nicht min -- der
+      lässt Gott uns, sei -- ne Kin -- der,
+      wenn Not und Trüb -- sal blit -- zen,
+      in sei -- nem Scho -- ße sit -- zen.
+  - type: lyrics
+    number: 6
+    content: |
+      Ach Hü -- ter uns -- res Le -- bens,
+      für -- wahr, es ist ver -- ge -- bens
+      mit un -- serm Tun und Ma -- chen,
+      wo nicht dein Au -- gen wa -- chen.
+  - type: lyrics
+    number: 7
+    content: |
+      Ge -- lo -- bet sei dei -- ne Treu,
+      die al -- le Mor -- gen neu -- e;
+      Lob sei den star -- ken Hän -- den,
+      die al -- les Herz -- leid wen -- den.
+  - type: lyrics
+    number: 8
+    content: |
+      Lass fer -- ner dich er -- bit -- ten,
+      o Va -- ter, und bleib mit -- ten
+      in un -- serm Kreuz und Lei -- den
+      ein Brun -- nen uns -- rer Freu -- den.
+  - type: lyrics
+    number: 9
+    content: |
+      Gib mir und al -- len de -- nen,
+      die sich von Her -- zen seh -- nen
+      nach dir und dei -- ner Hul -- de,
+      ein Herz, das sich ge -- dul -- de.
+  - type: lyrics
+    number: 10
+    content: |
+      Sprich dei -- nen mil -- den Se -- gen
+      zu al -- len un -- sern We -- gen,
+      lass Gro -- ßen und auch Klei -- nen
+      die Gna -- den -- son -- ne schei -- nen.
+  - type: lyrics
+    number: 11
+    content: |
+      Sei der Ver -- lass -- nen Va -- ter,
+      der Ir -- ren -- den Be -- ra -- ter,
+      der Un -- ver -- sorg -- ten Ga -- be,
+      der Ar -- men Gut und Ha -- be.
+  - type: lyrics
+    number: 12
+    content: |
+      Hilf gnä -- dig al -- len Kran -- ken,
+      gib fröh -- li -- che Ge -- dan -- ken
+      den hoch -- be -- trüb -- ten See -- len,
+      die sich mit Schwer -- mut quä -- len.
+  - type: lyrics
+    number: 13
+    content: |
+      Und end -- lich, was das meis -- te,
+      füll uns mit dei -- nem Geis -- te,
+      der uns hier herr -- lich zie -- re
+      und dort zum Him -- mel füh -- re.
+  - type: lyrics
+    number: 14
+    content: |
+      Das al -- les wollst du ge -- ben,
+      o mei -- nes Le -- bens Le -- ben,
+      mir und der Chris -- ten Scha -- re
+      zum sel -- gen neu -- en Jah -- re.

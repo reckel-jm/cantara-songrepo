@@ -1,0 +1,126 @@
+version: 0.1
+title: "Jesus, meine Zuversicht"
+default_language: de
+tags:
+  author: "Otto von Schwerin (1653)"
+  composer: "Johann Crüger (1653)"
+  reference.de-eg: "526"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 134a (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c4 a4:m b4:m a4:m | d4:m e4 a2:m |
+      g4 c4 d4:m c4 | g2 c2
+  - type: voice
+    number: 1
+    content: |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      e4 fis gis a | a gis a2 |
+      b4 c d e | d d c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus, mei -- ne Zu -- ver -- sicht
+      und mein Hei -- land, ist im Le -- ben.
+      Die -- ses weiß ich, sollt’ ich nicht
+      da -- rum mich zu -- frie -- den ge -- ben,
+      was die lan -- ge To -- des -- nacht
+      mir auch für Ge -- dan -- ken macht?
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- sus, er mein Hei -- land, lebt:
+      Ich werd’ auch das Le -- ben schau -- en,
+      sein, wo mein Er -- lö -- ser schwebt;
+      wa -- rum soll -- te mir denn grau -- en?
+      Läs -- set auch ein Haupt sein Glied,
+      wel -- ches es nicht nach sich zieht?
+  - type: lyrics
+    number: 3
+    content: |
+      Ich bin durch der Hoff -- nung Band
+      zu ge -- nau mit ihm ver -- bun -- den;
+      mei -- ne star -- ke Glau -- bens -- hand
+      wird in ihn ge -- legt be -- fun -- den,
+      dass mich auch kein To -- des -- bann
+      e -- wig von ihm tren -- nen kann.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich bin Fleisch und muss da -- her
+      auch ein -- mal zu A -- sche wer -- den;
+      das ge -- steh’ ich, doch wird er
+      mich er -- we -- cken aus der Er -- den,
+      dass ich in der Herr -- lich -- keit
+      um ihn sein mög’ al -- le -- zeit.
+  - type: lyrics
+    number: 5
+    content: |
+      Dann wird e -- ben die -- se Haut
+      mich um -- ge -- ben, wie ich gläu -- be,
+      Gott wird wer -- den an -- ge -- schaut
+      dann von mir in die -- sem Lei -- be,
+      und in die -- sem Fleisch werd’ ich
+      Je -- sum se -- hen e -- wig -- lich.
+  - type: lyrics
+    number: 6
+    content: |
+      Die -- ser mei -- ner Au -- gen Licht
+      wird ihn, mei -- nen Hei -- land, ken -- nen;
+      ich, ich selbst, kein Frem -- der nicht,
+      werd’ in sei -- ner Lie -- be bren -- nen;
+      nur die Schwach -- heit um und an
+      wird von mir sein ab -- ge -- tan.
+  - type: lyrics
+    number: 7
+    content: |
+      Was hier kran -- ket, seufzt und fleht,
+      wird dort frisch und herr -- lich ge -- hen;
+      ir -- disch werd’ ich aus -- ge -- sät,
+      himm -- lisch werd’ ich auf -- er -- ste -- hen;
+      hier geh’ ich na -- tür -- lich ein,
+      nach -- mals werd’ ich geist -- lich sein.
+  - type: lyrics
+    number: 8
+    content: |
+      Seid ge -- trost und hoch -- er -- freut,
+      Je -- sus trägt euch, mei -- ne Glie -- der!
+      Gebt nicht Raum der Trau -- rig -- keit!
+      Sterbt ihr, Chris -- tus ruft euch wi -- der,
+      wenn die letzt’ Drom -- met’ er -- klingt,
+      die auch durch die Grä -- ber dringt.
+  - type: lyrics
+    number: 9
+    content: |
+      Lacht der fins -- tern Er -- den -- kluft,
+      lacht des To -- des und der Höl -- len;
+      denn ihr sollt euch durch die Luft
+      eu -- rem Hei -- land zu -- ge -- sel -- len!
+      Dann wird Schwach -- heit und Ver -- druss
+      lie -- gen un -- ter eu -- rem Fuß.
+  - type: lyrics
+    number: 10
+    content: |
+      Nur dass ihr den Geist er -- hebt
+      von den Lüs -- ten die -- ser Er -- den
+      und euch dem schon jetzt er -- gebt,
+      dem ihr bei -- ge -- fügt wollt wer -- den
+      schick das Her -- ze da hi -- nein,
+      wo ihr e -- wig wünscht zu sein!

@@ -1,0 +1,74 @@
+version: 0.1
+title: "Der Tag bricht an und zeiget sich"
+default_language: de
+tags:
+  author: "Michael Weiße (1531)"
+  composer: "Melchior Vulpius (1609)"
+  reference.de-eg: "438"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 040 (CC BY 4.0)"
+score:
+  key: e dorian
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m b4:m e4:m c2 g2 | a2:m e4:m b4 e2.:m
+      e4:m | s4 a4 g2 b4:m g4 b4:m fis4 | b2.:m
+      b4:m e4:m fis4 g4 d4 | a2 e2:m b2.:m
+      b4:m | e4:m a4 e4:m a4 e2:m b2 | e1
+  - type: voice
+    number: 1
+    content: |
+      e2 b'4 b c2 b | a4.( e8 g4) fis e2 r4
+      e | g e b'4.( cis8 d4) b d cis | b2 r4
+      b b ais b fis | a2 g fis r4
+      b | b a g e g2 fis | e1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der Tag bricht an und zei -- get sich.
+      O Her -- re Gott, wir lo -- ben dich,
+      wir dan -- ken dir, du höchs -- tes Gut,
+      dass du uns die Nacht hast be -- hüt’;
+  - type: lyrics
+    number: 2
+    content: |
+      bit -- ten dich auch: Be -- hüt uns heut,
+      denn wir all -- hier sind Pil -- ger -- leut;
+      steh uns bei, tu Hilf und be -- wahr,
+      dass uns kein Ü -- bel wi -- der -- fahr.
+  - type: lyrics
+    number: 3
+    content: |
+      Re -- gier du uns mit star -- ker Hand,
+      auf dass dein Werk in uns er -- kannt,
+      dein Na -- me durch glau -- breich Ge -- bärd
+      in uns hei -- lig er -- wei -- set werd.
+  - type: lyrics
+    number: 4
+    content: |
+      Hilf, dass der Geist Zucht -- meis -- ter bleib,
+      das ar -- ge Fleisch so zwing und treib,
+      dass es sich nicht gar un -- ge -- stüm
+      er -- heb und ford -- re dei -- nen Grimm.
+  - type: lyrics
+    number: 5
+    content: |
+      Ver -- sorg uns auch, o Her -- re Gott,
+      auf die -- sen Tag, wie’s uns ist Not,
+      teil uns dein’ mil -- den Se -- gen aus,
+      denn un -- ser Sorg rich -- tet nichts aus.
+  - type: lyrics
+    number: 6
+    content: |
+      Gib dei -- nen Se -- gen un -- serm Tun
+      und uns -- rer Ar -- beit dei -- nen Lohn
+      durch Je -- sus Chris -- tus, dei -- nen Sohn,
+      un -- sern Her -- ren vor dei -- nem Thron.

@@ -1,0 +1,89 @@
+version: 0.1
+title: "Der Herr ist mein getreuer Hirt"
+default_language: de
+tags:
+  author: "Wolfgang Meuslin (1530)"
+  composer: "Johann Walter (1524), Johann Sebastian Bach (1731)"
+  reference.de-eg: "274"
+  reference.de-gl: "469"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 037 (CC BY 4.0)"
+score:
+  key: e dorian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2.:m b4:m | a4 d4 e4:m b4 | e4.:m
+      s8 e4:m d4 | g4 a4 e4:m b4 | e2:m |
+      e2.:m b4:m | a4 d4 e4:m b4 | e4.:m
+      s8 e4:m d4 | g4 a4 e4:m b4 | e4.:m
+      s8 e4:m fis4:m | b4:m fis4:m g4 fis4:m | b4.:m
+      s8 b4:m e4:m | b4:m g4 a2 | b4.:m
+      s8 b4:m a4 | d4 b4:m e4:m b4 | e1:m
+  - type: voice
+    number: 1
+    content: |
+      e2 e4 b | e fis g8( a) fis4 | e r8
+      e g4 a | b a g( fis) | e2 |
+      e e4 b | e fis g8( a) fis4 | e r8
+      e g4 a | b a g( fis) | e r8
+      e b'4 a | d cis b a | b r8
+      b b4 g | fis g e fis | b, r8
+      b d4 e | fis b g8( e fis4) | e1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der Herr ist mein ge -- treu -- er Hirt,
+      hält mich in sei -- ner Hu -- te,
+      da -- rin mir gar nicht man -- geln wird
+      je -- mals an ei -- nem Gu -- te.
+      Er wei -- det mich ohn Un -- ter -- lass,
+      da auf -- wächst das wohl schme -- ckend Gras
+      sei -- nes heils -- a -- men Wor -- tes.
+  - type: lyrics
+    number: 2
+    content: |
+      Zum rei -- nen Was -- ser er mich weist,
+      das mich er -- quickt so gu -- te,
+      das ist sein wer -- ter Heil -- ger Geist,
+      der mich macht wohl -- ge -- mu -- te;
+      er füh -- ret mich auf rech -- ter Straß
+      in seim Ge -- bot ohn Un -- ter -- lass
+      um sei -- nes Na -- mens wil -- len.
+  - type: lyrics
+    number: 3
+    content: |
+      Ob ich wan -- dert im fins -- tern Tal,
+      fürcht ich doch kein Ung -- lü -- cke
+      in Leid, Ver -- fol -- gung und Trüb -- sal,
+      in die -- ser Wel -- te Tü -- cke:
+      Denn du bist bei mir ste -- tig -- lich,
+      dein Stab und Ste -- cken trös -- ten mich,
+      auf dein Wort ich mich las -- se.
+  - type: lyrics
+    number: 4
+    content: |
+      Du b’rei -- test vor mir ei -- nen Tisch
+      vor mein’ Feind’ al -- lent -- hal -- ben,
+      machst mein Herz un -- ver -- za -- get frisch;
+      mein Haupt tust du mir sal -- ben
+      mit dei -- nem Geist, der Freu -- den Öl,
+      und schen -- kest voll ein mei -- ner Seel
+      dei -- ner geist -- li -- chen Freu -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Gu -- tes und viel Barm -- her -- zig -- keit
+      fol -- gen mir nach im Le -- ben,
+      und ich werd blei -- ben al -- le -- zeit
+      im Haus des Her -- ren e -- ben
+      auf Erd in der christ -- li -- chen G’mein,
+      und nach dem To -- de werd ich sein
+      bei Chris -- tus, mei -- nem Her -- ren.

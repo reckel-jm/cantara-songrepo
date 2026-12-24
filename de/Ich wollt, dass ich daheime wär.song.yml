@@ -1,0 +1,89 @@
+version: 0.1
+title: "Ich wollt, dass ich daheime wär"
+default_language: de
+tags:
+  author: "Heinrich von Laufenberg (1430)"
+  composer: "Straßburg (1430), Friedrich Hommel (1864)"
+  reference.de-eg: "517"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 116 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e4:m | a4:m g2 d4 | e4:m a4:m b4:m
+      e4:m | c4 g4 a2:m | e4:m b4 e2:m
+  - type: voice
+    number: 1
+    content: |
+      e4 | a g8( e) d4 d | g a b
+      g | c b8( a) e4 a | g8( e) fis4 e2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich wollt, dass ich da -- hei -- me wär
+      und al -- ler Wel -- te Trost ent -- behr.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich mein, da -- heim im Him -- mel -- reich,
+      da ich Gott schau -- e e -- wig -- lich.
+  - type: lyrics
+    number: 3
+    content: |
+      Wohl -- auf, mein Seel, und richt dich dar,
+      dort war -- tet dein der En -- gel Schar.
+  - type: lyrics
+    number: 4
+    content: |
+      Denn al -- le Welt ist dir zu klein,
+      du kom -- mest denn erst wie -- der heim.
+  - type: lyrics
+    number: 5
+    content: |
+      Da -- heim ist Le -- ben o -- hne Tod
+      und gan -- ze Freu -- de o -- hne Not.
+  - type: lyrics
+    number: 6
+    content: |
+      Da sind doch tau -- send Jahr wie heut
+      und nichts, was dich ver -- drießt und reut.
+  - type: lyrics
+    number: 7
+    content: |
+      Wohl -- auf, mein Herz und all mein Mut,
+      und such das Gut ob al -- lem Gut!
+  - type: lyrics
+    number: 8
+    content: |
+      Was das nicht ist, das schätz gar klein
+      und sehn dich all -- zeit wie -- der heim.
+  - type: lyrics
+    number: 9
+    content: |
+      Du hast doch hier kein Blei -- ben nicht,
+      ob’s mor -- gen o -- der heut ge -- schieht.
+  - type: lyrics
+    number: 10
+    content: |
+      Da es denn an -- ders nicht mag sein,
+      so flieh der Wel -- te fal -- schen Schein.
+  - type: lyrics
+    number: 11
+    content: |
+      Be -- reu dein Sünd und bess -- re dich,
+      als wolltst du morgn gen Him -- mel -- reich.
+  - type: lyrics
+    number: 12
+    content: |
+      A -- de, Welt, Gott ge -- seg -- ne dich!
+      Ich fahr da -- hin gen Him -- mel -- reich.

@@ -1,0 +1,99 @@
+version: 0.1
+title: "Herr Christ, der einig Gotts Sohn"
+default_language: de
+tags:
+  author: "Elisabeth Cruciger (1524)"
+  composer: "Erfurt (1524)"
+  reference.de-eg: "67"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 090 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 | c4 g4 a4:m e4:m b2 e2:m |
+      e2:m c4 d2 g4 d2 | g2 |
+      g2 | c4 g4 a4:m e4:m b2 e2:m |
+      e2:m c4 d2 g4 d2 | g2.
+      g4 e4:m g4 c4 a4:m | d2 a2:m
+      d2 g2 | e4:m a2:m e4:m b2 e2:m |
+      b2:m c4 d2 g4 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 | g4 b a g fis2 e |
+      b' c4 a2 b4 a2 | g |
+      g | g4 b a g fis2 e |
+      b' c4 a2 b4 a2 | g r4
+      g b b c c | d2 a
+      d b | g4 a2 g4 fis2 e |
+      b' c4 a2 b4 a2 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr Christ, der ei -- nig Gotts Sohn,
+      Va -- ters in E -- wig -- keit,
+      aus seim Her -- zen ent -- spros -- sen,
+      gleich -- wie ge -- schrie -- ben steht,
+      er ist der Mor -- gens -- ter -- ne,
+      sein Glän -- zen streckt er fer -- ne
+      vor an -- dern Ster -- nen klar;
+  - type: lyrics
+    number: 2
+    content: |
+      für uns ein Mensch ge -- bo -- ren
+      im letz -- ten Teil der Zeit,
+      dass wir nicht wärn ver -- lo -- ren
+      vor Gott in E -- wig -- keit,
+      den Tod für uns zer -- bro -- chen,
+      den Him -- mel auf -- ge -- schlos -- sen,
+      das Le -- ben wie -- der -- bracht:
+  - type: lyrics
+    number: 3
+    content: |
+      Lass uns in dei -- ner Lie -- be
+      und Kennt -- nis neh -- men zu,
+      dass wir am Glau -- ben blei -- ben,
+      dir die -- nen im Geist so,
+      dass wir hier mö -- gen schme -- cken
+      dein Sü -- ßig -- keit im Her -- zen
+      und dürs -- ten stets nach dir.
+  - type: lyrics
+    number: 4
+    content: |
+      Du Schöp -- fer al -- ler Din -- ge,
+      du vä -- ter -- li -- che Kraft,
+      re -- gierst von End zu En -- de
+      kräf -- tig aus eig -- ner Macht.
+      Das Herz uns zu dir wen -- de
+      und kehr ab uns -- re Sin -- ne,
+      dass sie nicht irrn von dir.
+  - type: lyrics
+    number: 5
+    content: |
+      Er -- töt uns durch dein Gü -- te,
+      er -- weck uns durch dein Gnad.
+      Den al -- ten Men -- schen krän -- ke,
+      dass der neu’ le -- ben mag
+      und hier auf die -- ser Er -- den
+      den Sinn und alls Be -- geh -- ren
+      und G’dan -- ken hab zu dir.
+  - type: lyrics
+    number: 6
+    content: |
+      Lob, Ehr sei Gott dem Va -- ter
+      und Chris -- to, sei -- nem Sohn,
+      der uns als ein Wohl -- tä -- ter
+      von Sünd er -- lö -- set schon,
+      dem Heil -- gen Geist, all Zun -- gen
+      sei Preis und Ehr’ ge -- sun -- gen
+      in al -- le E -- wig -- keit.

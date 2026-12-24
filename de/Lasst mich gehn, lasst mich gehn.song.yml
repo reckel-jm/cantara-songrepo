@@ -1,0 +1,75 @@
+version: 0.1
+title: "Lasst mich gehn, lasst mich gehn"
+default_language: de
+tags:
+  author: "Gustav Knak (1846)"
+  composer: "Karl Friedrich Voigtländer (1853)"
+  reference.de-gl: "466"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 108 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4 | g4:7 c4 f4 | s4 c4
+      c4 | e4:m g2:7 | s4 c4
+      c4 | g4:7 f2 | s4 c4
+      c4 | f2 e4:m | c2
+      c4 | s2. | s2
+  - type: voice
+    number: 1
+    content: |
+      g'8. f16 | f4( e) c'8. a16 | a4( g)
+      e8 g | g4 f d8 f | f4( e)
+      c'8. b16 | b4 a c8. a16 | a4 g
+      e'8. c16 | b4. a8 g8. f16 | f4 e
+      e8 g | c g e'4. d8 | c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lasst mich gehn, lasst mich gehn,
+      dass ich Je -- sus mö -- ge sehn!
+      Mei -- ne Seel ist voll Ver -- lan -- gen,
+      Ihn auf e -- wig zu um -- fan -- gen
+      und vor sei -- nem Thron zu stehn.
+  - type: lyrics
+    number: 2
+    content: |
+      Gro -- ßes Licht, gro -- ßes Licht,
+      Son -- ne, die durch Wol -- ken bricht!
+      Oh, wann werd ich da -- hin kom -- men,
+      dass ich dort mit al -- len From -- men
+      schau dein hol -- des An -- ge -- sicht?
+  - type: lyrics
+    number: 3
+    content: |
+      Ach wie schön, ach wie schön,
+      ist der En -- gel Lob -- ge -- tön!
+      Hätt ich Flü -- gel, hätt ich Flü -- gel,
+      flog ich ü -- ber Tal und Hü -- gel
+      heu -- te noch nach Zi -- ons Höhn!
+  - type: lyrics
+    number: 4
+    content: |
+      Wie wird’s sein, wie wird’s sein,
+      wenn ich zieh in Sa -- lem ein,
+      in die Stadt der gold -- nen Gas -- sen!
+      Herr, mein Gott, ich kann’s nicht fas -- sen,
+      was wird das für Won -- ne sein!
+  - type: lyrics
+    number: 5
+    content: |
+      Pa -- ra -- dies, Pa -- ra -- dies,
+      wie ist dei -- ne Frucht so süß!
+      Un -- ter dei -- nen Le -- bens -- bäu -- men
+      wird uns sein, als ob wir träu -- men.
+      Bring uns, Herr, ins Pa -- ra -- dies!

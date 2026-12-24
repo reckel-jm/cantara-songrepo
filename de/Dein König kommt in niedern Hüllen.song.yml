@@ -1,0 +1,91 @@
+version: 0.1
+title: "Dein König kommt in niedern Hüllen"
+default_language: de
+tags:
+  author: "Friedrich Rückert (1834)"
+  composer: "Johannes Zahn (1853)"
+  reference.de-eg: "14"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 034 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m c2 f2 bes4 f4 | g2:m d1:m
+      g2:m | c2 a2:m g4:m c4 d4:m c4 | g2:7 c1
+      a2:m | d4:m c4 f4 d4:m c2 g2 | c1.
+      c2 | d2:m g2:m f2 bes4 f4 | c2 d1:m
+      g2:m | c2 a2:m g4 c4 f4 c4 | g2 c1
+      a2:m | d2:m c2 f2. d4:m | c4 f4 c2:7 f1
+  - type: voice
+    number: 1
+    content: |
+      c2 | f g a4 c bes a | g2 f r2
+      g | g a g4 e f e | d2 c r2
+      c | f4 g a d c2 b | c1 r2
+      c | f, g a4 c bes a | g2 f r2
+      g | g a g4 e f e | d2 c r2
+      c | f g a4.( bes8 c4 d) | c bes8( a) g2 f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dein Kö -- nig kommt in nie -- dern Hül -- len,
+      ihn trägt der last -- barn Es’ -- lin Fül -- len,
+      emp -- fang ihn froh, Je -- ru -- sa -- lem!
+      Trag ihm ent -- ge -- gen Frie -- dens -- pal -- men,
+      be -- streu den Pfad mit grü -- nen Hal -- men;
+      so ist’s dem Her -- ren an -- ge -- nehm.
+  - type: lyrics
+    number: 2
+    content: |
+      O mächt’ -- ger Herr -- scher o -- hne Hee -- re,
+      ge -- walt’ -- ger Kämp -- fer o -- hne Spee -- re,
+      o Frie -- de -- fürst von gro -- ßer Macht!
+      Es wol -- len dir der Er -- de Her -- ren
+      den Weg zu dei -- nem Thro -- ne sper -- ren,
+      doch du ge -- winnst ihn o -- hne Schlacht.
+  - type: lyrics
+    number: 3
+    content: |
+      Dein Reich ist nicht von die -- ser Er -- den,
+      doch al -- ler Er -- de Rei -- che wer -- den
+      dem, das du grün -- dest, un -- ter -- tan.
+      Be -- waff -- net mit des Glau -- bens Wor -- ten
+      zieht dei -- ne Schar nach al -- len Or -- ten
+      der Welt hi -- naus und macht dir Bahn.
+  - type: lyrics
+    number: 4
+    content: |
+      Und wo du kommst her -- an -- ge -- zo -- gen,
+      da eb -- nen sich des Mee -- res Wo -- gen,
+      es schweigt der Sturm, von dir be -- droht.
+      Du kommst, dass auf em -- pör -- ter Er -- de
+      der neu -- e Bund ge -- stif -- tet wer -- de,
+      und schlägst in Fes -- sel Sünd und Tod.
+  - type: lyrics
+    number: 5
+    content: |
+      O Herr von gro -- ßer Huld und Treu -- e,
+      o kom -- me du auch jetzt aufs Neu -- e
+      zu uns, die wir sind schwer ver -- stört.
+      Not ist es, dass du selbst hie -- nie -- den
+      kommst, zu er -- neu -- en dei -- nen Frie -- den,
+      da -- ge -- gen sich die Welt em -- pört.
+  - type: lyrics
+    number: 6
+    content: |
+      O lass dein Licht auf Er -- den sie -- gen,
+      die Macht der Fins -- ter -- nis er -- lie -- gen
+      und lösch der Zwie -- tracht Glim -- men aus,
+      dass wir, die Völ -- ker und die Thro -- nen,
+      ver -- eint als Brü -- der wie -- der woh -- nen
+      in dei -- nes gro -- ßen Va -- ters Haus.

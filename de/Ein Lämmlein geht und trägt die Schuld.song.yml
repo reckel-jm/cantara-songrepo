@@ -1,0 +1,149 @@
+version: 0.1
+title: "Ein Lämmlein geht und trägt die Schuld"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1647)"
+  composer: "Wolfgang Dachstein (1525)"
+  reference.de-eg: "83"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 056 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d4:m c4 f2 a2:m | g2:m f2
+      c2 | f4 bes4 c2 g4:m f4 | c2 f2
+      f2 | d4:m c4 f2 a2:m | g2:m f2
+      c2 | f4 bes4 c2 g4:m f4 | c2 f2
+      f2 | c4 d4:m bes2 c2 | f4 c4 f2
+      bes2 | f4 bes4 c2 bes2 | d2:m c2
+      f2 | s4 d4:m c4 d4 g2:m | d2
+      d2 g4:m d4:m | es2 c2:m g2:m | d2 g2:m
+      g2:m | f4 c4 d2:m g2:m | a4:m f4 g2 c2 |
+      f2 d4:m c4 f4 bes4 | c2 d4:m bes4 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      c'2 | d4 c a2 c | bes4 bes a2
+      g | a4 bes c2 bes4( a) | g2 f
+      c' | d4 c a2 c | bes4 bes a2
+      g | a4 bes c2 bes4( a) | g2 f
+      f | g4 a bes2 g | a4 g f2
+      f | a4 bes c2 d | a4 b c2
+      a | c4 d c a bes2 | a
+      d d4 d | g,2 c bes4( g) | a2 g
+      bes | a4 g f2 g | e4( f) d2 c |
+      c f4 g a bes | c4.( bes8 a4 bes g2) | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ein Lämm -- lein geht und trägt die Schuld
+      der Welt und ih -- rer Kin -- der;
+      es geht und bü -- ßet in Ge -- duld
+      die Sün -- den al -- ler Sün -- der;
+      es geht da -- hin, wird matt und krank,
+      er -- gibt sich auf die Wür -- ge -- bank,
+      ent -- sa -- get al -- len Freu -- den;
+      es nim -- met an Schmach, Hohn und Spott,
+      Angst, Wun -- den, Strie -- men, Kreuz und Tod
+      und spricht: "Ich will’s gern lei -- den."
+  - type: lyrics
+    number: 2
+    content: |
+      Das Lämm -- lein ist der gro -- ße Freund
+      und Hei -- land mei -- ner See -- len;
+      den, den hat Gott zum Sün -- den -- feind
+      und Süh -- ner wol -- len wäh -- len:
+      "Geh hin, mein Kind, und nimm dich an
+      der Kin -- der, die ich aus -- ge -- tan
+      zur Straf und Zor -- nes -- ru -- ten;
+      die Straf ist schwer, der Zorn ist groß,
+      du kannst und sollst sie ma -- chen los
+      durch Ster -- ben und durch Blu -- ten."
+  - type: lyrics
+    number: 3
+    content: |
+      "Ja, Va -- ter, ja von Her -- zens -- grund,
+      leg auf, ich will dir’s tra -- gen;
+      mein Wol -- len hängt an dei -- nem Mund,
+      mein Wir -- ken ist dein Sa -- gen."
+      O Wun -- der -- lieb, o Lie -- bes -- macht,
+      du kannst– was nie kein Mensch ge -- dacht
+      Gott sei -- nen Sohn ab -- zwin -- gen.
+      O Lie -- be, Lie -- be, du bist stark,
+      du stre -- ckest den in Grab und Sarg,
+      vor dem die Fel -- sen sprin -- gen.
+  - type: lyrics
+    number: 4
+    content: |
+      Mein Le -- be -- ta -- ge will ich dich
+      aus mei -- nem Sinn nicht las -- sen,
+      dich will ich stets, gleich wie du mich,
+      mit Lie -- bes -- ar -- men fas -- sen.
+      Du sollst sein mei -- nes Her -- zens Licht,
+      und wenn mein Herz in Stü -- cke bricht,
+      sollst du mein Her -- ze blei -- ben;
+      ich will mich dir, mein höchs -- ter Ruhm,
+      hier -- mit zu dei -- nem Ei -- gen -- tum
+      be -- stän -- dig -- lich ver -- schrei -- ben.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich will von dei -- ner Lieb -- lich -- keit
+      bei Nacht und Ta -- ge sin -- gen,
+      mich selbst auch dir nach Mög -- lich -- keit
+      zum Freu -- den -- op -- fer brin -- gen.
+      Mein Bach des Le -- bens soll sich dir
+      und dei -- nem Na -- men für und für
+      in Dank -- bar -- keit er -- gie -- ßen;
+      und was du mir zu -- gut ge -- tan,
+      das will ich stets, so tief ich kann,
+      in mein Ge -- dächt -- nis schlie -- ßen.
+  - type: lyrics
+    number: 6
+    content: |
+      Er -- wei -- tre dich, mein Her -- zens -- schrein,
+      du sollst ein Schatz -- haus wer -- den
+      der Schät -- ze, die viel grö -- ßer sein
+      als Him -- mel, Meer und Er -- den.
+      Weg mit den Schät -- zen die -- ser Welt
+      und al -- lem, was ihr wohl -- ge -- fällt,
+      ich hab ein Beß -- res fun -- den:
+      mein gro -- ßer Schatz, Herr Je -- su Christ,
+      ist die -- ses, was ge -- flos -- sen ist
+      aus dei -- nes Lei -- bes Wun -- den.
+  - type: lyrics
+    number: 7
+    content: |
+      Das soll und will ich mir zu -- nutz
+      zu al -- len Zei -- ten ma -- chen;
+      im Strei -- te soll es sein mein Schutz,
+      in Trau -- rig -- keit mein La -- chen,
+      in Fröh -- lich -- keit mein Sai -- ten -- spiel;
+      und wenn mir nichts mehr schme -- cken will,
+      soll mich dies Man -- na spei -- sen;
+      im Durst soll’s sein mein Was -- ser -- quell,
+      in Ein -- sam -- keit mein Sprach -- ge -- sell
+      zu Haus und auch auf Rei -- sen.
+  - type: lyrics
+    number: 8
+    content: |
+      Wenn end -- lich ich soll tre -- ten ein
+      in dei -- nes Rei -- ches Freu -- den,
+      so soll dein Blut mein Pur -- pur sein,
+      ich will mich dar -- ein klei -- den;
+      es soll sein mei -- nes Haup -- tes Kron,
+      in wel -- cher ich will vor den Thron
+      des höchs -- ten Va -- ters ge -- hen,
+      und dir, dem er mich an -- ver -- traut,
+      als ei -- ne wohl -- ge -- schmück -- te Braut
+      an dei -- ner Sei -- te ste -- hen.

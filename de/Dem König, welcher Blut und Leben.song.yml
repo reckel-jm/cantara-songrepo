@@ -1,0 +1,82 @@
+version: 0.1
+title: "Dem König, welcher Blut und Leben"
+default_language: de
+tags:
+  author: "Ernst Gottlieb Woltersdorf (1767)"
+  composer: "Johann Balthasar König (1738)"
+  melody: "O daß ich tausend Zungen hätte"
+  reference.de-gl: "419"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 177 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      g4 e4:m c4 | f4 a4:m f4 g4 | c2.
+      c4 f2 | bes4 g4:m f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      c a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      g g g | a c c b | c2 r4
+      c a f | d' bes a g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dem Kö -- nig, wel -- cher Blut und Le -- ben
+      dem Le -- ben sei -- ner Völ -- ker weiht,
+      dem Kö -- nig wer -- de Preis ge -- ge -- ben!
+      Er -- zählt sein Lob der E -- wig -- keit!
+      Singt al -- le Wun -- der, die er tut;
+      doch ü -- ber al -- les rühmt sein Blut!
+  - type: lyrics
+    number: 2
+    content: |
+      Den Kö -- nig hat mein Herz ge -- fun -- den;
+      wo an -- ders als auf Gol -- ga -- tha?
+      Da floss mein Heil aus sei -- nen Wun -- den;
+      auch mich, auch mich er -- löst’ er da.
+      Für mich gab er sein Le -- ben dar,
+      der ich von sei -- nen Fein -- den war.
+  - type: lyrics
+    number: 3
+    content: |
+      Wem an -- ders sollt ich mich er -- ge -- ben,
+      o Kö -- nig, der am Kreuz ver -- blich?
+      Hier opf’r ich dir mein Blut und Le -- ben;
+      mein gan -- zes Herz er -- gie -- ßet sich!
+      Dir schwör ich zu der Kreu -- zes -- fahn
+      als Strei -- ter und als Un -- ter -- tan!
+  - type: lyrics
+    number: 4
+    content: |
+      Mich dürs -- tet, Herr, nach dei -- nem Blu -- te,
+      nach Re -- gen lechzt dein dür -- res Land.
+      Ach, au -- ßer dir, dem höchs -- ten Gu -- te,
+      ist kei -- ne Nah -- rung mir be -- kannt.
+      Mein Geist ist e -- lend und be -- klemmt,
+      bis dass dein Blut mich ü -- ber -- schwemmt.
+  - type: lyrics
+    number: 5
+    content: |
+      O gib dein Man -- na mir zu es -- sen;
+      dein Freu -- den -- wein er -- qui -- cke mich!
+      O lass mich dei -- ner nie ver -- ges -- sen!
+      In mei -- nem Geist ver -- klä -- re dich!
+      So halt ich hier schon A -- bend -- mahl
+      und einst im gro -- ßen Him -- mels -- saal.

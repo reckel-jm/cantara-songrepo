@@ -1,0 +1,201 @@
+version: 0.1
+title: "Sollt ich meinem Gott nicht singen"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "Johann Schop (1641)"
+  reference.de-eg: "325"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 200 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 6/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2:m | s2. g2 g4:m | c2.:m
+      c2:m g4:m | c2:m g4:m c4:m d2 | g1:m
+      c2:m | s2. g2 g4:m | c2.:m
+      c2:m g4:m | c2:m g4:m c4:m d2 | g2.:m
+      es2 c4:m | bes2 es4 bes2 c4:m | bes2.
+      f2. | bes2 f4:m c2:m c4 | f2.
+      c2:m g4 | c2:m es4 as2 es4 | bes2.
+      c2:m d4:m | c2:m g4 c2:m f4 | g4:m g2
+      c2:m f4 | es2 bes4 es2 c4:m | g2.
+      c2:m bes4 | es2 c4:m f2 g4 | c2.
+  - type: voice
+    number: 1
+    content: |
+      c4 c | g'2 c4 b2 bes4 | c c r4
+      es2 d4 | c2 bes4 c a2 | g r4 r4
+      c, c | g'2 c4 b2 bes4 | c c r4
+      es2 d4 | c2 bes4 c a2 | g r4
+      g2 g4 | bes2 es,4 d2 es4 | f f r4
+      f2 f4 | f2 as4 g2 g4 | f2 r4
+      g2 g4 | g2 bes4 as2 g4 | f2 r4
+      c2 d4 | es2 d4 es2 f4 | g g r4
+      es2 f4 | g2 f4 g2 a4 | b2 r4
+      c2 d4 | es2 c4 c2 b4 | c2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Sollt ich mei -- nem Gott nicht sin -- gen,
+      sollt ich ihm nicht dank -- bar sein?
+      Denn ich seh in al -- len Din -- gen,
+      wie so gut er’s mit mir mein’.
+      Ist doch nichts als lau -- ter Lie -- ben,
+      das sein treu -- es Her -- ze regt,
+      das ohn En -- de hebt und trägt,
+      die in sei -- nem Dienst sich ü -- ben.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 2
+    content: |
+      Wie ein Ad -- ler sein Ge -- fie -- der
+      Ü -- ber sei -- ne Jun -- gen streckt,
+      al -- so hat auch hin und wie -- der
+      mich des Höchs -- ten Arm be -- deckt,
+      al -- so -- bald im Mut -- ter -- lei -- be,
+      da er mir mein We -- sen gab
+      und das Le -- ben, das ich hab
+      und noch die -- se Stun -- de trei -- be.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 3
+    content: |
+      Sein Sohn ist ihm nicht zu teu -- er,
+      nein, er gibt ihn für mich hin,
+      dass er mich vom ew -- gen Feu -- er
+      durch sein teu -- res Blut ge -- winn.
+      O du un -- er -- gründ -- ter Brun -- nen,
+      wie will doch mein schwa -- cher Geist,
+      ob er sich gleich hoch be -- fleißt,
+      dei -- ne Tief er -- grün -- den kön -- nen?
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 4
+    content: |
+      Sei -- nen Geist, den ed -- len Füh -- rer,
+      gibt er mir in sei -- nem Wort,
+      dass er wer -- de mein Re -- gie -- rer
+      durch die Welt zur Him -- mels -- pfort,
+      dass er mir mein Herz er -- fül -- le
+      mit dem hel -- len Glau -- bens -- licht,
+      das des To -- des Macht zer -- bricht
+      und die Höl -- le selbst macht stil -- le.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 5
+    content: |
+      Mei -- ner See -- le Wohl -- er -- ge -- hen
+      hat er ja recht wohl be -- dacht.
+      Will dem Lei -- be Not zu -- ste -- hen,
+      nimmt ers gleich -- falls wohl in Acht.
+      Wann mein Kön -- nen, mein Ver -- mö -- gen
+      nichts ver -- mag, nichts hel -- fen kann,
+      kommt mein Gott und hebt mir an,
+      sein Ver -- mö -- gen bei -- zu -- le -- gen.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 6
+    content: |
+      Him -- mel, Erd und ih -- re Hee -- re
+      hat er mir zum Dienst be -- stellt.
+      Wo ich nur mein Aug hin -- keh -- re,
+      find ich, was mich nährt und hält:
+      Tier und Kräu -- ter und Ge -- trei -- de
+      in den Grün -- den, in der Höh,
+      in den Bü -- schen, in der See,
+      Ü -- ber -- all ist mei -- ne Wei -- de.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 7
+    content: |
+      Wenn ich schla -- fe, wacht sein Sor -- gen
+      und er -- mun -- tert mein Ge -- müt,
+      dass ich al -- le lie -- ben Mor -- gen
+      schau -- e neu -- e Lieb und Güt.
+      Wä -- re mein Gott nicht ge -- we -- sen,
+      hät -- te mich sein An -- ge -- sicht
+      nicht ge -- lei -- tet, wär ich nicht
+      aus so man -- cher Angst ge -- ne -- sen.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 8
+    content: |
+      Wie so man -- che schwe -- re Pla -- ge
+      wird vom Sa -- tan her -- ge -- führt,
+      die mich doch mein Le -- be -- ta -- ge
+      nie -- mals noch bis -- her be -- rührt.
+      Got -- tes En -- gel, den er sen -- det,
+      hat das Bö -- se, was der Feind
+      an -- zu -- rich -- ten war ge -- meint,
+      in die Fer -- ne weg -- ge -- wen -- det.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 9
+    content: |
+      Wie ein Va -- ter sei -- nem Kin -- de
+      sein Herz nie -- mals ganz ent -- zeucht,
+      ob es gleich bis -- wei -- len Sün -- de
+      tut und aus dem We -- ge weicht:
+      al -- so hält auch mein Ver -- bre -- chen
+      mir mein from -- mer Gott zu gut,
+      will mein Feh -- len mit der Rut’
+      und nicht mit dem Schwer -- te rä -- chen.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 10
+    content: |
+      Sei -- ne Stra -- fen, sei -- ne Schlä -- ge,
+      ob sie mir gleich bit -- ter seind,
+      den -- noch, wenn ich’s recht er -- wä -- ge,
+      sind es Zei -- chen, dass mein Freund,
+      der mich lie -- bet, mein ge -- den -- ke
+      und mich von der schnö -- den Welt,
+      die uns hart ge -- fan -- gen hält,
+      durch das Kreu -- ze zu ihm len -- ke.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 11
+    content: |
+      Das weiß ich für -- wahr und las -- se
+      mir’s nicht aus dem Sin -- ne gehn:
+      Chris -- ten -- kreuz hat sei -- ne Ma -- ße
+      und muss end -- lich stil -- le stehn.
+      Wenn der Win -- ter aus -- ge -- schnei -- et,
+      tritt der schö -- ne Som -- mer ein:
+      al -- so wird auch nach der Pein,
+      wer’s er -- war -- ten kann, er -- freu -- et.
+      Al -- les Ding währt sei -- ne Zeit,
+      Got -- tes Lieb in E -- wig -- keit.
+  - type: lyrics
+    number: 12
+    content: |
+      Weil dann we -- der Ziel noch En -- de
+      sich in Got -- tes Lie -- be findt,
+      ei, so heb ich mei -- ne Hän -- de
+      zu dir, Va -- ter, als dein Kind.
+      Bit -- te, wollst mir Gna -- de ge -- ben,
+      dich aus al -- ler mei -- ner Macht
+      zu um -- fan -- gen Tag und Nacht
+      hier in mei -- nem gan -- zen Le -- ben,
+      bis ich dich nach die -- ser Zeit
+      lob und lieb in E -- wig -- keit.

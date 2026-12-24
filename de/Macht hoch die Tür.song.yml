@@ -6,6 +6,8 @@ tags:
   composer: Johann Anastasius Freylinghausen (Gesangbuch, Halle 1704)
   bible: Psalm 24
   hymnal: EG 1
+  reference.de-eg: "1"
+  reference.de-gl: "434"
   copyright: Public Domain
 score:
   key: d major

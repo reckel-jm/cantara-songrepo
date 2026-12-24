@@ -1,0 +1,89 @@
+version: 0.1
+title: "Ein wahrer Glaube Gotts Zorn stillt"
+default_language: de
+tags:
+  author: "Nikolaus Herman (1560)"
+  composer: "Genf (1551)"
+  melody: "Herr Gott, dich loben alle wir"
+  reference.de-eg: "413"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 091 (CC BY 4.0)"
+score:
+  key: g major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 e4:m b4:m c4 d4 | g2 a2:m g2 |
+      g2 e4:m g4 d4 e4:m | c2 g2 d2 |
+      e2:m d4 g4 a4:m g4 | e2:m d2 g2 |
+      d2 g1 | d4 a4:m g2 d2 | g1.
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 fis e d | g2 a b |
+      b b4 b a g | c2 b a |
+      g a4 b a g | e2 fis g |
+      d' b g | a4 c b2 a | g1. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ein wah -- rer Glau -- be Gotts Zorn stillt,
+      da -- raus ein schö -- nes Brünn -- lein quillt,
+      die brü -- der -- li -- che Lieb ge -- nannt,
+      da -- ran ein Christ recht wird er -- kannt.
+  - type: lyrics
+    number: 2
+    content: |
+      Chris -- tus sie selbst das Zei -- chen nennt,
+      da -- ran man sei -- ne Jün -- ger kennt;
+      in nie -- mands Herz man se -- hen kann,
+      an Wer -- ken wird er -- kannt ein Mann.
+  - type: lyrics
+    number: 3
+    content: |
+      Die Lieb nimmt sich des Nächs -- ten an,
+      sie hilft und die -- net je -- der -- mann;
+      gut -- wil -- lig ist sie al -- le -- zeit,
+      sie lehrt, sie straft, sie gibt und leiht.
+  - type: lyrics
+    number: 4
+    content: |
+      Ein Christ seim Nächs -- ten hilft aus Not,
+      tut solchs zu Eh -- ren sei -- nem Gott.
+      Was sei -- ne rech -- te Hand reicht dar,
+      des wird die lin -- ke nicht ge -- wahr.
+  - type: lyrics
+    number: 5
+    content: |
+      Wie Gott lässt schei -- nen sei -- ne Sonn
+      und reg -- nen ü -- ber Bös und Fromm,
+      so solln wir nicht al -- lein dem Freund
+      die -- nen, son -- dern auch un -- serm Feind.
+  - type: lyrics
+    number: 6
+    content: |
+      Die Lieb ist freund -- lich, lang -- mü -- tig,
+      sie ei -- fert nicht noch bläht sie sich,
+      glaubt, hofft, ver -- trägt alls mit Ge -- duld,
+      ver -- zeiht gut -- wil -- lig al -- le Schuld.
+  - type: lyrics
+    number: 7
+    content: |
+      Sie wird nicht müd, fährt im -- mer fort,
+      kein’ sau -- ren Blick, kein bit -- ter Wort
+      gibt sie. Was man sag o -- der sing,
+      zum Bes -- ten deut’ sie al -- le Ding.
+  - type: lyrics
+    number: 8
+    content: |
+      O Herr Christ, deck zu uns -- re Sünd
+      und sol -- che Lieb in uns an -- zünd,
+      dass wir mit Lust dem Nächs -- ten tun,
+      wie du uns tust, o Got -- tes Sohn.

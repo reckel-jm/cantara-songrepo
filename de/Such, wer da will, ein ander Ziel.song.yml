@@ -1,0 +1,89 @@
+version: 0.1
+title: "Such, wer da will, ein ander Ziel"
+default_language: de
+tags:
+  author: "Georg Weissel (1623)"
+  composer: "Melchior Vulpius (1609), Johann Stobäus (1613)"
+  reference.de-eg: "346"
+  reference.de-gl: "275"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 204 (CC BY 4.0)"
+score:
+  key: d major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 a2 | b2:m fis2:m g2 | fis2.:m
+      fis4:m | d2 a4 d4 | e4:m b2:m a4 | d2 |
+      d2 a2 | b2:m fis2:m g2 | fis2.:m
+      fis4:m | d2 a4 d4 | e4:m b2:m a4 | d2.
+      d4 | b4:m e4 a2 | b4:m e2:m b4 | e2.:m
+      b4 e4:m a4:m | g4 a4 d4 e4 | a2.
+      d4 | b2:m fis2:m | g2 d2 | e4:m b2:m a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'2 a4 a | d, d' cis2 b | a r4
+      a | fis4. g8 a4 fis | e( d2 cis4) | d2 |
+      a' a4 a | d, d' cis2 b | a r4
+      a | fis4. g8 a4 fis | e( d2 cis4) | d2 r4
+      fis | fis gis a2 | b4 g2 fis4 | g2 r4
+      fis g a | b a a gis | a2 r4
+      a | b2 a | g fis | e4( d2 cis4) | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Such, wer da will, ein an -- der Ziel,
+      die Se -- lig -- keit zu fin -- den;
+      mein Herz al -- lein be -- dacht soll sein,
+      auf Chris -- tus sich zu grün -- den.
+      Sein Wort sind wahr, sein Werk sind klar,
+      sein heil -- ger Mund hat Kraft und Grund,
+      all Feind zu ü -- ber -- win -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Such, wer da will, Not -- hel -- fer viel,
+      die uns doch nichts er -- wor -- ben;
+      hier ist der Mann, der hel -- fen kann,
+      bei dem nie was ver -- dor -- ben.
+      Uns wird das Heil durch ihn zu -- teil,
+      uns macht ge -- recht der treu -- e Knecht,
+      der für uns ist ge -- stor -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Ach sucht doch den, lasst al -- les stehn,
+      die ihr das Heil be -- geh -- ret;
+      er ist der Herr, und kei -- ner mehr,
+      der euch das Heil ge -- wäh -- ret.
+      Sucht ihn all Stund von Her -- zens -- grund,
+      sucht ihn al -- lein; denn wohl wird sein
+      dem, der ihn herz -- lich eh -- ret.
+  - type: lyrics
+    number: 4
+    content: |
+      Meins Her -- zens Kron, mein Freu -- den -- sonn
+      sollst du, Herr Je -- su, blei -- ben;
+      lass mich doch nicht von dei -- nem Licht
+      durch Ei -- tel -- keit ver -- trei -- ben;
+      bleib du mein Preis, dein Wort mich speis,
+      bleib du mein Ehr, dein Wort mich lehr,
+      an dich stets fest zu glau -- ben.
+  - type: lyrics
+    number: 5
+    content: |
+      Wend von mir nicht dein An -- ge -- sicht,
+      lass mich im Kreuz nicht za -- gen;
+      weich nicht von mir, mein höchs -- te Zier,
+      hilf mir mein Lei -- den tra -- gen.
+      Hilf mir zur Freud nach die -- sem Leid;
+      hilf, dass ich mag nach die -- ser Klag
+      dort e -- wig dir Lob sa -- gen.

@@ -1,0 +1,117 @@
+version: 0.1
+title: "Gottes Sohn ist kommen"
+default_language: de
+tags:
+  author: "Böhmische Brüder (1544)"
+  composer: "15. Jahrhundert Böhmische Brüder (1531)"
+  reference.de-eg: "5"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 085 (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 as4 g4:m f4:m | es2 bes2 |
+      as4 f4:m es4 bes4 | es4 c4:m bes2 |
+      f4:m bes4 c4:m as4 | es4 bes4 es2 |
+      g4:m c4:m f4:m es4 | bes4 c4:m g4:m as4 | bes1 |
+      es4 c4:m g4:m c4:m | g4:m f4 bes2 |
+      c4:m f4:m es4 as4 | es2 bes2 | es1
+  - type: voice
+    number: 1
+    content: |
+      es4 es g as | bes2 bes |
+      c4 d es bes | g( a) bes2 |
+      as4 f g as | g( f) es2 |
+      d4 es f g | f( es d c) | bes1 |
+      es4 es g es | bes'( c) bes2 |
+      es,4 f g as | g2( f) | es1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Got -- tes Sohn ist kom -- men
+      uns al -- len zu From -- men
+      hier auf die -- se Er -- den
+      in ar -- men Ge -- bär -- den,
+      dass er uns von Sün -- de
+      frei -- e und ent -- bin -- de.
+  - type: lyrics
+    number: 2
+    content: |
+      Er kommt auch noch heu -- te
+      und leh -- ret die Leu -- te,
+      wie sie sich von Sün -- den
+      zur Buß sol -- len wen -- den,
+      von Irr -- tum und Tor -- heit
+      tre -- ten zu der Wahr -- heit.
+  - type: lyrics
+    number: 3
+    content: |
+      Die sich sein nicht schä -- men
+      und sein’ Dienst an -- neh -- men
+      durch ein’ rech -- ten Glau -- ben
+      mit gan -- zem Ver -- trau -- en,
+      de -- nen wird er e -- ben
+      ih -- re Sünd ver -- ge -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Denn er tut ihn’ schen -- ken
+      in den Sa -- kra -- men -- ten
+      sich sel -- ber zur Spei -- sen,
+      sein Lieb zu be -- wei -- sen,
+      dass sie sein ge -- nie -- ßen
+      in ih -- rem Ge -- wis -- sen.
+  - type: lyrics
+    number: 5
+    content: |
+      Die al -- so fest glau -- ben
+      und be -- stän -- dig blei -- ben,
+      dem Her -- ren in al -- lem
+      trach -- ten zu ge -- fal -- len,
+      die wer -- den mit Freu -- den
+      auch von hin -- nen schei -- den.
+  - type: lyrics
+    number: 6
+    content: |
+      Denn bald und be -- hen -- de
+      kommt ihr letz -- tes En -- de;
+      da wird er vom Bö -- sen
+      ih -- re Seel er -- lö -- sen
+      und sie mit sich füh -- ren
+      zu der En -- gel Chö -- ren.
+  - type: lyrics
+    number: 7
+    content: |
+      Wird von dan -- nen kom -- men,
+      wie dann wird ver -- nom -- men,
+      wenn die To -- ten wer -- den
+      er -- stehn von der Er -- den
+      und zu sei -- nen Fü -- ßen
+      sich dar -- stel -- len müs -- sen.
+  - type: lyrics
+    number: 8
+    content: |
+      Da wird er sie schei -- den:
+      sei -- nes Rei -- ches Freu -- den
+      er -- ben dann die From -- men;
+      doch die Bö -- sen kom -- men
+      da -- hin, wo sie müs -- sen
+      ihr Un -- tu -- gend bü -- ßen.
+  - type: lyrics
+    number: 9
+    content: |
+      Ei nun, Her -- re Je -- su,
+      rich -- te uns -- re Herzen zu
+      dass wir, al -- le Stun -- den
+      recht gläu -- big er -- fun -- den,
+      dar -- in -- nen ver -- schei -- den
+      zur e -- wi -- gen Freu -- den.

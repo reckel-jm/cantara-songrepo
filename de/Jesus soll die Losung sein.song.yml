@@ -1,0 +1,92 @@
+version: 0.1
+title: "Jesus soll die Losung sein"
+default_language: de
+tags:
+  author: "Benjamin Schmolck (1725)"
+  composer: "Johann Crüger (1653)"
+  melody: "Jesus, meine Zuversicht"
+  reference.de-eg: "62"
+  reference.de-gl: "463"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 134a (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c4 a4:m b4:m a4:m | d4:m e4 a2:m |
+      g4 c4 d4:m c4 | g2 c2
+  - type: voice
+    number: 1
+    content: |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      e4 fis gis a | a gis a2 |
+      b4 c d e | d d c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus soll die Lo -- sung sein,
+      da ein neu -- es Jahr er -- schie -- nen;
+      Je -- su Na -- me soll al -- lein
+      de -- nen als ihr Zei -- chen die -- nen,
+      die in sei -- nem Bun -- de stehn
+      und auf sei -- nen We -- gen gehn.
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- su Na -- me, Je -- su Wort
+      soll bei uns in Zi -- on schal -- len;
+      und so oft wir an den Ort,
+      der nach Ihm ge -- nannt ist, wal -- len,
+      ma -- che sei -- nes Na -- mens Ruhm
+      un -- ser Herz zum Hei -- lig -- tum.
+  - type: lyrics
+    number: 3
+    content: |
+      Sein Ver -- süh -- nen und sein Heil
+      wol -- len wir im Glau -- ben eh -- ren;
+      al -- so wird es uns zu -- teil,
+      wird sich täg -- lich bei uns meh -- ren.
+      Auch fürs neu -- e Jahr uns beut
+      Je -- su Na -- me Se -- lig -- keit.
+  - type: lyrics
+    number: 4
+    content: |
+      Uns -- re We -- ge wol -- len wir
+      nur in Je -- su Na -- men ge -- hen.
+      Geht uns die -- ser Leit -- stern für,
+      so wird al -- les wohl be -- ste -- hen
+      und durch sei -- nen Gna -- den -- schein
+      al -- les vol -- ler Se -- gen sein.
+  - type: lyrics
+    number: 5
+    content: |
+      Al -- le Sor -- gen, al -- les Leid
+      soll der Na -- me uns ver -- sü -- ßen;
+      so wird al -- le Bit -- ter -- keit
+      uns zur Freu -- de wer -- den müs -- sen.
+      Je -- su Nam sei Sonn und Schild,
+      wel -- cher al -- len Kum -- mer stillt.
+  - type: lyrics
+    number: 6
+    content: |
+      Je -- sus, al -- ler Bür -- ger Heil,
+      und der Stadt ein Gna -- den -- zei -- chen,
+      auch des Lan -- des bes -- tes Teil,
+      dem kein Klein -- od zu ver -- glei -- chen,
+      Je -- sus, un -- ser Trost und Hort,
+      sei die Lo -- sung fort und fort.

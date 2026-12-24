@@ -1,0 +1,62 @@
+version: 0.1
+title: "Herr, lenke unsre Herzen und unsern ganzen Sinn"
+default_language: de
+tags:
+  author: "Schaffhausen (1868)"
+  composer: "Melchior Vulpius (1609), Wilhelm Brockhaus (1858)"
+  melody: "Christus, der ist mein Leben"
+  reference.de-gl: "51"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 028 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s4 a4 d4 g4 | a2 d4
+      g4 | a4 e4:m d4 a4 | d2.
+      d4 | g4 e4:m a4 d4 | e2 a4
+      d4 | a4 b4:m g4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis4 e fis g | a2 fis4
+      b | a g fis e | fis2.
+      a4 | b b cis d | b2 a4
+      fis | e d d cis | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, len -- ke uns -- re Her -- zen
+      und un -- sern gan -- zen Sinn
+      auf Dei -- ne Angst und Schmer -- zen
+      und auf Dein Op -- fer hin!
+  - type: lyrics
+    number: 2
+    content: |
+      Du lie -- ßest Dich ver -- kla -- gen,
+      du wardst ver -- höhnt, ver -- speit,
+      ver -- spot -- tet und ge -- schla -- gen,
+      Du Herr der Herr -- lich -- keit!
+  - type: lyrics
+    number: 3
+    content: |
+      Du wardst von Gott ver -- las -- sen,
+      da -- mit Er bei uns sei,
+      Du musst’st im Tod erb -- las -- sen,
+      da -- mit vom Tod wir frei.
+  - type: lyrics
+    number: 4
+    content: |
+      O Lamm, sei hoch -- ge -- prie -- sen!
+      Du trugst die gan -- ze Schuld.
+      Dank Dir! Du hast er -- wie -- sen
+      nur Gna -- de, Lieb’ und Huld.

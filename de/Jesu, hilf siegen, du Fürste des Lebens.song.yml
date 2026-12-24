@@ -1,0 +1,109 @@
+version: 0.1
+title: "Jesu, hilf siegen, du Fürste des Lebens"
+default_language: de
+tags:
+  author: "Johann Heinrich Schröder (1695)"
+  composer: "bei August Blüher (1825)"
+  reference.de-eg: "373"
+  reference.de-gl: "272"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 098a (CC BY 4.0)"
+score:
+  key: a major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a4 e4 fis4:m | cis4:m d4 a4 | d4 b4:m a4 | e2:7 a4 |
+      a4 b4:m a4 | e4 fis4:m e4 | fis4:m e4 b4 | e2. |
+      a4 e4 fis4:m | cis4:m d4 a4 | d4 b4:m a4 | e2:7 a4 |
+      fis4:m e4 a4 | b4 a4 e4 | a4 e4 b4 | e2. |
+      e4 b4 cis4:m | fis4:m cis4:m d4 | b4:m e4 a4 | e2. |
+      a2 cis4:m | d2. | e4 fis4:m a4 | e2:7 a4
+  - type: voice
+    number: 1
+    content: |
+      cis'4 b a | gis fis e | fis gis a | b2 a4 |
+      a b cis | b a gis | a gis fis | e2. |
+      cis'4 b a | gis fis e | fis gis a | b2 a4 |
+      a b cis | b a gis | a gis fis | e2. |
+      gis4 fis e | a gis fis | d' e cis | b2 b4 |
+      e, a gis | fis fis b | gis a cis | b2 a4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- su, hilf sie -- gen, du Fürs -- te des Le -- bens;
+      sieh, wie die Fins -- ter -- nis drin -- get he -- rein,
+      wie sie ihr höl -- li -- sches Heer nicht ver -- ge -- bens
+      mäch -- tig auf -- füh -- ret, mir schäd -- lich zu sein.
+      Sa -- tan, der sin -- net auf al -- ler -- hand Rän -- ke,
+      wie er mich sich -- te, ver -- stö -- re und krän -- ke.
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- su, hilf sie -- gen! Ach wer muss nicht kla -- gen:
+      Herr, mein Ge -- bre -- chen ist im -- mer vor mir!
+      Hilf, wenn die Sün -- den der Ju -- gend mich na -- gen,
+      die mein Ge -- wis -- sen mir täg -- lich hält für.
+      Ach lass mich schme -- cken dein kräf -- tig Ver -- süh -- nen
+      und dies zu mei -- ner De -- mü -- ti -- gung die -- nen!
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- su, hilf sie -- gen. Wenn in mir die Sün -- de,
+      Ei -- gen -- lieb, Hoff -- art und Miss -- gunst sich regt,
+      wenn ich die Last der Be -- gier -- den emp -- fin -- de
+      und sich mein tie -- fes Ver -- der -- ben dar -- legt:
+      hilf mir, dass ich vor mir selbst mag er -- rö -- ten
+      und durch dein Lei -- den mein sünd -- lich’ Fleisch tö -- ten.
+  - type: lyrics
+    number: 4
+    content: |
+      Je -- su, hilf sie -- gen und le -- ge ge -- fan -- gen
+      in mir die Lüs -- te des Flei -- sches und gib,
+      dass bei mir le -- be des Geis -- tes Ver -- lan -- gen,
+      auf -- wärts sich schwin -- gend durch hei -- li -- gen Trieb.
+      Lass mich ein -- drin -- gen ins gött -- li -- che We -- sen,
+      so wird mein Geist, Leib und See -- le ge -- ne -- sen!
+  - type: lyrics
+    number: 5
+    content: |
+      Je -- su, hilf sie -- gen und lass mich nicht sin -- ken;
+      wenn sich die Kräf -- te der Lü -- gen auf -- blähn
+      und mit dem Schei -- ne der Wahr -- heit sich schmin -- ken,
+      lass doch viel hel -- ler dann dei -- ne Kraft sehn.
+      Steh mir zur Rech -- ten, o Kö -- nig und Meis -- ter,
+      leh -- re mich kämp -- fen und prü -- fen die Geis -- ter.
+  - type: lyrics
+    number: 6
+    content: |
+      Je -- su, hilf sie -- gen im Wa -- chen und Be -- ten;
+      Hü -- ter, du schläfst ja und schlum -- merst nicht ein;
+      lass dein Ge -- bet mich un -- end -- lich ver -- tre -- ten,
+      der du ver -- spro -- chen, mein Für -- sprech zu sein.
+      Wenn mich die Nacht mit Er -- mü -- dung will de -- cken,
+      wollst du mich, Je -- su, er -- mun -- tern und we -- cken.
+  - type: lyrics
+    number: 7
+    content: |
+      Je -- su, hilf sie -- gen. Wenn al -- les ver -- schwin -- det
+      und ich mein Nichts und Ver -- der -- ben nur seh,
+      wenn kein Ver -- mö -- gen zu be -- ten sich fin -- det,
+      wenn ich vor Angst und vor Za -- gen ver -- geh,
+      ach Herr, so wollst du im Grun -- de der See -- len
+      dich mit dem in -- ners -- ten Seuf -- zen ver -- mäh -- len.
+  - type: lyrics
+    number: 8
+    content: |
+      Je -- su, hilf sie -- gen und lass mir’s ge -- lin -- gen,
+      dass ich das Zei -- chen des Sie -- ges er -- lang;
+      so will ich e -- wig dir Lob und Dank sin -- gen,
+      Je -- su, mein Hei -- land, mit fro -- hem Ge -- sang.
+      Wie wird dein Na -- me da wer -- den ge -- prie -- sen,
+      wo du, o Held, dich so mäch -- tig er -- wie -- sen.

@@ -1,0 +1,74 @@
+version: 0.1
+title: "Deiner Worte wollen wir gedenken"
+default_language: de
+tags:
+  author: "Johannes Warns (1924)"
+  composer: "Herrnhut (1755)"
+  melody: "Herr und Ältster deiner Kreuzgemeine"
+  reference.de-gl: "148"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 263 (CC BY 4.0)"
+score:
+  key: g major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 c4 a4:m | g4 d4 e4:m d4 | g1 |
+      e4:m g4 c4 a4:m | g4 d4 g2 |
+      g2 c4 a4:m | g4 d4 e4:m d4 | g1 |
+      e4:m g4 c4 a4:m | g4 d4 g2 |
+      d4 g4 d2 | g4 c4 a4:m e4:m | s2 d2 |
+      d4 g4 d2 | g4 c4 a4:m e4:m | g2 d2 |
+      e4:m g4 c4 a4:m | b4 b4:7 e2:m |
+      c4 g4 c4 a4:m | g4 d4 g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 g e a | g fis g d' | b2 g |
+      g4 g e c' | b a g2 |
+      g4 g e a | g fis g d' | b2 g |
+      g4 g e c' | b a g2 |
+      fis4 g a d | d c c b | b2 a |
+      fis4 g a d | d c c b | b2 a |
+      g4 g e c' | b a g2 |
+      g4 g e c' | b a g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dei -- ner Wor -- te wol -- len wir ge -- den -- ken,
+      so wie es Dein Mund ge -- bot:
+      Glau -- ben -- de ins Was -- ser zu ver -- sen -- ken
+      durch die Tau -- fe in den Tod,
+      heil’ -- ges Bild des Ster -- bens und Ver -- ge -- hens
+      und in Chris -- tus Wie -- der -- auf -- er -- ste -- hens!
+      Lass, o Herr, was wir hier sehn,
+      auch im In -- ners -- ten ge -- schehn!
+  - type: lyrics
+    number: 2
+    content: |
+      Sel’ -- ge Wir -- kung Dei -- nes blut’ -- gen Ster -- bens,
+      Dei -- nes Kreu -- zes bitt’ -- rer Qual!
+      Die -- ser Welt der Sün -- de und Ver -- der -- bens
+      starbst Du ein für al -- le -- mal;
+      doch Du lebst, bist sieg -- reich auf -- er -- stan -- den
+      und führst al -- le aus der Sün -- de Ban -- den,
+      die im Glau -- ben auf Dich sehn,
+      lässt sie mit Dir auf -- er -- stehn.
+  - type: lyrics
+    number: 3
+    content: |
+      Nun, so wol -- len wir uns Dir ver -- schrei -- ben,
+      der Du uns für Dich er -- warbst;
+      wol -- len gern der Welt ge -- kreu -- zigt blei -- ben,
+      nie ver -- ges -- sen, dass Du starbst.
+      Auf dass wir hin -- fort nicht mehr uns le -- ben,
+      nein, auf al -- le Wei -- se Dich er -- he -- ben,
+      sei’s durch Le -- ben o -- der Tod,
+      auf -- er -- stand’ -- ner Herr und Gott!

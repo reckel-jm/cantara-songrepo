@@ -1,0 +1,75 @@
+version: 0.1
+title: "Himmel, Erde, Luft und Meer"
+default_language: de
+tags:
+  author: "Joachim Neander (1680)"
+  composer: "Georg Christoph Strattner (1691)"
+  melody: "Herr, wir stehen Hand in Hand"
+  reference.de-eg: "504"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 315 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2. | b2.:m | e4:m b4:m e4:m | d2. |
+      fis2.:m | d2. | b4:m fis4:m b4:m | fis2.:7 |
+      d2 fis4:m | g2 d4 | e2:m d4 | a2.:7 |
+      d2 g4 | e2.:m | d2 a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d2 d4 | d2 d4 | e( fis) g | fis2 r4 |
+      a2 a4 | a2 a4 | b( cis) d | cis2 r4 |
+      d2 a4 | b2 a4 | g2 fis4 | e2 r4 |
+      a2 d,4 | e2 g4 | fis2 e4 | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Him -- mel, Er -- de, Luft und Meer
+      zeu -- gen von des Schöp -- fers Ehr;
+      mei -- ne See -- le sin -- ge du,
+      bring auch jetzt dein Lob her -- zu.
+  - type: lyrics
+    number: 2
+    content: |
+      Seht das gro -- ße Son -- nen -- licht,
+      wie es durch die Wol -- ken bricht;
+      auch der Mond, der Ster -- ne Pracht
+      jauch -- zen Gott bei stil -- ler Nacht.
+  - type: lyrics
+    number: 3
+    content: |
+      Seht, wie Gott der Er -- de Ball
+      hat ge -- zie -- ret ü -- ber -- all.
+      Wäl -- der, Fel -- der, je -- des Tier
+      zei -- gen Got -- tes Fin -- ger hier.
+  - type: lyrics
+    number: 4
+    content: |
+      Seht, wie fliegt der Vö -- gel Schar
+      in den Lüf -- ten Paar bei Paar.
+      Blitz und Don -- ner, Ha -- gel, Wind
+      sei -- nes Wil -- lens Die -- ner sind.
+  - type: lyrics
+    number: 5
+    content: |
+      Seht, der Was -- ser -- wel -- len Lauf,
+      wie sie stei -- gen ab und auf;
+      von der Quel -- le bis zum Meer
+      rau -- schen sie des Schöp -- fers Ehr.
+  - type: lyrics
+    number: 6
+    content: |
+      Ach mein Gott, wie wun -- der -- bar
+      stellst du dich der See -- le dar.
+      Drü -- cke stets in mei -- nen Sinn,
+      was du bist und was ich bin.

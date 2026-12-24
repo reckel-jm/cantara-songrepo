@@ -1,0 +1,99 @@
+version: 0.1
+title: "O Traurigkeit, o Herzeleid"
+default_language: de
+tags:
+  author: "Friedrich Spee von Langenfeld (1628), Johann Rist (1641)"
+  composer: "Würzburg (1628)"
+  reference.de-eg: "80"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 192 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 3/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      b4:m | e2:m b2.
+      b4 | a2:m b2.
+      b4 | e4:m b4:m c4 g4 | d2 g2 |
+      d4 e4:m d4 g4 | a4:m e4:m b2 |
+      c4 b4 e4:m a4:m | b2 e4:m
+  - type: voice
+    number: 1
+    content: |
+      b'4 | g e fis2 r4
+      dis | e e dis2 r4
+      b' | b b c b | a2 g |
+      fis4 g a b | a g fis2 |
+      e4 fis g a8( g) | fis2 e4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Trau -- rig -- keit,
+      o Her -- ze -- leid!
+      Ist das nicht zu be -- kla -- gen?
+      Gott des Va -- ters ei -- nig’s Kind
+      wird ins Grab ge -- tra -- gen.
+  - type: lyrics
+    number: 2
+    content: |
+      O gro -- ße Not!
+      Gott selbst liegt tot,
+      am Kreuz ist er ge -- stor -- ben,
+      hat da -- durch das Him -- mel -- reich
+      uns aus Lieb’ er -- wor -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      O Men -- schen -- kind,
+      nur dei -- ne Sünd’
+      hat die -- ses an -- ge -- rich -- tet,
+      da du, durch die Miss -- e -- tat
+      wa -- rest ganz ver -- nich -- tet.
+  - type: lyrics
+    number: 4
+    content: |
+      Dein Bräu -- ti -- gam,
+      das Got -- tes -- lamm,
+      liegt hier mit Blut be -- flos -- sen,
+      wel -- ches er ganz mil -- dig -- lich
+      hat für dich ver -- gos -- sen.
+  - type: lyrics
+    number: 5
+    content: |
+      O sü -- ßer Mund,
+      o Glau -- bens -- grund,
+      wie bist du doch zu -- schla -- gen!
+      Al -- les, was auf Er -- den lebt,
+      muss dich ja be -- kla -- gen.
+  - type: lyrics
+    number: 6
+    content: |
+      O lieb -- lich’s Bild,
+      schön, zart und mild,
+      du Söhn -- lein der Jung -- frau -- en,
+      nie -- mand kann dein hei -- ßes Blut
+      son -- der Reu’ an -- schau -- en.
+  - type: lyrics
+    number: 7
+    content: |
+      O se -- lig ist
+      zur je -- den Frist,
+      der die -- ses recht be -- den -- ket,
+      wie der Herr der Herr -- lich -- keit
+      wird ins Grab ver -- sen -- ket.
+  - type: lyrics
+    number: 8
+    content: |
+      O Je -- su, du
+      mein’ Hilf’ und Ruh’,
+      ich bit -- te dich mit Trä -- nen:
+      hilf, dass ich mich bis ins Grab
+      nach dir mö -- ge seh -- nen!

@@ -1,0 +1,75 @@
+version: 0.1
+title: "Die ganze Welt, Herr Jesu Christ"
+default_language: de
+tags:
+  author: "Friedrich Spee von Langenfeld (1623)"
+  composer: "Köln (1623)"
+  reference.de-eg: "110"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 043 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 6/4
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2.:m a4:m | d2:m a4:m f2 g4 | a2
+      g4 c2 a4:m | e2:m f4 d2:m e4 | a2:m
+      f4 d2:m a4:m | d2:m a4:m c2. | f2
+      f4 c2 d4:m | a2:m d4:m g2 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d4 f2 e4 | d2 a'4 c2 b4 | a2
+      g4 g2 c4 | b2 a4 a2 gis4 | a2
+      a4 a2 a4 | f4.( g8) a4 g2 g4 | f2
+      c4 c2 f4 | e2 d4 d2 cis4 | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Die gan -- ze Welt, Herr Je -- su Christ,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      in dei -- ner Ur -- ständ fröh -- lich ist.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Das himm -- lisch Heer im Him -- mel singt,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      die Chris -- ten -- heit auf Er -- den klingt.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      Jetzt grü -- net, was nur grü -- nen kann,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      die Bäum zu blü -- hen fan -- gen an.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 4
+    content: |
+      Es sin -- gen jetzt die Vö -- gel all,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      jetzt singt und klingt die Nach -- ti -- gall.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 5
+    content: |
+      Der Son -- nen -- schein jetzt kommt he -- rein,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      und gibt der Welt ein neu -- en Schein.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 6
+    content: |
+      Die gan -- ze Welt, Herr Je -- su Christ,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      in dei -- ner Ur -- ständ fröh -- lich ist.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.

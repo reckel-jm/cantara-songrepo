@@ -1,0 +1,107 @@
+version: 0.1
+title: "Jesu, deine Passion"
+default_language: de
+tags:
+  author: "Paul Stockmann (1633), Heinrich Held (1658), Sigmund von Birken (1663)"
+  composer: "14. Jahrhundert Böhmische Brüder (1531)"
+  melody: "Christus, der uns selig macht"
+  reference.de-eg: "88"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 029 (CC BY 4.0)"
+score:
+  key: d phrygian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4:m d4:m bes4 f4 c4:m g4:m d2 |
+      g4:m d4:m es4 d4 c2.:m g4:m d2 |
+      es4 c4:m bes4 c4:m g4 c4:m g2 |
+      c4:m bes4 c4:m bes4 f2. c4:m g2:m |
+      es4 c4:m g4:m bes4 c4:m g4:m c2:m |
+      f4 bes4 es4 d4:m c2.:m g4:m d2 |
+      es4 c4:m bes4 c4:m g4 c4:m g2 |
+      c4:m g4:m c4:m bes4 f2. c4:m d1
+  - type: voice
+    number: 1
+    content: |
+      d'4 d d c c bes a2 |
+      g4 f g a c2.( bes4) a2 |
+      g4 a bes g g es d2 |
+      c4 bes c d f2.( es4) d2 |
+      g4 g g f es d c2 |
+      f4 f g a c2.( bes4) a2 |
+      g4 a bes g g es d2 |
+      c4 bes c d f2.( es4) d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- su, dei -- ne Pas -- si -- on
+      will ich jetzt be -- den -- ken;
+      wol -- lest mir vom Him -- mels -- thron
+      Geist und An -- dacht schen -- ken.
+      In dem Bil -- de jetzt er -- schein,
+      Je -- su, mei -- nem Her -- zen,
+      wie du, un -- ser Heil zu sein,
+      lit -- test al -- le Schmer -- zen.
+  - type: lyrics
+    number: 2
+    content: |
+      Mei -- ne See -- le se -- hen mach
+      dei -- ne Angst und Ban -- de,
+      dei -- ne Schlä -- ge, dei -- ne Schmach,
+      dei -- ne Kreu -- zes -- schan -- de,
+      dei -- ne Gei -- ßel, Dor -- nen -- kron,
+      Speer- und Nä -- gel -- wun -- den,
+      dei -- nen Tod, o Got -- tes Sohn,
+      der mich dir ver -- bun -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      A -- ber lass mich nicht al -- lein
+      dei -- ne Mar -- ter se -- hen,
+      lass mich auch die Ur -- sach fein
+      und die Frucht ver -- ste -- hen!
+      Ach, die Ur -- sach war auch ich,
+      ich und mei -- ne Sün -- de.
+      Die -- se hat ge -- mar -- tert dich,
+      dass ich Gna -- de fin -- de.
+  - type: lyrics
+    number: 4
+    content: |
+      Je -- su, lehr be -- den -- ken mich
+      dies mit Buß und Reu -- e;
+      hilf, dass ich mit Sün -- de dich
+      mar -- tre nicht aufs neu -- e.
+      Sollt ich da -- zu ha -- ben Lust
+      und nicht wol -- len mei -- den,
+      was du sel -- ber bü -- ßen musst
+      mit so gro -- ßem Lei -- den?
+  - type: lyrics
+    number: 5
+    content: |
+      Wenn mir mei -- ne Sün -- de will
+      ma -- chen heiß die Höl -- le,
+      Je -- su, mein Ge -- wis -- sen still,
+      dich ins Mit -- tel stel -- le!
+      Dich und dei -- ne Pas -- si -- on
+      lass mich gläu -- big fas -- sen;
+      lie -- bet mich sein lie -- ber Sohn,
+      wie kann Gott mich has -- sen?
+  - type: lyrics
+    number: 6
+    content: |
+      Gib auch, Je -- su, dass ich gern
+      dir das Kreuz nach -- tra -- ge,
+      dass ich De -- mut von dir lern
+      und Ge -- duld in Pla -- ge,
+      dass ich dir geb Lied um Lieb.
+      Lass in -- des dies Lal -- len
+      bes -- sern Dank ich dor -- ten geb–,
+      Je -- su, dir ge -- fal -- len.

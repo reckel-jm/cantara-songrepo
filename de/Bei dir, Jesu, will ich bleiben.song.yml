@@ -1,0 +1,109 @@
+version: 0.1
+title: "Bei dir, Jesu, will ich bleiben"
+default_language: de
+tags:
+  author: "Philipp Spitta (1833)"
+  composer: "1688 Geistlich um (1735)"
+  melody: "Herz und Herz vereint zusammen"
+  reference.de-eg: "406"
+  reference.de-gl: "290"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 100 (CC BY 4.0)"
+score:
+  key: g major
+  time: 2/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 | g2 c4 g4 | d2
+      g4 a4:m | e4:m a4:m g4 d4 | g2
+      g4 d4 | g2 c4 g4 | d2
+      g4 a4:m | e4:m a4:m g4 d4 | g2
+      d4 e4:m | a4 d4 g4 d4 | a4:m a4
+      d4 g4 | a4:m g4 c4 g4 | d2
+      e4:m a4:m | g2 c4 g4 | d2
+      g4 a4:m | g4 a4:m e4:m d4 | g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 a | b d c b | a a
+      b a | g a g fis | g2
+      g4 a | b d c b | a a
+      b a | g a g fis | g2
+      fis4 g | a a g fis | e e
+      fis g | a b c b | a2
+      g4 a | b d c b | a a
+      b a | g a g fis | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Bei dir, Je -- sus, will ich blei -- ben,
+      stets in dei -- nem Diens -- te stehn;
+      nichts soll mich von dir ver -- trei -- ben,
+      will auf dei -- nen We -- gen gehn.
+      Du bist mei -- nes Le -- bens Le -- ben,
+      mei -- ner See -- le Trieb und Kraft,
+      wie der Wein -- stock sei -- nen Re -- ben
+      zu -- strömt Kraft und Le -- bens -- saft.
+  - type: lyrics
+    number: 2
+    content: |
+      Könnt ich’s ir -- gend bes -- ser ha -- ben
+      als bei dir, der al -- le -- zeit
+      so -- viel tau -- send Gna -- den -- ga -- ben
+      für mich Ar -- men hat be -- reit?
+      Könnt ich je ge -- tros -- ter wer -- den
+      als bei dir, Herr Je -- su Christ,
+      dem im Him -- mel und auf Er -- den
+      al -- le Macht ge -- ge -- ben ist?
+  - type: lyrics
+    number: 3
+    content: |
+      Wo ist solch ein Herr zu fin -- den,
+      der, was Je -- sus tat, mir tut:
+      mich er -- kauft von Tod und Sün -- den
+      mit dem eig -- nen teu -- ren Blut?
+      Sollt ich dem nicht an -- ge -- hö -- ren,
+      der sein Le -- ben für mich gab,
+      sollt ich ihm nicht Treu -- e schwö -- ren,
+      Treu -- e bis in Tod und Grab?
+  - type: lyrics
+    number: 4
+    content: |
+      Ja, Herr Je -- su, bei dir bleib ich
+      so in Freu -- de wie in Leid;
+      bei dir bleib ich, dir ver -- schreib ich
+      mich für Zeit und E -- wig -- keit.
+      Dei -- nes Winks bin ich ge -- wär -- tig,
+      auch des Rufs aus die -- ser Welt;
+      denn der ist zum Ster -- ben fer -- tig,
+      der sich le -- bend zu dir hält.
+  - type: lyrics
+    number: 5
+    content: |
+      Bleib mir nah auf die -- ser Er -- den,
+      bleib auch, wenn mein Tag sich neigt,
+      wenn es nun will A -- bend wer -- den
+      und die Nacht her -- nie -- der -- steigt.
+      Le -- ge seg -- nend dann die Hän -- de
+      mir aufs mü -- de, schwa -- che Haupt,
+      sprich: "Mein Kind, hier geht’s zu En -- de;
+      a -- ber dort lebt, wer hier glaubt."
+  - type: lyrics
+    number: 6
+    content: |
+      Bleib mir dann zur Sei -- te ste -- hen,
+      graut mir vor dem kal -- ten Tod
+      als dem küh -- len, schar -- fen We -- hen
+      vor dem Him -- mels -- mor -- gen -- rot.
+      Wird mein Au -- ge dunk -- ler, trü -- ber,
+      dann er -- leuch -- te mei -- nen Geist,
+      dass ich fröh -- lich zieh hin -- ü -- ber,
+      wie man nach der Hei -- mat reist.

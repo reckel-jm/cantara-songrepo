@@ -1,0 +1,83 @@
+version: 0.1
+title: "Nimm von uns, Herr, du treuer Gott"
+default_language: de
+tags:
+  author: "Martin Moller (1584)"
+  composer: "Leipzig (1539), Martin Luther (1539)"
+  melody: "Vater unser im Himmelreich"
+  reference.de-eg: "146"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 208 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2:m | g4 c4:m bes4 g4:m | c4:m g4 c2:m |
+      c2:m es4 bes4 | g2:m c4:m f4 | g2
+      c2:m | g4:m f4 es4 bes4 | c4:m g4 c2:m |
+      f2 bes4 c4:m | bes4 f4 c4:m d4 | g2:m
+      f2 | g4:m d4:m bes4 c4:m | es4 bes4 es2 |
+      c2:m f4:m g4:m | as4 f4:m c4:m g4 | c1:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 | g4 es f g | es d c2 |
+      g' g4 f | bes g es f | g2
+      g | bes4 c es d | c b c2 |
+      c d4 c | bes a g fis | g2
+      c | bes4 a bes g | g f es2 |
+      g as4 g | es f es d | c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nimm von uns, Herr, du treu -- er Gott,
+      die schwe -- re Straf und gro -- ße Not,
+      die wir mit Sün -- den o -- hne Zahl
+      ver -- die -- net ha -- ben all -- zu -- mal.
+      Be -- hüt vor Krieg und teu -- rer Zeit,
+      vor Seu -- chen, Feu’r und gro -- ßem Leid.
+  - type: lyrics
+    number: 2
+    content: |
+      Er -- barm dich dei -- ner bö -- sen Knecht,
+      wir flehn um Gnad und nicht um Recht;
+      denn so du, Herr, den rech -- ten Lohn
+      uns ge -- ben wolltst nach un -- serm Tun,
+      so müsst die gan -- ze Welt ver -- gehn
+      und könnt kein Mensch vor dir be -- stehn.
+  - type: lyrics
+    number: 3
+    content: |
+      Ach Herr Gott, durch die Treu -- e dein
+      mit Trost und Ret -- tung uns er -- schein.
+      Be -- weis an uns dein gro -- ße Gnad
+      und straf uns nicht auf fri -- scher Tat,
+      wohn uns mit dei -- ner Gü -- te bei,
+      dein Zorn und Grimm fern von uns sei.
+  - type: lyrics
+    number: 4
+    content: |
+      Ge -- denk an dei -- nes Soh -- nes Tod,
+      sieh an sein hei -- lig Wun -- den rot.
+      Die sind ja für die gan -- ze Welt
+      die Zah -- lung und das Lö -- se -- geld.
+      Des trös -- ten wir uns al -- le -- zeit
+      und hof -- fen auf Barm -- her -- zig -- keit.
+  - type: lyrics
+    number: 5
+    content: |
+      Leit uns mit dei -- ner rech -- ten Hand
+      und seg -- ne un -- ser Stadt und Land;
+      gib uns all -- zeit dein hei -- lig Wort,
+      be -- hüt vors Teu -- fels List und Mord;
+      ein se -- lig End wollst uns ver -- leihn,
+      auf dass wir e -- wig bei dir sein.

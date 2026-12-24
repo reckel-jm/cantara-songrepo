@@ -1,0 +1,137 @@
+version: 0.1
+title: "Herr Jesu Christe, mein getreuer Hirte"
+default_language: de
+tags:
+  author: "Johann Heermann (1630)"
+  composer: "15. Jahrhundert Wittenberg (1524)"
+  melody: "Gott sei gelobet und gebenedeiet"
+  reference.de-eg: "217"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 087 (CC BY 4.0)"
+score:
+  key: g mixolydian
+  time: 4/2
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 e4:m c4 | f2 c2 a2:m c4 g4 | a2:m e2:m
+      d2:m c2 | e2:m f2 c2 g2 | c1
+      g2 e4:m c4 | f2 c2 a2:m c4 g4 | a2:m e2:m
+      d2:m c2 | e2:m f2 c2 g2 | c1
+      c2 e2:m | a2:m d2
+      g1 | c2 e2:m f2 d2:m | c2 e2:m d2 g2 |
+      g2 a2:m g1 | c2 f2 g2 c2 | g1
+      e2:m d2:m | c1. f2 | g1.
+      d2:m | a2:m d2:m c2 g2 | c1.
+      e2:m | a2:m d2 g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 g | a2 g c4. d8 c4 b | a2 g
+      a c | g f e d | c c
+      g' g4 g | a2 g c4. d8 c4 b | a2 g
+      a c | g f e d | c c
+      g' g4 g | a4.( g8) fis2
+      g1 | g2 g a b | c g4~ g a~ a g2 |
+      b c d d | c4.( b8) a2 g g4.( f8) | d1
+      e2 f | g1 e2 f | g1 d2
+      f | e d e d | c1 g'2
+      g4 g | a4.( g8) fis2 g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr Je -- su Chri -- ste, mein ge -- treu -- er Hir -- te,
+      komm, mit Gna -- den mich be -- wir -- te.
+      Bei dir al -- lei -- ne find ich Heil und Le -- ben;
+      was mir fehlt, kannst du mir ge -- ben.
+      Ky -- ri -- e -- lei -- son.
+      Dein arm Schäf -- lein wol -- lest du wei -- den
+      auf Is -- ra -- els Ber -- gen mit Freu -- den
+      und zum fri -- schen Was -- ser führn,
+      da das Le -- ben her tut rührn.
+      Ky -- ri -- e -- lei -- son.
+  - type: lyrics
+    number: 2
+    content: |
+      All an -- der Speis und Trank ist ganz ver -- ge -- bens,
+      du bist selbst das Brot des Le -- bens,
+      kein Hun -- ger pla -- get den, der von dir is -- set,
+      al -- les Jam -- mers er ver -- gis -- set.
+      Ky -- ri -- e -- lei -- son.
+      Du bist die le -- ben -- di -- ge Quel -- le,
+      zu dir ich mein Herz -- krüg -- lein stel -- le;
+      lass mit Trost es flie -- ßen voll,
+      so wird mei -- ner See -- le wohl.
+      Ky -- ri -- e -- lei -- son.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass mich recht trau -- ern ü -- ber mei -- ne Sün -- de,
+      doch den Glau -- ben auch an -- zün -- de;
+      den wah -- ren Glau -- ben, mit dem ich dich fas -- se,
+      mich auf dein Ver -- dienst ver -- las -- se.
+      Ky -- ri -- e -- lei -- son.
+      Gib mir ein recht buß -- fer -- tig Her -- ze,
+      dass ich mit der Sün -- de nicht scher -- ze
+      noch durch mei -- ne Si -- cher -- heit
+      mich bring um die Se -- lig -- keit.
+      Ky -- ri -- e -- lei -- son.
+  - type: lyrics
+    number: 4
+    content: |
+      Du ru -- fest al -- le, Herr, zu dir in Gna -- den,
+      die müh -- se -- lig und be -- la -- den;
+      all ih -- re Miss -- e -- tat willst du ver -- zei -- hen,
+      ih -- rer Bür -- de sie be -- frei -- en.
+      Ky -- ri -- e -- lei -- son.
+      Ach komm selbst, leg an dei -- ne Hän -- de
+      und die schwe -- re Last von mir wen -- de,
+      ma -- che mich von Sün -- den frei,
+      dir zu die -- nen Kraft ver -- leih.
+      Ky -- ri -- e -- lei -- son.
+  - type: lyrics
+    number: 5
+    content: |
+      Mein Geist und Her -- ze wollst du zu dir nei -- gen,
+      nimm mich mir, gib mich dir ei -- gen.
+      Du bist der Wein -- stock, ich bin dei -- ne Re -- be,
+      nimm mich in dich, dass ich le -- be.
+      Ky -- ri -- e -- lei -- son.
+      Ach, in mir find ich ei -- tel Sün -- den,
+      in dir müs -- sen sie bald ver -- schwin -- den;
+      in mir find ich Höl -- len -- pein,
+      in dir muss ich se -- lig sein.
+      Ky -- ri -- e -- lei -- son.
+  - type: lyrics
+    number: 6
+    content: |
+      Komm, mei -- ne Freu -- de, komm, du schö -- ne Kro -- ne,
+      Je -- su, komm und in mir woh -- ne.
+      In mir will ich dich mit Ge -- bet oft grü -- ßen,
+      ja mit Lieb und Glau -- ben küs -- sen.
+      Ky -- ri -- e -- lei -- son.
+      Brin -- ge mit, was al -- le Welt er -- freut:
+      dei -- ner Lie -- be sü -- ße Lieb -- lich -- keit,
+      dei -- ne Sanft -- mut und Ge -- duld,
+      die Frucht dei -- ner Gnad und Huld.
+      Ky -- ri -- e -- lei -- son.
+  - type: lyrics
+    number: 7
+    content: |
+      Dies sind die Blüm -- lein, die mich kön -- nen hei -- len
+      und mir Le -- bens -- saft er -- tei -- len,
+      dass ich aus mir nun all Un -- tu -- gend rei -- ße,
+      dir zu die -- nen mich be -- flei -- ße.
+      Ky -- ri -- e -- lei -- son.
+      In dir hab ich al -- les, was ich soll,
+      dei -- ner Gna -- de Brünn -- lein ist stets voll.
+      Lass mich e -- wig sein in dir
+      und bleib e -- wig auch in mir.
+      Ky -- ri -- e -- lei -- son.

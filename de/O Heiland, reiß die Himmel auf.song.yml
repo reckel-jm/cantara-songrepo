@@ -1,0 +1,82 @@
+version: 0.1
+title: "O Heiland, reiß die Himmel auf"
+default_language: de
+tags:
+  author: "Friedrich Spee von Langenfeld (1622), David Gregor Corner (1631)"
+  composer: "Köln (1638), Augsburg (1666)"
+  reference.de-eg: "7"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 183 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 6/4
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2.:m c4 | f2 g4 d4:m a2 | d2.:m
+      a4:m d4:m g4 | c2 d4:m f4 c2 | f2.
+      a4:m f4 c4 | a2.:m d2.:m | a2.:m
+      f4 a4:m g4 | d2.:m g4 a2 | d2:m
+  - type: voice
+    number: 1
+    content: |
+      d4 f2 g4 | a2 d,4 f e2 | d2.
+      a'4 a b | c2 f,4 a g2 | f2.
+      c'4 c c | c2 a4 d2 d4 | c2.
+      a4 a g | a2 f4 g e2 | d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Hei -- land, reiß die Him -- mel auf,
+      he -- rab, he -- rab vom Him -- mel lauf;
+      reiß ab vom Him -- mel Tor und Tür,
+      reiß ab, wo Schloss und Rie -- gel für.
+  - type: lyrics
+    number: 2
+    content: |
+      O Gott, ein Tau vom Him -- mel gieß,
+      im Tau he -- rab, o Hei -- land, fließ.
+      Ihr Wol -- ken, brecht und reg -- net aus
+      den Kö -- nig ü -- ber Ja -- kobs Haus.
+  - type: lyrics
+    number: 3
+    content: |
+      O Erd, schlag aus, schlag aus, o Erd,
+      dass Berg und Tal grün al -- les werd.
+      O Erd, her -- für dies Blüm -- lein bring,
+      o Hei -- land, aus der Er -- den spring.
+  - type: lyrics
+    number: 4
+    content: |
+      Wo bleibst du, Trost der gan -- zen Welt,
+      da -- rauf sie all ihr Hoff -- nung stellt?
+      O komm, ach komm vom höchs -- ten Saal,
+      komm, tröst uns hier im Jam -- mer -- tal.
+  - type: lyrics
+    number: 5
+    content: |
+      O kla -- re Sonn, du schö -- ner Stern,
+      dich woll -- ten wir an -- schau -- en gern;
+      o Sonn, geh auf, ohn dei -- nen Schein
+      in Fins -- ter -- nis wir al -- le sein.
+  - type: lyrics
+    number: 6
+    content: |
+      Hier lei -- den wir die größ -- te Not,
+      vor Au -- gen steht der e -- wig Tod.
+      Ach komm, führ uns mit star -- ker Hand
+      vom E -- lend zu dem Va -- ter -- land.
+  - type: lyrics
+    number: 7
+    content: |
+      Da wol -- len wir all dan -- ken dir,
+      un -- serm Er -- lö -- ser, für und für;
+      da wol -- len wir all lo -- ben dich
+      zu al -- ler Zeit und e -- wig -- lich.

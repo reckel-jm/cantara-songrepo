@@ -1,0 +1,90 @@
+version: 0.1
+title: "Herr Jesu, deine Angst und Pein"
+default_language: de
+tags:
+  author: "Tobias Clausnitzer (1662)"
+  composer: "Görlitz (1587), Dresden (1593)"
+  melody: "Herr Jesu Christ, du höchstes Gut"
+  reference.de-eg: "89"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 094 (CC BY 4.0)"
+score:
+  key: g dorian
+  time: 8/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m | c4 d4 g4:m d4 g4:m d4 g2:m | s4
+      g4:m a4:m d4:m bes4 f4 g2:m | d2
+      g2:m | c4 d4 g4:m d4 g4:m d4 g2:m | s4
+      g4:m a4:m d4:m bes4 f4 g2:m | d2 |
+      d2:m c4 g4:m d4:m c4 | bes4 f4 c2
+      bes2 f4 c4 | d4:m g4:m f4 c4 f2
+      g2:m | d4:m f4 bes2 g2:m d2 | g1:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 | g4 fis g a bes a g2 | r4
+      g a a d a bes2 | a
+      g | g4 fis g a bes a g2 | r4
+      g a a d a bes2 | a |
+      d c4 bes a c | bes a g2
+      bes a4 g | f d f g a2
+      g | a4 a d4.( c8 bes4) g a2 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr Je -- su, dei -- ne Angst und Pein
+      und dein be -- trüb -- tes Lei -- den
+      lass mir vor Au -- gen all -- zeit sein,
+      die Sün -- de zu ver -- mei -- den.
+      Lass mich an dei -- ne gro -- ße Not
+      und dei -- nen her -- ben, bit -- tern Tod,
+      so -- lang ich le -- be, den -- ken.
+  - type: lyrics
+    number: 2
+    content: |
+      Die Wun -- den al -- le, die du hast,
+      hab ich dir hel -- fen schla -- gen,
+      auch mei -- ne gro -- ße Sün -- den -- last
+      dir auf -- ge -- legt zu tra -- gen.
+      Ach liebs -- ter Hei -- land, scho -- ne mein,
+      lass die -- se Schuld ver -- ges -- sen sein,
+      lass Gnad vor Recht er -- ge -- hen.
+  - type: lyrics
+    number: 3
+    content: |
+      Du hast ver -- las -- sen dei -- nen Thron,
+      bist in das E -- lend gan -- gen,
+      er -- tru -- gest Schlä -- ge, Spott und Hohn,
+      muss -- test am Kreu -- ze han -- gen,
+      auf dass du für uns schaff -- test Rat
+      und uns -- re schwe -- re Miss -- e -- tat
+      bei Gott ver -- söh -- nen möch -- test.
+  - type: lyrics
+    number: 4
+    content: |
+      Drum will ich jetzt in Dank -- bar -- keit
+      von Her -- zen dir lob -- sin -- gen,
+      und wenn du zu der Se -- lig -- keit
+      mich wirst hin -- künf -- tig brin -- gen,
+      so will ich da -- selbst noch viel mehr
+      zu -- samt dem gan -- zen Him -- mels -- heer
+      dich e -- wig da -- für lo -- ben.
+  - type: lyrics
+    number: 5
+    content: |
+      Herr Je -- su, dei -- ne Angst und Pein
+      und dein be -- trüb -- tes Lei -- den
+      lass mei -- ne letz -- te Zu -- flucht sein,
+      wenn ich von hier soll schei -- den.
+      Ach hilf, dass ich durch dei -- nen Tod
+      fein sanft be -- schlie -- ße mei -- ne Not
+      und se -- lig ster -- be. A -- men.

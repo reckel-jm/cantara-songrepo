@@ -5,6 +5,8 @@ tags:
   author: Nikolaus Herman
   composer: Nikolaus Herman; Fassung nach Johann Sebastian Bach (BWV 375/376)
   hymnal: EG 27
+  reference.de-eg: "27"
+  reference.de-gl: "441"
   copyright: Public Domain
 score:
   key: g major

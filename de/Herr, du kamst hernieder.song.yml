@@ -1,0 +1,79 @@
+version: 0.1
+title: "Herr, du kamst hernieder"
+default_language: de
+tags:
+  author: "Julius Anton von Poseck (1856)"
+  composer: "César Malan (1827), Essen (1848)"
+  melody: "Harre, meine Seele"
+  reference.de-gl: "105"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 260 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 b4:m a4 | d1 |
+      a2 d2 | a1 |
+      d2 g4 a4 | d2 b2:m |
+      e2.:m a4 | d1 |
+      g2 e4:m d4 | a1 |
+      d2 a4 e4:m | d1 |
+      e1 | a2 d2 | a2 e4:m e4 | a1 |
+      d2 b4:m a4 | d1 | a2 d2 | a1 |
+      d2. fis4:7 | s2 g4 e4:m | d2 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'4. a8 b4 a | fis2 d |
+      e fis4. g8 | a2. r4 |
+      a4. a8 b4 a | fis2 d |
+      e4. e8 g4 cis, | d2. r4 |
+      g2 g4 fis | e2. r4 |
+      a4. b8 a4 g | fis2. r4 |
+      gis4. gis8 b4 b | a2 d | cis4. cis8 b4 b | a2. r4 |
+      a2 b4 a | fis2 d | e fis4. g8 | a2. r4 |
+      a4. a8 d4 cis | cis2 b4 e | d2 cis | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, Du kamst her -- nie -- der,
+      Hast uns ver -- söhnt.
+      Gingst zum Va -- ter wie -- der,
+      Wardst am Thron ge -- krönt.
+      Dein Ei -- gen -- tum
+      Sind wir, Gott zum Ruhm,
+      Sind durch Dich ver -- tre -- ten dort im Hei -- lig -- tum.
+      E -- wi -- ge Gna -- de! Wer liebt wie Du!
+      O welch ho -- he Ga -- be, welch sel’ -- ge Ruh’!
+  - type: lyrics
+    number: 2
+    content: |
+      Jetzt die Dei -- nen be -- ten
+      Frei -- mü -- tig -- lich,
+      Weil Du sie ver -- tre -- ten
+      Ho -- hen -- pries -- ter -- lich.
+      Dein An -- ge -- sicht
+      Ist auch jetzt ge -- richt’t
+      Auf die Dei -- nen al -- le. O Du lässt sie nicht!
+      Dein treu -- es Lie -- ben, Dein Op -- fer -- tod
+      Brach -- te uns den Frie -- den in Sün -- den -- not.
+  - type: lyrics
+    number: 3
+    content: |
+      Ste -- he auf vom Thro -- ne,
+      Du Got -- tes -- lamm!
+      Nimm die Braut zum Loh -- ne,
+      Teu -- rer Bräu -- ti -- gam!
+      Sie ist ja Dein,
+      Ru -- fe bald sie heim,
+      In des Va -- ters Woh -- nung führ’ sie mit Dir ein.
+      An Dei -- ner Rech -- ten trifft sie kein Leid,
+      Na -- hen kei -- ne Schmer -- zen in E -- wig -- keit.

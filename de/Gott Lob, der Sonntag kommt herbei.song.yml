@@ -1,0 +1,75 @@
+version: 0.1
+title: "Gott Lob, der Sonntag kommt herbei"
+default_language: de
+tags:
+  author: "Johannes Olearius (1671)"
+  composer: "Nikolaus Herman (1560)"
+  melody: "Erschienen ist der herrlich Tag"
+  reference.de-eg: "162"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 060 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m g4 | f2 d4:m c2 d4 | g2
+      d4 g2 c4 | d2.:m a2:m e4 | a2:m
+      f4 c2 f4 | g2. d2:m g4 | c2
+      f4 d2:m c4 | a2:m c4 d2:m c4 | f2
+      c4 d4:m g4 a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 d d | a'2 b4 c4.( b8) a4 | g2
+      a4 b2 c4 | d2 a4 c( a) b | a2
+      a4 c2 a4 | g2 d4 f4.( e8) d4 | c2
+      c4 f2 g4 | a2 g4 f2 c'4 | a2
+      g4 f( g) e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott -- lob, der Sonn -- tag kommt her -- bei,
+      die Wo -- che wird nun wie -- der neu.
+      Heut hat mein Gott das Licht ge -- macht,
+      mein Heil hat mir das Le -- ben bracht.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Das ist der Tag, da Je -- sus Christ
+      vom Tod für mich er -- stan -- den ist
+      und schenkt mir die Ge -- rech -- tig -- keit,
+      Trost, Le -- ben, Heil und Se -- lig -- keit.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      Das ist der rech -- te Son -- nen -- tag,
+      da man sich nicht g’nug freu -- en mag,
+      da wir mit Gott ver -- söh -- net sind,
+      dass nun ein Christ heißt Got -- tes Kind.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 4
+    content: |
+      Mein Gott, lass mir dein Le -- bens -- wort,
+      führ mich zur Him -- mels -- eh -- ren -- pfort,
+      lass mich hier le -- ben hei -- lig -- lich
+      und dir lob -- sin -- gen e -- wig -- lich.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 5
+    content: |
+      Ehr sei dem Va -- ter und dem Sohn,
+      dem Heil -- gen Geist in ei -- nem Thron.
+      Der Hei -- li -- gen Drei -- ei -- nig -- keit
+      sei Lob und Preis in E -- wig -- keit.
+      Hal -- le -- lu -- ja.

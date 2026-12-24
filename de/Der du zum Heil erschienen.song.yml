@@ -1,0 +1,130 @@
+version: 0.1
+title: "Der du zum Heil erschienen"
+default_language: de
+tags:
+  author: "Albert Knapp (1823)"
+  composer: "David Wolder (1598)"
+  melody: "Aus meines Herzens Grunde"
+  reference.de-gl: "475"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 014 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | e2:m d4 g2. | d2 e4:m d2
+      g4 | d2 g4 d2. | g1 s4
+      g4 | e2:m d4 g2. | d2 e4:m d2
+      g4 | d2 g4 d2. | g1 s4
+      g4 | e2:m d4 g2. | d1 s4 e4:m |
+      b2:m a4:m b2:m d4 | g1 s4
+      g4 | d2 a4:m g2 e4:m | b2 e4:m d2
+      g4 | b2:m g4 d2. | g1 s4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g2 d'4 b4.( a8) g4 | fis2( g4) a2
+      b4 | d2 b4 a2 a4 | g2.~ g4 r4
+      g | g2 d'4 b4.( a8) g4 | fis2( g4) a2
+      b4 | d2 b4 a2 a4 | g2.~ g4 r4
+      b | b2 d4 d4.( c8) b4 | a2.~ a4 r4 g |
+      b2 a4 d2 a4 | b2. g2
+      b4 | d2 c4 b4.( a8) g4 | fis2( g4) a2
+      b4 | d2 b4 a2 a4 | g2.~ g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der du zum Heil er -- schie -- nen
+      der al -- le -- rärms -- ten Welt
+      und von den Che -- ru -- bi -- nen
+      zu Sün -- dern dich ge -- sellt;
+      den sie mit fre -- chem Stol -- ze
+      ver -- höhnt für sei -- ne Huld,
+      als du am dür -- ren Hol -- ze
+      ver -- söhn -- test ih -- re Schuld:
+  - type: lyrics
+    number: 2
+    content: |
+      Da -- mit wir Kin -- der wür -- den,
+      gingst du vom Va -- ter aus,
+      nahmst auf dich uns -- re Bür -- den
+      und bau -- test uns ein Haus.
+      Von Wes -- ten und von Sü -- den,
+      von Mor -- gen o -- hne Zahl
+      sind Gäs -- te nun be -- schie -- den
+      zu dei -- nem A -- bend -- mahl.
+  - type: lyrics
+    number: 3
+    content: |
+      Im schö -- nen Hoch -- zeits -- klei -- de,
+      von al -- len Fle -- cken rein,
+      führst du zu dei -- ner Freu -- de
+      die Völ -- ker -- scha -- ren ein;
+      und wel -- chen nichts ver -- kün -- digt,
+      kein Heil ver -- hei -- ßen war,
+      die brin -- gen nun ent -- sün -- digt
+      dir Preis und Eh -- re dar.
+  - type: lyrics
+    number: 4
+    content: |
+      Du hast dem ärms -- ten Skla -- ven,
+      wo heiß die Son -- ne glüht,
+      wie dei -- nen an -- dern Scha -- fen
+      zu -- lie -- be dich ge -- müht
+      und selbst den ö -- den Nor -- den,
+      den ew -- ges Eis be -- drückt,
+      zu dei -- nes Him -- mels Pfor -- ten
+      er -- bar -- mend hin -- ge -- rückt.
+  - type: lyrics
+    number: 5
+    content: |
+      Drum kann nicht Ru -- he wer -- den,
+      bis dei -- ne Lie -- be siegt,
+      bis die -- ser Kreis der Er -- den
+      zu dei -- nen Fü -- ßen liegt,
+      bis du im neu -- en Le -- ben
+      die aus -- ge -- söhn -- te Welt
+      dem, der sie dir ge -- ge -- ben,
+      vors An -- ge -- sicht ge -- stellt.
+  - type: lyrics
+    number: 6
+    content: |
+      Und sie -- he, tau -- send Fürs -- ten
+      mit Völ -- kern o -- hne Licht
+      stehn in der Nacht und dürs -- ten
+      nach dei -- nem An -- ge -- sicht!
+      Auch sie hast du ge -- gra -- ben
+      in dei -- nen Pries -- ter -- schild,
+      am Brunn -- quell sie zu la -- ben,
+      der dir vom Her -- zen quillt.
+  - type: lyrics
+    number: 7
+    content: |
+      So sprich dein gött -- lich Wer -- de!
+      Lass dei -- nen O -- dem wehn,
+      dass auf der fins -- tern Er -- de
+      die To -- ten auf -- er -- stehn;
+      dass, wo man Göt -- zen frö -- net
+      und vor den Teu -- feln kniet,
+      ein wil -- lig Volk ver -- söh -- net
+      zu dei -- nem Tem -- pel zieht.
+  - type: lyrics
+    number: 8
+    content: |
+      Wir ru -- fen, du willst hö -- ren;
+      wir fas -- sen, was du sprichst.
+      Dein Wort muss sich be -- wäh -- ren,
+      wo -- mit du Fes -- seln brichst.
+      Wie vie -- le sind zer -- bro -- chen!
+      Wie vie -- le sind’s noch nicht!
+      O du, der’s uns ver -- spro -- chen,
+      werd al -- ler Hei -- den Licht!

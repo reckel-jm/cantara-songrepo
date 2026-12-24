@@ -1,0 +1,152 @@
+version: 0.1
+title: "Eins ist not! Ach Herr, dies eine"
+default_language: de
+tags:
+  author: "Johann Heinrich Schröder (1695)"
+  composer: "Adam Krieger (1657), Joachim Neander (1680), Halle (1704)"
+  reference.de-eg: "386"
+  reference.de-gl: "197"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 057 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 a4 | b4:m fis4 b2:m | fis2:m
+      g4 e4:m | a4 d4 g4 a4 | d2
+      d4 a4 | b4:m fis4 b2:m | fis2:m
+      g4 e4:m | a4 d4 g4 a4 | d2
+      d1 | a2 e1:m | b2:m
+      fis4:m g2. | d2. g4 d4 a4 | d2
+      g4 fis4:m d2 | e4 a4 e1:m | b2:m
+      fis4:m g2 e4:m | a2 b4:m g4 d4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      a'4 a | b cis d d | cis cis
+      b b | a fis g e | d2
+      a'4 a | b cis d d | cis cis
+      b b | a fis g e | d2
+      d4 fis fis fis | e e e g g g | fis fis
+      fis b b b | a4. g8 fis4 g fis e | d d
+      d fis fis fis | e e e g g g | fis2
+      fis4 b b b | a4. g8 fis4 g fis e | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      "Eins ist Not!" Ach Herr, dies ei -- ne
+      leh -- re mich er -- ken -- nen doch;
+      al -- les and -- re, wie’s auch schei -- ne,
+      ist ja nur ein schwe -- res Joch,
+      dar -- un -- ter das Her -- ze sich na -- get und pla -- get
+      und den -- noch kein wah -- res Ver -- gnü -- gen er -- ja -- get.
+      Er -- lang ich dies ei -- ne, das al -- les er -- setzt,
+      so werd ich mit ei -- nem in al -- lem er -- götzt.
+  - type: lyrics
+    number: 2
+    content: |
+      See -- le, willst du die -- ses fin -- den,
+      such’s bei kei -- ner Kre -- a -- tur;
+      lass, was ir -- disch ist, da -- hin -- ten,
+      schwing dich ü -- ber die Na -- tur,
+      wo Gott und die Mensch -- heit in ei -- nem ver -- ei -- net,
+      wo al -- le voll -- kom -- me -- ne Fül -- le er -- schei -- net;
+      da, da ist das bes -- te, not -- wen -- di -- ge Teil,
+      mein Ein und mein Al -- les, mein se -- ligs -- tes Heil.
+  - type: lyrics
+    number: 3
+    content: |
+      Wie, dies ei -- ne zu ge -- nie -- ßen,
+      sich Ma -- ri -- a dort be -- fliss,
+      da sie sich zu Je -- su Fü -- ßen
+      vol -- ler An -- dacht nie -- der -- ließ
+      ihr Her -- ze ent -- brann -- te, dies ein -- zig zu hö -- ren,
+      was Je -- sus, ihr Hei -- land, sie woll -- te be -- leh -- ren;
+      ihr al -- les war gänz -- lich in Je -- sus ver -- senkt,
+      und wur -- de ihr al -- les in ei -- nem ge -- schenkt:
+  - type: lyrics
+    number: 4
+    content: |
+      Al -- so ist auch mein Ver -- lan -- gen,
+      liebs -- ter Je -- su, nur nach dir;
+      lass mich treu -- lich an dir han -- gen,
+      schen -- ke dich zu ei -- gen mir.
+      Ob viel auch um -- kehr -- ten zum grö -- ßes -- ten Hau -- fen,
+      so will ich dir den -- noch in Lie -- be nach -- lau -- fen;
+      denn dein Wort, o Je -- su, ist Le -- ben und Geist;
+      was ist wohl, das man nicht in Je -- sus ge -- nießt?
+  - type: lyrics
+    number: 5
+    content: |
+      Al -- ler Weis -- heit höchs -- te Fül -- le
+      in dir ja ver -- bor -- gen liegt.
+      Gib nur, dass sich auch mein Wil -- le
+      fein in sol -- che Schran -- ken fügt,
+      wo -- rin -- nen die De -- mut und Ein -- falt re -- gie -- ret
+      und mich zu der Weis -- heit, die himm -- lisch ist, füh -- ret.
+      Ach wenn ich nur Je -- sus recht ken -- ne und weiß,
+      so hab ich der Weis -- heit voll -- kom -- me -- nen Preis.
+  - type: lyrics
+    number: 6
+    content: |
+      Nichts kann ich vor Gott ja brin -- gen
+      als nur dich, mein höchs -- tes Gut;
+      Je -- su, es muss dir ge -- lin -- gen
+      durch dein heil -- ges, teu -- res Blut.
+      Die höchs -- te Ge -- rech -- tig -- keit ist mir er -- wor -- ben,
+      da du bist am Stam -- me des Kreu -- zes ge -- stor -- ben;
+      die Klei -- der des Heils ich da ha -- be er -- langt,
+      wo -- rin -- nen mein Glau -- be in E -- wig -- keit prangt.
+  - type: lyrics
+    number: 7
+    content: |
+      Nun so gib, dass mei -- ne See -- le
+      auch nach dei -- nem Bild er -- wacht;
+      du bist ja, den ich er -- wäh -- le,
+      mir zur Hei -- li -- gung ge -- macht.
+      Was die -- net zum gött -- li -- chen Wan -- del und Le -- ben,
+      ist in dir, mein Hei -- land, mir al -- les ge -- ge -- ben;
+      ent -- rei -- ße mich al -- ler ver -- gäng -- li -- chen Lust,
+      dein Le -- ben sei, Je -- su, mir ein -- zig be -- wusst.
+  - type: lyrics
+    number: 8
+    content: |
+      Ja was soll ich mehr ver -- lan -- gen?
+      Mich um -- strömt die Gna -- den -- flut;
+      du bist ein -- mal ein -- ge -- gan -- gen
+      in das Heil -- ge durch dein Blut;
+      da hast du die ew -- ge Er -- lö -- sung er -- fun -- den,
+      dass ich nun der höl -- li -- schen Herr -- schaft ent -- bun -- den;
+      dein Ein -- gang die völ -- li -- ge Frei -- heit mir bringt,
+      im kind -- li -- chen Geis -- te das Ab -- ba nun klingt.
+  - type: lyrics
+    number: 9
+    content: |
+      Vol -- les G’nü -- gen, Fried und Freu -- de
+      mei -- ne See -- le jetzt er -- götzt,
+      weil auf ei -- ne fri -- sche Wei -- de
+      mein Hirt Je -- sus mich ge -- setzt.
+      Nichts Sü -- ßes kann al -- so mein Her -- ze er -- la -- ben,
+      als wenn ich nur, Je -- su, dich im -- mer soll ha -- ben;
+      nichts, nichts ist, das al -- so mich in -- nig er -- quickt,
+      als wenn ich dich, Je -- su, im Glau -- ben er -- blickt.
+  - type: lyrics
+    number: 10
+    content: |
+      Drum auch, Je -- su, du al -- lei -- ne
+      sollst mein Ein und Al -- les sein;
+      prüf, er -- fah -- re, wie ich’s mei -- ne,
+      til -- ge al -- len Heu -- chel -- schein.
+      Sieh, ob ich auf bö -- sem, be -- züg -- li -- chem Ste -- ge,
+      und lei -- te mich, Höchs -- ter, auf e -- wi -- gem We -- ge;
+      gib, dass ich nichts ach -- te, nicht Le -- ben noch Tod,
+      und Je -- sus ge -- win -- ne: dies ei -- ne ist Not.

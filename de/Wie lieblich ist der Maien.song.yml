@@ -1,0 +1,85 @@
+version: 0.1
+title: "Wie lieblich ist der Maien"
+default_language: de
+tags:
+  author: "Martin Behm (1606)"
+  composer: "Johann Steuerlein (1575), Nürnberg (1581)"
+  reference.de-eg: "501"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 226 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 2/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | g2:m d4:m g4:m | es2 g4:m
+      c4:m | d4:m g4:m es4 f4 | bes2.
+      bes4 | g2:m d4:m g4:m | es2 g4:m
+      c4:m | d4:m g4:m es4 f4 | bes2.
+      bes4 | d2:m bes4 c4:m | f2 a4:m
+      f4 | g4:m bes4 c2:m | f2.
+      bes4 | es2 g4:m es4 | s2 c4:m
+      g4:m | f4 bes4 es4 f4 | bes2.
+  - type: voice
+    number: 1
+    content: |
+      f4 | bes4. c8 d( c) bes( a) | g2 g4
+      g | f bes bes a | bes2.
+      f4 | bes4. c8 d( c) bes( a) | g2 g4
+      g | f bes bes a | bes2.
+      d4 | d4. c8 d4 c8( bes) | c2 c4
+      c | bes d es8( d) c( bes) | a2 r4
+      bes | bes4. a8 bes( a) g( f) | g2 g4
+      g | f bes bes a | bes2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wie lieb -- lich ist der Mai -- en
+      aus lau -- ter Got -- tes -- güt,
+      des sich die Men -- schen freu -- en,
+      weil al -- les grünt und blüht.
+      Die Tier sieht man jetzt sprin -- gen
+      Mit Lust auf grü -- ner Weid,
+      die Vög -- lein hört man sin -- gen,
+      die lo -- ben Gott mit Freud.
+  - type: lyrics
+    number: 2
+    content: |
+      Herr, dir sei Lob und Eh -- re
+      für sol -- che Ga -- ben dein!
+      Die Blüt zur Frucht ver -- meh -- re,
+      lass sie er -- sprieß -- lich sein.
+      Es steht in dei -- nen Hän -- den,
+      dein Macht und Güt ist groß;
+      drum wollst du von uns wen -- den
+      Mehl -- tau, Frost, Reif und Schloss’.
+  - type: lyrics
+    number: 3
+    content: |
+      Herr, lass die Son -- ne bli -- cken
+      ins fin -- stre Her -- ze mein,
+      da -- mit sich’s mö -- ge schi -- cken,
+      fröh -- lich im Geist zu sein,
+      die größ -- te Lust zu ha -- ben
+      al -- lein an dei -- nem Wort,
+      das mich im Kreuz kann la -- ben
+      und weist des Him -- mels Pfort.
+  - type: lyrics
+    number: 4
+    content: |
+      Mein Ar -- beit hilf voll -- brin -- gen
+      zu Lob dem Na -- men dein
+      und lass mir wohl ge -- lin -- gen,
+      im Geist frucht -- bar zu sein;
+      die Blüm -- lein lass auf -- ge -- hen
+      von Tu -- gend man -- cher -- lei,
+      da -- mit ich mög be -- ste -- hen
+      und nicht ver -- werf -- lich sei.

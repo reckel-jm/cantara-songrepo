@@ -1,0 +1,138 @@
+version: 0.1
+title: "Nun freut euch, lieben Christen gmein"
+default_language: de
+tags:
+  author: "Martin Luther (1523)"
+  composer: "Nürnberg (1523)"
+  reference.de-eg: "341"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 165 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4. c4 | d4:m g4:m f4 c4 | f4.
+      s8 c4 bes4 | f4 c4 d4:m c4 | f4.
+      s8 f4 c4 | d4:m g4:m f4 c4 | f4.
+      s8 c4 bes4 | f4 c4 d4:m c4 | f4.
+      s8 g4:m f4 | bes4 c4 f4 g4 | c4.
+      s8 d4:m g4:m | c2 f4 c4 | d4.:m
+      s8 c4 f4 | d4:m g4:m f4 c4 | f1
+  - type: voice
+    number: 1
+    content: |
+      f8 f4 c | f bes a g | f r8
+      f g4 bes | a g d( e) | f r8
+      f f4 c | f bes a g | f r8
+      f g4 bes | a g d( e) | f r8
+      f bes4 a | bes c c b | c r8
+      c d4 bes | c4. bes8 a4 g | f r8
+      a g4 c, | f g a( g) | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun freut euch, lie -- ben Chris -- ten g’mein,
+      und lasst uns fröh -- lich sprin -- gen,
+      dass wir ge -- trost und all in ein
+      mit Lust und Lie -- be sin -- gen,
+      was Gott an uns ge -- wen -- det hat
+      und sei -- ne sü -- ße Wun -- der -- tat;
+      gar teu’r hat er’s er -- wor -- ben.
+  - type: lyrics
+    number: 2
+    content: |
+      Dem Teu -- fel ich ge -- fan -- gen lag,
+      im Tod war ich ver -- lo -- ren,
+      mein Sünd mich quäl -- te Nacht und Tag,
+      da -- rin ich war ge -- bo -- ren.
+      Ich fiel auch im -- mer tie -- fer drein,
+      es war kein Guts am Le -- ben mein,
+      die Sünd hatt’ mich be -- ses -- sen.
+  - type: lyrics
+    number: 3
+    content: |
+      Mein gu -- ten Werk, die gal -- ten nicht,
+      es war mit ihn’ ver -- dor -- ben;
+      der frei Will hass -- te Gotts Ge -- richt,
+      er war zum Gutn er -- stor -- ben;
+      die Angst mich zu ver -- zwei -- feln trieb,
+      dass nichts denn Ster -- ben bei mir blieb,
+      zur Höl -- le musst ich sin -- ken.
+  - type: lyrics
+    number: 4
+    content: |
+      Da jam -- mert Gott in E -- wig -- keit
+      mein E -- lend Ü -- ber -- ma -- ßen;
+      er dacht an sein Barm -- her -- zig -- keit,
+      er wollt mir hel -- fen las -- sen;
+      er wandt zu mir das Va -- ter -- herz,
+      es war bei ihm für -- wahr kein Scherz,
+      er ließ’s sein Bes -- tes kos -- ten.
+  - type: lyrics
+    number: 5
+    content: |
+      Er sprach zu sei -- nem lie -- ben Sohn:
+      "Die Zeit ist hier zu erbar -- men;
+      fahr hin, meins Her -- zens wer -- te Kron,
+      und sei das Heil dem Ar -- men
+      und hilf ihm aus der Sün -- den Not,
+      er -- würg für ihn den bit -- tern Tod
+      und lass ihn mit dir le -- ben."
+  - type: lyrics
+    number: 6
+    content: |
+      Der Sohn dem Va -- ter g’hor -- sam ward,
+      er kam zu mir auf Er -- den
+      von ei -- ner Jung -- frau rein und zart;
+      er sollt mein Bru -- der wer -- den.
+      Gar heim -- lich führt er sein Ge -- walt,
+      er ging in mei -- ner ar -- men G’stalt,
+      den Teu -- fel wollt er fan -- gen.
+  - type: lyrics
+    number: 7
+    content: |
+      Er sprach zu mir: "Halt dich an mich,
+      es soll dir jetzt ge -- lin -- gen;
+      ich geb mich sel -- ber ganz für dich,
+      da will ich für dich rin -- gen;
+      denn ich bin dein und du bist mein,
+      und wo ich bleib, da sollst du sein,
+      uns soll der Feind nicht schei -- den.
+  - type: lyrics
+    number: 8
+    content: |
+      Ver -- gie -- ßen wird er mir mein Blut,
+      da -- zu mein Le -- ben rau -- ben;
+      das leid ich al -- les dir zu -- gut,
+      das halt mit fes -- tem Glau -- ben.
+      Den Tod ver -- schlingt das Le -- ben mein,
+      mein Un -- schuld trägt die Sün -- de dein,
+      da bist du se -- lig wor -- den.
+  - type: lyrics
+    number: 9
+    content: |
+      Gen Him -- mel zu dem Va -- ter mein
+      fahr ich von die -- sem Le -- ben;
+      da will ich sein der Meis -- ter dein,
+      den Geist will ich dir ge -- ben,
+      der dich in Trüb -- nis trös -- ten soll
+      und leh -- ren mich er -- ken -- nen wohl
+      und in der Wahr -- heit lei -- ten.
+  - type: lyrics
+    number: 10
+    content: |
+      Was ich ge -- tan hab und ge -- lehrt,
+      das sollst du tun und leh -- ren,
+      da -- mit das Reich Gotts werd ge -- mehrt
+      zu Lob und sei -- nen Eh -- ren;
+      und hüt dich vor der Men -- schen Satz,
+      da -- von ver -- dirbt der e -- dle Schatz:
+      Das lass ich dir zur Let -- ze."

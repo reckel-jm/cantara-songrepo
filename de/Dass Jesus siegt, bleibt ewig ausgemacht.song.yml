@@ -1,0 +1,91 @@
+version: 0.1
+title: "Dass Jesus siegt, bleibt ewig ausgemacht"
+default_language: de
+tags:
+  author: "Johann Christoph Blumhardt (1852)"
+  composer: "Rud. Ahle (1662)"
+  melody: "Es ist genug! so nimm, Herr, meinen Geist"
+  reference.de-eg: "375"
+  reference.de-gl: "234"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 047 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | d4 g4 c4 a4:m | d4 a4:m d4 c4 | g2.
+      d4 | g4 d4 a4:m a4:7 | d2.
+      g4 | d4 g4 c4 a4:m | d4 a4:7 d4 c4 | g2.
+      d4 | g4 d4 g4 a4 | d2.
+      d4 | a4 d4 g4 d4 | c4 g2. | d2.
+      d4 | a4:7 d4 g4 d4 | a4:m g2. | d2.
+      d4 | g4 d4:7 e4:m d4 | g4 d4:7 g4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | a b c c | d a a c | b2.
+      a4 | b8( cis) d4 d cis | d2.
+      g,4 | a b c c | d a a c | b2.
+      a4 | b8( cis) d4 d cis | d2.
+      a4 | a a b a | c b b2 | a2.
+      a4 | a a b a | c b b2 | a2.
+      d4 | b a g d' | b a g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dass Je -- sus siegt, bleibt e -- wig aus -- ge -- macht,
+      sein wird die gan -- ze Welt.
+      Denn al -- les ist nach sei -- nes To -- des Nacht
+      in sei -- ne Hand ge -- stellt.
+      Nach -- dem am Kreuz er aus -- ge -- run -- gen,
+      hat er zum Thron sich auf -- ge -- schwun -- gen.
+      Ja, Je -- sus siegt, ja, Je -- sus siegt!
+  - type: lyrics
+    number: 2
+    content: |
+      Ja, Je -- sus siegt, sei’s, dass die Fins -- ter -- nis
+      im Trot -- zen wü -- tend schnaubt;
+      sei’s, dass sie wähnt, mit ih -- rem gift’ -- gen Biss
+      hätt Ihm sie viel ge -- raubt.
+      Die Sei -- nen lässt in Not und Grä -- men
+      sich un -- ser Held doch nie -- mals neh -- men.
+      Ja, Je -- sus siegt, ja, Je -- sus siegt!
+  - type: lyrics
+    number: 3
+    content: |
+      Ja, Je -- sus siegt, ob -- schon das Volk des Herrn
+      noch hart dar -- nie -- der -- liegt.
+      Wenn Sa -- tans Pfeil ihm auch von nah und fern
+      mit List ent -- ge -- gen -- fliegt,
+      löscht Je -- su Arm die Feu -- er -- brän -- de;
+      das Feld be -- hält der Herr am En -- de.
+      Ja, Je -- sus siegt, ja, Je -- sus siegt!
+  - type: lyrics
+    number: 4
+    content: |
+      Ja, Je -- sus siegt! Seufzt ei -- ne gro -- ße Schar
+      noch un -- ter Sa -- tans Joch,
+      die seh -- nend harrt auf das Er -- lö -- sungs -- jahr,
+      das zö -- gert im -- mer noch,
+      so wird zu -- letzt aus al -- len Ket -- ten
+      der Herr die Kre -- a -- tur er -- ret -- ten.
+      Ja, Je -- sus siegt, ja, Je -- sus siegt!
+  - type: lyrics
+    number: 5
+    content: |
+      Ja, Je -- sus siegt! Wir glau -- ben es ge -- wiss,
+      und glau -- bend kämp -- fen wir.
+      Wie du uns führst durch al -- le Fins -- ter -- nis,
+      wir fol -- gen, Je -- su, dir.
+      Denn al -- les muss vor dir sich beu -- gen,
+      bis auch der letz -- te Feind wird schwei -- gen.
+      Ja, Je -- sus siegt, ja, Je -- sus siegt!

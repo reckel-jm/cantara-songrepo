@@ -1,0 +1,74 @@
+version: 0.1
+title: "All Morgen ist ganz frisch und neu"
+default_language: de
+tags:
+  author: "Johannes Zwick (1541)"
+  composer: "Johann Walter (1537)"
+  reference.de-eg: "440"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 008 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2. g2 | a2:m e2:m c4 f4 g2 | c2.
+      f4 e4:m d4:m c4 a4:m | g4 c4 d2 g2.
+      e4:m | a2:m e4:m f2 c4 a4:m d4:m | e2.
+      a4:m e4:m a4:m g2 | f4 c4 g2 c1
+  - type: voice
+    number: 1
+    content: |
+      c'4 c2 b | c g e4( f) d2 | c r4
+      c e f g a | b( c) a2 g r4
+      g | c2 b4 a2 g4 a f | e2 r4
+      c g' a g d | f( e d) d c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      All Mor -- gen ist ganz frisch und neu
+      des Her -- ren Gnad und gro -- ße Treu;
+      sie hat kein End den lan -- gen Tag,
+      drauf je -- der sich ver -- las -- sen mag.
+  - type: lyrics
+    number: 2
+    content: |
+      Drum steht der Him -- mel Lich -- ter voll,
+      dass man zum Le -- ben se -- hen soll
+      und es mög schön ge -- ord -- net sein,
+      zu eh -- ren Gott, den Schöp -- fer dein.
+  - type: lyrics
+    number: 3
+    content: |
+      So hat der Leib der Au -- gen Licht,
+      dass er da -- durch viel Guts aus -- richt
+      und seh auf Gott zu al -- ler Frist
+      und merk, wie er so gnä -- dig i
+  - type: lyrics
+    number: 4
+    content: |
+      O Gott, du schö -- ner Mor -- gens -- tern,
+      gib uns, was wir von dir be -- gehrn:
+      Zünd dei -- ne Lich -- ter in uns an,
+      lass uns an Gnad kein Man -- gel han.
+  - type: lyrics
+    number: 5
+    content: |
+      Treib aus, o Licht, all Fins -- ter -- nis,
+      be -- hüt uns, Herr, vor Är -- ger -- nis,
+      vor Blind -- heit und vor al -- ler Schand
+      und reich uns Tag und Nacht dein Hand,
+  - type: lyrics
+    number: 6
+    content: |
+      zu wan -- deln als am lich -- ten Tag,
+      da -- mit, was im -- mer sich zu -- trag,
+      wir stehn im Glau -- ben bis ans End
+      und blei -- ben von dir un -- ge -- trennt.

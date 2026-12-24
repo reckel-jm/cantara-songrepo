@@ -1,0 +1,90 @@
+version: 0.1
+title: "Heut triumphieret Gottes Sohn"
+default_language: de
+tags:
+  author: "Kaspar Stolzhagen (1591)"
+  composer: "Bartholomäus Gesius (1601)"
+  reference.de-eg: "109"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 102 (CC BY 4.0)"
+score:
+  key: b phrygian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e4:m g4 d4 | b2:m a4:m e2:m d4 | g2
+      e4:m c2 g4 | a2 b4:m a2:7 b4 | e2.:m
+      d4 g4 a4:m | g2. c4 g4 d4 | b2:m
+      e4:m g2 d4 | g2 a4:m b2 e4:m | b2
+      b2. e4:m | a2:m b4:m c2 b4 | e2:m
+      a4:m d2 e4:m | a2:m b4:m e2:m a4:m | b2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 g a | b2 a4 g2 fis4 | g2
+      g4 g2 g4 | a4.( g8) fis4 e2 dis4 | e2 r4
+      fis g a | b4.( c8 d4) c b a | b2
+      b4 b2 a4 | b2 a4 b4.( a8) g4 | fis2
+      fis4 fis2 g4 | a4.( g8) fis4 e2 dis4 | e2
+      e4 fis2 g4 | a2 b4 b2 a4 | b2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Heut tri -- um -- phie -- ret Got -- tes Sohn,
+      der von dem Tod er -- stan -- den schon,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      mit gro -- ßer Pracht und Herr -- lich -- keit,
+      des dan -- ken [wir ihm] in E -- wig -- keit.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Dem Teu -- fel hat er sein Ge -- walt
+      zer -- stört, ver -- heert ihm all Ge -- stalt,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      wie pflegt zu tun ein gro -- ßer Held,
+      der sei -- nen Feind ge -- wal -- tig fällt.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      O sü -- ßer Her -- re Je -- su Christ,
+      der du der Sün -- der Hei -- land bist,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      führ uns durch dein Barm -- her -- zig -- keit
+      mit Freu -- den in dein Herr -- lich -- keit.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 4
+    content: |
+      Nun kann uns kein Feind scha -- den mehr,
+      ob er gleich murrt, ist’s ohn Ge -- fahr.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+      Er liegt im Staub, der ar -- ge Feind,
+      wir a -- ber Got -- tes Kin -- der seind.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 5
+    content: |
+      Da -- für wir dan -- ken all zu -- gleich
+      und seh -- nen uns ins Him -- mel reich.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+      Zum sel’ -- gen End Gott helf uns alln,
+      so sin -- gen wir mit gro -- ßem Schalln:
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 6
+    content: |
+      Gott Va -- ter in dem höchs -- ten Thron
+      samt sei -- nem ein -- ge -- bor -- nen Sohn,
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+      dem Heil -- gen Geist in glei -- cher Weis
+      in E -- wig -- keit sei Lob und Preis!
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.

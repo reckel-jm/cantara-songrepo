@@ -1,0 +1,70 @@
+version: 0.1
+title: "Nun aufwärts froh den Blick gewandt"
+default_language: de
+tags:
+  author: "August Hermann Franke (1889)"
+  composer: "Genf (1562), Johann Crüger (1653)"
+  melody: "Nun danket all und bringet Ehr"
+  reference.de-eg: "394"
+  reference.de-gl: "178"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 164 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | bes4 c4 f2 g2:m | f2 c2.
+      f4 | s4 bes4 f2 c2 | f1
+      c2 | f2 bes2 c2 | bes4 f4 c2.
+      c4 | d4:m g4:m f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | d4 c f2 g | a4 a g2 r4
+      a | c bes a2 g | f1
+      c'2 | a4 c d2 c | bes4 a g2 r4
+      c | f, bes a2 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun auf -- wärts froh den Blick ge -- wandt
+      und vor -- wärts fest den Schritt!
+      Wir gehn an un -- sers Meis -- ters Hand,
+      und un -- ser Herr geht mit.
+  - type: lyrics
+    number: 2
+    content: |
+      Ver -- ges -- set, was da -- hin -- ten liegt
+      und eu -- ern Weg be -- schwert;
+      was e -- wig eu -- er Herz ver -- gnügt,
+      ist wohl des Op -- fers wert.
+  - type: lyrics
+    number: 3
+    content: |
+      Und was euch noch ge -- fan -- gen hält,
+      o werft es von euch ab!
+      Be -- gra -- ben sei die gan -- ze Welt
+      für euch in Chris -- ti Grab.
+  - type: lyrics
+    number: 4
+    content: |
+      So steigt ihr frei mit ihm hin -- an
+      zu lich -- ten Him -- mels -- höhn.
+      Er uns vor -- auf, er bricht uns Bahn
+      wer will ihm wi -- der -- stehn?
+  - type: lyrics
+    number: 5
+    content: |
+      Drum auf -- wärts froh den Blick ge -- wandt
+      und vor -- wärts fest den Schritt!
+      Wir gehn an un -- sers Meis -- ters Hand,
+      und un -- ser Herr geht mit.

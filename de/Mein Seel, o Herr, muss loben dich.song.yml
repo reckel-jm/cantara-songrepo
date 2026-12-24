@@ -1,0 +1,109 @@
+version: 0.1
+title: "Mein Seel, o Herr, muss loben dich"
+default_language: de
+tags:
+  author: "Erasmus Alber (1534), Hermann Bonnus (1547)"
+  composer: "Bartholomäus Gesius (1603), Michael Praetorius (1607)"
+  reference.de-eg: "308"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 157 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4:m c4:m d4 | g2.:m d2 es4 | d2.
+      d4 g4:m f4 | bes2 c4:m bes2 f4 | bes2.
+      g4:m d4:m es4 | f2 g4:m f2 c4:m | d2.:m
+      g2:m c4:m | g2:m f4 c2:m d4 | g1
+  - type: voice
+    number: 1
+    content: |
+      d4 g fis | g2 bes4 a2 g4 | fis2 r4
+      a bes c | d2 c4 bes2 a4 | bes2 r4
+      bes a g | f2 g4 f2 es4 | d2 r4
+      bes' d c | bes2 a4 g2 fis4 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mein Seel, o Herr, muss lo -- ben dich,
+      du bist mein Heil, des freu ich mich,
+      dass du nicht fragst nach welt -- lich Pracht
+      und hast mich Ar -- men nicht ver -- acht’
+  - type: lyrics
+    number: 2
+    content: |
+      und an -- ge -- sehn mein Nied -- rig -- keit.
+      Des wird von nun an weit und breit
+      mich se -- lig prei -- sen je -- der -- mann,
+      weil du groß Ding an mir ge -- tan.
+  - type: lyrics
+    number: 3
+    content: |
+      Du bist auch mäch -- tig, lie -- ber Herr,
+      dein gro -- ße Macht stirbt nim -- mer -- mehr;
+      dein Nam ist al -- les Rüh -- mens wert,
+      drum man dich bil -- lig preist und ehrt.
+  - type: lyrics
+    number: 4
+    content: |
+      Du bist barm -- her -- zig ins -- ge -- mein
+      dem, der dich herz -- lich fürcht’ al -- lein,
+      und hilfst dem Ar -- men im -- mer -- dar,
+      wenn er muss lei -- den groß Ge -- fahr.
+  - type: lyrics
+    number: 5
+    content: |
+      Der Men -- schen Hof -- fahrt muss ver -- gehn,
+      mag nicht vor dei -- ner Hand be -- stehn;
+      wer sich ver -- lässt auf sei -- ne Pracht,
+      dem hast du bald ein End ge -- macht.
+  - type: lyrics
+    number: 6
+    content: |
+      Du machst zu -- nicht der Men -- schen Rat,
+      das sind, Herr, dei -- ne Wun -- der -- tat’;
+      was sie ge -- den -- ken wi -- der dich,
+      das geht doch all -- zeit hin -- ter sich.
+  - type: lyrics
+    number: 7
+    content: |
+      Wer nied -- rig ist und klein ge -- acht’,
+      an dem übst du dein gött -- lich Macht
+      und machst ihn ei -- nem Fürs -- ten gleich,
+      die Rei -- chen arm, die Ar -- men reich.
+  - type: lyrics
+    number: 8
+    content: |
+      Das tust du, Herr, zu die -- ser Zeit,
+      ge -- den -- kest der Barm -- her -- zig -- keit;
+      willst dei -- nem Vol -- ke Hil -- fe tun
+      durch dei -- nen ein -- ge -- bor -- nen Sohn.
+  - type: lyrics
+    number: 9
+    content: |
+      Wir ha -- bens nicht ver -- dient um dich,
+      dass du mit uns fährst gnä -- dig -- lich;
+      zu un -- sern Vä -- tern ist ge -- schehn
+      ein Wort, das hast du an -- ge -- sehn.
+  - type: lyrics
+    number: 10
+    content: |
+      Den Vä -- tern hast du es ge -- schworn,
+      dass wir nicht soll -- ten sein ver -- lorn,
+      uns zu -- ge -- sagt das Him -- mel -- reich
+      und un -- sern Kin -- dern e -- wig -- lich.
+  - type: lyrics
+    number: 11
+    content: |
+      Gott Va -- ter und dem ein -- gen Sohn,
+      dem Heil -- gen Geist in ei -- nem Thron
+      sei Ehr und Preis von uns be -- reit’
+      von nun an bis in E -- wig -- keit.

@@ -1,0 +1,109 @@
+version: 0.1
+title: "Herr, die Erde ist gesegnet"
+default_language: de
+tags:
+  author: "Heinrich Puchta (1843)"
+  composer: "Halle (1704)"
+  melody: "O Durchbrecher aller Bande"
+  reference.de-eg: "512"
+  reference.de-gl: "424"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 178 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 a4 | fis4:m a4 d4 b4:m | a2
+      d2 | a2 d4 e4 | a2
+      d4 a4 | fis4:m a4 d4 b4:m | a2
+      d2 | a2 d4 e4 | a2
+      b4:m d4 | g2 a2 | fis4 b4:m
+      b4:m a4:7 | d2 e4:m d4 | a2
+      a4 d4 | g2 e4:m a4 | d2
+      a4 d4 | e4:m a4:7 d4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d4 e | fis e fis gis | a a
+      d d | cis8( b) cis4 b b | a2
+      d,4 e | fis e fis gis | a a
+      d d | cis8( b) cis4 b b | a2
+      d4 a | b b a4. g8 | fis4 d
+      fis fis8( g) | a4 a g fis | e2
+      a4 a | g4. fis8 g4 a | fis d
+      e fis | g a8( g) fis4 e | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, die Er -- de ist ge -- seg -- net
+      von dem Wohl -- tun dei -- ner Hand.
+      Güt’ und Mil -- de hat ge -- reg -- net,
+      dein Ge -- schenk be -- deckt das Land:
+      auf den Hü -- geln, in den Grün -- den
+      ist dein Se -- gen aus -- ge -- streut,
+      un -- ser War -- ten ist ge -- krö -- net,
+      un -- ser Herz hast du er -- freut.
+  - type: lyrics
+    number: 2
+    content: |
+      Al -- ler Au -- gen sind er -- ho -- ben,
+      Herr, auf dich zu je -- der Stund’,
+      dass du Spei -- se gibst von o -- ben
+      und ver -- sor -- gest je -- den Mund.
+      Und du öff -- nest dei -- ne Hän -- de,
+      dein Ver -- mö -- gen wird nicht matt,
+      dei -- ne Hil -- fe, Gab’ und Spen -- de
+      ma -- chet al -- le froh und satt.
+  - type: lyrics
+    number: 3
+    content: |
+      Du ge -- denkst in dei -- ner Treu -- e
+      an dein Wort zu No -- ahs Zeit,
+      dass dich nim -- mer -- mehr ge -- reu -- e
+      dei -- ner Huld und Freund -- lich -- keit.
+      Und so -- lang die Er -- de ste -- het,
+      Ü -- ber der dein Au -- ge wacht,
+      soll nicht en -- den Saat und Ern -- te,
+      Frost und Hit -- ze, Tag und Nacht.
+  - type: lyrics
+    number: 4
+    content: |
+      Gnä -- dig hast du aus -- ge -- gos -- sen
+      dei -- nes Ü -- ber -- flus -- ses Horn,
+      lie -- ßest Gras und Kräu -- ter spros -- sen,
+      lie -- ßest wach -- sen Frucht und Korn.
+      Mäch -- tig hast du ab -- ge -- weh -- ret
+      scha -- den, Un -- fall und Ge -- fahr,
+      und das Gut steht un -- ver -- seh -- ret
+      und ge -- seg -- net ist das Jahr.
+  - type: lyrics
+    number: 5
+    content: |
+      Herr, wir ha -- ben sol -- che Gü -- te
+      nicht ver -- dient, die du ge -- tan.
+      Un -- ser Wis -- sen und Ge -- mü -- te
+      klagt uns vie -- ler Sün -- den an:
+      Herr, ver -- leih, dass dei -- ne Gna -- de
+      jetzt an uns -- re See -- len rührt,
+      dass der Reich -- tum dei -- ner Mil -- de
+      un -- ser Herz zur Bu -- ße führt!
+  - type: lyrics
+    number: 6
+    content: |
+      Hilf, dass wir dies Gut der Er -- den
+      treu ver -- wal -- tet im -- mer -- fort!
+      Al -- les soll ge -- hei -- ligt wer -- den
+      durch Ge -- bet und Got -- tes -- wort.
+      Al -- les, was wir Gu -- tes wir -- ken,
+      ist ge -- sät in Dei -- nen Schoß,
+      und du wirst die Ern -- te sen -- den
+      un -- aus -- sprech -- lich reich und groß.

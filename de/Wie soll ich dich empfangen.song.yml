@@ -5,6 +5,8 @@ tags:
   author: Paul Gerhardt
   composer: Johann Crüger
   hymnal: EG 11
+  reference.de-eg: "11"
+  reference.de-gl: "435"
   copyright: Public Domain
 score:
   key: d major

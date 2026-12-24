@@ -1,0 +1,73 @@
+version: 0.1
+title: "Leuchtend strahlt des Vaters Gnade"
+default_language: de
+tags:
+  author: "Anna Thekla von Weling (1900)"
+  composer: "Philip Paul Bliss (1871)"
+  melody: "Ithica"
+  reference.de-gl: "208"
+  copyright: "Public Domain"
+  source: "freehymns, Ithica (Public Domain)"
+score:
+  key: bes major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | s2. | f8:7 es2 s8 | c2.:7 | f2:7
+      bes4 | s2. | es2. | bes2 f4:7 | bes2
+  - type: voice
+    number: 1
+    content: |
+      f8. g16 | f4. d'8 c bes | a g4. g8. g16 | c4. bes8 a bes | c2
+      f,8. g16 | f4. bes8 c d | es g,4. bes8. c16 | d4. bes8 c8. a16 | bes2
+  - type: lyrics
+    number: 1
+    content: |
+      Leuch -- tend strahlt des Va -- ters Gna -- de aus dem o -- ber’n Hei -- mat -- land,
+      doch uns hat er an -- ver -- trau -- et Ret -- tungs -- lich -- ter längs dem Strand.
+  - type: lyrics
+    number: 2
+    content: |
+      Un -- ser Weg war fern vom Lich -- te, un -- ser Herz in Schuld und Qual,
+      doch aus Je -- su An -- ge -- sich -- te leuch -- te -- te der Lie -- be Strahl.
+  - type: lyrics
+    number: 3
+    content: |
+      Dun -- kel ist die Nacht der Sün -- de, schau -- rig klingt der Wo -- gen Lied,
+      man -- ches Au -- ge sucht voll Sehn -- sucht, ob’s am Stran -- de Lich -- ter sieht.
+  - type: lyrics
+    number: 4
+    content: |
+      Je -- sus hat uns aus -- ge -- sen -- det, wie der Va -- ter ihn ge -- sandt.
+      Dass die Lie -- be Got -- tes strah -- le, da wo man ihn nicht ge -- kannt.
+  - type: lyrics
+    number: 5
+    content: |
+      Lass dein Licht doch nicht ver -- lö -- schen, sonst viel -- leicht zu die -- ser Stund,
+      weil es nicht den Ha -- fen fin -- det, sinkt ein Schiff -- lein auf den Grund.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | es2. | s8 bes2 s8 | c2. | f2:7
+      bes4 | s2. | es2. | bes2 f4:7 | bes2
+  - type: voice
+    number: 1
+    content: |
+      bes'8. bes16 | es4. es8 es8. es16 | es8 d4. d8. d16 | d4. c8 g8. c16 | c2
+      f,8. g16 | f4. bes8 c d | es g,4. bes8. c16 | d4. bes8 c8. a16 | bes2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lasst die Küs -- ten -- feu -- er bren -- nen, lass sie leuch -- ten weit hi -- naus,
+      denn sie zei -- gen man -- chem Schif -- fer si -- cher -- lich den Weg nach Haus.

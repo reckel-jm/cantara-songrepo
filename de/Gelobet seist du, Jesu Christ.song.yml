@@ -1,0 +1,90 @@
+version: 0.1
+title: "Gelobet seist du, Jesu Christ"
+default_language: de
+tags:
+  author: "Medingen (1380), Martin Luther (1524)"
+  composer: "Medingen (1460), Wittenberg (1524)"
+  reference.de-eg: "23"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 078 (CC BY 4.0)"
+score:
+  key: g mixolydian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g8 e4:m c4 | f4 c4 a4:m g4 | c2
+      g2 | c4 g4 a4:m d4 | e4.:m
+      s8 a4:m e4:m | d2:m g4 a4 | d4.:m
+      s8 f4 d4:m | a4:m g4 c4 d4:m | e4:m a4:m
+      d4:m f4 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'8 g4 g | a g c d | c2
+      b4 d | e d c a | g r8
+      g c4 b | d a g e | d r8
+      d a'4 a | a b c a | g( a)
+      f8 g a4 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ge -- lo -- bet seist du, Je -- su Christ,
+      dass du Mensch ge -- bo -- ren bist
+      von ei -- ner Jung -- frau, das ist wahr;
+      des freu -- et sich der En -- gel Schar.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 2
+    content: |
+      Des ew -- gen Va -- ters ei -- nig Kind
+      jetzt man in der Krip -- pe findt;
+      in un -- ser ar -- mes Fleisch und Blut
+      ver -- klei -- det sich das e -- wig Gut.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 3
+    content: |
+      Den al -- ler Welt Kreis nie be -- schloss,
+      der liegt in Ma -- ri -- en Schoß;
+      er ist ein Kind -- lein wor -- den klein,
+      der al -- le Ding er -- hält al -- lein.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 4
+    content: |
+      Das e -- wig Licht geht da he -- rein,
+      gibt der Welt ein neu -- en Schein;
+      es leucht wohl mit -- ten in der Nacht
+      und uns des Lich -- tes Kin -- der macht.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 5
+    content: |
+      Der Sohn des Va -- ters, Gott von Art,
+      ein Gast in der Welt hier ward
+      und führt uns aus dem Jam -- mer -- tal,
+      macht uns zu Er -- ben in seim Saal.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 6
+    content: |
+      Er ist auf Er -- den kom -- men arm,
+      dass er un -- ser sich er -- barm
+      und in dem Him -- mel ma -- che reich
+      und sei -- nen lie -- ben En -- geln gleich.
+      Ky -- ri -- e -- leis.
+  - type: lyrics
+    number: 7
+    content: |
+      Das hat er al -- les uns ge -- tan,
+      sein groß Lieb zu zei -- gen an.
+      Des freu sich al -- le Chris -- ten -- heit
+      und dank ihm des in E -- wig -- keit.
+      Ky -- ri -- e -- leis.

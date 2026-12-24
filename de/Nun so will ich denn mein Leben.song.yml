@@ -1,0 +1,128 @@
+version: 0.1
+title: "Nun so will ich denn mein Leben"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1731)"
+  composer: "Johann Löhner (1691), Johann Adam Hiller (1793)"
+  melody: "Alles ist an Gottes Segen"
+  reference.de-gl: "277"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 007 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m | c4 f4 bes4 c4 | f2
+      d4:m f4 | c4 a4:m d4:m g4 | c2
+      a4:m d4:m | c4 f4 g4:m f4 | c2
+      c2 | a4:m f4 g4:m c4 | f2
+      f2 | c4 a4:m d4:m g4 | c2
+      d4:m c4 | bes4 f4 c2 | f2
+  - type: voice
+    number: 1
+    content: |
+      f4 f | c' a bes c | a f
+      a a | g a f g | e c
+      e f | g a g f | e2
+      g4 g | c a bes c | a f
+      a a | g a f g | e c
+      f g8( a) | bes4 a g g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun, so will ich denn mein Le -- ben
+      völ -- lig mei -- nem Gott er -- ge -- ben,
+      nun wohl -- an, es ist ge -- schehn!
+      Sünd, ich will von dir nicht hö -- ren,
+      Welt, ich will mich von dir keh -- ren,
+      o -- hne je zu -- rück zu sehn.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich will mei -- ne Au -- gen schlie -- ßen
+      und hin -- fort nicht mehr ge -- nie -- ßen,
+      was die Kre -- a -- tur an -- beut.
+      Weg, du kur -- zes Schein -- ver -- gnü -- gen!
+      Du sollst mich nicht mehr be -- trü -- gen,
+      dei -- ne Lust bringt Last und Leid.
+  - type: lyrics
+    number: 3
+    content: |
+      Ich will’s an -- ders nun be -- gin -- nen,
+      Fleisch, Ver -- nunft, Na -- tur und Sin -- nen
+      sol -- len in den Tod hi -- nein.
+      Mei -- ne Lust soll ab -- ge -- schie -- den,
+      nur mit mei -- nem Gott zu -- frie -- den,
+      ganz in’n Geist be -- keh -- ret sein.
+  - type: lyrics
+    number: 4
+    content: |
+      Hab ich sonst mein Herz ge -- tei -- let,
+      hab ich hie und da ver -- wei -- let,
+      end -- lich sei der Schluss ge -- macht:
+      mei -- nen Wil -- len ganz zu ge -- ben,
+      mei -- nem Gott al -- lein zu le -- ben,
+      ihm zu die -- nen Tag und Nacht.
+  - type: lyrics
+    number: 5
+    content: |
+      Herr, ich op -- fre dir zur Ga -- be
+      all mein Liebs -- tes, das ich ha -- be,
+      schau, ich hal -- te nichts zu -- rück!
+      Schau und prü -- fe mei -- ne Nie -- ren,
+      soll -- test du was Fal -- sches spü -- ren,
+      nimm es die -- sen Au -- gen -- blick!
+  - type: lyrics
+    number: 6
+    content: |
+      Dei -- nem ar -- men Je -- sus -- le -- ben
+      will ich gänz -- lich mich er -- ge -- ben,
+      ich um -- fass dein Kreuz und Schmach.
+      Nein, ich will mich selbst nicht ach -- ten,
+      sollt auch Leib und Seel ver -- schmach -- ten,
+      dir, dem Lam -- me, folg ich nach.
+  - type: lyrics
+    number: 7
+    content: |
+      Ich scheu kei -- ne Müh und Schmer -- zen,
+      gründ -- lich und von gan -- zem Her -- zen
+      will ich fol -- gen dei -- nem Zug.
+      Kann ich ste -- tig und in al -- len
+      dei -- nen Au -- gen nur ge -- fal -- len,
+      ach, so hab ich e -- wig g’nug.
+  - type: lyrics
+    number: 8
+    content: |
+      Ei -- nes will ich nur be -- trach -- ten
+      und nicht wis -- sen noch drauf ach -- ten,
+      was sonst drau -- ßen mag ge -- schehn.
+      Fremd der Welt und ih -- ren Sor -- gen,
+      will ich hier in dir ver -- bor -- gen
+      als ein wah -- rer Pil -- ger gehn.
+  - type: lyrics
+    number: 9
+    content: |
+      Dich al -- lein will ich er -- wäh -- len,
+      al -- le Kräf -- te mei -- ner See -- len
+      nimm nur ganz in dei -- ne Macht!
+      Ja, ich will mich dir ver -- schrei -- ben,
+      lass es e -- wig fes -- te blei -- ben,
+      was ich dir hab zu -- ge -- sagt!
+  - type: lyrics
+    number: 10
+    content: |
+      Herr, ich bin so ganz e -- len -- dig.
+      Soll mein Vor -- satz sein be -- stän -- dig,
+      so musst du mein Hel -- fer sein.
+      O Durch -- bre -- cher al -- ler Ban -- den,
+      lass mich wer -- den nicht zu -- schan -- den,
+      denn ich trau in dich al -- lein!

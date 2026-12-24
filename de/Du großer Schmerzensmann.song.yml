@@ -1,0 +1,74 @@
+version: 0.1
+title: "Du großer Schmerzensmann"
+default_language: de
+tags:
+  author: "Adam Thebesius (1652)"
+  composer: "Martin Jan (1663)"
+  reference.de-eg: "87"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 051 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e4:m c4 g4 | c2 a4:m g1 e4:m g4 | c2 g4 c4 d2 | g2.
+      g4 d4 b4:m | c2 a4:m b2. e2:m c4 | a2.:m e4:m b2 | e2.:m
+      d2 fis4:m | b2:m e4:m a1 d4 g4 | c2 a4:m e2.:m
+      e4:m g4 d4 | c2 g4 d1 g4 a4:m | e2:m b4 e2.:m
+  - type: voice
+    number: 1
+    content: |
+      g'4 g g | g2 a4 b2 r4 b b d | g,4.( a8 b4) a a2 | g r4
+      b a b | g2 a4 fis2 r4 g g g | a2. g4 fis2 | e r4
+      fis fis fis | fis2 g4 a2 r4 a a b | c2 c4 b2 r4
+      b b d | c2 b4 a2 r4 a b a | g2 fis4 e2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du gro -- ßer Schmer -- zens -- mann, vom Va -- ter so ge -- schla -- gen,
+      Herr Je -- su, dir sei Dank für al -- le dei -- ne Pla -- gen:
+      für dei -- ne See -- len -- angst, für dei -- ne Band und Not,
+      für dei -- ne Gei -- ße -- lung, für dei -- nen bit -- tern Tod.
+  - type: lyrics
+    number: 2
+    content: |
+      Ach das hat uns -- re Sünd und Miss -- e -- tat ver -- schul -- det,
+      was du an uns -- rer Statt, was du für uns er -- dul -- det.
+      Ach uns -- re Sün -- de bringt dich an das Kreuz hin -- an;
+      o un -- be -- fleck -- tes Lamm, was hast du sonst ge -- tan?
+  - type: lyrics
+    number: 3
+    content: |
+      Dein Kampf ist un -- ser Sieg, dein Tod ist un -- ser Le -- ben;
+      in dei -- nen Ban -- den ist die Frei -- heit uns ge -- ge -- ben;
+      dein Kreuz ist un -- ser Trost, die Wun -- den un -- ser Heil,
+      dein Blut das Lö -- se -- geld, der ar -- men Sün -- der Teil.
+  - type: lyrics
+    number: 4
+    content: |
+      O hilf, dass wir auch uns zum Kampf und Lei -- den wa -- gen
+      und un -- ter uns -- rer Last des Kreu -- zes nicht ver -- za -- gen;
+      hilf tra -- gen mit Ge -- duld durch dei -- ne Dor -- nen -- kron,
+      wenn’s kom -- men soll mit uns zum Blu -- te, Schmach und Hohn.
+  - type: lyrics
+    number: 5
+    content: |
+      Dein Angst komm uns zu -- gut, wenn wir in Ängs -- ten lie -- gen;
+      durch dei -- nen To -- des -- kampf lass uns im To -- de sie -- gen;
+      durch dei -- ne Ban -- de, Herr, bind uns, wie dirs ge -- fällt;
+      hilf, dass wir kreu -- zi -- gen durch dein Kreuz Fleisch und Welt.
+  - type: lyrics
+    number: 6
+    content: |
+      Lass dei -- ne Wun -- den sein die Hei -- lung uns -- rer Sün -- den,
+      lass uns auf dei -- nen Tod den Trost im To -- de grün -- den.
+      O Je -- su, lass an uns durch dein Kreuz, Angst und Pein
+      dein Lei -- den, Kreuz und Angst ja nicht ver -- lo -- ren sein.

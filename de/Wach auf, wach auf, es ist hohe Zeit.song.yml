@@ -1,0 +1,103 @@
+version: 0.1
+title: "Wach auf, wach auf, es ist hohe Zeit"
+default_language: de
+tags:
+  author: "Ambrosius Blarer (1561), Straßburg (1899)"
+  composer: "Melchior Vulpius (1609)"
+  melody: "Der Tag bricht an und zeiget sich"
+  reference.de-eg: "244"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 040 (CC BY 4.0)"
+score:
+  key: e dorian
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m b4:m e4:m c2 g2 | a2:m e4:m b4 e2.:m
+      e4:m | s4 a4 g2 b4:m g4 b4:m fis4 | b2.:m
+      b4:m e4:m fis4 g4 d4 | a2 e2:m b2.:m
+      b4:m | e4:m a4 e4:m a4 e2:m b2 | e1
+  - type: voice
+    number: 1
+    content: |
+      e2 b'4 b c2 b | a4.( e8 g4) fis e2 r4
+      e | g e b'4.( cis8 d4) b d cis | b2 r4
+      b b ais b fis | a2 g fis r4
+      b | b a g e g2 fis | e1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wach auf, wach auf, s’ist ho -- he Zeit,
+      Christ, sei mit dei -- ner Hilf nicht weit!
+      Das wü -- tend un -- ge -- stü -- me Meer
+      läuft an mit Macht und drängt uns sehr.
+  - type: lyrics
+    number: 2
+    content: |
+      Hilfst du nicht bald, so ist’s ge -- schehn,
+      zu -- grund wir müs -- sen ei -- lends gehn.
+      Be -- droh der Wel -- len wild Ge -- brüll,
+      so legt es sich und wird ganz still.
+  - type: lyrics
+    number: 3
+    content: |
+      Ach Herr, um dei -- nes Na -- mens Ehr
+      halt uns im Fried bei dei -- ner Lehr;
+      gib dei -- ner Kir -- che gu -- te Ruh,
+      Ge -- sund -- heit und Ge -- deihn da -- zu.
+  - type: lyrics
+    number: 4
+    content: |
+      Dar -- ü -- ber auch das Al -- ler -- best:
+      dass wir im Glau -- ben stark und fest
+      dich prei -- sen und den Na -- men dein,
+      dir le -- ben, dein lieb Völk -- lein sein,
+  - type: lyrics
+    number: 5
+    content: |
+      aus dei -- nem Geist ganz neu ge -- born;
+      den gib uns, Herr, sonst ist’s ver -- lorn.
+      Dies al -- les un -- ser Herz be -- gehrt,
+      wie -- wohl wir de -- ren keins sind wert.
+  - type: lyrics
+    number: 6
+    content: |
+      Ha -- ben das Wi -- der -- spiel ver -- schuld’t,
+      zum Zorn ge -- reizt oft dein Ge -- duld,
+      dein treu -- e War -- nung auch ver -- acht’,
+      all Zucht und Ehr -- bar -- keit ver -- lacht.
+  - type: lyrics
+    number: 7
+    content: |
+      Und ist viel -- leicht das Maß jetzt voll,
+      dass uns -- re Sün -- de ha -- ben soll
+      ver -- dien -- te Straf, so g’schieht uns recht
+      als ei -- nem un -- ge -- treu -- en Knecht.
+  - type: lyrics
+    number: 8
+    content: |
+      Je -- doch, die -- weil dein Wort ist gut,
+      so wehr all de -- rer Ü -- ber -- mut,
+      die uns da -- bei nicht las -- sen stehn
+      und es ver -- trie -- ben möch -- ten sehn.
+  - type: lyrics
+    number: 9
+    content: |
+      Mach uns vor ih -- nen nicht zu Spott;
+      die Sach ist dein, o star -- ker Gott.
+      Gib uns den Fein -- den nicht zur Schand;
+      wir fal -- len gern in dei -- ne Hand.
+  - type: lyrics
+    number: 10
+    content: |
+      Be -- kehr den Feind zu Chris -- ti Lehr,
+      dass er mit uns dich lob und ehr
+      und al -- le Welt des in -- ne -- werd,
+      dass du groß Wun -- der tust auf Erd.

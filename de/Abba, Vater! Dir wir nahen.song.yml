@@ -1,0 +1,55 @@
+version: 0.1
+title: "Abba, Vater! Dir wir nahen"
+default_language: de
+tags:
+  author: "Rudolf Brockhaus (1891)"
+  composer: "1688 Geistlich um (1735)"
+  melody: "Herz und Herz vereint zusammen"
+  reference.de-gl: "131"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 100 (CC BY 4.0)"
+score:
+  key: g major
+  time: 2/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 | g2 c4 g4 | d2 g4 a4:m | e4:m a4:m g4 d4 | g2
+      g4 d4 | g2 c4 g4 | d2 g4 a4:m | e4:m a4:m g4 d4 | g2
+      d4 e4:m | a4 d4 g4 d4 | a4:m a4 d4 g4 | a4:m g4 c4 g4 | d2
+      e4:m a4:m | g2 c4 g4 | d2 g4 a4:m | g4 a4:m e4:m d4 | g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 a | b d c b | a a b a | g a g fis | g2
+      g4 a | b d c b | a a b a | g a g fis | g2
+      fis4 g | a a g fis | e e fis g | a b c b | a2
+      g4 a | b d c b | a a b a | g a g fis | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ab -- ba, Va -- ter! Dir wir na -- hen in dem Na -- men un -- sers Herrn.
+      Dei -- ner Kin -- der Dan -- kes -- lie -- der hörst Du, Va -- ter, ja so gern.
+      Hier, an des -- sen Tisch ver -- ei -- nigt, der am Kreu -- ze für uns starb,
+      schaun an -- be -- tend wir die Lie -- be, die so teu -- er uns er -- warb.
+  - type: lyrics
+    number: 2
+    content: |
+      Skla -- ven einst, in Sa -- tans Ket -- ten, to -- des -- wür -- dig, vol -- ler Schuld,
+      stehn wir als ge -- lieb -- te Kin -- der jetzt in Dei -- ner Va -- ter -- huld.
+      In das ew -- ge Reich des Soh -- nes Dei -- ner Lie -- be nun ver -- setzt,
+      sind wir in dem Auf -- er -- stand -- nen Dei -- nes Her -- zens Won -- ne jetzt.
+  - type: lyrics
+    number: 3
+    content: |
+      Und in uns, die hier ver -- sam -- melt, schaut der En -- gel zahl -- los Heer
+      die -- ses Wun -- der Dei -- ner Weis -- heit, Dei -- ner Lie -- be wei -- tes Meer.
+      Ab -- ba, Va -- ter! Dir sei Eh -- re al -- le -- zeit durch Je -- sus Christ.
+      E -- wig, e -- wig sei ge -- prie -- sen, der Du Licht und Lie -- be bist!

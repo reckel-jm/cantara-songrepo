@@ -1,0 +1,148 @@
+version: 0.1
+title: "Schmückt das Fest mit Maien"
+default_language: de
+tags:
+  author: "Benjamin Schmolck (1715)"
+  composer: "Christian Friedrich Witt (1715)"
+  reference.de-eg: "135"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 321 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d1 | a2 d2 |
+      g2 a2 | g2 d2 |
+      e4:m b4:m g4 a4 | d1 |
+      d2 fis4:m b4:m | a2 d2 |
+      g2 d2 | a2 b2:m |
+      e4:m d4 e4:m a4 | d2
+      d2 | a4
+      d4 e4:m d4 | a2
+      a4 d4 | g4 e4:m d4 a4 | e2 a2 |
+      g2. d4 | a2 d2
+  - type: voice
+    number: 1
+    content: |
+      d4. e8 fis4 d | a'2 fis |
+      b4 b a a | g2 fis |
+      e4 fis g8( fis) e4 | d2 r2 |
+      d4. e8 fis4 d | a'2 fis |
+      b4 b a d | a4.( g8) fis2 |
+      e4 fis g8( fis) e4 | d2
+      fis4 fis | e
+      fis g fis | e2
+      a4 a | b cis d cis | b2 a |
+      b4. a8 g4 fis | e2 d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Schmückt das Fest mit Mai -- en,
+      las -- set Blu -- men streu -- en,
+      zün -- det Op -- fer an!
+      Denn der Geist der Gna -- den
+      hat sich ein -- ge -- la -- den,
+      ma -- chet ihm die Bahn!
+      Nehmt ihn ein,
+      so wird sein Schein
+      euch mit Licht und Heil er -- fül -- len
+      und den Kum -- mer stil -- len.
+  - type: lyrics
+    number: 2
+    content: |
+      Trös -- ter der Be -- trüb -- ten,
+      Sie -- gel der Ge -- lieb -- ten,
+      Geist voll Rat und Tat,
+      star -- ker Got -- tes -- fin -- ger,
+      Frie -- dens -- ü -- ber -- brin -- ger,
+      Licht auf un -- serm Pfad:
+      gib uns Kraft
+      und Le -- bens -- saft,
+      lass uns dei -- ne teu -- ren Ga -- ben
+      zur Ge -- nü -- ge la -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass die Zun -- gen bren -- nen,
+      wenn wir Je -- sum nen -- nen,
+      führ den Geist em -- por;
+      gib uns Kraft, zu be -- ten
+      und vor Gott zu tre -- ten,
+      sprich du selbst uns vor.
+      Gib uns Mut,
+      du höchs -- tes Gut,
+      tröst uns kräf -- tig -- lich von o -- ben
+      bei der Fein -- de To -- ben!
+  - type: lyrics
+    number: 4
+    content: |
+      Güld -- ner Him -- mels -- re -- gen,
+      schüt -- te dei -- nen Se -- gen
+      auf das Kir -- chen -- feld;
+      las -- se Strö -- me flie -- ßen,
+      die das Land be -- gie -- ßen,
+      wo dein Wort hin -- fällt,
+      und ver -- leih,
+      dass es ge -- deih,
+      hun -- dert -- fäl -- tig Früch -- te brin -- ge
+      und ihm stets ge -- lin -- ge.
+  - type: lyrics
+    number: 5
+    content: |
+      Schla -- ge dei -- ne Flam -- men
+      ü -- ber uns zu -- sam -- men,
+      wah -- re Lie -- bes -- glut;
+      lass dein sanf -- tes We -- hen
+      auch bei uns ge -- sche -- hen,
+      dämp -- fe Fleisch und Blut;
+      lass uns doch
+      das Sün -- den -- joch
+      nicht mehr wie vor die -- sem zie -- hen
+      und das Bö -- se flie -- hen.
+  - type: lyrics
+    number: 6
+    content: |
+      Gib zu al -- len Din -- gen
+      Wol -- len und Voll -- brin -- gen,
+      führ uns ein und aus;
+      wohn in uns -- rer See -- le,
+      un -- ser Herz er -- wäh -- le
+      dir zum eig -- nen Haus;
+      wer -- tes Pfand,
+      mach uns be -- kannt,
+      wie wir Je -- sum recht er -- ken -- nen
+      und Gott Va -- ter nen -- nen.
+  - type: lyrics
+    number: 7
+    content: |
+      Mach das Kreuz uns sü -- ße,
+      und durch Fins -- ter -- nis -- se
+      sei du un -- ser Licht;
+      trag nach Zi -- ons Hü -- geln
+      uns mit Glau -- bens -- flü -- geln
+      und ver -- lass uns nicht,
+      wenn der Tod,
+      die letz -- te Not,
+      mit uns will zu Fel -- de lie -- gen,
+      dass wir fröh -- lich sie -- gen.
+  - type: lyrics
+    number: 8
+    content: |
+      Lass uns hier in -- des -- sen
+      nim -- mer -- mehr ver -- ges -- sen,
+      dass wir Gott ver -- wandt;
+      dem lass uns stets die -- nen
+      und im Gu -- ten grü -- nen
+      als ein frucht -- bar Land,
+      bis wir dort,
+      du wer -- ter Hort,
+      bei den grü -- nen Him -- mels -- mai -- en
+      e -- wig uns er -- freu -- en.

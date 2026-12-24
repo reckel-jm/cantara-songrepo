@@ -1,0 +1,59 @@
+version: 0.1
+title: "Wir danken dir, Herr Jesu Christ, dass du vom Tod erstanden bist"
+default_language: de
+tags:
+  author: "Nikolaus Herman (1560), Thomas Hartmann (1604)"
+  composer: "Nikolaus Herman (1560)"
+  melody: "Erschienen ist der herrlich Tag"
+  reference.de-eg: "107"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 060 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m g4 | f2 d4:m c2 d4 | g2
+      d4 g2 c4 | d2.:m a2:m e4 | a2:m
+      f4 c2 f4 | g2. d2:m g4 | c2
+      f4 d2:m c4 | a2:m c4 d2:m c4 | f2
+      c4 d4:m g4 a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 d d | a'2 b4 c4.( b8) a4 | g2
+      a4 b2 c4 | d2 a4 c( a) b | a2
+      a4 c2 a4 | g2 d4 f4.( e8) d4 | c2
+      c4 f2 g4 | a2 g4 f2 c'4 | a2
+      g4 f( g) e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wir dan -- ken dir, Herr Je -- su Christ,
+      dass du vom Tod er -- stan -- den bist
+      und hast dem Tod zer -- stört sein Macht
+      und uns zum Le -- ben wie -- der -- bracht.
+      Hal -- le -- lu -- ja
+  - type: lyrics
+    number: 2
+    content: |
+      Wir bit -- ten dich durch dei -- ne Gnad:
+      Nimm von uns uns -- re Miss -- e -- tat
+      und hilf uns durch die Gü -- te dein,
+      dass wir dein treu -- en Die -- ner sein.
+      Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      Gott Va -- ter in dem höchs -- ten Thron
+      samt sei -- nem ein -- ge -- bor -- nen Sohn,
+      dem Heil -- gen Geist in glei -- cher Weis
+      in E -- wig -- keit sei Lob und Preis!
+      Hal -- le -- lu -- ja.

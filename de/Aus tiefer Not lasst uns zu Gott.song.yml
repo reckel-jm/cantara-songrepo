@@ -1,0 +1,110 @@
+version: 0.1
+title: "Aus tiefer Not lasst uns zu Gott"
+default_language: de
+tags:
+  author: "Michael Weiße (1531)"
+  composer: "Wolfgang Dachstein (1524), Martin Luther (1524), Hans Leo Haßler (1601)"
+  melody: "Aus tiefer Noth schrei ich zu dir"
+  reference.de-eg: "144"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 018a (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | d4:7 g4 a4:m d4 | e4:m d4 g4
+      c4 | g4 d4 e4:m g4 | d2:7 g4
+      g4 | d4:7 e4:m c4 d4 | g4 d4 g4
+      c4 | g4 d4 e4:m g4 | d2:7 g4
+      e4:m | a2:m b4 e4:m | a4 d4 a4
+      fis4 | b4:m g4 d4 g4 | a4:m d4:7 e4:m
+      d4 | g4 c4 d4:7 e4:m | d2:7 g4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | fis g a a | g a b
+      c | b a g g | a2 g4
+      g | fis g a a | g a b
+      c | b a g g | a2 g4
+      g | a c b g | a fis e
+      fis | d d a' b | c a g
+      d' | b c a g | a2 g4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Aus tie -- fer Not lasst uns zu Gott
+      von gan -- zem Her -- zen schrei -- en,
+      bit -- ten, dass er aus sei -- ner Gnad
+      uns woll vom Ü -- bel be -- frein
+      und al -- le Sünd und Miss -- e -- tat,
+      die un -- ser Fleisch be -- gan -- gen hat,
+      als Va -- ter uns ver -- zei -- hen.
+  - type: lyrics
+    number: 2
+    content: |
+      O Gott und Va -- ter, sieh doch an
+      uns Ar -- me und E -- len -- den;
+      die wir sehr ü -- bel han ge -- tan
+      mit Her -- zen, Mund und Hän -- den;
+      ver -- leih uns, dass wir Bu -- ße tun
+      und sie in Chris -- tus, dei -- nem Sohn,
+      zur Se -- lig -- keit voll -- en -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      Zwar uns -- re Schuld ist groß und schwer,
+      von uns nicht aus -- zu -- rech -- nen;
+      doch dein Barm -- her -- zig -- keit ist mehr,
+      die kein Mensch kann aus -- spre -- chen:
+      die su -- chen und be -- geh -- ren wir
+      und hof -- fen, du lässt es an dir
+      uns nim -- mer -- mehr ge -- bre -- chen.
+  - type: lyrics
+    number: 4
+    content: |
+      Du willst nicht, dass der Sün -- der sterb
+      und zur Ver -- damm -- nis fah -- re,
+      son -- dern dass er dein Gnad er -- werb
+      und sich da -- rin be -- wah -- re;
+      so hilf uns nun, o Her -- re Gott,
+      auf dass uns nicht der ew -- ge Tod
+      in Sün -- den wi -- der -- fah -- re.
+  - type: lyrics
+    number: 5
+    content: |
+      Wir op -- fern uns dir arm und bloß,
+      durch Reu -- e tief ge -- schla -- gen;
+      o nimm uns auf in dei -- nen Schoß
+      und lass uns nicht ver -- za -- gen.
+      O hilf, dass wir ge -- trost und frei
+      ohn ar -- ge List und Heu -- che -- lei
+      dein Joch zum En -- de tra -- gen.
+  - type: lyrics
+    number: 6
+    content: |
+      Sprich uns durch dei -- ne Bo -- ten zu,
+      gib Zeug -- nis dem Ge -- wis -- sen,
+      stell un -- ser Herz durch sie zur Ruh,
+      tu uns durch sie zu wis -- sen,
+      wie Chris -- tus vor deim An -- ge -- sicht
+      all uns -- re Sa -- chen hab ge -- schlicht’:
+      den Trost lass uns ge -- nie -- ßen.
+  - type: lyrics
+    number: 7
+    content: |
+      Er -- halt in un -- sers Her -- zens Grund
+      dei -- nen gött -- li -- chen Sa -- men
+      und hilf, dass wir den neu -- en Bund
+      in dei -- nes Soh -- nes Na -- men
+      voll -- en -- den in al -- ler Wahr -- heit,
+      al -- so der Kro -- ne der Klar -- heit
+      teil -- haf -- tig wer -- den. A -- men

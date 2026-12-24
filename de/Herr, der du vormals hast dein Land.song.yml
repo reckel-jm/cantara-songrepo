@@ -1,0 +1,130 @@
+version: 0.1
+title: "Herr, der du vormals hast dein Land"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "Wolfgang Dachstein (1524), Martin Luther (1524), Hans Leo Haßler (1601)"
+  melody: "Aus tiefer Noth schrei ich zu dir"
+  reference.de-eg: "283"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 018a (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | d4:7 g4 a4:m d4 | e4:m d4 g4
+      c4 | g4 d4 e4:m g4 | d2:7 g4
+      g4 | d4:7 e4:m c4 d4 | g4 d4 g4
+      c4 | g4 d4 e4:m g4 | d2:7 g4
+      e4:m | a2:m b4 e4:m | a4 d4 a4
+      fis4 | b4:m g4 d4 g4 | a4:m d4:7 e4:m
+      d4 | g4 c4 d4:7 e4:m | d2:7 g4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | fis g a a | g a b
+      c | b a g g | a2 g4
+      g | fis g a a | g a b
+      c | b a g g | a2 g4
+      g | a c b g | a fis e
+      fis | d d a' b | c a g
+      d' | b c a g | a2 g4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, der du vor -- mals hast dein Land
+      mit Gna -- den an -- ge -- bli -- cket
+      und des ge -- fang -- nen Vol -- kes Band
+      ge -- löst und es er -- qui -- cket,
+      der du die Sünd und Miss -- e -- tat,
+      die es zu -- vor be -- gan -- gen hat,
+      hast vä -- ter -- lich ver -- zie -- hen,
+  - type: lyrics
+    number: 2
+    content: |
+      Herr, der du dei -- nes Ei -- fers Glut
+      zu -- vor oft ab -- ge -- wen -- det
+      und nach dem Zorn das sü -- ße Gut
+      der Lieb und Huld ge -- sen -- det:
+      ach from -- mes Herz, ach un -- ser Heil,
+      nimm weg und he -- be auf in Eil,
+      was uns be -- trübt und krän -- ket.
+  - type: lyrics
+    number: 3
+    content: |
+      Lösch aus, Herr, dei -- nen gro -- ßen Grimm
+      im Brun -- nen dei -- ner Gna -- den.
+      Er -- freu und tröst uns wie -- der -- um
+      nach aus -- ge -- stand -- nem Scha -- den.
+      Willst du denn zür -- nen e -- wig -- lich?
+      Und sol -- len dei -- ne Flu -- ten sich
+      ohn al -- les End er -- gie -- ßen?
+  - type: lyrics
+    number: 4
+    content: |
+      Willst du, o Va -- ter, uns denn nicht
+      nun ein -- mal wie -- der la -- ben?
+      Und sol -- len wir an dei -- nem Licht
+      nicht wie -- der Freu -- de ha -- ben?
+      Ach gieß aus dei -- nes Him -- mels Haus,
+      Herr, dei -- ne Güt und Se -- gen aus
+      auf uns und uns -- re Häu -- ser!
+  - type: lyrics
+    number: 5
+    content: |
+      Ach, dass ich hö -- ren sollt das Wort
+      er -- schal -- len bald auf Er -- den,
+      dass Frie -- de sollt an al -- lem Ort,
+      wo Chris -- ten woh -- nen, wer -- den!
+      Ach, dass uns doch Gott sag -- te zu
+      der Krie -- ges Schluss, der Waf -- fen Ruh
+      und al -- les Un -- glücks En -- de!
+  - type: lyrics
+    number: 6
+    content: |
+      Ach, dass doch die -- se bö -- se Zeit
+      bald wi -- che gu -- ten Ta -- gen,
+      da -- mit wir in dem gro -- ßen Leid
+      nicht möch -- ten ganz ver -- za -- gen!
+      Doch ist ja Got -- tes Hil -- fe nah,
+      und sei -- ne Gna -- de ste -- het da
+      all de -- nen, die ihn fürch -- ten.
+  - type: lyrics
+    number: 7
+    content: |
+      Wenn wir nur fromm sind, wird sich Gott
+      schon wie -- der zu uns wen -- den,
+      den Krieg und al -- le and -- re Not
+      nach Wunsch und al -- so en -- den,
+      dass sei -- ne Ehr in un -- serm Land
+      und al -- lent -- hal -- ben werd er -- kannt,
+      ja ste -- tig bei uns woh -- ne.
+  - type: lyrics
+    number: 8
+    content: |
+      Die Güt und Treu -- e wer -- den schön
+      ein -- an -- der grü -- ßen müs -- sen,
+      Ge -- rech -- tig -- keit wird ein -- her -- gehn,
+      und Frie -- de wird sie küs -- sen;
+      die Treu -- e wird mit Lust und Freud
+      auf Er -- den blühn, Ge -- rech -- tig -- keit
+      wird von dem Him -- mel schau -- en.
+  - type: lyrics
+    number: 9
+    content: |
+      Der Herr wird uns viel Gu -- tes tun,
+      das Land wird Früch -- te ge -- ben;
+      und die in sei -- nem Scho -- ße ruhn,
+      die wer -- den da -- von le -- ben.
+      Ge -- rech -- tig -- keit wird den -- noch stehn
+      und stets in vol -- lem Schwan -- ge gehn
+      zur Eh -- re sei -- nes Na -- mens.

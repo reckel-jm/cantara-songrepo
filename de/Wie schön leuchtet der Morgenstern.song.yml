@@ -1,0 +1,146 @@
+version: 0.1
+title: "Wie schön leuchtet der Morgenstern"
+default_language: de
+tags:
+  author: "Philipp Nicolai (1597), Johann Adolf Schlegel (1813), Albert Knapp (1832)"
+  composer: "Straßburg (1538), Philipp Nicolai (1597)"
+  reference.de-eg: "70"
+  reference.de-gl: "321"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 192a (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | bes4 es4 c4:m bes4 | es4 f4 bes4
+      bes4 | f4 bes4 es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es4
+      es4 | bes4 es4 c4:m es4 | as2 es4
+      es4 | as4 f4:m es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es2 |
+      bes2 es2 | bes2 es2 |
+      as4 es4 bes4 es4 |
+      bes4:7 es4 bes4:7 es4 |
+      f4:m es4 bes2:7 | es2
+      c4:m g4:m | as4 es4 as4 es4 | bes2 es4
+  - type: voice
+    number: 1
+    content: |
+      es4 | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es4
+      es | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es |
+      bes' g | bes g |
+      as4 g f g |
+      as g f g |
+      as g f2 | es
+      es'4 d | c bes as g | f2 es4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wie schön leuch -- tet der Mor -- gens -- tern,
+      voll Gnad und Wahr -- heit von dem Herrn
+      uns herr -- lich auf -- ge -- gan -- gen.
+      Du Sohn Da -- vids aus Ja -- kobs Stamm,
+      mein Kö -- nig und mein Bräu -- ti -- gam,
+      du hältst mein Herz ge -- fan -- gen.
+      Lieb -- lich, freund -- lich
+      schön und präch -- tig,
+      groß und mäch -- tig,
+      reich an Ga -- ben,
+      hoch und wun -- der -- bar er -- ha -- ben.
+  - type: lyrics
+    number: 2
+    content: |
+      Du mei -- ne Perl, du wer -- te Kron,
+      wahr’ Got -- tes und Ma -- ri -- en Sohn,
+      ein Kö -- nig hoch -- ge -- bo -- ren!
+      Mein Klein -- od du, mein Preis und Ruhm,
+      dein e -- wig E -- van -- ge -- li -- um,
+      das hab ich mir er -- ko -- ren.
+      Herr, dich such ich.
+      Ho -- si -- an -- na.
+      Himm -- lisch Man -- na,
+      das wir es -- sen,
+      dei -- ner kann ich nicht ver -- ges -- sen.
+  - type: lyrics
+    number: 3
+    content: |
+      Gieß sehr tief in mein Herz hi -- nein,
+      du leuch -- tend Klein -- od, ed -- ler Stein,
+      die Flam -- me dei -- ner Lie -- be
+      und gib, dass ich an dei -- nem Leib,
+      dem aus -- er -- wähl -- ten Wein -- stock, bleib
+      ein Zweig in fri -- schem Trie -- be.
+      Nach dir steht mir
+      mein Ge -- mü -- te,
+      ew -- ge Gü -- te,
+      bis es fin -- det
+      dich, des Lie -- be mich ent -- zün -- det.
+  - type: lyrics
+    number: 4
+    content: |
+      Von Gott kommt mir ein Freu -- den -- schein,
+      wenn du mich mit den Au -- gen dein
+      gar freund -- lich tust an -- bli -- cken.
+      Herr Je -- su, du mein trau -- tes Gut,
+      dein Wort, dein Geist, dein Leib und Blut
+      mich in -- ner -- lich er -- qui -- cken.
+      Nimm mich freund -- lich
+      in die Ar -- me
+      und er -- bar -- me
+      dich in Gna -- den.
+      Auf dein Wort komm ich ge -- la -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Herr Gott Va -- ter, mein star -- ker Held,
+      du hast mich e -- wig vor der Welt
+      in dei -- nem Sohn ge -- lie -- bet.
+      Er hat mich ganz sich an -- ge -- traut,
+      er ist nun mein, ich sei -- ne Braut;
+      drum mich auch nichts be -- trü -- bet.
+      Einst wird mein Hirt
+      mir auch ge -- ben
+      himm -- lisch Le -- ben
+      bei ihm dro -- ben;
+      e -- wig soll mein Herz ihn lo -- ben.
+  - type: lyrics
+    number: 6
+    content: |
+      Stimmt die Sai -- ten der Cy -- tha -- ra
+      und lasst die sü -- ße Mu -- si -- ka
+      ganz freu -- den -- reich er -- schal -- len,
+      dass ich mö -- ge mit Je -- sus Christ,
+      der mei -- nes Her -- zens Bräut -- gam ist,
+      in ste -- ter Lie -- be wal -- len.
+      Sin -- get, sprin -- get,
+      ju -- bi -- lie -- ret,
+      tri -- um -- phie -- ret,
+      dankt dem Her -- ren!
+      Groß ist der Kö -- nig der Eh -- ren.
+  - type: lyrics
+    number: 7
+    content: |
+      Wie bin ich doch so herz -- lich froh,
+      dass mein Schatz ist das A und O,
+      der An -- fang und das En -- de.
+      Er wird mich doch zu sei -- nem Preis
+      auf -- neh -- men in das Pa -- ra -- deis;
+      des klopf ich in die Hän -- de.
+      A -- men, A -- men,
+      komm, du schö -- ne
+      Freu -- den -- kro -- ne,
+      säum nicht lan -- ge;
+      dei -- ner wart ich mit Ver -- lan -- gen.

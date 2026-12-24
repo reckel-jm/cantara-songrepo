@@ -1,0 +1,92 @@
+version: 0.1
+title: "Der du die Zeit in Händen hast"
+default_language: de
+tags:
+  author: "Jochen Klepper (1937)"
+  composer: "Nürnberg (1534)"
+  melody: "Kommt her zu mir, spricht Gottes Sohn"
+  reference.de-eg: "64"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 140 (CC BY 4.0)"
+score:
+  key: g dorian
+  time: 3/2
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2.:m c4 | d2.:m f4 bes4 g4:m | d2.
+      g4:m bes4 f4 | bes1 f4 g4:m | d2.
+      d4:m g2:m | f2. bes2. | f2.
+      d4:m g4:m f4 | bes1 f4 g4:m | d2.
+      g4:m bes4 f4 | bes1 c4 g4:m | f2.
+      c4 d4:m g4:m | f4 c4 d2:m g4:m c4 | d2 g1:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 g | d'2. c4 d bes | a2 r4
+      g bes a | bes2. d4 c bes | a2 r4
+      a g g | c4.( bes8 a4) bes g2 | f r4
+      f bes a | bes2. d4 c bes | a2 r4
+      g bes a | bes2. d4 c bes | a2 r4
+      g f g | a g d'4.( c8 bes4 c | a2) g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der du die Zeit in Hän -- den hast,
+      Herr, nimm auch die -- ses Jah -- res Last
+      und wand -- le sie in Se -- gen.
+      Nun von dir selbst in Je -- sus Christ
+      die Mit -- te fest ge -- wie -- sen ist,
+      führ uns dem Ziel ent -- ge -- gen.
+  - type: lyrics
+    number: 2
+    content: |
+      Da al -- les, was der Mensch be -- ginnt,
+      vor sei -- nen Au -- gen noch zer -- rinnt,
+      sei du selbst der Voll -- en -- der.
+      Die Jah -- re, die du uns ge -- schenkt,
+      wenn dei -- ne Gü -- te uns nicht lenkt,
+      ver -- al -- ten wie Ge -- wän -- der.
+  - type: lyrics
+    number: 3
+    content: |
+      Wer ist hier, der vor dir be -- steht?
+      Der Mensch, sein Tag, sein Werk ver -- geht:
+      nur du al -- lein wirst blei -- ben.
+      Nur Got -- tes Jahr währt für und für,
+      drum keh -- re je -- den Tag zu dir,
+      weil wir im Win -- de trei -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Der Mensch ahnt nichts von sei -- ner Frist.
+      Du a -- ber blei -- best, der du bist,
+      in Jah -- ren o -- hne En -- de.
+      Wir fah -- ren hin durch dei -- nen Zorn,
+      und doch strömt dei -- ner Gna -- de Born
+      in uns -- re lee -- ren Hän -- de.
+  - type: lyrics
+    number: 5
+    content: |
+      Und die -- se Ga -- ben, Herr, al -- lein
+      lass Wert und Maß der Ta -- ge sein,
+      die wir in Schuld ver -- brin -- gen.
+      Nach ih -- nen sei die Zeit ge -- zählt;
+      was wir ver -- säumt, was wir ver -- fehlt,
+      darf nicht mehr vor dich drin -- gen.
+  - type: lyrics
+    number: 6
+    content: |
+      Der du al -- lein der Ew -- ge heißt
+      und An -- fang, Ziel und Mit -- te weißt
+      im Flu -- ge uns -- rer Zei -- ten:
+      bleib du uns gnä -- dig zu -- ge -- wandt
+      und füh -- re uns an dei -- ner Hand,
+      da -- mit wir si -- cher schrei -- ten.

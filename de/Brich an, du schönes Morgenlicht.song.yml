@@ -1,0 +1,74 @@
+version: 0.1
+title: "Brich an, du schönes Morgenlicht"
+default_language: de
+tags:
+  author: "Johann Rist (1641)"
+  composer: "Johann Schop (1641), Wolfgang Carl Briegel (1687)"
+  melody: "Ermuntre dich, mein schwacher Geist"
+  reference.de-eg: "33"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 059 (CC BY 4.0)"
+score:
+  key: es major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 c4:m f4:m es2 g4:m | es2 f4 bes2
+      es4 | f2:m es4 bes2 c4:m | as2 bes4 es2. |
+      es4 c4:m f4:m es2 g4:m | es2 f4 bes2
+      es4 | f2:m es4 bes2 c4:m | as2 bes4 es2. |
+      bes4 f4:m es4 as2 f4:m | s2 c4 f2.:m |
+      es2 c4:m f2:m as4 | f2:m g4 c2:m
+      f4:m | es2 g4:m as2 es4 | f2. bes2
+      es4 | as2 bes4 f2:m es4 | bes2. es2.
+  - type: voice
+    number: 1
+    content: |
+      es4 es f g4.( as8) bes4 | bes2 a4 bes2
+      g4 | as2 g4 f2 es4 | es2( d4) es2 r4 |
+      es es f g4.( as8) bes4 | bes2 a4 bes2
+      g4 | as2 g4 f2 es4 | es2( d4) es2 r4 |
+      f f g as2 as4 | g4.( f8) g4 f2. |
+      g4 g g as4.( bes8) c4 | c2 b4 c2
+      d4 | es2 g,4 as2 g4 | f2. f2
+      bes4 | c2 bes4 as2 g4 | f2. es \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Brich an, du schö -- nes Mor -- gen -- licht,
+      und lass den Him -- mel ta -- gen!
+      Du Hir -- ten -- volk, er -- schre -- cke nicht,
+      weil dir die En -- gel sa -- gen,
+      dass die -- ses schwa -- che Knä -- be -- lein
+      soll un -- ser Trost und Freu -- de sein,
+      da -- zu den Sa -- tan zwin -- gen
+      und letzt -- lich Frie -- den brin -- gen.
+  - type: lyrics
+    number: 2
+    content: |
+      Will -- kom -- men, sü -- ßer Bräu -- ti -- gam,
+      du Kö -- nig al -- ler Eh -- ren!
+      Will -- kom -- men, Je -- su, Got -- tes Lamm,
+      ich will dein Lob ver -- meh -- ren;
+      ich will dir all mein Le -- ben lang
+      von Her -- zen sa -- gen Preis und Dank,
+      dass du, da wir ver -- lo -- ren,
+      für uns bist Mensch ge -- bo -- ren.
+  - type: lyrics
+    number: 3
+    content: |
+      Lob, Preis und Dank, Herr Je -- sus Christ,
+      sei dir von mir ge -- sun -- gen,
+      dass du mein Bru -- der wor -- den bist
+      und hast die Welt be -- zwun -- gen;
+      hilf, dass ich dei -- ne Gü -- tig -- keit
+      stets preis in die -- ser Gna -- den -- zeit
+      und mög her -- nach dort o -- ben
+      in E -- wig -- keit dich lo -- ben.

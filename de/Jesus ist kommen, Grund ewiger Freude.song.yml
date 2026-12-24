@@ -1,0 +1,245 @@
+version: 0.1
+title: "Jesus ist kommen, Grund ewiger Freude"
+default_language: de
+tags:
+  author: "Johann Ludwig Konrad Allendorf (1736)"
+  composer: "bei August Blüher (1825)"
+  melody: "Jesu, hilf siegen, du Fürste des Lebens"
+  reference.de-eg: "66"
+  reference.de-gl: "237"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 098a (CC BY 4.0)"
+score:
+  key: a major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a4 e4 fis4:m | cis4:m d4 a4 | d4 b4:m a4 | e2:7 a4 |
+      a4 b4:m a4 | e4 fis4:m e4 | fis4:m e4 b4 | e2. |
+      a4 e4 fis4:m | cis4:m d4 a4 | d4 b4:m a4 | e2:7 a4 |
+      fis4:m e4 a4 | b4 a4 e4 | a4 e4 b4 | e2. |
+      e4 b4 cis4:m | fis4:m cis4:m d4 | b4:m e4 a4 | e2. |
+      a2 cis4:m | d2. | e4 fis4:m a4 | e2:7 a4
+  - type: voice
+    number: 1
+    content: |
+      cis'4 b a | gis fis e | fis gis a | b2 a4 |
+      a b cis | b a gis | a gis fis | e2. |
+      cis'4 b a | gis fis e | fis gis a | b2 a4 |
+      a b cis | b a gis | a gis fis | e2. |
+      gis4 fis e | a gis fis | d' e cis | b2 b4 |
+      e, a gis | fis fis b | gis a cis | b2 a4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus ist kom -- men, Grund e -- wi -- ger Freu -- de,
+      A und O, An -- fang und En -- de steht da.
+      Gott -- heit und Mensch -- heit ver -- ei -- nen sich bei -- de.
+      Schöp -- fer, wie kommst du uns Men -- schen so nah!
+      Him -- mel und Er -- de, er -- zäh -- let’s den Hei -- den:
+      Je -- sus ist kom -- men, Grund e -- wi -- ger Freu -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- sus ist kom -- men, ach, hö -- ret’s, ihr Sün -- der,
+      Je -- sus ist kom -- men mit Was -- ser und Blut.
+      Schau -- et der Bür -- ge ver -- schul -- de -- ter Kin -- der,
+      läs -- set sich wür -- gen uns al -- len zu gut.
+      Macht aus gott -- lo -- sen gott -- se -- li -- ge Kin -- der.
+      Je -- sus ist kom -- men, ach hö -- ret’s, ihr Sün -- der!
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- sus ist kom -- men, die lieb -- lichs -- te Kro -- ne
+      sei -- nes er -- ha -- be -- nen Va -- ters ist hier,
+      ho -- let sich Sün -- der und führt sie zum Thro -- ne.
+      O, der er -- stau -- nen -- den Lie -- bes -- be -- gier!
+      Dan -- ket der Lie -- be, er -- gebt euch dem Soh -- ne.
+      Je -- sus ist kom -- men, die lieb -- lichs -- te Kro -- ne.
+  - type: lyrics
+    number: 4
+    content: |
+      Je -- sus ist kom -- men, nun sprin -- gen die Ban -- den,
+      stri -- cke des To -- des, die rei -- ßen ent -- zwei.
+      Un -- ser Durch -- bre -- cher ist nun -- mehr vor -- han -- den.
+      Er, der Sohn Got -- tes, der ma -- chet recht frei,
+      brin -- get zu Eh -- ren aus Sün -- de und Schan -- den,
+      Je -- sus ist kom -- men, nun sprin -- gen die Ban -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Je -- sus ist kom -- men, der star -- ke Er -- lö -- ser,
+      bricht dem ge -- wapp -- ne -- ten Star -- ken ins Haus,
+      spren -- get des Fein -- des be -- fes -- tig -- te Schlös -- ser,
+      führt die Ge -- fan -- ge -- nen sie -- gend he -- raus.
+      Fühlst du den Stär -- ke -- ren, Sa -- tan, du Bö -- ser?
+      Je -- sus ist kom -- men, der star -- ke Er -- lö -- ser.
+  - type: lyrics
+    number: 6
+    content: |
+      Je -- sus ist kom -- men, der Fürs -- te des Le -- bens,
+      sein Tod ver -- schlin -- get den e -- wi -- gen Tod.
+      Gibt uns, ach hö -- ret’s doch ja nicht ver -- ge -- bens,
+      e -- wi -- ges Le -- ben, der freund -- li -- che Gott.
+      Glaubt ihm, so macht er ein En -- de des Be -- bens.
+      Je -- sus ist kom -- men, der Fürs -- te des Le -- bens.
+  - type: lyrics
+    number: 7
+    content: |
+      Je -- sus ist kom -- men, mein Hei -- land, der le -- bet.
+      Je -- sus mein Blu -- tes -- freund nimmt sich mein an.
+      Fein -- des -- macht vor ihm er -- zit -- tert und be -- bet.
+      Er ist der ih -- nen ge -- wach -- se -- ne Mann.
+      Er ist’s, der mich aus dem Stau -- be er -- he -- bet,
+      Je -- sus ist kom -- men, mein Hei -- land, der le -- bet.
+  - type: lyrics
+    number: 8
+    content: |
+      Je -- sus ist kom -- men, Je -- ho -- vah ist Hir -- te,
+      wel -- cher sein Hir -- ten -- amt treu -- lich ver -- walt’t.
+      Für euch Ver -- lor -- ne, Ver -- wund’ -- te, Ver -- irr -- te
+      hat ihm die Lie -- be das Her -- ze ge -- spalt’t,
+      dass er euch e -- wig mit Le -- ben be -- wir -- te.
+      Je -- sus ist kom -- men, Je -- ho -- va ist Hir -- te.
+  - type: lyrics
+    number: 9
+    content: |
+      Je -- sus ist kom -- men, als Je -- sus, ver -- ste -- het’s!
+      Al -- les, was an ihm ist, schme -- cket nach Heil.
+      Schmach -- ten -- de Schäf -- lein, kommt schme -- cket’s und se -- het’s!
+      Je -- sus ist eu -- er be -- schei -- de -- nes Teil.
+      Wa -- get’s im Glau -- ben, er -- greift ihn, so ge -- het’s.
+      Je -- sus ist kom -- men, als Je -- sus, ver -- ste -- het’s.
+  - type: lyrics
+    number: 10
+    content: |
+      Je -- sus ist kom -- men, der Kö -- nig der Eh -- ren.
+      Him -- mel und Er -- de, rühmt sei -- ne Ge -- walt!
+      Die -- ser Mon -- ar -- che kann Her -- zen be -- keh -- ren,
+      Öff -- net ihm To -- re und Tü -- ren fein bald!
+      Denkt doch, er will euch die Kro -- ne ge -- wäh -- ren.
+      Je -- sus ist kom -- men, der Kö -- nig der Eh -- ren.
+  - type: lyrics
+    number: 11
+    content: |
+      Je -- sus ist kom -- men, die e -- wi -- ge Lie -- be.
+      Lie -- be, du bist uns recht na -- he ver -- wandt.
+      Lie -- be, du liebst uns mit feu -- ri -- gem Trie -- be.
+      Lie -- be, du un -- ser Blut -- bräut’ -- gam ge -- nannt.
+      O, dass mein Al -- les sich in dich er -- hü -- be!
+      Je -- sus ist kom -- men, die e -- wi -- ge Lie -- be.
+  - type: lyrics
+    number: 12
+    content: |
+      Je -- sus ist kom -- men, o gül -- de -- ne Zei -- ten!
+      Mor -- gens -- tern, der uns im Her -- zen auf -- geht.
+      Mitt -- ler, du ma -- chest nun ei -- nes aus bei -- dem.
+      Zie -- he uns nach dir, o Lie -- bes -- ma -- gnet.
+      Meis -- ter zu hel -- fen, du stehst uns zur Sei -- ten.
+      Je -- sus ist kom -- men, o gül -- de -- ne Zei -- ten.
+  - type: lyrics
+    number: 13
+    content: |
+      Je -- sus ist kom -- men, Trost al -- ler Be -- trüb -- ten,
+      wel -- che der O -- fen des E -- lends be -- währt.
+      Eu -- er Not -- hel -- fer hilft, glaubt’s, ihr Ge -- lieb -- ten,
+      Herr -- lich aus al -- lem, was euch hier be -- schwert.
+      Kro -- nen er -- war -- ten euch, o ihr Ge -- üb -- ten!
+      Je -- sus ist kom -- men, Trost al -- ler Be -- trüb -- ten.
+  - type: lyrics
+    number: 14
+    content: |
+      Je -- sus ist kom -- men, ein Op -- fer für Sün -- den,
+      Sün -- den der gan -- zen Welt trä -- get dies Lamm.
+      Sün -- dern die ew’ -- ge Er -- lö -- sung zu fin -- den,
+      steigt es aus Lie -- be an’ blu -- ti -- gen Stamm.
+      Ab -- grund der Lie -- be, wer kann dich er -- grün -- den?
+      Je -- sus ist kom -- men, ein Op -- fer für Sün -- den.
+  - type: lyrics
+    number: 15
+    content: |
+      Je -- sus ist kom -- men, sagt’s al -- ler Welt En -- den.
+      Ei -- let, ach ei -- let zum Gna -- den -- pa -- nier!
+      schwö -- ret die Treu -- e mit Her -- zen und Hän -- den,
+      spre -- chet: Wir le -- ben und ster -- ben bei dir.
+      Her -- zens -- freund, gür -- te mit Wahr -- heit die Len -- den,
+      Je -- sus ist kom -- men, sagt’s al -- ler Welt En -- den.
+  - type: lyrics
+    number: 16
+    content: |
+      Je -- sus ist kom -- men, die Quel -- le der Gna -- den:
+      kom -- me, wen dürs -- tet, und trin -- ke, wer will!
+      Ho -- let für eu -- ren so gif -- ti -- gen Scha -- den
+      Gna -- de aus die -- ser un -- end -- li -- chen Füll!
+      Hier kann das Her -- ze sich la -- ben und ba -- den.
+      Je -- sus ist kom -- men, die Quel -- le der Gna -- den.
+  - type: lyrics
+    number: 17
+    content: |
+      Je -- sus ist kom -- men, die An -- mut der See -- len,
+      das ist die lieb -- lichs -- te Ro -- se im Tal.
+      Al -- le, die sol -- che zum Lust -- spiel er -- wäh -- len,
+      tref -- fen die süß -- ste und se -- ligs -- te Wahl.
+      Ei -- l’es Ver -- gnü -- gen macht e -- wi -- ges Quä -- len.
+      Je -- sus ist kom -- men, die An -- mut der See -- len.
+  - type: lyrics
+    number: 18
+    content: |
+      Je -- sus ist kom -- men, der Schöns -- te von al -- len,
+      son -- ne der Blin -- den, ein Schat -- ten im Druck,
+      schloss der Ver -- jag -- ten, Stab de -- rer, die wal -- len,
+      Schatz der Ver -- arm -- ten, der Na -- cken -- den Schmuck,
+      star -- ker Schutz ge -- gen des Fein -- des An -- fal -- len.
+      Je -- sus ist kom -- men, der Schöns -- ter von al -- len.
+  - type: lyrics
+    number: 19
+    content: |
+      Je -- sus ist kom -- men, der e -- wi -- ge Treu -- e,
+      Is -- ra -- els Trost und er -- qui -- cken -- der Tau,
+      Trau -- be des Him -- mels, nach wel -- cher ich schrei -- e.
+      Grü -- nen -- de Tan -- ne, herz -- la -- ben -- de Au,
+      stär -- ke die Schwa -- chen, Be -- trüb -- te er -- freu -- e.
+      Je -- sus ist kom -- men, der e -- wi -- ge Treu -- e.
+  - type: lyrics
+    number: 20
+    content: |
+      Je -- sus ist kom -- men, die Ur -- sach’ zum Le -- ben.
+      Hoch -- ge -- lobt sei der er -- bar -- men -- de Gott,
+      der uns den Ur -- sprung des Se -- gens ge -- ge -- ben.
+      Die -- ser ver -- schlin -- get Fluch, Jam -- mer und Tod.
+      Se -- lig, sind die ihm be -- stän -- dig an -- kle -- ben!
+      Je -- sus ist kom -- men, die Ur -- sach zum Le -- ben.
+  - type: lyrics
+    number: 21
+    content: |
+      Je -- sus ist kom -- men, ein Va -- ter der Wei -- sen,
+      Vor -- mund der Schwa -- chen, ver -- sor -- gen -- des Herz.
+      Va -- ter in E -- wig -- keit bist du zu prei -- sen,
+      du kannst ver -- sü -- ßen der Dei -- ni -- gen Schmerz.
+      E -- wi -- ge Lie -- be muss trän -- ken und spei -- sen,
+      Je -- sus ist kom -- men, ein Va -- ter der Wei -- sen.
+  - type: lyrics
+    number: 22
+    content: |
+      Je -- sus ist kom -- men, ein Weg sü -- ßer Wei -- de.
+      Wahr -- heit, du labst mit wahr -- haf -- ti -- gem Gut.
+      Weis -- heit, wie wun -- der -- bar führst du zur Freu -- de!
+      Wein -- stock, dein Trau -- ben -- blut stärkt uns den Mut.
+      Dir an -- zu -- han -- gen in Freu -- de und Lei -- de,
+      Je -- sus ist kom -- men, ein Weg sü -- ßer Wei -- de.
+  - type: lyrics
+    number: 23
+    content: |
+      Je -- sus ist kom -- men, die Zu -- flucht in Nö -- ten,
+      al -- ler auf Er -- den und fer -- ne am Meer.
+      Wer ihm ver -- trau -- et, darf nim -- mer er -- rö -- ten,
+      mer -- ke dir die -- ses, du lei -- den -- des Heer!
+      Lass dich aus Lie -- be zum Lämm -- lein nur tö -- ten.
+      Je -- sus ist kom -- men, die Zu -- flucht in Nö -- ten.

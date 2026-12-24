@@ -1,0 +1,81 @@
+version: 0.1
+title: "Wenn wir in höchsten Nöten sein"
+default_language: de
+tags:
+  author: "Paul Eber (1566)"
+  composer: "Guillaume Franc (1543), Johann Baptista Serranus (1567)"
+  reference.de-eg: "366"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 221 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 e4:m a4:m | g2 d4 c2 g4 d2 | g2
+      g2 c4 g4 a4:m g4 | d2 e2:m d1 |
+      g2 c4 g4 a2 b2:m | g2 a2 d2
+      g2 | c4 g4 a4:m e4:m g2 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 a | b2 a4 c2( b4) a2 | g
+      b c4 b a g | fis2 g a1 |
+      d2 c4 b a2 fis | g e d
+      b' | c4 b a g b2 a | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wenn wir in höchs -- ten Nö -- ten sein
+      und wis -- sen nicht, wo aus noch ein,
+      und fin -- den we -- der Hilf noch Rat,
+      ob wir gleich sor -- gen früh und spat,
+  - type: lyrics
+    number: 2
+    content: |
+      so ist dies un -- ser Trost al -- lein,
+      dass wir zu -- sam -- men ins -- ge -- mein
+      dich an -- ru -- fen, o treu -- er Gott,
+      um Ret -- tung aus der Angst und Not,
+  - type: lyrics
+    number: 3
+    content: |
+      und he -- ben un -- ser Aug und Herz
+      zu dir in wah -- rer Reu und Schmerz
+      und fle -- hen um Be -- gna -- di -- gung
+      und al -- ler Stra -- fen Lin -- de -- rung,
+  - type: lyrics
+    number: 4
+    content: |
+      die du ver -- hei -- ßest gnä -- dig -- lich
+      al -- len, die da -- rum bit -- ten dich
+      im Na -- men deins Sohns Je -- su Christ,
+      der un -- ser Heil und Für -- sprech ist.
+  - type: lyrics
+    number: 5
+    content: |
+      Drum kom -- men wir, o Her -- re Gott,
+      und kla -- gen dir all uns -- re Not,
+      weil wir jetzt stehn ver -- las -- sen gar
+      in gro -- ßer Trüb -- sal und Ge -- fahr.
+  - type: lyrics
+    number: 6
+    content: |
+      Sieh nicht an uns -- re Sün -- de groß,
+      sprich uns da -- von aus Gna -- den los,
+      steh uns in un -- serm E -- lend bei,
+      mach uns von al -- len Pla -- gen frei,
+  - type: lyrics
+    number: 7
+    content: |
+      auf dass von Her -- zen kön -- nen wir
+      nach -- mals mit Freu -- den dan -- ken dir,
+      ge -- hor -- sam sein nach dei -- nem Wort,
+      dich all -- zeit prei -- sen hier und dort.

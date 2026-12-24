@@ -1,0 +1,64 @@
+version: 0.1
+title: "Jesu, unsre Zuversicht"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus"
+  composer: "Berlin (1653), Halle (1704)"
+  melody: "Jesus, meine Zuversicht"
+  reference.de-gl: "30"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 134a (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c4 a4:m b4:m a4:m | d4:m e4 a2:m |
+      g4 c4 d4:m c4 | g2 c2
+  - type: voice
+    number: 1
+    content: |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      e4 fis gis a | a gis a2 |
+      b4 c d e | d d c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- su, uns -- re Zu -- ver -- sicht,
+      o wie reich ist Dei -- ne Gna -- de!
+      Du gibst Freu -- de, Trost und Licht
+      auf des Glau -- bens schma -- lem Pfa -- de.
+      Al -- le Fül -- le ha -- ben wir,
+      liebs -- ter Je -- su, stets in Dir.
+  - type: lyrics
+    number: 2
+    content: |
+      Un -- ser bist Du, wir sind Dein,
+      lie -- be hat uns so ver -- bun -- den.
+      Un -- ser Heil bist Du al -- lein
+      durch Dein Blut und Dei -- ne Wun -- den.
+      Nur in Dir ist sel’ -- ge Ruh’,
+      uns -- re Hoff -- nung, Herr, bist Du.
+  - type: lyrics
+    number: 3
+    content: |
+      Du, Herr, lässt uns nicht von Dir,
+      ste -- hest schüt -- zend uns zur Sei -- te.
+      Du gibst uns, das wis -- sen wir,
+      durch die Wüs -- te das Ge -- lei -- te.
+      Se -- lig, wer von Her -- zen spricht:
+      Je -- su, mei -- ne Zu -- ver -- sicht!

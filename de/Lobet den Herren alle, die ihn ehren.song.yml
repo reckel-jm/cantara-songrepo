@@ -1,0 +1,115 @@
+version: 0.1
+title: "Lobet den Herren alle, die ihn ehren"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "Johann Crüger (1653)"
+  reference.de-eg: "447"
+  reference.de-gl: "268"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 147 (CC BY 4.0)"
+score:
+  key: d major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 b4:m fis4:m | g2 a2 |
+      b2:m a4 d4 | e2:m d2 |
+      fis2:m e4 a4 | d2 e2 | a4 d4 e4 a4 | e2 a2 |
+      d2 e4:m b4:m | a2 d2 | g4 b4:m e2:m | fis4:m fis4 b2:m |
+      d2 g4 d4 | a2 d2
+  - type: voice
+    number: 1
+    content: |
+      a'2 d4 cis | b2 a |
+      fis4 g a a | g2 fis |
+      a b4 cis | d2 b | cis4 d e a, | b2 a |
+      fis e4 d | a'2 a | b4 d cis b | b( ais) b2 |
+      a g4 fis | e2 d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lo -- bet den Her -- ren
+      al -- le, die ihn eh -- ren;
+      lasst uns mit Freu -- den sei -- nem Na -- men sin -- gen
+      und Preis und Dank zu sei -- nem Al -- tar brin -- gen.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 2
+    content: |
+      Der un -- ser Le -- ben,
+      das er uns ge -- ge -- ben,
+      in die -- ser Nacht so vä -- ter -- lich be -- de -- cket
+      und aus dem Schlaf uns fröh -- lich auf -- er -- we -- cket:
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 3
+    content: |
+      Dass uns -- re Sin -- nen
+      wir noch brau -- chen kön -- nen
+      und Händ und Fü -- ße, Zung und Lip -- pen re -- gen,
+      das ha -- ben wir zu dan -- ken sei -- nem Se -- gen.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 4
+    content: |
+      Dass Feu -- er -- flam -- men
+      uns nicht all -- zu -- sam -- men
+      mit un -- sern Häu -- sern un -- ver -- sehns ge -- fres -- sen,
+      das macht’s, dass wir in sei -- nem Schoß ge -- ses -- sen.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 5
+    content: |
+      Dass Dieb und Räu -- ber
+      un -- ser Gut und Lei -- ber
+      nicht an -- ge -- tast’ und grau -- sam -- lich ver -- let -- zet,
+      da -- wi -- der hat sein En -- gel sich ge -- set -- zet.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 6
+    content: |
+      O treu -- er Hü -- ter,
+      Brun -- nen al -- ler Gü -- ter,
+      ach lass doch fer -- ner ü -- ber un -- ser Le -- ben
+      bei Tag und Nacht dein Huld und Gü -- te schwe -- ben.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 7
+    content: |
+      Gib, dass wir heu -- te,
+      Herr, durch dein Ge -- lei -- te
+      auf un -- sern We -- gen un -- ver -- hin -- dert ge -- hen
+      und ü -- ber -- all in dei -- ner Gna -- de ste -- hen.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 8
+    content: |
+      Treib un -- sern Wil -- len,
+      dein Wort zu er -- fül -- len;
+      hilf uns ge -- hor -- sam wir -- ken dei -- ne Wer -- ke;
+      und wo wir schwach sind, da gib du uns Stär -- ke.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 9
+    content: |
+      Richt uns -- re Her -- zen,
+      dass wir ja nicht scher -- zen
+      mit dei -- nen Stra -- fen, son -- dern fromm zu wer -- den
+      vor dei -- ner Zu -- kunft uns be -- mühn auf Er -- den.
+      Lo -- bet den Her -- ren!
+  - type: lyrics
+    number: 10
+    content: |
+      Herr, du wirst kom -- men
+      und all dei -- ne From -- men,
+      die sich be -- keh -- ren, gnä -- dig da -- hin brin -- gen,
+      da al -- le En -- gel e -- wig, e -- wig sin -- gen:
+      "Lo -- bet den Her -- ren!"

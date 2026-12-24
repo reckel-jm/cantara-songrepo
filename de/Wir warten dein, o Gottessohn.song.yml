@@ -1,0 +1,81 @@
+version: 0.1
+title: "Wir warten dein, o Gottessohn"
+default_language: de
+tags:
+  author: "Philipp Friedrich Hiller (1767)"
+  composer: "Severus Gastorius (1679)"
+  melody: "Was Gott thut, das ist wohlgetan"
+  reference.de-eg: "152"
+  reference.de-gl: "26"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 179 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | d4:m c4 f4 bes4 | f4 bes4 f4
+      bes4 | c4 d4:m bes4 f4 | c2 f4
+      f4 | d4:m c4 f4 bes4 | c4 c4:7 f4
+      bes4 | c4 d4:m bes4 f4 | c2 f4
+      f4 | bes4 g4:7 c2 | f2 bes4
+      f4 | g4 c4 d4:m c4 | g2 c4
+      f4 | bes4 f4 bes4 f4 | c2 f4
+  - type: voice
+    number: 1
+    content: |
+      c4 | f g a d | c bes a
+      d | c a bes a | g2 f4
+      c | f g a d | c bes a
+      d | c a bes a | g2 f4
+      c' | d d g, g | c c f,
+      a | g e f e | d2 c4
+      c' | d c bes a | g2 f4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wir war -- ten dein, o Got -- tes Sohn,
+      und lie -- ben dein Er -- schei -- nen.
+      Wir wis -- sen dich auf dei -- nem Thron
+      und nen -- nen uns die Dei -- nen.
+      Wer an dich glaubt, er -- hebt sein Haupt
+      und sie -- het dir ent -- ge -- gen;
+      du kommst uns ja zum Se -- gen.
+  - type: lyrics
+    number: 2
+    content: |
+      Wir war -- ten dei -- ner mit Ge -- duld
+      in un -- sern Lei -- dens -- ta -- gen;
+      wir trös -- ten uns, dass du die Schuld
+      am Kreuz hast ab -- ge -- tra -- gen;
+      so wol -- len wir nun gern mit dir
+      uns auch zum Kreuz be -- que -- men,
+      bis du es weg wirst neh -- men.
+  - type: lyrics
+    number: 3
+    content: |
+      Wir war -- ten dein; du hast uns ja
+      das Herz schon hin -- ge -- nom -- men.
+      Du bist uns zwar im Geis -- te nah,
+      doch wirst du sicht -- bar kom -- men.
+      Da willst uns du bei dir auch Ruh,
+      bei dir auch Freu -- de ge -- ben,
+      bei dir ein herr -- lich Le -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Wir war -- ten dein, du kommst ge -- wiss,
+      die Zeit ist bald ver -- gan -- gen;
+      wir freu -- en uns schon ü -- ber -- dies
+      mit kind -- li -- chem Ver -- lan -- gen.
+      Was wird ge -- schehn, wenn wir dich sehn,
+      wann du uns heim wirst brin -- gen,
+      wann wir dir e -- wig sin -- gen!

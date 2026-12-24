@@ -1,0 +1,65 @@
+version: 0.1
+title: "Das sei alle meine Tage"
+default_language: de
+tags:
+  author: "Friedrich August Tholuck (1839)"
+  composer: "Johann Löhner (1691), Johann Adam Hiller (1793)"
+  melody: "Alles ist an Gottes Segen"
+  reference.de-gl: "285"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 007 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m | c4 f4 bes4 c4 | f2
+      d4:m f4 | c4 a4:m d4:m g4 | c2
+      a4:m d4:m | c4 f4 g4:m f4 | c2
+      c2 | a4:m f4 g4:m c4 | f2
+      f2 | c4 a4:m d4:m g4 | c2
+      d4:m c4 | bes4 f4 c2 | f2
+  - type: voice
+    number: 1
+    content: |
+      f4 f | c' a bes c | a f
+      a a | g a f g | e c
+      e f | g a g f | e2
+      g4 g | c a bes c | a f
+      a a | g a f g | e c
+      f g8( a) | bes4 a g g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Das sei al -- le mei -- ne Ta -- ge
+      mei -- ne Sorg und mei -- ne Fra -- ge:
+      Ob der Herr in mir re -- giert?
+      Ob ich in der Gna -- de ste -- he?
+      Ob ich zu dem Zie -- le ge -- he?
+      Ob ich fol -- ge, wie Er führt?
+  - type: lyrics
+    number: 2
+    content: |
+      Ob ich sorg -- los nichts ver -- säu -- me?
+      Nichts aus Läs -- sig -- keit ver -- träu -- me?
+      Ob mein Herz sich nicht zer -- streut?
+      Ob mich jeg -- li -- ches Ver -- se -- hen,
+      de -- ren täg -- lich viel ge -- sche -- hen,
+      im -- mer auch emp -- find -- lich reut?
+  - type: lyrics
+    number: 3
+    content: |
+      Ob mir Je -- sus al -- les wer -- de?
+      Ob mich das Ge -- räusch der Er -- de
+      nie ums stil -- le Se -- ligs -- ein
+      im Ge -- nuss der Gna -- de brin -- ge?
+      Ob ich trach -- te, streb und rin -- ge,
+      Je -- sus ähn -- li -- cher zu sein?

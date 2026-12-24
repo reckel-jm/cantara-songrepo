@@ -1,0 +1,80 @@
+version: 0.1
+title: "Es ist in keinem andern Heil"
+default_language: de
+tags:
+  author: "Johann Christian Lange (1692), Johann Anastasius Freylinghausen (1714)"
+  composer: "15. Jahrhundert Nürnberg (1523)"
+  melody: "Es ist das Heil uns kommen her"
+  reference.de-eg: "356"
+  reference.de-gl: "262"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 064 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8 a2 | d4 a4:m g4 d4 | g4.
+      s8 d4 g4 | d4 b4:m fis4:m e4 | a4.
+      s8 a2 | d4 a4:m g4 d4 | g4.
+      s8 d4 g4 | d4 b4:m fis4:m e4 | a4.
+      s8 d4 a4 | e4 a4 b4:m e4 | a4.
+      s8 b4:m d4 | g4 d4 a4 e4:m | b4.
+      s8 e2:m | d4 a4 b4:m a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'8 a4 a | a c b a | g r8
+      a fis4 d | fis gis a( b) | a r8
+      a a4 a | a c b a | g r8
+      a fis4 d | fis gis a( b) | a r8
+      a d4 cis | b cis d b | a r8
+      a d4 a | b fis a g | fis r8
+      fis e4 g | fis e d( e) | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Es ist in kei -- nem an -- dern Heil,
+      kein Nam ist sonst ge -- ge -- ben,
+      in dem uns Gna -- de wird zu -- teil
+      und Fried und ew -- ges Le -- ben,
+      als nur der Na -- me Je -- su Christ,
+      der un -- ser Herr und Hei -- land ist.
+      Ihm sei Lob, Preis und Eh -- re!
+  - type: lyrics
+    number: 2
+    content: |
+      Er ist der Weg zum Him -- mel hin,
+      durch ihn steht al -- les of -- fen
+      und wer ihn geht, der hat durch ihn
+      die Se -- lig -- keit ge -- trof -- fen.
+      Ach lass mich, o mein Heil und Hort,
+      auf kei -- nem an -- dern Weg hin -- fort
+      noch Gott zu fin -- den hof -- fen.
+  - type: lyrics
+    number: 3
+    content: |
+      Er ist die Wahr -- heit, ihn al -- lein
+      hab ich mir aus -- er -- le -- sen;
+      ohn ihn find ich nur Wort und Schein,
+      in ihm ist Kraft und We -- sen.
+      O Wahr -- heit, mach mein Her -- ze frei,
+      dass es nur dir er -- ge -- ben sei,
+      durch den es kann ge -- ne -- sen.
+  - type: lyrics
+    number: 4
+    content: |
+      Er ist das Le -- ben, sei -- ne Kraft
+      soll Leib und See -- le füh -- ren.
+      Sein Geist, der al -- les in mir schafft,
+      soll mich al -- lein re -- gie -- ren;
+      so werd ich, weil ich nun durch ihn
+      mit mei -- nem Gott ver -- bun -- den bin,
+      das Le -- ben nie ver -- lie -- ren.

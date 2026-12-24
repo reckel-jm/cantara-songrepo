@@ -1,0 +1,75 @@
+version: 0.1
+title: "Du führtest uns ins Heiligtum"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus"
+  composer: "Severus Gastorius (1679)"
+  melody: "Was Gott thut, das ist wohlgetan"
+  reference.de-gl: "72"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 179 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | d4:m c4 f4 bes4 | f4 bes4 f4
+      bes4 | c4 d4:m bes4 f4 | c2 f4
+      f4 | d4:m c4 f4 bes4 | c4 c4:7 f4
+      bes4 | c4 d4:m bes4 f4 | c2 f4
+      f4 | bes4 g4:7 c4
+      c4 | f2 bes4
+      f4 | g4 c4 d4:m c4 | g2 c4
+      f4 | bes4 f4 bes4 f4 | c2 f4
+  - type: voice
+    number: 1
+    content: |
+      c4 | f g a d | c bes a
+      d | c a bes a | g2 f4
+      c | f g a d | c bes a
+      d | c a bes a | g2 f4
+      c' | d d g,
+      g | c c f,
+      a | g e f e | d2 c4
+      c' | d c bes a | g2 f4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du führ -- test uns ins Hei -- lig -- tum,
+      nicht sind wir mehr ge -- schie -- den,
+      wir sin -- gen Dei -- nes Na -- mens Ruhm
+      und be -- ten an in Frie -- den.
+      O Lie -- bes -- glut!
+      Du gabst Dein Blut.
+      Von Sünd’ sind wir ge -- rei -- nigt
+      und sind mit Dir ver -- ei -- nigt.
+  - type: lyrics
+    number: 2
+    content: |
+      Nichts trennt uns mehr. Des Va -- ters Herz
+      ist uns in Dir ge -- schen -- ket
+      das Herz, das stets in Leid und Schmerz
+      so lie -- bend an uns den -- ket.
+      Es hebt und trägt,
+      es sorgt und pflegt,
+      es seg -- net ohn’ Er -- mü -- den,
+      ver -- säu -- met keins hie -- nie -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      Wie un -- aus -- sprech -- lich ist die Gnad’,
+      wie reich die Se -- gens -- fül -- le,
+      die stets er -- hel -- let un -- sern Pfad
+      und macht das Herz so stil -- le!
+      O gib, dass wir
+      im Glau -- ben hier
+      auf Dich, o Je -- su, se -- hen
+      und Dei -- ne Lieb’ ver -- ste -- hen!

@@ -1,0 +1,89 @@
+version: 0.1
+title: "Kommt und lasst uns Christus ehren"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1667)"
+  composer: "14. Jahrhundert"
+  reference.de-eg: "39"
+  reference.de-gl: "442"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 141 (CC BY 4.0)"
+score:
+  key: f major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. c2 f4 | g4:m f4 bes4 c2. |
+      f4 bes4 f4 bes2 c4 | d2:m g4 c2. |
+      f2 bes4 c2 bes4 | f2 c4 f2. |
+      bes2 g4:m f4 c4 d4:m | bes4 d4:m c4 f2.
+  - type: voice
+    number: 1
+    content: |
+      f2 a4 c2 a4 | bes( c) d c g2 |
+      a4( bes c) bes a g | f2 d4 e c2 |
+      a' bes4 c2 d4 | c2 g4 a f2 |
+      bes bes4 a( g) f | f( d) e f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Kommt und lasst uns Chris -- tum eh -- ren,
+      Herz und Sin -- nen zu ihm keh -- ren;
+      sin -- get fröh -- lich, lasst euch hö -- ren,
+      wer -- tes Volk der Chris -- ten -- heit.
+  - type: lyrics
+    number: 2
+    content: |
+      Sünd und Höl -- le mag sich grä -- men,
+      Tod und Teu -- fel mag sich schä -- men;
+      wir, die un -- ser Heil an -- neh -- men,
+      wer -- fen al -- len Kum -- mer hin.
+  - type: lyrics
+    number: 3
+    content: |
+      Se -- het, was hat Gott ge -- ge -- ben:
+      sei -- nen Sohn zum ew -- gen Le -- ben.
+      Die -- ser kann und will uns he -- ben
+      aus dem Leid ins Him -- mels Freud.
+  - type: lyrics
+    number: 4
+    content: |
+      Sei -- ne Seel ist uns ge -- wo -- gen,
+      Lieb und Gunst hat ihn ge -- zo -- gen,
+      uns, die Sa -- tan hat be -- tro -- gen,
+      zu be -- su -- chen aus der Höh.
+  - type: lyrics
+    number: 5
+    content: |
+      Ja -- kobs Stern ist auf -- ge -- gan -- gen,
+      stillt das sehn -- li -- che Ver -- lan -- gen,
+      bricht den Kopf der al -- ten Schlan -- gen
+      und zer -- stört der Höl -- len Reich.
+  - type: lyrics
+    number: 6
+    content: |
+      Un -- ser Ker -- ker, da wir sa -- ßen
+      und mit Sor -- gen o -- hne Ma -- ßen
+      uns das Her -- ze selbst ab -- fra -- ßen,
+      ist ent -- zwei, und wir sind frei!
+  - type: lyrics
+    number: 7
+    content: |
+      O du hoch -- ge -- segne -- te Stun -- de,
+      da wir das von Her -- zens -- grun -- de
+      glau -- ben und mit un -- serm Mun -- de
+      dan -- ken dir, o Je -- su -- lein.
+  - type: lyrics
+    number: 8
+    content: |
+      Schöns -- tes Kind -- lein in dem Stal -- le,
+      sei uns freund -- lich, bring uns al -- le
+      da -- hin, da mit sü -- ßem Schal -- le
+      dich der En -- gel Heer er -- höht.

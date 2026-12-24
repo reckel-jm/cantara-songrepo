@@ -1,0 +1,86 @@
+version: 0.1
+title: "Ich bin nicht mehr mein Eigen"
+default_language: de
+tags:
+  author: "Karl August Döring (1830)"
+  composer: "Bartholomäus Helder (1630)"
+  melody: "Ich freu mich in dem Herren"
+  reference.de-gl: "149"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 106 (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | bes4 es4 as4 es4 | bes2 es4
+      c4:m | f4:m bes4 as4 es4 | bes2.
+      es4 | bes4 es4 as4 es4 | bes2 es4
+      c4:m | f4:m bes4 as4 es4 | bes2.
+      f4:m | es4 bes4 es4 c4:m | bes2.
+      es4 | as4 f4:m es4 f4 | bes2.
+      g4:m | c4:m g4:m as4 bes4 | f2:m es4
+      f4:m | c4:m es4 bes2 | es2.
+  - type: voice
+    number: 1
+    content: |
+      es4 | bes' bes as g | f2 es4
+      es | f f as g | f2.
+      es4 | bes' bes as g | f2 es4
+      es | f f as g | f2.
+      f4 | g f g a | bes2 bes4
+      bes | c d es c | d2 r4
+      bes | es d c bes | as2 g4
+      f | es g f f | es2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich bin nicht mehr mein Ei -- gen.
+      Ihm hab ich mich ge -- schenkt,
+      dem sich die Wel -- ten nei -- gen,
+      der al -- le Din -- ge lenkt.
+      Dem hab ich mich er -- ge -- ben,
+      der treu die Sei -- nen liebt,
+      der sei -- nen Sohn ge -- ge -- ben,
+      in ihm mir al -- les gibt.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich bin nicht mehr mein Ei -- gen.
+      Weil Chris -- tus für mich starb,
+      will ihm die Knie ich beu -- gen,
+      der Le -- ben mir er -- warb.
+      Wenn stets zu ihm ich kä -- me,
+      der tief er -- qui -- cken kann,
+      aus sei -- ner Fül -- le näh -- me,
+      wie se -- lig wär ich dann!
+  - type: lyrics
+    number: 3
+    content: |
+      Ich bin nicht mehr mein Ei -- gen;
+      er, Chris -- tus, ist mein Herr.
+      Nie will ich dies ver -- schwei -- gen;
+      mein höchs -- tes Gut ist er.
+      Ich fürch -- te kei -- ne Fein -- de,
+      nicht Spott und Hohn der Welt,
+      ich leb in der Ge -- mein -- de,
+      die sich zu Je -- sus hält.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich bin nicht mehr mein Ei -- gen;
+      dem Herrn bin ich ge -- tauft.
+      Froh will ich den be -- zeu -- gen,
+      der teu -- er mich er -- kauft.
+      Auf ihn nur will ich se -- hen,
+      dem ich zu Ei -- gen bin,
+      mit ihm nur will ich ge -- hen
+      zur ew’ -- gen Hei -- mat hin.

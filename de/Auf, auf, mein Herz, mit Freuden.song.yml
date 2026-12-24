@@ -1,0 +1,128 @@
+version: 0.1
+title: "Auf, auf, mein Herz, mit Freuden"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1647)"
+  composer: "Johann Crüger (1647)"
+  reference.de-eg: "112"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 011 (CC BY 4.0)"
+score:
+  key: d major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2. g2 d4 | a2. d2
+      a4 | b2.:m fis2. | b2.:m |
+      d2. g2 d4 | a2. d2
+      a4 | b2.:m fis2. | b2.:m |
+      b4:m fis4:m g4 a2. | d2.
+      e2:m a4:m b2. | e2:m
+      a4 d2 a4 e2. | a2
+      d4 g2 d4 a2. | d2.
+  - type: voice
+    number: 1
+    content: |
+      a'4 fis a g2 fis4 | e2. d2
+      a'4 | b4.( cis8) d4 cis4.( b8) cis4 | b2 r4 |
+      a fis a g2 fis4 | e2. d2
+      a'4 | b4.( cis8) d4 cis4.( b8) cis4 | b2 r4 |
+      fis a d, cis4.( d8) e4 | d2 r4
+      g b e, dis4.( e8) fis4 | e2
+      e4 fis4.( g8) a4 gis4.( a8) b4 | a2
+      a4 b4.( cis8) d4 cis4.( b8) cis4 | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Auf, auf, mein Herz, mit Freu -- den
+      nimm wahr, was heut ge -- schieht;
+      wie kommt nach gro -- ßem Lei -- den
+      nun ein so gro -- ßes Licht!
+      Mein Hei -- land war ge -- legt
+      da, wo man uns hin -- trägt,
+      wenn von uns un -- ser Geist
+      gen Him -- mel ist ge -- reist.
+  - type: lyrics
+    number: 2
+    content: |
+      Er war ins Grab ge -- sen -- ket,
+      der Feind trieb groß Ge -- schrei;
+      eh er’s ver -- meint und den -- ket,
+      ist Chris -- tus wie -- der frei
+      und ruft "Vik -- to -- ri -- a",
+      schwingt fröh -- lich hier und da
+      sein Fähn -- lein als ein Held,
+      der Feld und Mut be -- hält.
+  - type: lyrics
+    number: 3
+    content: |
+      Das ist mir an -- zu -- schau -- en
+      ein rech -- tes Freu -- den -- spiel;
+      nun soll mir nicht mehr grau -- en
+      vor al -- lem, was mir will
+      ent -- neh -- men mei -- nen Mut
+      zu -- samt dem ed -- len Gut,
+      so mir durch Je -- sus Christ
+      aus Lieb er -- wor -- ben ist.
+  - type: lyrics
+    number: 4
+    content: |
+      Die Höll und ih -- re Rot -- ten,
+      die krüm -- men mir kein Haar;
+      der Sün -- den kann ich spot -- ten,
+      bleib all -- zeit ohn Ge -- fahr.
+      Der Tod mit sei -- ner Macht
+      wird nichts bei mir ge -- acht’;
+      er bleibt ein to -- tes Bild,
+      und wär er noch so wild.
+  - type: lyrics
+    number: 5
+    content: |
+      Die Welt ist mir ein La -- chen
+      mit ih -- rem gro -- ßen Zorn;
+      sie zürnt und kann nichts ma -- chen,
+      all Ar -- beit ist ver -- lorn.
+      Die Trüb -- sal trübt mir nicht
+      mein Herz und An -- ge -- sicht;
+      das Un -- glück ist mein Glück,
+      die Nacht mein Son -- nen -- blick.
+  - type: lyrics
+    number: 6
+    content: |
+      Ich hang und bleib auch han -- gen
+      an Chris -- tus als ein Glied;
+      wo mein Haupt durch ist gan -- gen,
+      da nimmt er mich auch mit.
+      Er rei -- ßet durch den Tod,
+      durch Welt, durch Sünd, durch Not,
+      er rei -- ßet durch die Höll;
+      ich bin stets sein Ge -- sell.
+  - type: lyrics
+    number: 7
+    content: |
+      Er dringt zum Saal der Eh -- ren,
+      ich folg ihm im -- mer nach
+      und darf mich gar nicht keh -- ren
+      an ein -- zig Un -- ge -- mach.
+      Es to -- be, was da kann,
+      mein Haupt nimmt sich mein an,
+      mein Hei -- land ist mein Schild,
+      der al -- les To -- ben stillt.
+  - type: lyrics
+    number: 8
+    content: |
+      Er bringt mich an die Pfor -- ten,
+      die in den Him -- mel führt,
+      da -- ran mit güld -- nen Wor -- ten
+      der Reim ge -- le -- sen wird:
+      Wer dort wird mit ver -- höhnt,
+      wird hier auch mit ge -- krönt;
+      wer dort mit ster -- ben geht,
+      wird hier auch mit er -- höht.

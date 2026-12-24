@@ -1,0 +1,83 @@
+version: 0.1
+title: "Mir ist Erbarmung widerfahren"
+default_language: de
+tags:
+  author: "Philipp Friedrich Hiller (1767)"
+  composer: "Georg Neumark (1641), Johann Sebastian Bach (1724)"
+  melody: "Wer nur den lieben Gott läßt walten"
+  reference.de-eg: "355"
+  reference.de-gl: "165"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 224 (CC BY 4.0)"
+score:
+  key: g dorian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m d4 | g2:m d4:m es2 c4:m | d2.
+      bes4 f4 c4 | d2:m g4:m c2 d4 | g2.:m
+      g2:m d4 | g2:m d4:m es2 c4:m | d2.
+      bes4 f4 c4 | d2:m g4:m c2 d4 | g2.:m
+      d4 g4:m f4 | bes2 d4:m c2:m f4 | bes2.
+      g4:m c2:m | d2 g4:m c2 d4 | g2.:m
+  - type: voice
+    number: 1
+    content: |
+      d4 g a | bes2 a4 g2 a4 | fis d r4
+      f f e | d2 g4 g2 fis4 | g2 r4
+      d g a | bes2 a4 g2 a4 | fis d r4
+      f f e | d2 g4 g2 fis4 | g2 r4
+      a bes c | d2 d4 c2 c4 | bes2.
+      bes4 a g | fis2 g4 g2 fis4 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mir ist Er -- bar -- mung wi -- der -- fah -- ren,
+      Er -- bar -- mung, de -- ren ich nicht wert;
+      das zähl ich zu dem Wun -- der -- ba -- ren,
+      mein stol -- zes Herz hat’s nie be -- gehrt.
+      Nun weiß ich das und bin er -- freut
+      und rüh -- me die Barm -- her -- zig -- keit.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich hat -- te nichts als Zorn ver -- die -- net
+      und soll bei Gott in Gna -- den sein;
+      Gott hat mich mit sich selbst ver -- süh -- net
+      und macht durchs Blut des Sohns mich rein.
+      Wo kam dies her, wa -- rum ge -- schieht’s?
+      Er -- bar -- mung ist’s und wei -- ter nichts.
+  - type: lyrics
+    number: 3
+    content: |
+      Das muss ich dir, mein Gott, be -- ken -- nen,
+      das rühm ich, wenn ein Mensch mich fragt;
+      ich kann es nur Er -- bar -- mung nen -- nen,
+      so ist mein gan -- zes Herz ge -- sagt.
+      Ich beu -- ge mich und bin er -- freut
+      und rüh -- me die Barm -- her -- zig -- keit.
+  - type: lyrics
+    number: 4
+    content: |
+      Dies lass ich kein Ge -- schöpf mir rau -- ben,
+      dies soll mein ein -- zig Rüh -- men sein;
+      auf dies Er -- bar -- men will ich glau -- ben,
+      auf die -- ses bet ich auch al -- lein,
+      auf die -- ses duld ich in der Not,
+      auf die -- ses hoff ich noch im Tod.
+  - type: lyrics
+    number: 5
+    content: |
+      Gott, der du reich bist an Er -- bar -- men,
+      reiß dein Er -- bar -- men nicht von mir
+      und füh -- re durch den Tod mich Ar -- men
+      durch mei -- nes Hei -- lands Tod zu dir;
+      da bin ich e -- wig recht er -- freut
+      und rüh -- me die Barm -- her -- zig -- keit.

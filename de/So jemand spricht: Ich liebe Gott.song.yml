@@ -1,0 +1,165 @@
+version: 0.1
+title: "So jemand spricht: Ich liebe Gott"
+default_language: de
+tags:
+  author: "Christian Fürchtegott Gellert (1757)"
+  composer: "Bartholomäus Gesius (1605), Johann Hermann Schein (1628)"
+  melody: "Machs mit mir, Gott, nach deiner Güt"
+  reference.de-eg: "412"
+  reference.de-gl: "291"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 153 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s2 b4:m a2 d4 | g4 d4 a2.
+      a4 | g4 e4:m d4 a4 | e2 a2
+      d2 | s2 b4:m a2 d4 | g4 d4 a2.
+      a4 | g4 e4:m d4 a4 | e2 a2
+      d2 | b2:m fis4:m g2 a4 | e4:m d4 a2
+      d2 | g2 d4 a2 e4:m | d2 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis fis4 a2 a4 | g fis e2 r4
+      a | b cis d cis | b2 a
+      d, | fis fis4 a2 a4 | g fis e2 r4
+      a | b cis d cis | b2 a
+      a | d cis4 b2 a4 | g fis e2
+      a | g fis4 e2 g4 | fis2 e | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      So je -- mand spricht: Ich lie -- be Gott!
+      Und hasst doch sei -- ne Brü -- der,
+      Der treibt mit Got -- tes Wahr -- heit Spott,
+      Und reißt sie ganz dar -- nie -- der.
+      Gott ist die Lieb, und will, dass ich
+      Den Nächs -- ten lie -- be, gleich als mich.
+  - type: lyrics
+    number: 2
+    content: |
+      Wer die -- ser Er -- den Gü -- ter hat,
+      Und sieht die Brü -- der lei -- den,
+      Und macht den Hung -- ri -- gen nicht satt,
+      Lässt Na -- cken -- de nicht klei -- den;
+      Der ist ein Feind der ers -- ten Pflicht,
+      Und hat die Lie -- be Got -- tes nicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Wer sei -- nes Nächs -- ten Eh -- re schmäht,
+      Und gern sie schmä -- hen hö -- ret;
+      Sich freut, wenn sich sein Feind ver -- geht,
+      Und nichts zum Bes -- ten keh -- ret;
+      Nicht dem Ver -- leum -- der wi -- der -- spricht;
+      Der liebt auch sei -- nen Bru -- der nicht.
+  - type: lyrics
+    number: 4
+    content: |
+      Wer zwar mit Rat, mit Trost und Schutz
+      Den Nächs -- ten un -- ter -- stüt -- zet,
+      Doch nur aus Stolz, aus Ei -- gen -- nutz,
+      Aus Weich -- lich -- keit ihm nüt -- zet;
+      Nicht aus Ge -- hor -- sam, nicht aus Pflicht;
+      Der liebt auch sei -- nen Nächs -- ten nicht.
+  - type: lyrics
+    number: 5
+    content: |
+      Wer har -- ret, bis ihn an -- zu -- flehn,
+      Ein Dürft -- ger erst er -- schei -- net,
+      Nicht eilt, dem From -- men bei -- zu -- stehn,
+      Der im Ver -- bor -- gnen wei -- net;
+      Nicht gü -- tig forscht, ob’s ihm ge -- bricht;
+      Der liebt auch sei -- nen Nächs -- ten nicht.
+  - type: lyrics
+    number: 6
+    content: |
+      Wer and -- re, wenn er sie be -- schirmt,
+      Mit Härt und Vor -- wurf quä -- let,
+      Und o -- hne Nach -- sicht straft und stürmt,
+      So bald sein Nächs -- ter feh -- let;
+      Wie bleibt bei sei -- nem Un -- ge -- stüm
+      Die Lie -- be Got -- tes wohl in ihm?
+  - type: lyrics
+    number: 7
+    content: |
+      Wer für der Ar -- men Heil und Zucht
+      Mit Rat und Tat nicht wa -- chet,
+      Dem Ü -- bel nicht zu weh -- ren sucht,
+      Das oft sie dürf -- tig ma -- chet;
+      Nur sorg -- los ih -- nen Ga -- ben gibt;
+      Der hat sie we -- nig noch ge -- liebt.
+  - type: lyrics
+    number: 8
+    content: |
+      Wahr ist es, du ver -- magst es nicht,
+      Stets durch die Tat zu lie -- ben.
+      Doch bist du nur ge -- neigt, die Pflicht
+      Ge -- treu -- lich aus -- zu -- ü -- ben,
+      Und wün -- schest dir die Kraft da -- zu,
+      Und sorgst da -- für: so lie -- best du.
+  - type: lyrics
+    number: 9
+    content: |
+      Er -- mat -- tet die -- ser Trieb in dir:
+      So such ihn zu be -- le -- ben.
+      Sprich oft: Gott ist die Lieb, und mir
+      Hat er sein Bild ge -- ge -- ben.
+      Denk oft: Gott, was ich bin, ist dein;
+      Sollt ich, gleich dir, nicht gü -- tig sein?
+  - type: lyrics
+    number: 10
+    content: |
+      Wir ha -- ben ei -- nen Gott und Herrn,
+      Sind ei -- nes Lei -- bes Glie -- der;
+      Drum die -- ne dei -- nem Nächs -- ten gern;
+      Denn wir sind al -- le Brü -- der.
+      Gott schuf die Welt nicht bloß für mich;
+      Mein Nächs -- ter ist sein Kind, wie ich.
+  - type: lyrics
+    number: 11
+    content: |
+      Ein Heil ist un -- ser al -- ler Gut.
+      Ich soll -- te Brü -- der has -- sen,
+      Die Gott durch sei -- nes Soh -- nes Blut
+      So hoch er -- kau -- fen las -- sen?
+      Dass Gott mich schuf, und mich ver -- sühnt,
+      Hab ich dies mehr, als sie, ver -- dient?
+  - type: lyrics
+    number: 12
+    content: |
+      Du schenkst mir täg -- lich so viel Schuld,
+      Du Herr von mei -- nen Ta -- gen!
+      Ich a -- ber soll -- te nicht Ge -- duld
+      Mit mei -- nen Brü -- dern tra -- gen?
+      Dem nicht ver -- zeihn, dem du ver -- gibst,
+      Und den nicht lie -- ben, den du liebst?
+  - type: lyrics
+    number: 13
+    content: |
+      Was ich den From -- men hier ge -- tan,
+      Dem Kleins -- ten auch von die -- sen,
+      Das sieht Er, mein Er -- lö -- ser, an,
+      Als hätt ich’s ihm er -- wie -- sen.
+      Und ich, ich sollt ein Mensch noch sein,
+      Und Gott in Brü -- dern nicht er -- freun?
+  - type: lyrics
+    number: 14
+    content: |
+      Ein un -- barm -- her -- zi -- ges Ge -- richt
+      Wird ü -- ber den er -- ge -- hen,
+      Der nicht barm -- her -- zig ist, der nicht
+      Die ret -- tet, die ihn fle -- hen.
+      Drum gib mir, Gott! durch dei -- nen Geist
+      Ein Herz, das dich durch Lie -- be preist.

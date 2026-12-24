@@ -1,0 +1,78 @@
+version: 0.1
+title: "Heilger Geist, du Tröster mein"
+default_language: de
+tags:
+  author: "Martin Moller (1584)"
+  composer: "Bremen (1200)"
+  reference.de-eg: "128"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 089 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m c4 | d2 g4 a2:m e4:m | b2.
+      b2 e4:m | a2:m g4 e4:m a2:m | g2.
+      g2 e4:m | b2 c4 a4:m b2 | e2.
+  - type: voice
+    number: 1
+    content: |
+      e2 g4 | fis2 b4 a2 g4 | fis2.
+      fis2 g4 | a2 b4 b a2 | b2.
+      b2 g4 | fis2 e4 e dis2 | e2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Heil -- ger Geist, du Trös -- ter mein,
+      hoch vom Him -- mel uns er -- schein
+      mit dem Licht der Gna -- den -- schein.
+  - type: lyrics
+    number: 2
+    content: |
+      Komm, Va -- ter der ar -- men Herd,
+      komm mit dei -- nen Ga -- ben wert,
+      uns er -- leucht auf die -- ser Erd.
+  - type: lyrics
+    number: 3
+    content: |
+      O du sel’ -- ge Gna -- den -- sonn,
+      füll das Herz mit Freud und Wonn
+      al -- ler, die dich ru -- fen an.
+  - type: lyrics
+    number: 4
+    content: |
+      Ohn dein Bei -- stand, Hilf und Gunst
+      ist all un -- ser Tun und Kunst
+      vor Gott ganz und gar um -- sonst.
+  - type: lyrics
+    number: 5
+    content: |
+      Lenk uns nach dem Wil -- len dein,
+      wärm die kal -- ten Her -- zen fein,
+      bring zu -- recht, die ir -- rig sein.
+  - type: lyrics
+    number: 6
+    content: |
+      Gib dem Glau -- ben Kraft und Halt,
+      Heil -- ger Geist, und kom -- me bald
+      mit den Ga -- ben sie -- ben -- falt.
+  - type: lyrics
+    number: 7
+    content: |
+      Gib uns, Herr, wir bit -- ten dich,
+      die wir glau -- ben fes -- tig -- lich,
+      dei -- ne Ga -- ben mil -- dig -- lich,
+  - type: lyrics
+    number: 8
+    content: |
+      dass wir le -- ben hei -- lig -- lich,
+      da -- nach ster -- ben se -- lig -- lich,
+      bei dir blei -- ben e -- wig -- lich.

@@ -1,0 +1,90 @@
+version: 0.1
+title: "Du unser Haupt, Herr Jesu Christ"
+default_language: de
+tags:
+  author: "Hermann Heinrich Grafe (1863)"
+  composer: "Straßburg (1538), Philipp Nicolai (1597)"
+  melody: "Wie schön leuchtet der Morgenstern"
+  reference.de-gl: "356"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 192a (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | bes4 es4 c4:m bes4 | es4 f4 bes4
+      bes4 | f4 bes4 es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es4
+      es4 | bes4 es4 c4:m es4 | as2 es4
+      es4 | as4 f4:m es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es2 |
+      bes2 es2 | bes2 es2 |
+      as4 es4 bes4 es4 |
+      bes4:7 es4 bes4:7 es4 |
+      f4:m es4 bes2:7 | es2
+      c4:m g4:m | as4 es4 as4 es4 | bes2 es4
+  - type: voice
+    number: 1
+    content: |
+      es4 | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es4
+      es | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es |
+      bes' g | bes g |
+      as4 g f g |
+      as g f g |
+      as g f2 | es
+      es'4 d | c bes as g | f2 es4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du un -- ser Haupt, Herr Je -- sus Christ,
+      der du stets bei den Dei -- nen bist,
+      o komm in uns -- re Mit -- te!
+      Be -- le -- be uns durch dei -- ne Kraft,
+      die neu -- e Her -- zen in uns schafft,
+      er -- hö -- re uns -- re Bit -- te,
+      dass wir ganz dir
+      uns er -- ge -- ben
+      und dein Le -- ben
+      in uns flie -- ße,
+      sich auf uns dein Geist er -- gie -- ße.
+  - type: lyrics
+    number: 2
+    content: |
+      Lass uns in wah -- rer Bru -- der -- schaft
+      durch dei -- nes Geis -- tes Le -- bens -- kraft
+      fest zu -- ein -- an -- der ste -- hen,
+      in Freu -- den und in Trau -- rig -- keit,
+      im Frie -- den wie im hei -- ßen Streit
+      stets für -- ein -- an -- der fle -- hen.
+      So wird, o Hirt,
+      dei -- ne Treu -- e
+      stets auf’s neu -- e
+      uns be -- schir -- men,
+      ob Ge -- fah -- ren sich auch tür -- men.
+  - type: lyrics
+    number: 3
+    content: |
+      Der du zur Rech -- ten Got -- tes thronst
+      und auch in un -- serm Her -- zen wohnst,
+      dir muss es doch ge -- lin -- gen,
+      den Sa -- tan und sein gan -- zes Reich
+      und da -- mit un -- ser Herz zu -- gleich
+      voll -- kom -- men zu be -- zwin -- gen.
+      So stärk dein Werk
+      in uns al -- len,
+      dass wir wal -- len
+      dei -- ne We -- ge,
+      was uns auch be -- geg -- nen mö -- ge.

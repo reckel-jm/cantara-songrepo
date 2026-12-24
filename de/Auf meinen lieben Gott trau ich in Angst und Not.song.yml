@@ -1,0 +1,91 @@
+version: 0.1
+title: "Auf meinen lieben Gott trau ich in Angst und Not"
+default_language: de
+tags:
+  author: "Lübeck (1603), Wittenberg (1607)"
+  composer: "Jakob Regnart (1574), Johann Hermann Schein (1627)"
+  reference.de-eg: "345"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 013 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 2/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e4:m | s4 fis4:m e4:m a4 | b2.
+      e4:m | g4 d4 e2:m | b2.
+      b4 | e4:m a4:m g2 | d2 g4
+      b4:m | e4:m d4 b4:m g4 | d2 g2
+      g2 | d4 g4 e4:m g4 | a2:7 d4
+      d4 | g2 e4:m a4:m | b2 e4:m
+  - type: voice
+    number: 1
+    content: |
+      e4 | e fis g a | b2 r4
+      b | b a g g | fis2 r4
+      fis | g a b b | a2 b4
+      fis | g a b b | a2 g
+      b | d4 b b g | a2 a4
+      a | b4. a8 g4 a | fis2 e4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Auf mei -- nen lie -- ben Gott
+      trau ich in Angst und Not.
+      Der kann mich all -- zeit ret -- ten
+      aus Trüb -- sal, Angst und Nö -- ten;
+      mein Un -- glück kann er wen -- den,
+      steht alls in sei -- nen Hän -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Ob mich mein Sünd an -- ficht,
+      will ich ver -- za -- gen nicht.
+      Auf Chris -- tum will ich bau -- en
+      und ihm al -- lein ver -- trau -- en;
+      ihm tu ich mich er -- ge -- ben
+      im Tod und auch im Le -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Ob mich der Tod nimmt hin,
+      ist Ster -- ben mein Ge -- winn,
+      und Chris -- tus ist mein Le -- ben;
+      dem tu ich mich er -- ge -- ben,
+      ich sterb heut o -- der mor -- gen,
+      mein Seel wird er ver -- sor -- gen.
+  - type: lyrics
+    number: 4
+    content: |
+      O mein Herr Je -- su Christ,
+      der du ge -- dul -- dig bist
+      für mich am Kreuz ge -- stor -- ben,
+      hast mir das Heil er -- wor -- ben,
+      auch uns al -- len zu -- glei -- che
+      das e -- wig Him -- mel -- rei -- che:
+  - type: lyrics
+    number: 5
+    content: |
+      Er -- hö -- re gnä -- dig -- lich,
+      mein Trost, das bitt ich dich:
+      Hilf mir am letz -- ten En -- de,
+      nimm mich in dei -- ne Hän -- de,
+      dass ich se -- lig ab -- schei -- de
+      zur ew -- gen Him -- mels -- freu -- de.
+  - type: lyrics
+    number: 6
+    content: |
+      A -- men zu al -- ler Stund
+      sprech ich aus Her -- zens -- grund;
+      du wol -- lest selbst uns lei -- ten,
+      Herr Christ, zu al -- len Zei -- ten,
+      auf dass wir dei -- nen Na -- men
+      e -- wig -- lich prei -- sen. A -- men.

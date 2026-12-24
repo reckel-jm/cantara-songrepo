@@ -1,0 +1,61 @@
+version: 0.1
+title: "Liebe, du ans Kreuz für uns erhöhte"
+default_language: de
+tags:
+  author: "Carl Bernhard Garve (1825)"
+  composer: "Johann Crüger (1647)"
+  melody: "O wie selig seid ihr doch, ihr Frommen"
+  reference.de-eg: "415"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 194 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c1:m | bes4 es4 as4 es4 f4:m c4:m | bes2 es2 |
+      c2:m g2:m | f4 bes4 c4:m g4:m d4 g4:m | d2 g2:m |
+      c2:m d4:m g4:m | es2 bes2
+      c4:m g4 | c4:m f4 es4 d4:m g4 c4:m | f4 g4 c2:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 c | bes4 g as g f es | f2 es |
+      g bes | a4 bes c bes8( c) d4 bes | a2 g |
+      g f4 d | es2 d
+      c4 d | es f g a b c | c( b) c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lie -- be, du ans Kreuz für uns er -- höh -- te,
+      Lie -- be, die für ih -- re Mör -- der fleh -- te,
+      durch dei -- ne Flam -- men
+      schmelz in Lie -- be Herz und Herz zu -- sam -- men.
+  - type: lyrics
+    number: 2
+    content: |
+      Du Ver -- söh -- ner, mach auch uns ver -- söhn -- lich.
+      Dul -- der, mach uns dir im Dul -- den ähn -- lich,
+      dass Wort und Ta -- ten
+      wah -- ren Dank für dei -- ne Huld ver -- ra -- ten.
+  - type: lyrics
+    number: 3
+    content: |
+      Du Er -- bar -- mer, lehr auch uns Er -- bar -- men.
+      Lehr uns mil -- de sein, du Freund der Ar -- men.
+      O lehr uns ei -- len,
+      lie -- be -- voll der Nächs -- ten Not zu tei -- len.
+  - type: lyrics
+    number: 4
+    content: |
+      Lehr uns auch der Fein -- de Bes -- tes su -- chen;
+      lehr uns seg -- nen, die uns schmähn und flu -- chen,
+      mit dei -- ner Mil -- de.
+      O ge -- stalt uns dir zum E -- ben -- bil -- de.

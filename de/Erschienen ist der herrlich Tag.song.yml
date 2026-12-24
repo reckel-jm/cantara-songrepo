@@ -1,0 +1,146 @@
+version: 0.1
+title: "Erschienen ist der herrlich Tag"
+default_language: de
+tags:
+  author: "Nikolaus Herman (1560)"
+  composer: "Nikolaus Herman (1560)"
+  reference.de-eg: "106"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 060 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2:m g4 | f2 d4:m c2 d4 | g2
+      d4 g2 c4 | d2.:m a2:m e4 | a2:m
+      f4 c2 f4 | g2. d2:m g4 | c2
+      f4 d2:m c4 | a2:m c4 d2:m c4 | f2
+      c4 d4:m g4 a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 d d | a'2 b4 c4.( b8) a4 | g2
+      a4 b2 c4 | d2 a4 c( a) b | a2
+      a4 c2 a4 | g2 d4 f4.( e8) d4 | c2
+      c4 f2 g4 | a2 g4 f2 c'4 | a2
+      g4 f( g) e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Er -- schie -- nen ist der herr -- lich Tag,
+      dran sich nie -- mand gnug freu -- en mag;
+      Christ, un -- ser Herr, heut tri -- um -- phiert,
+      all sei -- ne Feind ge -- fan -- gen führt.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 2
+    content: |
+      Die al -- te Schlang, die Sünd und Tod,
+      die Höll, all Jam -- mer, Angst und Not
+      hat ü -- ber -- wun -- den Je -- sus Christ,
+      der heut vom Tod er -- stan -- den ist.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 3
+    content: |
+      Am Sab -- bat früh mit Spe -- ze -- rei
+      ka -- men zum Grab der Wei -- ber drei,
+      dass sie salb -- ten Ma -- ri -- en Sohn,
+      der vom Tod war er -- stan -- den schon.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 4
+    content: |
+      Wen sucht ihr da? Der En -- gel sprach,
+      Christ ist er -- stan -- den, der hie lag;
+      hie se -- het ihr die Schweiß -- tüch -- lein,
+      geht hin, sagts bald den Jün -- gern sein.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 5
+    content: |
+      Der Jün -- ger Furcht und Her -- ze -- leid
+      wird heut ver -- kehrt in ei -- tel Freud;
+      so -- bald sie nur den Her -- ren sahn,
+      ver -- schwand ihr Trau -- ren, Furcht und Zagn.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 6
+    content: |
+      Der Herr hielt ein sehr freund -- lich G’spräch
+      mit zwei -- en Jün -- gern auf dem Weg;
+      vor Freud das Herz in Leib ihn brannt,
+      im Brot -- bre -- chen ward er er -- kannt.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 7
+    content: |
+      Un -- ser Sim -- son, der treu -- e Held
+      Chris -- tus, den star -- ken Lö -- wen fällt,
+      der Höl -- len Pfor -- ten er hin -- trägt,
+      dem Teu -- fel all Ge -- walt er -- legt.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 8
+    content: |
+      Jo -- nas im Wal -- fisch war drei Tag,
+      so lang Chris -- tus im Grab auch lag,
+      denn län -- ger ihn der Tod kein Stund
+      in seim Ra -- chen be -- hal -- ten kunnt.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 9
+    content: |
+      Sein Raub der Tod musst ge -- ben her,
+      das Le -- ben siegt und ward sein Herr,
+      zer -- stört ist nun all sei -- ne Macht,
+      Christ hat das Le -- ben wie -- der -- bracht.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 10
+    content: |
+      Heut gehn wir aus Ä -- gyp -- ten -- land,
+      wo Pha -- ra -- o in Dienst uns band,
+      wir es -- sen heut im Brot und Wein.
+      das rech -- te Pas -- sa -- lämm -- lein fein.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 11
+    content: |
+      Auch es -- sen wir die sü -- ßen Brot,
+      die Mo -- ses Got -- tes Volk ge -- bot;
+      kein Sau -- er -- teig soll bei uns sein,
+      dass wir von Sün -- den le -- ben rein.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 12
+    content: |
+      Der Würg -- en -- gel vor -- ü -- ber geht,
+      kein Erst -- ge -- burt er bei uns schlägt;
+      uns -- re Tür -- schwell hat Chris -- ti Blut
+      be -- stri -- chen, das hält uns in Hut.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 13
+    content: |
+      Die Sonn, die Erd, all Kre -- a -- tur
+      und was be -- trü -- bet war zu -- vor,
+      das freut sich heut an die -- sem Tag,
+      da der Welt Fürst dar -- nie -- der lag.
+      Hal -- le -- lu -- ja!
+  - type: lyrics
+    number: 14
+    content: |
+      Drum wir auch bil -- lig fröh -- lich sein,
+      sin -- gen das Hal -- le -- lu -- ja fein
+      und lo -- ben dich, Herr Je -- su Christ,
+      zu Trost du uns er -- stan -- den bist.
+      Hal -- le -- lu -- ja!

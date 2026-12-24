@@ -1,0 +1,132 @@
+version: 0.1
+title: "Mein Herr ist überschwenglich gut"
+default_language: de
+tags:
+  author: "Ernst Gottlieb Woltersdorf (1750)"
+  composer: "Straßburg (1538), Philipp Nicolai (1597)"
+  melody: "Wie schön leuchtet der Morgenstern"
+  reference.de-gl: "350"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 192a (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | bes4 es4 c4:m bes4 | es4 f4 bes4
+      bes4 | f4 bes4 es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es4
+      es4 | bes4 es4 c4:m es4 | as2 es4
+      es4 | as4 f4:m es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es2 |
+      bes2 es2 | bes2 es2 |
+      as4 es4 bes4 es4 |
+      bes4:7 es4 bes4:7 es4 |
+      f4:m es4 bes2:7 | es2
+      c4:m g4:m | as4 es4 as4 es4 | bes2 es4
+  - type: voice
+    number: 1
+    content: |
+      es4 | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es4
+      es | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es |
+      bes' g | bes g |
+      as4 g f g |
+      as g f g |
+      as g f2 | es
+      es'4 d | c bes as g | f2 es4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mein Herr ist ü -- ber -- schweng -- lich gut,
+      und was Er täg -- lich mit mir tut
+      kann nie -- mand bes -- ser ma -- chen.
+      Sein Herz, Sein Wort, Sein Geist, Sein Blut,
+      Sein dul -- den -- der und sanf -- ter Mut
+      sind nie ge -- hör -- te Sa -- chen.
+      lasst mich e -- wig
+      mit Ver -- lan -- gen
+      an Ihm han -- gen
+      und mit Freu -- den
+      un -- ter Sei -- ner Füh -- rung wei -- den!
+  - type: lyrics
+    number: 2
+    content: |
+      Wo ist ein sol -- cher lie -- ber Herr,
+      der al -- le Ta -- ge freund -- li -- cher
+      sich ge -- gen mich be -- zeu -- get?
+      Ich weiß, so wahr Er mir ver -- gibt,
+      ich weiß nicht, was Er an mir liebt
+      und was Ihn zu mir nei -- get.
+      Hef -- tig, kräf -- tig,
+      un -- be -- schreib -- lich,
+      ganz un -- glaub -- lich
+      sind die Trie -- be
+      Sei -- ner wun -- der -- ba -- ren Lie -- be!
+  - type: lyrics
+    number: 3
+    content: |
+      Aus Gna -- den bin ich, was ich bin,
+      ver -- lob -- te Braut und Kö -- ni -- gin;
+      ich schä -- me mich mit Freu -- den.
+      Mein Herr, der mich so hoch ge -- bracht,
+      hat mich un -- end -- lich reich ge -- macht
+      und will mich sel -- ber wei -- den.
+      Se -- lig, hei -- lig,
+      schön und präch -- tig,
+      stark und mäch -- tig
+      macht die Gna -- de,
+      wo ver -- zwei -- felt bös der Scha -- de.
+  - type: lyrics
+    number: 4
+    content: |
+      So wahr Du lebst, mein Gott und Herr,
+      Du wirst mir täg -- lich herr -- li -- cher,
+      je län -- ger, des -- to lie -- ber.
+      Denn weil mein Glau -- be Dich ver -- steht,
+      so weiß ich, wenns durch Pro -- ben geht:
+      die Pro -- ben gehn vor -- ü -- ber.
+      E -- wig wird mich
+      mein Be -- geh -- ren,
+      Dich zu eh -- ren,
+      nie ge -- reu -- en,
+      al -- le Ta -- ge mehr er -- freu -- en.
+  - type: lyrics
+    number: 5
+    content: |
+      So oft mein Herz sich selbst er -- blickt,
+      so oft seh ich mich un -- ge -- schickt
+      zu al -- len Sei -- nen Sa -- chen.
+      Doch Er, der mich zu sich ge -- bracht,
+      hat mich un -- end -- lich reich ge -- macht
+      und will mich tüch -- tig ma -- chen:
+      Se -- lig, hei -- lig,
+      schön und präch -- tig,
+      stark und mäch -- tig,
+      reich an Gna -- den,
+      wo bis -- her der Sün -- de Scha -- den.
+  - type: lyrics
+    number: 6
+    content: |
+      Was mir mein Herr ver -- ge -- ben kann,
+      das seh ich mit Er -- stau -- nen an,
+      es ist nicht aus -- zu -- spre -- chen!
+      Wo ist ein Gott, der so ver -- schont?
+      Wo ist ein Herr, der so be -- lohnt
+      bei al -- len mei -- nen Schwä -- chen?
+      Was Er sel -- ber
+      mei -- nem Le -- ben
+      Guts ge -- ge -- ben,
+      will ich rüh -- men,
+      soll zu Sei -- nem Ruh -- me die -- nen!

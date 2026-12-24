@@ -1,0 +1,107 @@
+version: 0.1
+title: "Wie groß ist des Allmächtgen Güte"
+default_language: de
+tags:
+  author: "Christian Fürchtegott Gellert (1757)"
+  composer: "Genf (1551)"
+  reference.de-gl: "494"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 189 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | c4 d4 g2 | d4 c4 g2 | d2.
+      d4 | e4:m b4:m c4 a4:m | g4 d4 g4
+      g4 | c4 d4 g2 | d4 c4 g2 | d2.
+      g4 | c4 g4 d4 e4:m | c4 d4 g4
+      g4 | d4 d4:7 g4 d4 | e4:m d4 a2 | d2.
+      d4 | e4:m a4:7 d4 e4:m | s4 a4:m b4
+      e4:m | s4 d4 g2 | c4 d4:7 g2 | d2.
+      g4 | c4 g4 a4:m g4 | c4 d4:7 g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 | e d g g | a c b2 | a2.
+      d4 | b b g c | b a g
+      g | e d g g | a c b2 | a2.
+      d4 | c b a g | g fis g
+      d' | d c b a | g fis e2 | d2.
+      d4 | g g fis e8( fis) | g4 a b
+      g | g a b g | c c b2 | a2.
+      d4 | c b a g | g fis g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wie groß ist des All -- mächt’ -- gen Gü -- te!
+      Ist der ein Mensch, den sie nicht rührt,
+      der mit ver -- här -- te -- tem Ge -- mü -- te
+      den Dank er -- stickt, der ihm ge -- bührt?
+      Nein, sei -- ne Lie -- be zu er -- mes -- sen,
+      sei e -- wig mei -- ne größ -- te Pflicht.
+      Der Herr hat mein noch nie ver -- ges -- sen;
+      ver -- giss, mein Herz, auch sei -- ner nicht!
+  - type: lyrics
+    number: 2
+    content: |
+      Wer hat mich wun -- der -- bar be -- rei -- tet?
+      Der Gott, der mei -- ner nicht be -- darf.
+      Wer hat mit Lang -- mut mich ge -- lei -- tet?
+      Er, des -- sen Rat ich oft ver -- warf.
+      Wer stärkt den Frie -- den im Ge -- wis -- sen?
+      Wer gibt dem Geis -- te neu -- e Kraft?
+      Wer lässt mich so viel Guts ge -- nie -- ßen?
+      Ist’s nicht sein Arm, der al -- les schafft?
+  - type: lyrics
+    number: 3
+    content: |
+      Schau, o mein Geist, in je -- nes Le -- ben,
+      zu wel -- chem du er -- schaf -- fen bist,
+      wo du, mit Herr -- lich -- keit um -- ge -- ben,
+      Gott e -- wig sehn wirst, wie er ist.
+      Du hast ein Recht zu die -- sen Freu -- den,
+      durch Got -- tes Gü -- te sind sie dein.
+      Sieh, da -- rum muss -- te Chris -- tus lei -- den,
+      da -- mit du könn -- test se -- lig sein.
+  - type: lyrics
+    number: 4
+    content: |
+      Und die -- sen Gott sollt ich nicht eh -- ren
+      und sei -- ne Gü -- te nicht ver -- stehn?
+      Er soll -- te ru -- fen, ich nicht hö -- ren,
+      den Weg, den er mir zeigt, nicht gehn?
+      Sein Will ist mir ins Herz ge -- schrie -- ben,
+      sein Wort be -- stärkt ihn e -- wig -- lich:
+      Gott soll ich ü -- ber al -- les lie -- ben
+      und mei -- nen Nächs -- ten gleich als mich.
+  - type: lyrics
+    number: 5
+    content: |
+      Dies ist mein Dank, dies ist sein Wil -- le:
+      ich soll voll -- kom -- men sein wie er.
+      Je mehr ich dies Ge -- bot er -- fül -- le,
+      stell ich sein Bild -- nis in mir her.
+      Lebt sei -- ne Lieb in mei -- ner See -- le,
+      so treibt sie mich zu je -- der Pflicht,
+      und ob ich schon aus Schwach -- heit feh -- le,
+      herrscht doch in mir die Sün -- de nicht.
+  - type: lyrics
+    number: 6
+    content: |
+      O Gott, lass dei -- ne Güt und Lie -- be
+      mir im -- mer -- dar vor Au -- gen sein!
+      Sie stärk in mir die gu -- ten Trie -- be,
+      mein gan -- zes Le -- ben dir zu weihn.
+      Sie trös -- te mich zur Zeit der Schmer -- zen,
+      sie lei -- te mich zur Zeit des Glücks,
+      und sie be -- sieg in mei -- nem Her -- zen
+      die Furcht des letz -- ten Au -- gen -- blicks.

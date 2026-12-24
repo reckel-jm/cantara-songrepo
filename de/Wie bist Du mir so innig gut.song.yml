@@ -1,0 +1,103 @@
+version: 0.1
+title: "Wie bist Du mir so innig gut"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1724)"
+  composer: "John Bacchus Dykes (1866)"
+  melody: "St. Agnes"
+  reference.de-gl: "391"
+  copyright: "Public Domain"
+  source: "freehymns, St. Agnes (Public Domain)"
+score:
+  key: g major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2. | a2:m g4 | a2:m d4 | g2. |
+      d4:7 g4 d4 | g2 a4:7 | d2. |
+      a2.:m | s2 a4:7 | d2. | s2. |
+      g4 c2 | g2 d4:7 | g2.
+  - type: voice
+    number: 1
+    content: |
+      b'4 b b | a2 b4 | c2 fis,4 | g2. |
+      d4 d d | b'2 a4 | a2. |
+      c4 c b | a2 g4 | fis2 e4 | d2. |
+      d4 e g | b2 a4 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wie bist du mir so in -- nig gut,
+      mein Ho -- he -- pries -- ter du!
+      Wir teur und kräf -- tig ist dein Blut,
+      es bringt mich stets zur Ruh.
+  - type: lyrics
+    number: 2
+    content: |
+      Wenn mein Ge -- wis -- sen za -- gen will
+      vor mei -- ner Sün -- den Schuld,
+      so macht dein Blut mich wie -- der still,
+      setzt mich bei Gott in Huld.
+  - type: lyrics
+    number: 3
+    content: |
+      Hab ich ge -- strau -- chelt hie und da
+      und will ver -- za -- gen fast,
+      so ist dein süh -- nend Blut mir nah,
+      das nimmt mir mei -- ne Last.
+  - type: lyrics
+    number: 4
+    content: |
+      Es sänf -- tigt mei -- nen Schmerz so mild
+      durch sei -- ne Bal -- sam -- kraft,
+      die mein ge -- ängs -- tet Her -- ze stillt
+      und neu -- en Glau -- ben fasst.
+  - type: lyrics
+    number: 5
+    content: |
+      So senkt sich denn mein schlich -- ter Sinn
+      in dei -- ne Wun -- den ein,
+      da ich dann ganz ge -- bor -- gen bin.
+      Mein Gott, wie kann es sein?
+  - type: lyrics
+    number: 6
+    content: |
+      Wie kann es sein? Ich sag es noch,
+      Herr, ist es auch Be -- trug?
+      Ich gro -- ßer Sün -- der hab ja doch
+      ver -- die -- net dei -- nen Fluch.
+  - type: lyrics
+    number: 7
+    content: |
+      Nein, Je -- sus, du be -- trü -- gest nicht,
+      dein Geist mir Zeug -- nis gibt.
+      Dein Blut und Gnad und Fried ver -- spricht,
+      ich werd um -- sonst ge -- liebt.
+  - type: lyrics
+    number: 8
+    content: |
+      Um -- sonst will ich auch lie -- ben dich,
+      mein Gott, mein Trost, mein Teil!
+      Ich will nicht den -- ken mehr an mich,
+      in dir ist all mein Heil.
+  - type: lyrics
+    number: 9
+    content: |
+      Zieh mich in dein ver -- söh -- nend Herz,
+      mein Je -- su, tief hi -- nein.
+      Lass es in al -- ler Not und Schmerz
+      mein Schloss und Zu -- flucht sein.
+  - type: lyrics
+    number: 10
+    content: |
+      Kommt groß und klei -- ne Sün -- der doch,
+      die ihr müh -- se -- lig seid!
+      Dies lie -- bend Herz steht of -- fen noch,
+      das euch von Sünd be -- freit.

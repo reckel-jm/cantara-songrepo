@@ -1,0 +1,100 @@
+version: 0.1
+title: "Wenn ich, o Schöpfer, deine Macht"
+default_language: de
+tags:
+  author: "Christian Fürchtegott Gellert (1757)"
+  composer: "15. Jahrhundert Nürnberg (1523)"
+  melody: "Es ist das Heil uns kommen her"
+  reference.de-eg: "506"
+  reference.de-gl: "429"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 064 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8 a2 | d4 a4:m g4 d4 | g4.
+      s8 d4 g4 | d4 b4:m fis4:m e4 | a4.
+      s8 a2 | d4 a4:m g4 d4 | g4.
+      s8 d4 g4 | d4 b4:m fis4:m e4 | a4.
+      s8 d4 a4 | e4 a4 b4:m e4 | a4.
+      s8 b4:m d4 | g4 d4 a4 e4:m | b4.
+      s8 e2:m | d4 a4 b4:m a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'8 a4 a | a c b a | g r8
+      a fis4 d | fis gis a( b) | a r8
+      a a4 a | a c b a | g r8
+      a fis4 d | fis gis a( b) | a r8
+      a d4 cis | b cis d b | a r8
+      a d4 a | b fis a g | fis r8
+      fis e4 g | fis e d( e) | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wenn ich, o Schöp -- fer, dei -- ne Macht,
+      die Weis -- heit dei -- ner We -- ge,
+      die Lie -- be, die für al -- le wacht,
+      an -- be -- tend ü -- ber -- le -- ge,
+      so weiß ich, von Be -- wun -- drung voll,
+      nicht, wie ich dich er -- he -- ben soll,
+      mein Gott, mein Herr und Va -- ter.
+  - type: lyrics
+    number: 2
+    content: |
+      Mein Au -- ge sieht, wo -- hin es blickt,
+      die Wun -- der dei -- ner Wer -- ke;
+      der Him -- mel, präch -- tig aus -- ge -- schmückt,
+      preist dich, du Gott der Stär -- ke.
+      Wer hat die Sonn an ihm er -- höht?
+      Wer klei -- det sie mit Ma -- jes -- tät?
+      Wer ruft dem Heer der Ster -- ne?
+  - type: lyrics
+    number: 3
+    content: |
+      Wer misst dem Win -- de sei -- nen Lauf?
+      Wer heißt die Him -- mel reg -- nen?
+      Wer schließt den Schoß der Er -- de auf,
+      mit Vor -- rat uns zu seg -- nen?
+      O Gott der Macht und Herr -- lich -- keit,
+      Gott, dei -- ne Gü -- te reicht so weit,
+      so weit die Wol -- ken rei -- chen.
+  - type: lyrics
+    number: 4
+    content: |
+      Dich pre -- digt Son -- nen -- schein und Sturm
+      dich preist der Sand am Mee -- re.
+      Bringt, ruft auch der ge -- rings -- te Wurm,
+      bringt mei -- nem Schöp -- fer Eh -- re!
+      Mich, ruft der Baum in sei -- ner Pracht,
+      mich, ruft die Saat, hat Gott ge -- macht;
+      bringt un -- serm Schöp -- fer Eh -- re!
+  - type: lyrics
+    number: 5
+    content: |
+      Der Mensch, ein Leib, den dei -- ne Hand
+      so wun -- der -- bar be -- rei -- tet,
+      der Mensch, ein Geist, den sein Ver -- stand
+      dich zu er -- ken -- nen lei -- tet:
+      der Mensch, der Schöp -- fung Ruhm und Preis,
+      ist sich ein täg -- li -- cher Be -- weis
+      von dei -- ner Güt und Grö -- ße.
+  - type: lyrics
+    number: 6
+    content: |
+      Er -- heb ihn e -- wig, o mein Geist,
+      er -- he -- be sei -- nen Na -- men;
+      Gott un -- ser Va -- ter sei ge -- preist,
+      und al -- le Welt sag A -- men,
+      und al -- le Welt fürcht ih -- ren Herrn
+      und hoff auf ihn und dien ihm gern.
+      Wer woll -- te Gott nicht die -- nen?

@@ -1,0 +1,42 @@
+version: 0.1
+title: "Verleih uns Frieden gnädiglich"
+default_language: de
+tags:
+  author: "Martin Luther (1529)"
+  composer: "Martin Luther (1529), Nürnberg (1531), Felix Mendelssohn Bartholdy (1831)"
+  reference.de-eg: "421"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 209b (CC BY 4.0)"
+score:
+  key: e minor
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e8:m c4 e4:m | b4:m a4:m e4:m b4 | e4.:m
+      s8 a4:m d4 | e4:m a4:m b4:m b4 | s4
+      b4:m g4 d4 | b4:m e4:m a4:m b4:m | c4.
+      s8 b4:m e4:m | c4 a4:m b4:m b4 | e2:m
+      d4 g4 | a2:m e2:m | b4 e2.:m
+  - type: voice
+    number: 1
+    content: |
+      e8 e4 e | d e g fis | e r8
+      g a4 a | g a b b | r4
+      b b a | b g a g8( fis) | e4 r8
+      e d4 e | g a e( dis) | e2
+      a4 b | a e g g | fis( g) e2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ver -- leih uns Frie -- den gnä -- dig -- lich,
+      Herr Gott, zu un -- sern Zei -- ten.
+      Es ist doch ja kein and -- rer nicht,
+      der für uns könn -- te strei -- ten,
+      denn du, un -- ser Gott, al -- lei -- ne.

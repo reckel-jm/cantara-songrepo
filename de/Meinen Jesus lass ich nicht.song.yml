@@ -1,0 +1,91 @@
+version: 0.1
+title: "Meinen Jesus lass ich nicht"
+default_language: de
+tags:
+  author: "Christian Keimann (1658)"
+  composer: "Johann Ulich (1674)"
+  reference.de-eg: "402"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 155 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m | c2 f2 | c2
+      c2 | f2 bes4 c4 | g2:m f2 |
+      f4 d4:m | c2 f2 | c2
+      c2 | f2 bes4 c4 | g2:m f2 |
+      c2 | f4 c4 f4 g4 | c2
+      f2 | d4:m g4:m f4 c4 | f2
+  - type: voice
+    number: 1
+    content: |
+      a'4 a | c g f8( g) a4 | g2
+      g4 g | a c d c | bes2 a |
+      a4 a | c g f8( g) a4 | g2
+      g4 g | a c d c | bes2 a |
+      g4 g | a8( b) c4 c b | c2
+      c4 c | d bes a g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mei -- nen Je -- sum lass ich nicht;
+      weil er sich für mich ge -- ge -- ben,
+      so er -- for -- dert mei -- ne Pflicht,
+      un -- ver -- rückt für ihn zu le -- ben.
+      Er ist mei -- nes Le -- bens Licht:
+      Mei -- nen Je -- sum lass ich nicht
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- sum lass ich nim -- mer nicht,
+      weil ich soll auf Er -- den le -- ben;
+      ihm hab ich voll Zu -- ver -- sicht,
+      was ich bin und hab, er -- ge -- ben.
+      Al -- les ist auf ihn ge -- richt’:
+      Mei -- nen Je -- sum lass ich nicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass ver -- ge -- hen das Ge -- sicht,
+      Hö -- ren, Schme -- cken, Füh -- len wei -- chen;
+      lass das letz -- te Ta -- ges -- licht
+      mich auf die -- ser Welt er -- rei -- chen;
+      wenn der Le -- bens -- fa -- den bricht:
+      Mei -- nen Je -- sum lass ich nicht.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich werd ihn auch las -- sen nicht,
+      wenn ich nun da -- hin ge -- lan -- get,
+      wo vor sei -- nem An -- ge -- sicht
+      mei -- ner Vä -- ter Glau -- be pran -- get.
+      Mich er -- freut sein An -- ge -- sicht:
+      Mei -- nen Je -- sum lass ich nicht.
+  - type: lyrics
+    number: 5
+    content: |
+      Nicht nach Welt, nach Him -- mel nicht
+      mei -- ne Seel sich wünscht und seh -- net;
+      Je -- sum wünscht sie und sein Licht,
+      der mich hat mit Gott ver -- söh -- net,
+      mich be -- frei -- et vom Ge -- richt:
+      Mei -- nen Je -- sum lass ich nicht.
+  - type: lyrics
+    number: 6
+    content: |
+      Je -- sum lass ich nicht von mir,
+      geh ihm e -- wig an der Sei -- ten;
+      Chris -- tus wird mich für und für
+      zu der Le -- bens -- quel -- le lei -- ten.
+      Se -- lig, wer mit mir so spricht:
+      Mei -- nen Je -- sum lass ich nicht.

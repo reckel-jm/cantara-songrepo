@@ -1,0 +1,125 @@
+version: 0.1
+title: "Erhebet er sich, unser Gott"
+default_language: de
+tags:
+  author: "Matthias Jorissen (1798)"
+  composer: "Matthias Greitter (1525)"
+  melody: "Es sind doch selig, alle, die"
+  reference.de-eg: "281"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 069 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | g4 e4:m d2 | b4:m e4:m a2 |
+      d2 g4 d4 | e4:m b2:m g4 | d2
+      g2 | a4 e4:m b4:m d4 | a2 d2 |
+      d2 | g4 e4:m d2 | b4:m e4:m a2 |
+      d2 g4 d4 | e4:m b2:m g4 | d2
+      g2 | a4 e4:m b4:m d4 | a2 d2 |
+      d2 b2:m | fis2:m b4:m e4:m | fis2
+      b2:m | s2 fis4:m a4 | e4:m e4 a2 |
+      d2 fis4:m b4:m | a4 d4 e4:m a4 | d2
+      a2 | d4 g4 a2 | b4:m d4 a2 |
+      fis2:m e4 a4 | d2 e4:m e4 | a2
+      b2:m | a4 d4 e4:m d4 | a2 d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | d4 e fis d | fis g a2 |
+      a g4 fis | e d fis g | a2
+      b | a4 g fis d | e2 d |
+      d | d4 e fis d | fis g a2 |
+      a g4 fis | e d fis g | a2
+      b | a4 g fis d | e2 d |
+      d' d4 d | cis a b b | fis2
+      d' | d4 d cis a | b b a2 |
+      fis a4 b | a fis g( a) | fis2
+      e | fis4 g a4. g8 | fis4 fis e2 |
+      a b4 cis | d4. cis8 b4 b | a2
+      d, | e4 fis g fis | e2 d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Er -- he -- bet er sich, un -- ser Gott,
+      seht, wie ver -- stummt der Fre -- chen Spott,
+      wie sei -- ne Fein -- de flie -- hen!
+      Sein furcht -- bar ma -- je -- stät’ -- scher Blick
+      schreckt, die ihn has -- sen, weit zu -- rück,
+      zer -- stäubt all ihr Be -- mü -- hen.
+      Lob -- sin -- get Gott, die ihr ihn seht,
+      lob -- sin -- get sei -- ner Ma -- jes -- tät,
+      macht Bahn ihm, der da fäh -- ret
+      mit Ho -- heit durch die Wüs -- te hin!
+      Herr ist sein Nam, er -- he -- bet ihn,
+      jauchzt laut, die ihr ihn eh -- ret.
+  - type: lyrics
+    number: 2
+    content: |
+      Der Herr, der dort im Him -- mel wohnt
+      und hier im Hei -- lig -- tu -- me thront,
+      will un -- ser stets ge -- den -- ken;
+      will uns -- rer Wai -- sen Va -- ter sein,
+      will uns -- rer Wit -- wen Hel -- fer sein,
+      und kei -- ner darf sie krän -- ken.
+      Er ist es, der Ver -- lor -- ne liebt
+      und ih -- nen ei -- ne Woh -- nung gibt
+      nach ei -- ner lan -- gen Ir -- re.
+      Er macht sein Volk aus Ban -- den los,
+      er macht es reich, er macht es groß,
+      lässt Sün -- der in der Dür -- re.
+  - type: lyrics
+    number: 3
+    content: |
+      An -- be -- tung, Eh -- re, Dank und Ruhm
+      sei un -- serm Gott im Hei -- lig -- tum,
+      der Tag für Tag uns seg -- net;
+      dem Gott, der Las -- ten auf uns legt,
+      doch uns mit un -- sern Las -- ten trägt
+      und uns mit Huld be -- geg -- net.
+      Sollt ihm, dem Herrn der Herr -- lich -- keit,
+      dem Gott voll -- komm -- ner Se -- lig -- keit,
+      nicht Ruhm und Ehr ge -- büh -- ren?
+      Er kann, er will, er wird in Not
+      vom To -- de selbst und durch den Tod
+      uns zu dem Le -- ben füh -- ren.
+  - type: lyrics
+    number: 4
+    content: |
+      Durch dei -- nes Got -- tes Huld al -- lein
+      kannst du ge -- führt und si -- cher sein;
+      mein Volk, sieh sei -- ne Wer -- ke!
+      Herr, führ an uns und un -- serm Haus
+      dein Heil, dein Werk in Gna -- den aus,
+      nur du bist uns -- re Stär -- ke.
+      Dann se -- hen Herr -- scher dei -- nen Ruhm
+      und wer -- den in dein Hei -- lig -- tum
+      dir ih -- re Ga -- ben brin -- gen,
+      sich dir, dem wah -- ren Got -- te, weihn,
+      in dei -- ner Gna -- de sich er -- freun
+      und dei -- nen Ruhm be -- sin -- gen.
+  - type: lyrics
+    number: 5
+    content: |
+      Gott, macht -- voll in dem Hei -- lig -- tum,
+      er -- schüt -- ternd strah -- let hier dein Ruhm,
+      wir fal -- len vor dir nie -- der.
+      Der Herr ist Gott, der Herr ist Gott,
+      der Herr ist sei -- nes Vol -- kes Gott,
+      er, er er -- hebt uns wie -- der.
+      Wie er sein Volk so zärt -- lich liebt,
+      den Schwa -- chen Kraft und Stär -- ke gibt!
+      Kommt, hei -- ligt sei -- nen Na -- men!
+      Sein Au -- ge hat uns stets be -- wacht,
+      ihm sei An -- be -- tung, Ehr und Macht.
+      Ge -- lobt sei Gott! Ja, A -- men.

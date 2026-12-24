@@ -1,0 +1,110 @@
+version: 0.1
+title: "Weicht, ihr Berge, fallt, ihr Hügel"
+default_language: de
+tags:
+  author: "Benjamin Schmolck (1723), Philipp Friedrich Hiller (1767)"
+  composer: "Joachim Neander (1680), Darmstadt (1698)"
+  melody: "Tut mir auf die schöne Pforte"
+  reference.de-gl: "385"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 206 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes2 | s4 es4 d4:m c4:m | bes4 f4
+      bes2 | s2 f2 | bes2
+      bes2 | s4 es4 d4:m c4:m | bes4 f4
+      bes2 | s2 f2 | bes2
+      bes2 | c4:m f4 g2:m | f2
+      c2:m | f4 bes4 c4:m f4 | bes2
+  - type: voice
+    number: 1
+    content: |
+      bes4. c8 | d4 bes d es | f f
+      bes a8( g) | f4 d' c c | bes2
+      bes,4. c8 | d4 bes d es | f f
+      bes a8( g) | f4 d' c c | bes2
+      d4. d8 | c4 c bes4. bes8 | a2
+      g4. g8 | f4 bes c a | bes2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Weicht, ihr Ber -- ge, fallt ihr Hü -- gel,
+      brecht, ihr Fel -- sen, al -- le ein!
+      Got -- tes Gna -- de hat das Sie -- gel,
+      sie will un -- ver -- än -- dert sein.
+      Lass die Welt zu Trüm -- mern gehn,
+      Got -- tes Gna -- de bleibt be -- stehn.
+  - type: lyrics
+    number: 2
+    content: |
+      Gott hat mir ein Wort ver -- spro -- chen,
+      Gott hat ei -- nen Bund ge -- macht;
+      er wird nim -- mer -- mehr ge -- bro -- chen,
+      bis er al -- les hat voll -- bracht.
+      Er, die Wahr -- heit, trü -- get nicht,
+      was er sa -- get, das ge -- schicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Sei -- ne Gna -- de soll nicht wei -- chen,
+      wenn gleich al -- les bricht und fällt,
+      son -- dern ih -- ren Zweck er -- rei -- chen,
+      bis sie mich zu -- frie -- den -- stellt.
+      Gott ist fromm und gut und treu,
+      ob die Welt voll Heu -- che -- lei.
+  - type: lyrics
+    number: 4
+    content: |
+      Will die Welt den Frie -- den bre -- chen,
+      hat sie lau -- ter Krieg im Sinn,
+      Gott hält im -- mer sein Ver -- spre -- chen,
+      so fällt al -- ler Zwei -- fel hin,
+      als wär er nicht im -- mer -- dar,
+      was er ist und was er war.
+  - type: lyrics
+    number: 5
+    content: |
+      Lass sein Ant -- litz sich ver -- stel -- len,
+      ist sein Herz doch treu ge -- sinnt
+      und be -- zeugt in al -- len Fäl -- len,
+      dass ich sein ge -- lieb -- tes Kind,
+      dem Er bei -- de Hän -- de reicht,
+      wenn auch Grund und Bo -- den weicht.
+  - type: lyrics
+    number: 6
+    content: |
+      Er will Frie -- de mit mir hal -- ten,
+      wenn die Welt gleich Lär -- men macht.
+      Ih -- re Lie -- be mag er -- kal -- ten,
+      ich bin bei Ihm wert ge -- acht’t;
+      und wenn Höll und Ab -- grund brüllt,
+      bleibt Er mir doch Sonn und Schild.
+  - type: lyrics
+    number: 7
+    content: |
+      Er, der Herr, ist mein Er -- bar -- mer,
+      so hat Er sich selbst ge -- nennt;
+      das ist Trost, so werd ich Ar -- mer
+      nim -- mer -- mehr von Ihm ge -- trennt.
+      Sein Er -- bar -- men lässt nicht zu,
+      dass Er mir was Lei -- des tu.
+  - type: lyrics
+    number: 8
+    content: |
+      Nun es bleibt mein ganz Ver -- trau -- en
+      auf Ihn an -- ker -- fest ge -- richt’t;
+      auf Ihn will ich Fel -- sen bau -- en,
+      denn ich weiß, dass es ge -- schicht.
+      Erd und Him -- mel kann ver -- gehn,
+      sein Bund blei -- bet fes -- te stehn.

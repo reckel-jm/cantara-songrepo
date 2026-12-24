@@ -1,0 +1,62 @@
+version: 0.1
+title: "Wenn Christus, der Herr, zum Menschen sich neigt"
+default_language: de
+tags:
+  author: "Nikolaus Kaiser (1780)"
+  composer: "William Croft (1708)"
+  melody: "Hanover"
+  reference.de-gl: "315"
+  copyright: "Public Domain"
+  source: "freehymns, Hanover (Public Domain)"
+score:
+  key: as major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 | s2 es4 | as2 es4 | f4:m bes4:m es4 | as2
+      es4 | as4 es4 f4:m | es2 as4 | es4 as4 bes4:7 | es2
+      c4 | f4:m bes4:m c4 | f2:m es4:7 | as4 es4 bes4:7 | es2
+      c4:m | des4 es4:7 f4:m | es2 as4 | des4 bes4:m es4:7 | as2
+  - type: voice
+    number: 1
+    content: |
+      es4 | as as bes | c2 es4 | as, bes g | as2
+      bes4 | c bes as | g2 as4 | bes as8( g) f4 | es2
+      g4 | as bes c | as f des' | c bes as | es'2
+      es,4 | f g as | bes es, c' | f, bes g | as2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wenn Chris -- tus, der Herr, zum Men -- schen sich neigt,
+      wenn Er sich als Schild dem Schutz -- lo -- sen zeigt,
+      mag schwin -- den das Le -- ben, mag na -- hen der Tod:
+      Wir kön -- nen nicht sin -- ken; denn Hel -- fer ist Gott.
+  - type: lyrics
+    number: 2
+    content: |
+      Nicht Men -- schen ver -- traut den las -- ten -- den Schmerz,
+      zum Him -- mel em -- por er -- he -- bet das Herz!
+      Dort woh -- net die Weis -- heit, die Gü -- te, die Huld;
+      dort thro -- net die Gna -- de für un -- se -- re Schuld.
+  - type: lyrics
+    number: 3
+    content: |
+      Wir be -- ten zu Dir, o Je -- sus, Du Freund!
+      Be -- wahr uns vor Schuld, schütz uns vor dem Feind!
+      Du hast uns be -- wie -- sen die gött -- li -- che Huld,
+      Du hast uns mit Blu -- te ge -- til -- get die Schuld.
+  - type: lyrics
+    number: 4
+    content: |
+      Drum na -- het dem Thron des Hei -- lands der Welt
+      mit Frei -- mü -- tig -- keit! Er stärkt und er -- hält.
+      Er ging einst auf Er -- den in Men -- schen -- ge -- stalt,
+      bracht Frie -- den und stürz -- te des To -- des Ge -- walt.

@@ -1,0 +1,61 @@
+version: 0.1
+title: "Herr Jesu Christ, dich zu uns wend"
+default_language: de
+tags:
+  author: "Wilhelm II Herzog zu Sachsen-Weimar (1648), Gotha (1651)"
+  composer: "vor 1643"
+  reference.de-eg: "155"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 093 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | s2 c4 f2 c4 | f4 d4:m c2
+      bes2 | c2 d4:m g2:m f4 | bes4 c4 f2
+      c2 | f2 d4:m g2 c4 | f4 g4 c2
+      d2 | g2:m f4 c2 d4:m | bes4 c4 f2
+  - type: voice
+    number: 1
+    content: |
+      f2 | a c4 a2 g4 | a b c2
+      d | c a4 g2 f4 | f e f2
+      g | a a4 g2 c4 | c b c2
+      a | bes a4 g2 f4 | f e f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr Je -- sus Christ, dich zu uns wend,
+      dein Heil -- gen Geist du zu uns send,
+      mit Hilf und Gnad er uns re -- gier
+      und uns den Weg zur Wahr -- heit führ.
+  - type: lyrics
+    number: 2
+    content: |
+      Tu auf den Mund zum Lo -- be dein,
+      be -- reit das Herz zur An -- dacht fein,
+      den Glau -- ben mehr, stärk den Ver -- stand,
+      dass uns dein Nam werd wohl -- be -- kannt!
+  - type: lyrics
+    number: 3
+    content: |
+      Bis wir sin -- gen mit Got -- tes Heer:
+      Hei -- lig, hei -- lig ist Gott der Herr!
+      Und schau -- en dich von An -- ge -- sicht
+      in ew’ -- ger Freud und sel -- g’em Licht.
+  - type: lyrics
+    number: 4
+    content: |
+      Ehr sei dem Va -- ter und dem Sohn,
+      dem Heil -- gen Geist in ei -- nem Thron;
+      der Hei -- li -- gen Drei -- ei -- nig -- keit
+      sei Lob und Preis in E -- wig -- keit.

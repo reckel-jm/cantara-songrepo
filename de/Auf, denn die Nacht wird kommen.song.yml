@@ -1,0 +1,74 @@
+version: 0.1
+title: "Auf, denn die Nacht wird kommen"
+default_language: de
+tags:
+  author: "Theodor Kübler (1875)"
+  composer: "Lowell Mason (1864)"
+  melody: "Work Song"
+  reference.de-gl: "172"
+  copyright: "Public Domain"
+  source: "freehymns, Work Song (Public Domain)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f1 | bes2 f2 |
+      f2 d4:m c4 | f1 |
+      f1 | bes2 f2 |
+      f4 bes4 f4 c4:7 | f1 |
+      c2 c4:7 f4 | c2:7 c2
+      f2. d4:m | c1 |
+      f1 | bes2 f2 |
+      f4 bes4 f4 c4:7 | f1
+  - type: voice
+    number: 1
+    content: |
+      c'4 a8. bes16 c4 c | d2 c |
+      f,4 f8. f16 f4 g | a1 |
+      c4 a8. bes16 c4 c | d2 c |
+      f,4 g8( g) a4 g | f1 |
+      g4 g8. g16 g4 a | bes4.( a8) g2
+      a4 a8. a16 a4 b | c1 |
+      c4 a8. bes16 c4 c | d2 c |
+      f,4 g8( g) a4 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Auf, denn die Nacht wird kom -- men,
+      auf mit dem jun -- gen Tag!
+      Wir -- ket am frü -- hen Mor -- gen,
+      eh’s zu spät sein mag!
+      Wir -- ket im Licht der Son -- nen,
+      fan -- get bei -- zei -- ten an!
+      Auf, denn die Nacht wird kom -- men,
+      da man nicht mehr kann.
+  - type: lyrics
+    number: 2
+    content: |
+      Auf, denn die Nacht wird kom -- men,
+      auf, wenn es Mit -- tag ist!
+      Wei -- het die bes -- ten Kräf -- te
+      dem Herrn Je -- sus Christ!
+      Wir -- ket mit Ernst, ihr From -- men,
+      gebt al -- les and -- re dran!
+      Auf, denn die Nacht wird kom -- men,
+      da man nicht mehr kann.
+  - type: lyrics
+    number: 3
+    content: |
+      Auf, denn die Nacht wird kom -- men,
+      auf, wenn die Son -- ne weicht!
+      Auf, wenn der A -- bend mah -- net,
+      wenn der Tag entf -- leucht!
+      Auf, bis zum letz -- ten Zu -- ge,
+      wen -- det nur Fleiß da -- ran!
+      Auf, denn die Nacht wird kom -- men,
+      da man nicht mehr kann.

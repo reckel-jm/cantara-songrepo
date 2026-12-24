@@ -1,0 +1,45 @@
+version: 0.1
+title: "Komm, Heiliger Geist, erfüll die Herzen deiner Gläubigen"
+default_language: de
+tags:
+  author: "Nördlingen (1522)"
+  composer: "Erfurt (1525)"
+  reference.de-eg: "156"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 136 (CC BY 4.0)"
+score:
+  key: g mixolydian
+  time: 7/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4:m a4:m c4 d4:m g2 |
+      c4 e4:m c4 f4 g4 d4:m a4:m d4:m e4:m f4 |
+      d4:m c4 f4 a4:m f4 g4 a4:m e4:m d4:m a4:m d4:m e4:m a4:m d4:m g4 c2 g2 |
+      d4:m g4 f4 a4:m d4:m a4:m e4:m f4 c4 d4:m e4:m a4:m e4:m f2 |
+      d4:m g4 f4 a4:m d4:m c4 g4 a4:m f4 a4:m e4:m d2:m c2 g2 |
+      c4 f4 c4 d4:m a4:m d2:m | a4:m f4 c2 g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 f( a) g f g2 |
+      g4 g g a g a c a g f |
+      f g a c c( b) a g a c a g a f g g2 g |
+      f4 g a c d c b a c a g a g f2 |
+      f4 g a c d c b a c a g a f g2 g |
+      g4 a( g) f( e) d2 | a'4 a g2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Komm, Hei -- li -- ger Geist,
+      er -- füll die Her -- zen dei -- ner Gläu -- bi -- gen
+      und ent -- zünd in ih -- nen das Feu -- er dei -- ner gött -- li -- chen Lie -- be,
+      der du in Man -- nig -- fal -- tig -- keit der Zun -- gen die Völ -- ker
+      der gan -- zen Welt ver -- sam -- melt hast in Ei -- nig -- keit des Glau -- bens.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.

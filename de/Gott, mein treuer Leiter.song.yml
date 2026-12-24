@@ -1,0 +1,79 @@
+version: 0.1
+title: "Gott, mein treuer Leiter"
+default_language: de
+tags:
+  author: "Julius Anton von Poseck"
+  composer: "Johann Crüger, Gotha (1715)"
+  melody: "Jesu, meine Freude"
+  reference.de-gl: "70"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 128 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2:m bes4 c4:m | g2 c2:m |
+      c2:m f4 d4:m | c2:m g2 |
+      c2:m g4:m g4 | c1:m |
+      c2:m bes4 c4:m | g2 c2:m |
+      c2:m f4 d4:m | c2:m g2 |
+      c2:m g4:m g4 | c1:m |
+      es4 c4:m as4 es4 | bes2 es2 |
+      c4:m es4 f4 bes4 c4:m g4:m | d2 g2 |
+      c2:m f4 c4:m | g2 c2:m
+  - type: voice
+    number: 1
+    content: |
+      g'4. g8 f4 es | d2 c |
+      g'4 g a b | c2 b |
+      c4 es d d | c1 |
+      g4. g8 f4 es | d2 c |
+      g'4 g a b | c2 b |
+      c4 es d d | c1 |
+      g4 g as g | f4. f8 es2 |
+      g4 g a bes c bes | a2 g |
+      es4 es f es | d2 c \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott, mein treu -- er Lei -- ter,
+      Dei -- ne Macht reicht wei -- ter
+      als die Macht der Welt.
+      Du willst selbst mich schüt -- zen,
+      darf auf Dich mich stüt -- zen,
+      o Du star -- ker Held.
+      Steh mir bei, er -- halt mich treu,
+      lass mich trau -- en Dei -- nem Wal -- ten,
+      fest an Dir mich hal -- ten.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich bin auf der Rei -- se
+      schein -- bar ei -- ne Wai -- se,
+      müd’ und un -- ter -- drückt.
+      Doch in al -- len Stun -- den
+      wird in Dir ge -- fun -- den
+      Ruh’, die mich er -- quickt.
+      Un -- ge -- kannt, in frem -- dem Land
+      ge -- he ich auf al -- len We -- gen,
+      Herr, in Dei -- nem Se -- gen.
+  - type: lyrics
+    number: 3
+    content: |
+      Seh’ ich al -- les schei -- den,
+      geht’s durch Kampf und Lei -- den,
+      Du er -- qui -- ckest mich.
+      Ich will dank -- bar wer -- den,
+      hab’ ge -- nug auf Er -- den,
+      ha -- be ich nur Dich.
+      Ru -- hig, still in Dei -- nen Will’
+      al -- le -- zeit mich zu er -- ge -- ben,
+      blei -- be hier mein Le -- ben.

@@ -1,0 +1,124 @@
+version: 0.1
+title: "Nun lob, mein Seel, den Herren"
+default_language: de
+tags:
+  author: "Johann Gramann (1530), Königsberg (1548)"
+  composer: "Hans Kugelmann (1530)"
+  reference.de-eg: "289"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 170 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | e2:m b4:m c2 d4 | g2 d4 g2
+      g4 | e2:m b4:m g2 d4 | e2:m d4 g2
+      g4 | e2:m b4:m c2 d4 | g2 d4 g2
+      g4 | e2:m b4:m g2 d4 | e2:m d4 g2
+      g4 | c2 g4 d2 b4 | e2:m b4 e2:m
+      e4:m | a2 d4 g4 a2 | d1 s4
+      b4:m | e2:m g4 d2 a4:m | b2. c2
+      g4 | a2.:m e2:m e4 | a1:m s4
+      d4 | g2 e4:m a2:m f4 | d2.:m c2
+      g4 | a2 b4:m g4 a2 | d1 s4
+      b4:m | e2:m b4:m c2 d4 | a2. d2
+      g4 | c2 b4:m e4:m g4 d4 | g1 s4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g2 fis4 e2 d4 | g2( a4) b2
+      b4 | b2 b4 b2 a4 | g2 fis4 g2
+      g4 | g2 fis4 e2 d4 | g2( a4) b2
+      b4 | b2 b4 b2 a4 | g2 fis4 g2
+      g4 | g2 b4 a2 b4 | g2( fis4) e2
+      e4 | a2 fis4 g e2 | d2.~ d4 r4
+      d | g2 g4 a2 a4 | b2. g2
+      g4 | c2 c4 b2 b4 | a2.~ a4 r4
+      a | b2 b4 c2 c4 | d2. g,2
+      b4 | a2 fis4 g e2 | d2.~ d4 r4
+      d | g2 fis4 e2 d4 | a'2. a2
+      b4 | c2 b4 g( b) a | g2.~ g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun lob, mein Seel, den Her -- ren,
+      was in mir ist, den Na -- men sein.
+      Sein Wohl -- tat tut er meh -- ren,
+      ver -- giss es nicht, o Her -- ze mein.
+      Hat dir dein Sünd ver -- ge -- ben
+      und heilt dein Schwach -- heit groß,
+      er rett’ dein ar -- mes Le -- ben,
+      nimmt dich in sei -- nen Schoß,
+      mit rei -- chem Trost be -- schüt -- tet,
+      ver -- jüngt, dem Ad -- ler gleich;
+      der Herr schafft Recht, be -- hü -- tet,
+      die leidn in sei -- nem Reich.
+  - type: lyrics
+    number: 2
+    content: |
+      Er hat uns wis -- sen las -- sen
+      sein herr -- lich Recht und sein Ge -- richt,
+      da -- zu sein Güt ohn Ma -- ßen,
+      es man -- gelt an Er -- bar -- mung nicht;
+      sein’ Zorn lässt er wohl fah -- ren,
+      straft nicht nach uns -- rer Schuld,
+      die Gnad tut er nicht spa -- ren,
+      den Schwa -- chen ist er hold;
+      sein Güt ist hoch er -- ha -- ben
+      ob den’, die fürch -- ten ihn;
+      so fern der Ost vom A -- bend,
+      ist uns -- re Sünd da -- hin.
+  - type: lyrics
+    number: 3
+    content: |
+      Wie sich ein Mann er -- bar -- met
+      ob sei -- ner jun -- gen Kind -- lein klein,
+      so tut der Herr uns Ar -- men,
+      wenn wir ihn kind -- lich fürch -- ten rein.
+      Er kennt das arm Ge -- mäch -- te
+      und weiß, wir sind nur Staub,
+      ein bald ver -- welkt Ge -- schlech -- te,
+      ein Blum und fal -- lend Laub:
+      Der Wind nur drü -- ber -- we -- het,
+      so ist es nim -- mer da,
+      al -- so der Mensch ver -- ge -- het,
+      sein End, das ist ihm nah.
+  - type: lyrics
+    number: 4
+    content: |
+      Die Got -- tes -- gnad al -- lei -- ne
+      steht fest und bleibt in E -- wig -- keit
+      bei sei -- ner lie -- ben G’mei -- ne,
+      die steht in sei -- ner Furcht be -- reit,
+      die sei -- nen Bund be -- hal -- ten.
+      Er herrscht im Him -- mel -- reich.
+      Ihr star -- ken En -- gel, wal -- tet
+      seins Lobs und dient zu -- gleich
+      dem gro -- ßen Herrn zu Eh -- ren
+      und treibt sein hei -- ligs Wort!
+      Mein Seel soll auch ver -- meh -- ren
+      sein Lob an al -- lem Ort.
+  - type: lyrics
+    number: 5
+    content: |
+      Sei Lob und Preis mit Eh -- ren
+      Gott Va -- ter, Sohn und Heil -- gem Geist!
+      Der wol -- le in uns meh -- ren,
+      was er aus Gna -- den uns ver -- heißt,
+      dass wir ihm fest ver -- trau -- en,
+      uns grün -- den ganz auf ihn,
+      von Her -- zen auf ihn bau -- en,
+      dass un -- ser Mut und Sinn
+      ihm al -- le -- zeit an -- han -- gen.
+      Drauf sin -- gen wir zur Stund:
+      A -- men, wir werden’s er -- lan -- gen,
+      glaubn wir von Her -- zens -- grund.

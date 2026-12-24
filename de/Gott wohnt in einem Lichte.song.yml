@@ -1,0 +1,69 @@
+version: 0.1
+title: "Gott wohnt in einem Lichte"
+default_language: de
+tags:
+  author: "Jochen Klepper (1938)"
+  composer: "Bartholomäus Gesius (1603), Georg Philipp Telemann (1730)"
+  melody: "Befiehl du deine Wege"
+  reference.de-eg: "379"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 017 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4:m | s4 a4 d4:m g4 | a2 d4:m c4 | g4 a4:m d4:m e4 | a2.:m
+      d4:m | s4 a4 d4:m g4 | a2 d4:m c4 | g4 a4:m d4:m e4 | a2.:m
+      a4:m | g4 c4 d4:m g4 | c2 f2 | c4 d4:m f4 c4 | f2.
+      f4 | d4:m c4 f4 c4 | d2:m a4 d4:m | g4 a4 d4:m a4 | d2.:m
+  - type: voice
+    number: 1
+    content: |
+      d4 | f e f g | a2 a4 c | b a a gis | a2 r4
+      d, | f e f g | a2 a4 c | b a a gis | a2 r4
+      a | b c d b | c2 a4 a | g f f e | f2 r4
+      a | f g a g | f2 e4 f | g a f e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott wohnt in ei -- nem Lich -- te, dem kei -- ner na -- hen kann.
+      Von sei -- nem An -- ge -- sich -- te trennt uns der Sün -- de Bann.
+      Uns -- terb -- lich und ge -- wal -- tig ist un -- ser Gott al -- lein,
+      will Kö -- nig tau -- send -- fäl -- tig, Herr al -- ler Her -- ren sein.
+  - type: lyrics
+    number: 2
+    content: |
+      Und doch bleibt er nicht fer -- ne, ist je -- dem von uns nah.
+      Ob er gleich Mond und Ster -- ne und Son -- nen wer -- den sah,
+      mag er dich doch nicht mis -- sen in der Ge -- schöp -- fe Schar,
+      will stünd -- lich von dir wis -- sen und zählt dir Tag und Jahr.
+  - type: lyrics
+    number: 3
+    content: |
+      Auch dei -- nes Haup -- tes Haa -- re sind wohl von ihm ge -- zählt.
+      Er bleibt der Wun -- der -- ba -- re, dem kein Ge -- rings -- tes fehlt.
+      Den kei -- ne Mee -- re fas -- sen und kei -- ner Ber -- ge Grat,
+      hat selbst sein Reich ver -- las -- sen, ist dir als Mensch ge -- naht.
+  - type: lyrics
+    number: 4
+    content: |
+      Er macht die Völ -- ker ban -- gen vor Welt- und End -- ge -- richt
+      und trägt nach dir Ver -- lan -- gen, lässt auch den Ärms -- ten nicht.
+      Aus sei -- nem Glanz und Lich -- te tritt er in dei -- ne Nacht:
+      Und al -- les wird zu -- nich -- te, was dir so ban -- ge macht.
+  - type: lyrics
+    number: 5
+    content: |
+      Nun darfst du in ihm le -- ben und bist nie mehr al -- lein,
+      darfst in ihm at -- men, we -- ben und im -- mer bei ihm sein.
+      Den kei -- ner je ge -- se -- hen noch künf -- tig se -- hen kann,
+      will dir zur Sei -- te ge -- hen und führt dich him -- mel -- an.

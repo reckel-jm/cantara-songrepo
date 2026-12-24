@@ -1,0 +1,110 @@
+version: 0.1
+title: "In Gottes Namen fang ich an"
+default_language: de
+tags:
+  author: "Salomon Liscow (1674)"
+  composer: "Mainz (1390), Nürnberg (1523), Wittenberg (1535), Guillaume Franc (1543), Loys Bourgeois (1551), Johann Crüger (1653)"
+  melody: "Sei Lob und Ehr dem höchsten Gut"
+  reference.de-eg: "494"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 198 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m | c4:m d4 g2:m c2:m | es4 g4:m d2.
+      d4 | g2:m es2 c4:m g4:m | d2 g2:m
+      g2:m | c4:m d4 g2:m c2:m | es4 g4:m d2.
+      d4 | g2:m es2 c4:m g4:m | d2 g2:m
+      d2 | g4:m a4:m d2 g4:m es4:7 | d2
+      d2 | es4 g4:m d4 es4 | c2:m a2:m | g2:m
+      g2:m | c4:m es4 a4:m es4 | d2 g2:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 | es4 d g2 c | bes4 bes a2 r4
+      d | bes2 g c4 bes | a2 g
+      g | es4 d g2 c | bes4 bes a2 r4
+      d | bes2 g c4 bes | a2 g
+      a | bes4 c a a bes cis | d2
+      d, | g4 g fis es | g2 a | bes
+      d | c4 bes a g | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      In Got -- tes Na -- men fang ich an,
+      was mir zu tun ge -- büh -- ret;
+      mit Gott wird al -- les wohl -- ge -- tan
+      und glück -- lich aus -- ge -- füh -- ret.
+      Was man in Got -- tes Na -- men tut,
+      ist al -- lent -- hal -- ben recht und gut
+      und kann uns auch ge -- dei -- hen.
+  - type: lyrics
+    number: 2
+    content: |
+      Gott ist’s, der das Ver -- mö -- gen schafft,
+      was Gu -- tes zu voll -- brin -- gen;
+      er gibt uns Se -- gen, Mut und Kraft
+      und lässt das Werk ge -- lin -- gen;
+      ist er mit uns und sein Ge -- deihn,
+      so muss der Zug ge -- seg -- net sein,
+      dass wir die Fül -- le ha -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Wer erst nach Got -- tes Rei -- che tracht’
+      und bleibt auf sei -- nen We -- gen,
+      der wird von ihm gar reich ge -- macht
+      durch sei -- nen mil -- den Se -- gen.
+      Da wird der From -- me froh und satt,
+      dass er von sei -- ner Ar -- beit hat
+      auch Ar -- men Brot zu ge -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Gott ist der From -- men Schild und Lohn,
+      er krö -- net sie mit Gna -- den;
+      der bö -- sen Welt ihr Neid und Hohn
+      kann ih -- nen gar nicht scha -- den.
+      Gott de -- cket sie mit sei -- ner Hand,
+      er seg -- net ih -- re Stadt und Land
+      und fül -- let sie mit Freu -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Drum komm, Herr Je -- su, stär -- ke mich,
+      hilf mir in mei -- nen Wer -- ken,
+      lass du mit dei -- ner Gna -- de dich
+      bei mei -- ner Ar -- beit mer -- ken;
+      gib dein Ge -- dei -- hen selbst da -- zu,
+      dass ich in al -- lem, was ich tu,
+      er -- er -- be dei -- nen Se -- gen.
+  - type: lyrics
+    number: 6
+    content: |
+      Re -- gie -- re mich durch dei -- nen Geist,
+      den Mü -- ßig -- gang zu mei -- den,
+      dass das, was du mich schaf -- fen heißt,
+      ge -- scheh mit lau -- ter Freu -- den;
+      auch dass ich dir mit al -- ler Treu
+      auf dein Ge -- bot ge -- hor -- sam sei
+      und mei -- nen Nächs -- ten lie -- be.
+  - type: lyrics
+    number: 7
+    content: |
+      Nun, Je -- su, komm und bleib bei mir.
+      Die Wer -- ke mei -- ner Hän -- de
+      be -- fehl ich, liebs -- ter Hei -- land, dir;
+      hilf, dass ich sie voll -- en -- de
+      zu dei -- nes Na -- mens Herr -- lich -- keit,
+      und gib, dass ich zur A -- bend -- zeit
+      er -- wünsch -- ten Lohn emp -- fan -- ge.

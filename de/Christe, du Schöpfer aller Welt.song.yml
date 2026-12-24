@@ -1,0 +1,74 @@
+version: 0.1
+title: "Christe, du Schöpfer aller Welt"
+default_language: de
+tags:
+  author: "Theodor Kliefoth (1875)"
+  composer: "Altkirchlich Bei Seth Calvisius (1594)"
+  reference.de-eg: "92"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 023 (CC BY 4.0)"
+score:
+  key: g dorian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2.:m d4:m | g4:m a4:m d4:m g4:m | a2.:m
+      f4 c4 f4 | e4:m c4 a4:m d4 | g2.
+      d4:m a4:m d4:m | c2 g4:m c4 | d2.:m
+      f4 d4:m g4:m | c4 g4:m d4:m d4 | g1:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 f | g e d d | c2 r4
+      c e f | g g a a | g2 r4
+      a c d | c g bes g | f2 r4
+      f a bes | c bes a a | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Chri -- ste, du Schöp -- fer al -- ler Welt,
+      du Kö -- nig, der die Gläub’ -- gen hält,
+      weil un -- ser Bit -- ten dir ge -- fällt,
+      nimm un -- ser Lob -- lied an, o Held.
+  - type: lyrics
+    number: 2
+    content: |
+      Kein Maß hat dei -- ne Gnad ge -- kannt,
+      hat in Ge -- duld mit star -- ker Hand
+      durch Leid am Kreuz ge -- löst das Band,
+      das A -- dams Sün -- de um uns wand.
+  - type: lyrics
+    number: 3
+    content: |
+      Vor dem die Ster -- ne nei -- gen sich,
+      du kamst ins Fleisch de -- mü -- tig -- lich,
+      da -- rin zu lei -- den wil -- lig -- lich;
+      in To -- des -- schmerz dein Leib erb -- lich.
+  - type: lyrics
+    number: 4
+    content: |
+      Die Hand ge -- bun -- den aus -- ge -- streckt,
+      zu lö -- sen, was in Ban -- den steckt,
+      hast du mit Gnad den Zorn be -- deckt,
+      den Men -- schen -- schuld in Gott er -- weckt.
+  - type: lyrics
+    number: 5
+    content: |
+      Du hangst am Kreu -- ze ster -- bend hier
+      und doch er -- bebt die Erd vor dir,
+      der Geist der Kraft geht aus von dir,
+      die stol -- ze Welt erb -- lasst vor dir.
+  - type: lyrics
+    number: 6
+    content: |
+      Jetzt um dein Sie -- ge -- ran -- ge -- sicht
+      des ew -- gen Va -- ters Glanz sich flicht,
+      jetzt mit des Geis -- tes Kraft und Licht,
+      o Kö -- nig du, ver -- lass uns nicht.

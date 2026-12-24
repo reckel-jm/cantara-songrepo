@@ -1,0 +1,108 @@
+version: 0.1
+title: "Ach Gott, vom Himmel sieh darein"
+default_language: de
+tags:
+  author: "Martin Luther (1524)"
+  composer: "Martin Luther (1524)"
+  reference.de-eg: "273"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 002 (CC BY 4.0)"
+score:
+  key: d minor
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 g4:m a4:m | g2:m d4 g4:m | d2.
+      d4 | g4:m d4:m c2 | g4:m d4 g2:m |
+      d2 g4:m a4:m | g2:m d4 g4:m | d2.
+      d4 | g4:m d4:m c2 | g4:m d4 g4.:m
+      s8 | f2 c4 d4:m | bes4 g4:m f4.
+      s8 | c4 bes4 f4 g4:m | c4 d4 g4.:m
+      s8 | d4 g4:m f4 bes4 | c4 g4:m d2
+  - type: voice
+    number: 1
+    content: |
+      a'2 bes4 a | g d' d bes | a2 r4
+      a | bes a g c | bes( a) g2 |
+      a bes4 a | g d' d bes | a2 r4
+      a | bes a g c | bes( a) g r8
+      g | a4 f e d | f g a r8
+      f | g4 bes a bes | g fis g r8
+      g | d'4 bes c d | c( bes) a2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ach Gott, vom Him -- mel sieh dar -- ein
+      und lass dich des er -- bar -- men,
+      wie we -- nig sind der Heil -- gen dein,
+      ver -- las -- sen sind wir Ar -- men.
+      Dein Wort man lässt nicht ha -- ben wahr,
+      der Glaub ist auch ver -- lo -- schen gar
+      bei al -- len Men -- schen -- kin -- dern.
+  - type: lyrics
+    number: 2
+    content: |
+      Sie leh -- ren ei -- tel fal -- sche List,
+      was ei -- gen Witz er -- fin -- det;
+      ihr Herz nicht ei -- nes Sin -- nes ist
+      in Got -- tes Wort ge -- grün -- det;
+      der wäh -- let dies, der and -- re das,
+      sie tren -- nen uns ohn al -- le Maß
+      und glei -- ßen schön von au -- ßen.
+  - type: lyrics
+    number: 3
+    content: |
+      Gott wol -- le weh -- ren al -- len gar,
+      die fal -- schen Schein uns leh -- ren,
+      da -- zu ihr Zung stolz of -- fen -- bar
+      spricht: "Trotz! Wer will’s uns weh -- ren?
+      Wir ha -- ben Recht und Macht al -- lein,
+      was wir set -- zen, gilt all -- ge -- mein;
+      wer ist, der uns sollt meis -- tern?"
+  - type: lyrics
+    number: 4
+    content: |
+      Da -- rum spricht Gott: "Ich muss auf sein,
+      die Ar -- men sind ver -- stö -- ret;
+      ihr Seuf -- zen dringt zu mir he -- rein,
+      ich hab ihr Klag er -- hö -- ret.
+      Mein heils -- am Wort soll auf den Plan,
+      ge -- trost und frisch sie grei -- fen an
+      und sein die Kraft der Ar -- men."
+  - type: lyrics
+    number: 5
+    content: |
+      Das Sil -- ber, durchs Feu’r sie -- ben -- mal
+      be -- währt, wird lau -- ter fun -- den;
+      von Gotts Wort man er -- war -- ten soll
+      des -- glei -- chen al -- le Stun -- den.
+      Es will durchs Kreuz be -- wäh -- ret sein,
+      da wird sein Kraft er -- kannt und Schein
+      und leucht stark in die Lan -- de.
+  - type: lyrics
+    number: 6
+    content: |
+      Das wollst du, Gott, be -- wah -- ren rein
+      vor die -- sem ar -- gen Gschlech -- te,
+      und lass uns dir be -- foh -- len sein,
+      dass sich’s in uns nicht flech -- te.
+      Der gott -- los Hauf sich um -- her findt,
+      wo die -- se lo -- sen Leu -- te sind
+      in dei -- nem Volk er -- ha -- ben.
+  - type: lyrics
+    number: 7
+    content: |
+      Ehr sei Gott Va -- ter und dem Sohn
+      und auch dem Heil -- gen Geis -- te,
+      wie es im An -- fang war und nun,
+      der uns sein Hil -- fe leis -- te,
+      dass wir sein Wort be -- hal -- ten rein,
+      im rech -- ten Glaubn be -- stän -- dig sein
+      bis an das En -- de. A -- men.

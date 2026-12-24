@@ -1,0 +1,108 @@
+version: 0.1
+title: "Kommt her, ihr seid geladen"
+default_language: de
+tags:
+  author: "Ernst Moritz Arndt (1819)"
+  composer: "Johann Crüger (1653)"
+  melody: "Zieh ein zu deinen Toren"
+  reference.de-eg: "213"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 242 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m f2 bes4 f4 | c2 f2
+      f2 | g4:m f4 c4 d4:m c2 |
+      f2 | d2:m f2 bes4 f4 | c2 f2
+      f2 | g4:m f4 c4 d4:m c2 | s4
+      c4 f4 a4:m f4 g4 | c2.
+      f4 | c4 d4:m g4:m f4 | bes2 f4
+      d4:m | g2:m c4:m g4:m | d2 g2.:m
+      c4 | g2:m f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      a'2 | f c' bes4 a | g2 f
+      a | g4 f e f g2 |
+      a | f c' bes4 a | g2 f
+      a | g4 f e f g2 | r4
+      g a c c b | c2 r4
+      c | g f g a | bes2 a4
+      a | g d' c bes | a2 g r4
+      g | bes bes a2 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Kommt her, ihr seid ge -- la -- den,
+      der Hei -- land ru -- fet euch;
+      der sü -- ße Herr der Gna -- den,
+      an Huld und Lie -- be reich,
+      der Erd und Him -- mel lenkt,
+      will Gast -- mahl mit euch hal -- ten
+      und wun -- der -- bar ge -- stal -- ten,
+      was er in Lie -- be schenkt.
+  - type: lyrics
+    number: 2
+    content: |
+      Kommt her, ver -- zag -- te Sün -- der,
+      und werft die Ängs -- te weg,
+      kommt her, ver -- söhn -- te Kin -- der,
+      hier ist der Lie -- bes -- weg.
+      Emp -- fangt die Him -- mels -- lust,
+      die heil -- ge Got -- tess -- pei -- se,
+      die auf ver -- bor -- gne Wei -- se
+      er -- qui -- cket je -- de Brust.
+  - type: lyrics
+    number: 3
+    content: |
+      Kommt her, be -- trüb -- te See -- len,
+      die Not und Jam -- mer drückt,
+      mit Gott euch zu ver -- mäh -- len,
+      der wun -- der -- bar be -- glückt.
+      Kommt, legt auf e -- wig ab
+      der Sün -- de ban -- ge Säum -- nis;
+      emp -- fan -- get das Ge -- heim -- nis,
+      das Gott vom Him -- mel gab.
+  - type: lyrics
+    number: 4
+    content: |
+      O Won -- ne kran -- ker Her -- zen,
+      die mir von o -- ben kam!
+      Ver -- wun -- den sind die Schmer -- zen,
+      ge -- trös -- tet ist der Gram.
+      Was von dem Him -- mel fließt,
+      hat lieb -- lich sich er -- gos -- sen;
+      mein Herz ist gar durch -- flos -- sen
+      vom sü -- ßen Lie -- bes -- geist.
+  - type: lyrics
+    number: 5
+    content: |
+      Drum jauch -- ze, mei -- ne See -- le,
+      hell aus der Sün -- den -- nacht!
+      Ver -- kün -- de und er -- zäh -- le
+      die tie -- fe Wun -- der -- macht,
+      die un -- er -- mess -- lich süß,
+      ein Born der Lie -- be, quil -- let
+      und je -- den Jam -- mer stil -- let,
+      der fast ver -- zwei -- feln ließ.
+  - type: lyrics
+    number: 6
+    content: |
+      Drum jauch -- ze, mei -- ne See -- le,
+      drum jauch -- ze dei -- nem Herrn!
+      Ver -- kün -- de und er -- zäh -- le
+      die Gna -- de nah und fern,
+      den Wun -- der -- born im Blut,
+      die sel’ -- ge Him -- melss -- pei -- se,
+      die auf ver -- bor -- gne Wei -- se
+      dir gibt das höchs -- te Gut.

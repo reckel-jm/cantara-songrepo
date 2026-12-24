@@ -1,0 +1,119 @@
+version: 0.1
+title: "Aus meines Herzens Grunde"
+default_language: de
+tags:
+  author: "Georg Niege (1586)"
+  composer: "David Wolder (1598)"
+  reference.de-eg: "443"
+  reference.de-gl: "404"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 014 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | e2:m d4 g2. | d2 e4:m d2
+      g4 | d2 g4 d2. | g1 s4
+      g4 | e2:m d4 g2. | d2 e4:m d2
+      g4 | d2 g4 d2. | g1 s4
+      g4 | e2:m d4 g2. | d1 s4
+      e4:m | b2:m a4:m b2:m d4 | g1 s4
+      g4 | d2 a4:m g2 e4:m | b2 e4:m d2
+      g4 | b2:m g4 d2. | g1 s4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g2 d'4 b4.( a8) g4 | fis2( g4) a2
+      b4 | d2 b4 a2 a4 | g2.~ g4 r4
+      g | g2 d'4 b4.( a8) g4 | fis2( g4) a2
+      b4 | d2 b4 a2 a4 | g2.~ g4 r4
+      b | b2 d4 d4.( c8) b4 | a2.~ a4 r4
+      g | b2 a4 d2 a4 | b2. g2
+      b4 | d2 c4 b4.( a8) g4 | fis2( g4) a2
+      b4 | d2 b4 a2 a4 | g2.~ g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Aus mei -- nes Her -- zens Grun -- de
+      sag ich dir Lob und Dank
+      in die -- ser Mor -- gen -- stun -- de,
+      da -- zu mein Le -- ben lang,
+      o Gott in dei -- nem Thron,
+      dir zu Lob, Preis und Eh -- ren
+      durch Chris -- tum, un -- sern Her -- ren,
+      dein’ ein -- ge -- bor -- nen Sohn,
+  - type: lyrics
+    number: 2
+    content: |
+      dass du mich hast aus Gna -- den
+      in der ver -- gang -- nen Nacht
+      vor G’fahr und al -- lem Scha -- den
+      be -- hü -- tet und be -- wacht.
+      Ich bitt de -- mü -- tig -- lich,
+      wollst mir mein Sünd ver -- ge -- ben,
+      wo -- mit in die -- sem Le -- ben
+      ich hab er -- zür -- net dich.
+  - type: lyrics
+    number: 3
+    content: |
+      Du wol -- lest auch be -- hü -- ten
+      mich gnä -- dig die -- sen Tag
+      vors Teu -- fels List und Wü -- ten,
+      vor Sün -- den und vor Schmach,
+      vor Feu’r und Was -- sers -- not,
+      vor Ar -- mut und vor Schan -- den,
+      vor Ket -- ten und vor Ban -- den,
+      vor bö -- sem, schnel -- lem Tod.
+  - type: lyrics
+    number: 4
+    content: |
+      Mein’ Leib und mei -- ne See -- le,
+      mein Weib, Gut, Ehr und Kind
+      in dein Händ ich be -- feh -- le,
+      da -- zu mein Haus -- ge -- sind
+      als dein Ge -- schenk und Gab,
+      mein El -- tern und Ver -- wand -- ten,
+      mein Freun -- de und Be -- kann -- ten
+      und al -- les, was ich hab.
+  - type: lyrics
+    number: 5
+    content: |
+      Dein’ En -- gel lass auch blei -- ben
+      und wei -- chen nicht von mir,
+      den Sa -- tan zu ver -- trei -- ben,
+      auf dass der bös Feind hier
+      in die -- sem Jam -- mer -- tal
+      sein Tück an mir nicht ü -- be,
+      Leib und Seel nicht be -- trü -- be
+      und mich nicht bring zu Fall.
+  - type: lyrics
+    number: 6
+    content: |
+      Gott will ich las -- sen ra -- ten,
+      denn er all Ding ver -- mag.
+      Er seg -- ne mei -- ne Ta -- ten,
+      mein Vor -- neh -- men und Sach;
+      ihm hab ich heim -- ge -- stellt
+      mein’ Leib, mein Seel, mein Le -- ben
+      und was er sonst ge -- ge -- ben,
+      er mach’s, wie’s ihm ge -- fällt.
+  - type: lyrics
+    number: 7
+    content: |
+      Da -- rauf so sprech ich A -- men
+      und zweif -- le nicht da -- ran,
+      Gott wird es alls zu -- sam -- men
+      in Gna -- den se -- hen an;
+      und streck nun aus mein Hand,
+      greif an das Werk mit Freu -- den,
+      da -- zu mich Gott be -- schei -- den
+      in meim Be -- ruf und Stand.

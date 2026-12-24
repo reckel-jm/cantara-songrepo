@@ -1,0 +1,99 @@
+version: 0.1
+title: "Gott des Himmels und der Erden"
+default_language: de
+tags:
+  author: "Heinrich Albert (1642)"
+  composer: "Heinrich Albert (1642)"
+  reference.de-eg: "445"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 063a (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 g4 d4 | e4:m b4:m c2 | g1 |
+      c4 a4:m e4:m d4 | g4 d4 g2 |
+      g4 d4 g4 d4 | e4:m b4:m c2 | g1 |
+      e4:m b4 e4:m a4:m | g4 d4:7 g2 |
+      g2 d4 g4 | c4 g4 d2 |
+      c4 a4:m g4 c4 | g4 d4:7 g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 a b d | g, fis e2 | d1 |
+      e4 fis g a | b a g2 |
+      g4 a b d | g, fis e2 | d1 |
+      e4 fis g a | b a g2 |
+      b4 b a b | c b a2 |
+      e4 fis g a | b a g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott des Him -- mels und der Er -- den,
+      Va -- ter, Sohn und Heil -- ger Geist,
+      der es Tag und Nacht lässt wer -- den,
+      Sonn und Mond uns schei -- nen heißt,
+      des -- sen star -- ke Hand die Welt
+      und was drin -- nen ist, er -- hält:
+  - type: lyrics
+    number: 2
+    content: |
+      Gott, ich dan -- ke dir von Her -- zen,
+      dass du mich in die -- ser Nacht
+      vor Ge -- fahr, Angst, Not und Schmer -- zen
+      hast be -- hü -- tet und be -- wacht,
+      dass des bö -- sen Fein -- des List
+      mein nicht mäch -- tig wor -- den ist.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass die Nacht auch mei -- ner Sün -- den
+      jetzt mit die -- ser Nacht ver -- gehn;
+      o Herr Je -- su, lass mich fin -- den
+      dei -- ne Wun -- den of -- fen stehn,
+      da al -- lei -- ne Hilf und Rat
+      ist für mei -- ne Miss -- e -- tat!
+  - type: lyrics
+    number: 4
+    content: |
+      Hilf, dass ich mit die -- sem Mor -- gen
+      geist -- lich auf -- er -- ste -- hen mag
+      und für mei -- ne See -- le sor -- gen,
+      dass, wenn nun dein gro -- ßer Tag
+      uns er -- scheint und dein Ge -- richt,
+      ich da -- vor er -- schre -- cke nicht.
+  - type: lyrics
+    number: 5
+    content: |
+      Füh -- re mich, o Herr, und lei -- te
+      mei -- nen Gang nach dei -- nem Wort;
+      sei und blei -- be du auch heu -- te
+      mein Be -- schüt -- zer und mein Hort.
+      Nir -- gends als bei dir al -- lein
+      kann ich recht be -- wah -- ret sein.
+  - type: lyrics
+    number: 6
+    content: |
+      Mei -- nen Leib und mei -- ne See -- le
+      samt den Sin -- nen und Ver -- stand,
+      gro -- ßer Gott, ich dir be -- feh -- le
+      un -- ter dei -- ne star -- ke Hand.
+      Herr, mein Schild, mein Ehr und Ruhm,
+      nimm mich auf, dein Ei -- gen -- tum.
+  - type: lyrics
+    number: 7
+    content: |
+      Dei -- nen En -- gel zu mir sen -- de,
+      der des bö -- sen Fein -- des Macht,
+      List und An -- schlag von mir wen -- de
+      und mich halt in gu -- ter Acht,
+      der auch end -- lich mich zur Ruh
+      tra -- ge nach dem Him -- mel zu!

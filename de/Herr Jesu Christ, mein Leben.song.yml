@@ -1,0 +1,83 @@
+version: 0.1
+title: "Herr Jesu Christ, mein Leben"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus, Anna Nitschmann, Ernst Gottlieb Woltersdorf"
+  composer: "15. Jahrhundert Geistlich um (1505), Bei Bartholomäus Gesius (1605)"
+  melody: "O Welt, ich muß dich lassen"
+  reference.de-gl: "77"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 193 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      d4:m | c4 f4 bes4 f4 | c2.
+      a4:m | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      a4:m | d2:m c2 | f2 g2:m | f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | f g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      f | g a bes a | g2 r4
+      a | f2 g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      c | f2 g | a bes | a g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr Je -- su Christ, mein Le -- ben,
+      du hast Dich selbst ge -- ge -- ben
+      für mich zum Op -- fer dar.
+      Dein Blut hat mich ge -- rei -- nigt,
+      ich bin mit Dir ver -- ei -- nigt,
+      mit Dir, o Herr, auf im -- mer -- dar.
+  - type: lyrics
+    number: 2
+    content: |
+      Mein Hof -- fen ist le -- ben -- dig
+      und blei -- bet hier be -- stän -- dig
+      auf Dich, o Herr, ge -- richt’t.
+      Bald wer -- de ich Dich dro -- ben
+      mit tau -- send Freu -- den lo -- ben,
+      wenn ich wird’ schaun Dein An -- ge -- sicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Auch jetzt sei Dir mein Le -- ben
+      und al -- les hin -- ge -- ge -- ben,
+      was ich hier hab’ und bin.
+      Du hast mich ganz er -- wor -- ben,
+      da Du für mich ge -- stor -- ben,
+      drum nimm mich ganz zum Op -- fer hin.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich will an nichts mehr den -- ken,
+      ich will mich auch nicht krän -- ken
+      um das, was künf -- tig ist;
+      ich will von dei -- nen Hän -- den
+      mich las -- sen drehn und wen -- den,
+      ge -- nug, dass du mein Al -- les bist.
+  - type: lyrics
+    number: 5
+    content: |
+      Für die ver -- gang -- nen Pro -- ben
+      will ich dich im -- mer lo -- ben,
+      wenn sie mir fal -- len ein;
+      sie blei -- ben mir stets wich -- tig,
+      denn du führst im -- mer rich -- tig.
+      Ach lass mich nur recht folg -- sam sein!

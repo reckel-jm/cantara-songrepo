@@ -1,0 +1,73 @@
+version: 0.1
+title: "O Gott der Liebe! Ohne Hülle"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus (1858)"
+  composer: "Johann Balthasar König (1738)"
+  melody: "O daß ich tausend Zungen hätte"
+  reference.de-gl: "32"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 177 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      g4 e4:m c4 | f4 a4:m f4 g4 | c2.
+      c4 f2 | bes4 g4:m f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      c a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      g g g | a c c b | c2 r4
+      c a f | d' bes a g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Gott der Lie -- be! o -- hne Hül -- le
+      Bist Du im Sohn ge -- of -- fen -- bart.
+      Schon un -- er -- mess -- lich ist die Fül -- le,
+      Die hier der Glaub’ in Ihm ge -- wahrt.
+      Doch völ -- lig wird das Herz er -- quickt,
+      Wenn Dei -- ne Lieb’ es ganz er -- blickt.
+  - type: lyrics
+    number: 2
+    content: |
+      Du ga -- best einst– o welch Er -- bar -- men!
+      Den eig -- nen Sohn für uns -- re Schuld.
+      Jetzt trägst Du uns auf Va -- ter -- ar -- men
+      Und lei -- test uns voll Treu’ und Huld.
+      Dein Lie -- ben un -- ver -- gleich -- lich ist,
+      Du liebst uns, weil Du Lie -- be bist.
+  - type: lyrics
+    number: 3
+    content: |
+      Und welch ein Trost in al -- len La -- gen,
+      Dass Dei -- ne Treu’ uns nie ver -- gisst!
+      Wie könn -- ten je -- mals wir ver -- za -- gen,
+      Da Du, Gott, un -- ser Va -- ter bist!
+      Ver -- gäß’ die Mut -- ter selbst ihr Kind,
+      Dein Lie -- ben nie ein En -- de find’t.
+  - type: lyrics
+    number: 4
+    content: |
+      Drum gehn wir freu -- dig uns -- re Pfa -- de
+      Und har -- ren aus in je -- dem Leid.
+      Nie wan -- ket Dei -- ne Lieb’ und Gna -- de,
+      Nie Dei -- nes Her -- zens Freund -- lich -- keit.
+      Drum Dank Dir, Va -- ter, e -- wig Dank!
+      Dich prei -- se un -- ser Lob -- ge -- sang!

@@ -1,0 +1,119 @@
+version: 0.1
+title: "Lobe den Herren, o meine Seele"
+default_language: de
+tags:
+  author: "Johann Daniel Herrnschmidt (1714)"
+  composer: "Ansbach (1664), Halle (1714)"
+  reference.de-eg: "303"
+  reference.de-gl: "153"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 146 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 e4:m | c2 e4:m d2 c4 | g2. d2.
+      d4 a4:m g4 | a2:m d4 g4 d2 | g2.
+      g4 d4 e4:m | c2 e4:m d2 c4 | g2. d2.
+      d4 a4:m g4 | a2:m d4 g4 d2 | g2.
+      d4 g4 d4 | e2:m d4 a2:m a4 | d2.
+      b4:m g4 d4 | e2.:m d2 c4 | g2. b4:m
+      e4:m g4 | d2 c4 g4 d2 | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 d g | g4. fis8 g4 a4.( b8) c4 | b2. a2 r4
+      a a b | c4.( b8) a4 b a2 | g2.
+      g4 d g | g4. fis8 g4 a4.( b8) c4 | b2. a2 r4
+      a a b | c4.( b8) a4 b a2 | g2.
+      a4 b a | g4.( a8) fis4 e2 e4 | d2.
+      d4 d d | g2 g4 a4.( b8 c4) | b2. b4
+      g g | a4.( b8) c4 b a4. g8 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lo -- be den Her -- ren, o mei -- ne See -- le!
+      Ich will ihn lo -- ben bis in’ Tod;
+      weil ich noch Stun -- den auf Er -- den zäh -- le,
+      will ich lob -- sin -- gen mei -- nem Gott.
+      Der Leib und Seel ge -- ge -- ben hat,
+      wer -- de ge -- prie -- sen früh und spat.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 2
+    content: |
+      Fürs -- ten sind Men -- schen, vom Weib ge -- bo -- ren,
+      und keh -- ren um zu ih -- rem Staub;
+      ih -- re An -- schlä -- ge sind auch ver -- lo -- ren,
+      wenn nun das Grab nimmt sei -- nen Raub.
+      Weil denn kein Mensch uns hel -- fen kann,
+      ru -- fe man Gott um Hil -- fe an.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 3
+    content: |
+      Se -- lig, ja se -- lig ist der zu nen -- nen,
+      des Hil -- fe der Gott Ja -- kobs ist,
+      wel -- cher vom Glau -- ben sich nicht lässt tren -- nen
+      und hofft ge -- trost auf Je -- sus Christ.
+      Wer die -- sen Herrn zum Bei -- stand hat,
+      fin -- det am bes -- ten Rat und Tat.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 4
+    content: |
+      Die -- ser hat Him -- mel, Meer und die Er -- den
+      und was dar -- in -- nen ist ge -- macht;
+      al -- les muss pünkt -- lich er -- fül -- let wer -- den,
+      was er uns ein -- mal zu -- ge -- dacht.
+      Er ist’s, der Herr -- scher al -- ler Welt,
+      wel -- cher uns e -- wig Treu -- e hält.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 5
+    content: |
+      Zei -- gen sich wel -- che, die Un -- recht lei -- den,
+      er ist’s, der ih -- nen Recht ver -- schafft;
+      Hung -- ri -- gen will er zur Speis be -- rei -- ten,
+      was ih -- nen dient zur Le -- bens -- kraft;
+      die hart Ge -- bund -- nen macht er frei,
+      und sei -- ne Gnad ist man -- cher -- lei.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 6
+    content: |
+      Se -- hen -- de Au -- gen gibt er den Blin -- den,
+      er -- hebt, die tief ge -- beu -- get gehn;
+      wo er kann ei -- ni -- ge From -- me fin -- den,
+      die lässt er sei -- ne Lie -- be sehn.
+      Sein Auf -- sicht ist des Frem -- den Trutz,
+      Wit -- wen und Wai -- sen hält er Schutz.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 7
+    content: |
+      A -- ber der Got -- tes -- ver -- geß -- nen Trit -- te
+      kehrt er mit star -- ker Hand zu -- rück,
+      dass sie nur ma -- chen ver -- kehr -- te Schrit -- te
+      und fal -- len selbst in ih -- ren Strick.
+      Der Herr ist Kö -- nig e -- wig -- lich;
+      Zi -- on, dein Gott sorgt stets für dich.
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.
+  - type: lyrics
+    number: 8
+    content: |
+      Rüh -- met, ihr Men -- schen, den ho -- hen Na -- men
+      des, der so gro -- ße Wun -- der tut.
+      Al -- les, was O -- dem hat, ru -- fe A -- men
+      und brin -- ge Lob mit fro -- hem Mut.
+      Ihr Kin -- der Got -- tes, lobt und preist
+      Va -- ter und Sohn und Heil -- gen Geist!
+      Hal -- le -- lu -- ja, Hal -- le -- lu -- ja.

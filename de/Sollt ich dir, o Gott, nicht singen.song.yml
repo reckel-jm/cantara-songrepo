@@ -1,0 +1,85 @@
+version: 0.1
+title: "Sollt ich dir, o Gott, nicht singen"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "Johann Schop (1641)"
+  melody: "Sollt ich meinem Gott nicht singen"
+  reference.de-gl: "93"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 200 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 6/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2:m | s2. g2 g4:m | c2.:m
+      c2:m g4:m | c2:m g4:m c4:m d2 | g1:m
+      c2:m | s2. g2 g4:m | c2.:m
+      c2:m g4:m | c2:m g4:m c4:m d2 | g2.:m
+      es2 c4:m | bes2 es4 bes2 c4:m | bes2.
+      f2. | bes2 f4:m c2:m c4 | f2.
+      c2:m g4 | c2:m es4 as2 es4 | bes2.
+      c2:m d4:m | c2:m g4 c2:m f4 | g4:m g2
+      c2:m f4 | es2 bes4 es2 c4:m | g2.
+      c2:m bes4 | es2 c4:m f2 g4 | c2.
+  - type: voice
+    number: 1
+    content: |
+      c4 c | g'2 c4 b2 bes4 | c c r4
+      es2 d4 | c2 bes4 c a2 | g r4 r4
+      c, c | g'2 c4 b2 bes4 | c c r4
+      es2 d4 | c2 bes4 c a2 | g r4
+      g2 g4 | bes2 es,4 d2 es4 | f f r4
+      f2 f4 | f2 as4 g2 g4 | f2 r4
+      g2 g4 | g2 bes4 as2 g4 | f2 r4
+      c2 d4 | es2 d4 es2 f4 | g g r4
+      es2 f4 | g2 f4 g2 a4 | b2 r4
+      c2 d4 | es2 c4 c2 b4 | c2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Sollt’ ich Dir, o Gott, nicht sin -- gen,
+      sollt’ ich Dir nicht dank -- bar sein?
+      Kann ich doch in al -- len Din -- gen
+      ei -- ner Lie -- be mich er -- freun!
+      Lie -- be ist es, nichts als Lie -- be,
+      was Dein treu -- es Herz be -- wegt,
+      Lie -- be, die mich pflegt und trägt
+      in dem Dienst, den ich hier ü -- be.
+      Un -- er -- gründ -- lich für und für
+      blei -- bet Dei -- ne Lie -- be mir.
+  - type: lyrics
+    number: 2
+    content: |
+      Für mich e -- he -- mals Ver -- lor -- nen,
+      der ich tot in Sün -- den war,
+      gabst Du Dei -- nen Ein -- ge -- bor -- nen,
+      gabst Du Je -- sum Chris -- tum dar.
+      Wer kann, was Du tust, er -- grün -- den,
+      auf der gan -- zen Er -- de wer?
+      Wer aus Dei -- ner En -- gel Heer
+      kann es, wie Du liebst, emp -- fin -- den?
+      Un -- er -- gründ -- lich für und für
+      blei -- bet Dei -- ne Lie -- be mir.
+  - type: lyrics
+    number: 3
+    content: |
+      Dei -- ne Füll’ an Lieb’ und Gna -- de
+      misst kein mensch -- lich Den -- ken aus.
+      Auf dem gan -- zen Pil -- ger -- pfa -- de
+      gehst Du seg -- nend mir vo -- raus.
+      Wol -- lest mir auch die -- ses schen -- ken:
+      Dir mein gan -- zes Herz zu weihn,
+      Dei -- ner Lie -- be mich zu freun,
+      Dei -- nes Ruh -- mes zu ge -- den -- ken,
+      bis ich Dich nach die -- ser Zeit
+      lieb’ und lob’ in E -- wig -- keit.

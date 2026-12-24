@@ -1,0 +1,92 @@
+version: 0.1
+title: "Jauchzet, ihr Himmel, frohlocket, ihr Engel in Chören"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1731)"
+  composer: "Stralsund (1665), Halle (1741)"
+  melody: "Lobe den Herren, den mächtigen König der Ehren"
+  reference.de-eg: "41"
+  reference.de-gl: "446"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 145 (CC BY 4.0)"
+score:
+  key: g major
+  time: 9/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e4:m d4 | g2 e4:m b4:m c4 g4 c4 a4:m e4:m | d2. g2.
+      g4 e4:m d4 | g2 e4:m b4:m c4 g4 c4 a4:m e4:m | d2. g2.
+      g4 d4 g4 | c2.
+      g4 c4 d4 g2. | d2.
+      g4 c4 a4:m e4:m d4 g4 | d2. g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 g d' | b4. a8 g4 fis e d e fis g | a2. g
+      g4 g d' | b4. a8 g4 fis e d e fis g | a2. g
+      d'4 d d | e2.
+      b4 c d d4. c8 b4 | a2.
+      d,4 e fis g a b | a2. g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Jauch -- zet, ihr Him -- mel, froh -- lo -- cket, ihr En -- gel, in Chö -- ren,
+      sin -- get dem Her -- ren, dem Hei -- land der Men -- schen, zu Eh -- ren!
+      Se -- het doch da:
+      Gott will so freund -- lich und nah
+      zu den Ver -- lor -- nen sich keh -- ren.
+  - type: lyrics
+    number: 2
+    content: |
+      Jauch -- zet, ihr Him -- mel, froh -- lo -- cket, ihr En -- den der Er -- den!
+      Gott und der Sün -- der, die sol -- len zu Freun -- den nun wer -- den.
+      Frie -- de und Freud
+      wird uns ver -- kün -- di -- get heut;
+      freu -- et euch, Hir -- ten und Her -- den!
+  - type: lyrics
+    number: 3
+    content: |
+      Se -- het dies Wun -- der, wie tief sich der Höchs -- te hier beu -- get;
+      se -- het die Lie -- be, die end -- lich als Lie -- be sich zei -- get.
+      Gott wird ein Kind,
+      trä -- get und he -- bet die Sünd;
+      al -- les an -- be -- tet und schwei -- get.
+  - type: lyrics
+    number: 4
+    content: |
+      Gott ist im Flei -- sche. Wer kann dies Ge -- heim -- nis ver -- ste -- hen?
+      Hier ist die Pfor -- te des Le -- bens nun of -- fen zu se -- hen.
+      Ge -- het hi -- nein,
+      eins mit dem Kin -- de zu sein,
+      die ihr zum Va -- ter wollt ge -- hen.
+  - type: lyrics
+    number: 5
+    content: |
+      Hast du denn, Höchs -- ter, auch mei -- ner noch wol -- len ge -- den -- ken?
+      Du willst dich sel -- ber, dein Her -- ze der Lie -- be, mir schen -- ken.
+      Sollt nicht mein Sinn
+      in -- nigst sich freu -- en da -- rin
+      und sich in De -- mut ver -- sen -- ken?
+  - type: lyrics
+    number: 6
+    content: |
+      Kö -- nig der Eh -- ren, aus Lie -- be ge -- wor -- den zum Kin -- de,
+      dem ich auch wie -- der mein Her -- ze in Lie -- be ver -- bin -- de,
+      du sollst es sein,
+      den ich er -- wäh -- le al -- lein;
+      e -- wig ent -- sag ich der Sün -- de.
+  - type: lyrics
+    number: 7
+    content: |
+      Sü -- ßer Im -- ma -- nu -- el, werd auch in mir nun ge -- bo -- ren;
+      komm doch, mein Hei -- land, denn o -- hne dich bin ich ver -- lo -- ren!
+      Woh -- ne in mir,
+      ma -- che ganz eins mich mit dir,
+      der du mich lie -- bend er -- ko -- ren.

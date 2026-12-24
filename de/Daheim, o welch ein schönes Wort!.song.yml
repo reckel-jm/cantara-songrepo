@@ -1,0 +1,76 @@
+version: 0.1
+title: "Daheim, o welch ein schönes Wort!"
+default_language: de
+tags:
+  author: "Hans Jakob Breiter"
+  composer: "Nikolaus Herman (1551), Königsberg (1559), Leipzig (1625)"
+  melody: "Wir danken dir, Herr Jesu Christ"
+  reference.de-gl: "453"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 231 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m | s4 c4 d4 e2:m a4:m b2 |
+      b2 e4:m b4:m a4:m e4:m b4:m b4 | e2:m
+      e2:m d4 a4 b4:m d4 | g2 a2:m e2:m
+      c2 | a2.:m d4 g2 c2 | e4:m a4:m b2 e2:m
+  - type: voice
+    number: 1
+    content: |
+      e2 | g4 g fis e g a b2 |
+      b g4 b a g fis fis | e2
+      b' d4 cis b a | b2 a g
+      g | a2. a4 b2 e, | g4( a) fis2 e \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Da -- heim, o welch ein schö -- nes Wort!
+      Da -- heim, o welch ein lie -- ber Ort!
+      Da -- heim, wie ger -- ne möcht ich heim,
+      um e -- wig bei dem Herrn zu sein!
+  - type: lyrics
+    number: 2
+    content: |
+      Zwar hier in die -- sem Er -- den -- land
+      um -- schlingt uns noch manch Lie -- bes -- band;
+      doch heim, so ruft mein gan -- zes Herz,
+      nur heim, nur heim, nur him -- mel -- wärts!
+  - type: lyrics
+    number: 3
+    content: |
+      "Bin ich noch fern vom Hei -- mat -- ort?"
+      So fragt mein Herz von Ort zu Ort.
+      Wer sagt mir’s wohl, bin ich noch fern
+      von mei -- ner Hei -- mat, von dem Herrn?
+  - type: lyrics
+    number: 4
+    content: |
+      Da -- heim, da wünscht mein Herz zu sein.
+      Da -- heim, be -- freit von Not und Pein.
+      Da -- heim, wo kei -- ne Sün -- de mehr.
+      Da -- heim, fern von dem Spöt -- ter -- heer.
+  - type: lyrics
+    number: 5
+    content: |
+      Hier ist für mich des Blei -- bens nicht.
+      Mein Blick bleibt him -- mel -- wärts ge -- richt!
+      Nein, hier in die -- sem Trä -- nen -- tal
+      ist nicht des Pil -- gers Ru -- he -- saal.
+  - type: lyrics
+    number: 6
+    content: |
+      Drum heim, o heim -- weh -- kran -- kes Herz.
+      Wann lin -- dert Je -- sus dei -- nen Schmerz?
+      Ja heim! Doch, lie -- bes Herz, nur still.
+      Heim, heim, nur, wenn der Va -- ter will!

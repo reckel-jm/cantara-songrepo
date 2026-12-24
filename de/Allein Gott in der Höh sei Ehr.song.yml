@@ -1,0 +1,79 @@
+version: 0.1
+title: "Allein Gott in der Höh sei Ehr"
+default_language: de
+tags:
+  author: "Nikolaus Decius (1523)"
+  composer: "Nikolaus Decius (1523)"
+  reference.de-eg: "179"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 004 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | s2 c4 d2 a4:m | g2 d4 g2
+      e4:m | b2:m d4 a2:m d4 | e2:m d4 g2
+      g4 | s2 c4 d2 a4:m | g2 d4 g2
+      e4:m | b2:m d4 a2:m d4 | e2:m d4 g2
+      g4 | e2:m d4 c2 g4 | a2:m e4:m d2
+      d4 | g2 c4 d2 a4:m | e2:m a4:m b2
+      e4:m | d2 c4 g2 d4 | e2:m d4 g2
+  - type: voice
+    number: 1
+    content: |
+      g'4 | b2 c4 d2 c4 | b2 a4 b2
+      b4 | b2 a4 c( b) a | g2( fis4) g2
+      g4 | b2 c4 d2 c4 | b2 a4 b2
+      b4 | b2 a4 c( b) a | g2( fis4) g2
+      g4 | g2 a4 c2 b4 | a2 g4 a2
+      a4 | b2 c4 d2 c4 | b2 a4 b2
+      g4 | a2 c4 b2 a4 | g2( fis4) g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Al -- lein Gott in der Höh sei Ehr
+      und Dank für sei -- ne Gna -- de,
+      da -- rum dass nun und nim -- mer -- mehr
+      uns rüh -- ren kann kein Scha -- de.
+      Ein Wohl -- ge -- falln Gott an uns hat;
+      nun ist groß Fried’ ohn Un -- ter -- lass,
+      all Fehd’ hat nun ein En -- de.
+  - type: lyrics
+    number: 2
+    content: |
+      Wir lo -- ben, preisn, an -- be -- ten dich;
+      für dei -- ne Ehr wir dan -- ken,
+      dass du, Gott Va -- ter, e -- wig -- lich
+      re -- gierst ohn al -- les Wan -- ken.
+      Ganz un -- ge -- messn ist dei -- ne Macht,
+      all -- zeit ge -- schieht, was du be -- dacht.
+      Wohl uns solch ei -- nes Her -- ren!
+  - type: lyrics
+    number: 3
+    content: |
+      O Je -- su Christ, Sohn ein -- ge -- born
+      des al -- ler -- höchs -- ten Va -- ters,
+      Ver -- söh -- ner de -- rer, die ver -- lorn,
+      du Stil -- ler un -- sers Ha -- ders,
+      Lamm Got -- tes, heil -- ger Herr und Gott:
+      nimm an die Bitt aus uns -- rer Not,
+      er -- barm dich un -- ser al -- ler.
+  - type: lyrics
+    number: 4
+    content: |
+      O Heil -- ger Geist, du höchs -- tes Gut,
+      du al -- ler -- heils -- amst’ Trös -- ter:
+      vor Teu -- fels G’walt fort -- an be -- hüt,
+      die Je -- sus Christ er -- lö -- set
+      durch gro -- ße Mart’r und bit -- tern Tod;
+      ab -- wend all un -- sern Jamm’r und Not!
+      Da -- rauf wir uns ver -- las -- sen.

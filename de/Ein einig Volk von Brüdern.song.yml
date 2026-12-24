@@ -1,0 +1,69 @@
+version: 0.1
+title: "Ein einig Volk von Brüdern"
+default_language: de
+tags:
+  author: "Hermann Heinrich Grafe (1869)"
+  composer: "Melchior Teschner (1614)"
+  melody: "Valet will ich dir geben"
+  reference.de-gl: "233"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 207 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes2 | f4 bes4 es4 c4:m | bes1 | c4:m bes4 es4 c4:m | bes2
+      bes2 | f4 bes4 es4 c4:m | bes1 | c4:m bes4 es4 c4:m | bes2.
+      bes4 | s4 d4:m c4 g4:m | f2. d4:m | g4:m f4 c2:m | f2.
+      f4 | bes2 es4 bes4 | f2 bes4 g4:m | es4 bes4 f2 | bes2
+  - type: voice
+    number: 1
+    content: |
+      bes2 | f'4 f g a | bes2 bes4 d | c bes g a | bes2
+      bes, | f'4 f g a | bes2 bes4 d | c bes g a | bes2 r4
+      bes | d d c bes | a2 f4 f | bes a g g | f2 r4
+      f | d f g f | f2 d4 d | es d c c | bes2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ein ei -- nig Volk von Brü -- dern, das ist das Volk des Herrn,
+      ver -- zweigt in sei -- nen Glie -- dern, doch eins in sei -- nem Kern;
+      von o -- ben her ge -- bo -- ren, vom Heil -- gen Geist ge -- tränkt,
+      von Gott selbst aus -- er -- ko -- ren, der lie -- bend sein ge -- denkt.
+  - type: lyrics
+    number: 2
+    content: |
+      Durch Chris -- ti Blut ge -- rei -- nigt von al -- ler Sün -- den -- schuld,
+      weiß es sich ganz ver -- ei -- nigt mit ihm in sei -- ner Huld.
+      Noch eh die Welt ge -- grün -- det, schloss er es in sein Herz.
+      Wer je dies Glück emp -- fin -- det, den zieht es him -- mel -- wärts.
+  - type: lyrics
+    number: 3
+    content: |
+      An sei -- nem Gna -- den -- thro -- ne, da sam -- melt sich die Schar,
+      ge -- hei -- ligt in dem Soh -- ne und mit ihm of -- fen -- bar.
+      Ihr Le -- ben, hier ver -- bor -- gen, oft dun -- kel wie die Nacht,
+      glänzt dort im lich -- ten Mor -- gen der Auf -- er -- ste -- hungs -- pracht.
+  - type: lyrics
+    number: 4
+    content: |
+      Dann ist es ü -- ber -- wun -- den, was uns noch schmerzt und drückt;
+      wir ha -- ben dann ge -- fun -- den die Ruh, die uns er -- quickt;
+      wir sind bei ihm in Frie -- den, ver -- klä -- ret in sein Bild,
+      auf e -- wig un -- ge -- schie -- den und ganz von ihm er -- füllt.
+  - type: lyrics
+    number: 5
+    content: |
+      O Je -- su, uns be -- schei -- ne in dei -- ner Lie -- be Glanz.
+      O Je -- su, uns ver -- ei -- ne mit dir und in dir ganz.
+      Ein ei -- nig Volk von Brü -- dern, das lass, o Herr, uns sein,
+      in al -- len sei -- nen Glie -- dern auf e -- wig, e -- wig dein.

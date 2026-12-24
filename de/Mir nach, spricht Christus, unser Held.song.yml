@@ -1,0 +1,93 @@
+version: 0.1
+title: "Mir nach, spricht Christus, unser Held"
+default_language: de
+tags:
+  author: "Johann Scheffler (1668), Angelus Silesius (1668)"
+  composer: "Bartholomäus Gesius (1605), Johann Hermann Schein (1628)"
+  melody: "Machs mit mir, Gott, nach deiner Güt"
+  reference.de-eg: "385"
+  reference.de-gl: "324"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 153 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s2 b4:m a2 d4 | g4 d4 a2.
+      a4 | g4 e4:m d4 a4 | e2 a2
+      d2 | s2 b4:m a2 d4 | g4 d4 a2.
+      a4 | g4 e4:m d4 a4 | e2 a2
+      d2 | b2:m fis4:m g2 a4 | e4:m d4 a2
+      d2 | g2 d4 a2 e4:m | d2 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis fis4 a2 a4 | g fis e2 r4
+      a | b cis d cis | b2 a
+      d, | fis fis4 a2 a4 | g fis e2 r4
+      a | b cis d cis | b2 a
+      a | d cis4 b2 a4 | g fis e2
+      a | g fis4 e2 g4 | fis2 e | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      "Mir nach", spricht Chris -- tus, un -- ser Held,
+      mir nach, ihr Chris -- ten al -- le!
+      Ver -- leug -- net euch, ver -- lasst die Welt,
+      folgt mei -- nem Ruf und Schal -- le;
+      nehmt eu -- er Kreuz und Un -- ge -- mach
+      auf euch, folgt mei -- nem Wan -- del nach.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich bin das Licht, ich leucht euch für
+      mit heil -- gem Tu -- gend le -- ben.
+      Wer zu mir kommt und fol -- get mir,
+      darf nicht im Fins -- tern schwe -- ben.
+      Ich bin der Weg, ich wei -- se wohl,
+      wie man wahr -- haf -- tig wan -- deln soll.
+  - type: lyrics
+    number: 3
+    content: |
+      Ich zeig euch das, was schäd -- lich ist,
+      zu flie -- hen und zu mei -- den
+      und eu -- er Herz von ar -- ger List
+      zu rein’ -- gen und zu schei -- den.
+      Ich bin der See -- len Fels und Hort
+      und führ euch zu der Him -- mels -- pfort.
+  - type: lyrics
+    number: 4
+    content: |
+      Fällt’s euch zu schwer? Ich geh vo -- ran,
+      ich steh euch an der Sei -- te,
+      ich kämp -- fe selbst, ich brech die Bahn,
+      bin al -- les in dem Strei -- te.
+      Ein bö -- ser Knecht, der still mag stehn,
+      sieht er vo -- ran den Feld -- herrn gehn.
+  - type: lyrics
+    number: 5
+    content: |
+      Wer sei -- ne Seel zu fin -- den meint,
+      wird sie ohn mich ver -- lie -- ren;
+      wer sie um mich ver -- lie -- ren scheint,
+      wird sie nach Hau -- se füh -- ren.
+      Wer nicht sein Kreuz nimmt und folgt mir,
+      ist mein nicht wert und mei -- ner Zier.
+  - type: lyrics
+    number: 6
+    content: |
+      So lasst uns denn dem lie -- ben Herrn
+      mit un -- serm Kreuz nach -- ge -- hen
+      und wohl -- ge -- mut, ge -- trost und gern
+      in al -- lem Lei -- den ste -- hen.
+      Wer nicht ge -- kämpft, trägt auch die Kron
+      des ew -- gen Le -- bens nicht da -- von.

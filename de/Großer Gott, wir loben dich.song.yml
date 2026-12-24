@@ -1,0 +1,82 @@
+version: 0.1
+title: "Großer Gott, wir loben dich"
+default_language: de
+tags:
+  author: "Ignaz Franz (1771)"
+  composer: "Lüneburg (1668), Wien (1774), Heinrich Bone (1852)"
+  reference.de-eg: "331"
+  reference.de-gl: "199"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 259 (CC BY 4.0)"
+score:
+  key: f major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 d4:m | f4 c4 d4:m c2. | f2.
+      f2 d4:m | a4:m bes4 f4 c4 c4:7 f4 | s4 c2
+      f2 d4:m | f4 c4 d4:m c2. | f2.
+      f2 d4:m | a4:m bes4 f4 c4 c4:7 f4 | s4 c2
+      c2 bes4 | g4:m f4 c4 f2 g4:m | f2.
+      bes2 g4:m | f4 bes4 f4 g4:m f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      f2 f4 | f( e) f g( f) g | a2 r4
+      a2 a4 | a( bes) c c( bes) a | a g r4
+      f2 f4 | f( e) f g( f) g | a2 r4
+      a2 a4 | a( bes) c c( bes) a | a g r4
+      g2 bes4 | bes( a) g a2 bes4 | c2 r4
+      d2 d4 | c( bes) a bes( a) g | f2 r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gro -- ßer Gott, wir lo -- ben dich,
+      Herr, wir prei -- sen dei -- ne Stär -- ke.
+      Vor dir neigt die Er -- de sich
+      und be -- wun -- dert dei -- ne Wer -- ke.
+      Wie du warst vor al -- ler Zeit,
+      so bleibst du in E -- wig -- keit.
+  - type: lyrics
+    number: 2
+    content: |
+      Al -- les, was dich prei -- sen kann,
+      Che -- ru -- bim und Se -- ra -- phi -- nen,
+      stim -- men dir ein Lob -- lied an,
+      al -- le En -- gel, die dir die -- nen,
+      ru -- fen dir stets o -- hne Ruh:
+      "Hei -- lig, hei -- lig, hei -- lig!" zu.
+  - type: lyrics
+    number: 3
+    content: |
+      Hei -- lig, Herr Gott Ze -- ba -- oth!
+      Hei -- lig, Herr der Him -- mels -- hee -- re!
+      Star -- ker Hel -- fer in der Not!
+      Him -- mel, Er -- de, Luft und Mee -- re
+      sind er -- füllt von dei -- nem Ruhm;
+      al -- les ist dein Ei -- gen -- tum.
+  - type: lyrics
+    number: 4
+    content: |
+      Der A -- po -- stel heil -- ger Chor,
+      der Pro -- phe -- ten heh -- re Men -- ge
+      schickt zu dei -- nem Thron em -- por
+      neu -- e Lob- und Dank -- ge -- sän -- ge;
+      der Blut -- zeu -- gen lich -- te Schar
+      lobt und preist dich im -- mer -- dar.
+  - type: lyrics
+    number: 5
+    content: |
+      Dich, Gott Va -- ter auf dem Thron,
+      lo -- ben Gro -- ße, lo -- ben Klei -- ne.
+      Dei -- nem ein -- ge -- bor -- nen Sohn
+      singt die hei -- li -- ge Ge -- mein -- de,
+      und sie ehrt den Heil -- gen Geist,
+      der uns sei -- nen Trost er -- weist.

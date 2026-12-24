@@ -1,0 +1,169 @@
+version: 0.1
+title: "Treuer Wächter Israel"
+default_language: de
+tags:
+  author: "Johann Heermann (1630)"
+  composer: "15. Jahrhundert Böhmische Brüder (1544), Frankfurt / Main (1589)"
+  melody: "Da Christus geboren war"
+  reference.de-eg: "248"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 030 (CC BY 4.0)"
+score:
+  key: e dorian
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m g4 d2 e4:m | b2:m e4:m d2. |
+      b2:m e4:m d2 b4:m | e4:m b2 e2.:m |
+      d2 g4 a2 b4:m | a2. d2. |
+      d2 b4:m a2 fis4:m | b2:m fis4 b2.:m |
+      g2 b4:m a2 d4 | e2:m a4 d2. |
+      g2 e4:m fis2:m b4:m | e2.:m fis2. |
+      b2:m e4:m d2 b4:m | e4:m b2 e2.:m
+  - type: voice
+    number: 1
+    content: |
+      e2 g4 fis2 e4 | d2 e4 fis2 r4 |
+      fis2 g4 a2 b4 | g fis2 e r4 |
+      fis2 g4 a2 fis4 | e2 e4 d2 r4 |
+      a'2 b4 cis2 cis4 | b2 ais4 b2 r4 |
+      b2 b4 a2 fis4 | g2 e4 fis2 r4 |
+      b2 b4 a2 fis4 | g2 e4 fis2 r4 |
+      fis2 g4 a2 b4 | g fis2 e2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Treu -- er Wäch -- ter Is -- ra -- el’,
+      des sich freu -- et mei -- ne Seel,
+      der du weißt um al -- les Leid
+      dei -- ner ar -- men Chris -- ten -- heit.
+      O du Wäch -- ter, der du nicht
+      schläfst noch schlum -- merst, zu uns richt
+      dein hilf -- rei -- ches An -- ge -- sicht.
+  - type: lyrics
+    number: 2
+    content: |
+      Schau, wie gro -- ße Not und Qual
+      trifft dein Volk jetzt ü -- ber -- all.
+      Täg -- lich wird der Trüb -- sal mehr.
+      Hilf, ach, hilf, schütz dei -- ne Ehr.
+      Wir ver -- der -- ben, wir ver -- gehn,
+      nichts wir sonst vor Au -- gen sehn,
+      wo du nicht bei uns wirst stehn.
+  - type: lyrics
+    number: 3
+    content: |
+      Ho -- her -- pries -- ter, Je -- sus Christ,
+      der du ein -- ge -- gan -- gen bist
+      in den heil -- gen Ort zu Gott,
+      durch dein Kreuz und bit -- tern Tod
+      uns ver -- söhnt mit dei -- nem Blut,
+      aus -- ge -- löscht der Höl -- len Glut,
+      wie -- der -- bracht das höchs -- te Gut.
+  - type: lyrics
+    number: 4
+    content: |
+      Sit -- zest in des Va -- ters Reich
+      ihm an Macht und Eh -- ren gleich,
+      un -- ser Mitt -- ler, Gna -- den -- thron,
+      Got -- tes al -- ler -- liebs -- ter Sohn,
+      den er in dem Her -- zen trägt,
+      des -- sen Für -- bitt ihn be -- wegt,
+      dass er kei -- ne Bitt’ ab -- schlägt.
+  - type: lyrics
+    number: 5
+    content: |
+      Kläg -- lich schrei -- en wir zu dir,
+      klop -- fen an die Gna -- den -- tür.
+      Wir, die du mit höchs -- tem Ruhm
+      dir er -- kauft zum Ei -- gen -- tum.
+      Dei -- nes Va -- ters Zorn ab -- wend,
+      der wie lau -- ter Feu -- er brennt
+      und schier al -- le Welt durch -- rennt.
+  - type: lyrics
+    number: 6
+    content: |
+      Zeig ihm dei -- ne Wun -- den rot,
+      dei -- ne Strie -- men, Kreuz und Tod.
+      Und was du mehr hast ge -- tan,
+      zeig ihm un -- sert -- we -- gen an.
+      Sa -- ge, dass du uns -- re Schuld
+      hast be -- zah -- let in Ge -- duld
+      und er -- lan -- get Gnad und Huld.
+  - type: lyrics
+    number: 7
+    content: |
+      Je -- su, der du Je -- sus heißt,
+      als ein Je -- sus Hil -- fe leist!
+      Hilf mit dei -- ner star -- ken Hand,
+      Men -- schen -- hilf hat sich ge -- wandt.
+      Ei -- ne Mau -- er um uns bau,
+      dass dem Fein -- de da -- vor grau’,
+      und mit Zit -- tern sie an -- schau.
+  - type: lyrics
+    number: 8
+    content: |
+      Liebs -- ter Schatz, Im -- ma -- nu -- el!
+      Du be -- schüt -- zest mei -- ne Seel’.
+      Gott mit uns in al -- ler Not,
+      um uns und auch in uns Gott.
+      Gott für uns zu al -- ler Zeit.
+      Trotz dem, der uns tut ein Leid,
+      Got -- tes Straf’ ist ihm be -- reit’t.
+  - type: lyrics
+    number: 9
+    content: |
+      Dei -- nes Va -- ters star -- ker Arm,
+      komm und un -- ser dich er -- barm.
+      Lass jetzt se -- hen dei -- ne Macht,
+      drauf wir hof -- fen Tag und Nacht.
+      Al -- ler Fein -- de Rot -- ten trenn,
+      dass dich al -- le Welt er -- kenn,
+      al -- ler Her -- ren Her -- ren nenn.
+  - type: lyrics
+    number: 10
+    content: |
+      And -- re trau -- en ih -- rer Kraft,
+      ih -- rem Glück und Rit -- ter -- schaft,
+      dei -- ne Chris -- ten seh’n auf dich,
+      trau -- en dir sich fes -- tig -- lich.
+      Lass sie wer -- den nicht zu Schand,
+      bleib ihr Hel -- fer und Bei -- stand,
+      sind sie dir doch ganz be -- kannt.
+  - type: lyrics
+    number: 11
+    content: |
+      Gür -- te dein Schwert an die Seit’,
+      als ein Held, und für uns streit
+      und zer -- schmet -- tre dei -- ne Feind,
+      so viel hier auf Er -- den seind.
+      Auf die Häl -- se tritt du ihn’n,
+      leg sie dir zum Sche -- mel hin
+      und brich ih -- ren stol -- zen Sinn.
+  - type: lyrics
+    number: 12
+    content: |
+      Du bist ja der Held und Mann,
+      der den Krie -- gen steu -- ern kann,
+      der da Spieß und Schwert zer -- bricht,
+      der die Bo -- gen macht zu -- nicht,
+      der die Wa -- gen gar ver -- brennt
+      und der Men -- schen Her -- zen wend’t,
+      dass der Krieg ge -- winnt ein End.
+  - type: lyrics
+    number: 13
+    content: |
+      Je -- su, wah -- rer Frie -- de -- fürst,
+      der du Schlan -- gen hast zer -- knirscht,
+      ih -- ren Kopf durch dei -- nen Tod
+      Frie -- den wie -- der -- bracht mit Gott:
+      gib uns Frie -- den gnä -- dig -- lich!
+      Dass hier dein Volk freu -- e sich,
+      und dir dan -- ke e -- wig -- lich.

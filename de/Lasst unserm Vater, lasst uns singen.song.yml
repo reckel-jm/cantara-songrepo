@@ -1,0 +1,65 @@
+version: 0.1
+title: "Lasst unserm Vater, lasst uns singen"
+default_language: de
+tags:
+  author: "August Hermann Niemeyer"
+  composer: "Hamburg (1690), Halle (1704)"
+  melody: "Dir, dir, o Höchster, will ich singen"
+  reference.de-gl: "151"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 049 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 3/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | s2 es4 c4:m f2 | bes2.
+      f4 bes4 g4:m | d4:m c4 f4 g4:m f4 c4:m | f2. |
+      bes4 | s2 es4 c4:m f2 | bes2.
+      f4 bes4 g4:m | d4:m c4 f4 g4:m f4 c4:m | f2.
+      f4 bes4 c4:m | bes4 es4 c4:m bes4 f4 g4:m | f2.
+      bes4 f4 g4:m | d4:m es4 bes4 g4:m es4 f4 | bes1 s4
+  - type: voice
+    number: 1
+    content: |
+      f4 | bes f g g f4. es8 | d4 bes r4
+      c d e | f g a bes a g | f2 r4 |
+      f | bes f g g f4. es8 | d4 bes r4
+      c d e | f g a bes a g | f2 r4
+      f bes c | d bes es d c bes | c2 r4
+      d c bes | a g f bes bes a | bes1 r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lasst un -- serm Va -- ter, lasst uns sin -- gen
+      von Her -- zen gern ein dank -- bar fro -- hes Lied;
+      em -- por den Geist, em -- por sich schwin -- gen
+      zu un -- serm Gott, der gnä -- dig auf uns sieht,
+      uns hört voll Huld und vol -- ler Lie -- be an;
+      kommt, prei -- set freu -- dig, wer nur prei -- sen kann!
+  - type: lyrics
+    number: 2
+    content: |
+      lasst uns Ihm sin -- gen! Ach, wir ha -- ben
+      nur schwa -- che Lie -- der und ein schwa -- ches Herz
+      für al -- le Fül -- le Sei -- ner Ga -- ben,
+      für al -- le Va -- ter -- treu’ bei Freud’ und Schmerz,
+      für al -- len Trost, den- hin zu Ihm ge -- wandt
+      das ban -- ge Herz in Sei -- ner Lie -- be fand.
+  - type: lyrics
+    number: 3
+    content: |
+      Herr, wie so gut bist Du! O See -- le,
+      sink in den Staub, bet Ihn be -- wun -- dernd an!
+      Sing Sei -- ner Lie -- be und er -- zäh -- le,
+      was Er, der Gnä -- di -- ge, an uns ge -- tan!
+      Ihn preis’ in Her -- zens -- fül -- le un -- ser Dank;
+      Ihm schal -- le freu -- dig un -- ser Lob -- ge -- sang!

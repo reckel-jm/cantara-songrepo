@@ -1,0 +1,104 @@
+version: 0.1
+title: "Hier stehen wir von nah und fern"
+default_language: de
+tags:
+  author: "Albert Knapp"
+  composer: "Straßburg (1538), Philipp Nicolai (1597)"
+  melody: "Wie schön leuchtet der Morgenstern"
+  reference.de-gl: "355"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 192a (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | bes4 es4 c4:m bes4 | es4 f4 bes4
+      bes4 | f4 bes4 es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es4
+      es4 | bes4 es4 c4:m es4 | as2 es4
+      es4 | as4 f4:m es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es2 |
+      bes2 es2 | bes2 es2 |
+      as4 es4 bes4 es4 |
+      bes4:7 es4 bes4:7 es4 |
+      f4:m es4 bes2:7 | es2
+      c4:m g4:m | as4 es4 as4 es4 | bes2 es4
+  - type: voice
+    number: 1
+    content: |
+      es4 | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es4
+      es | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es |
+      bes' g | bes g |
+      as4 g f g |
+      as g f g |
+      as g f2 | es
+      es'4 d | c bes as g | f2 es4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Hier ste -- hen wir von nah und fern
+      in ei -- nem Geist vor ei -- nem Herrn,
+      ver -- eint zu Dank und Bit -- te.
+      Herr Je -- sus, ho -- he Ma -- jes -- tät,
+      ge -- kreu -- zigt einst und nun er -- höht
+      bist Du in uns -- rer Mit -- te.
+      Stimm an, nimm an
+      uns -- re Lie -- der,
+      die wir wie -- der
+      vor Dich brin -- gen,
+      Dei -- ner Lie -- be Tun zu sin -- gen.
+  - type: lyrics
+    number: 2
+    content: |
+      Was ein ver -- bor -- gnes Senf -- korn war,
+      das be -- reitest du von Jahr zu Jahr
+      nun aus mit mächt’ -- gen Zwei -- gen.
+      Zu Tau -- sen -- den er -- wächst dein Bund
+      und öff -- net Herz und Hand und Mund,
+      für Got -- tes Heil zu zeu -- gen,
+      dei -- nen rei -- nen
+      Le -- bens -- a -- men,
+      dei -- nen Na -- men
+      durch die Wei -- ten
+      al -- ler Län -- der aus -- zu -- brei -- ten!
+  - type: lyrics
+    number: 3
+    content: |
+      Dein ist die Welt, dein sind auch wir,
+      und al -- le Völ -- ker wer -- den dir
+      einst noch zu Fü -- ßen fal -- len.
+      Du weckst sie aus der To -- des -- ruh’
+      und führst schon Erst -- lin -- ge her -- zu
+      zu Sa -- lems heil’ -- gen Hal -- len,
+      spen -- dest, sen -- dest
+      Licht und Se -- gen
+      al -- ler -- we -- gen
+      dei -- nen Freun -- den,
+      herr -- schest un -- ter dei -- nen Fein -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Dein sind wir, dein in E -- wig -- keit;
+      drum wol -- len wir, du Held im Streit,
+      an dei -- nem Au -- ge hän -- gen.
+      Wohl -- auf, mit Macht um -- gür -- te dich,
+      du Arm des Herrn, so wer -- den sich
+      die Völ -- ker um dich drän -- gen!
+      Als -- dann wird man
+      fröh -- lich sin -- gen,
+      Pal -- men schwin -- gen,
+      wenn man schau -- et,
+      wie der Herr sein Zi -- on bau -- et.

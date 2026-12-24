@@ -1,0 +1,89 @@
+version: 0.1
+title: "Du Friedefürst, Herr Jesu Christ"
+default_language: de
+tags:
+  author: "Jakob Ebert (1601)"
+  composer: "Bartholomäus Gesius (1601)"
+  reference.de-eg: "422"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 050 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d4:m g4:m f4 a4:m | bes4 g4:m f2.
+      f4 | bes4 d4:m g4:m c4 f2 |
+      f2 d4:m g4:m f4 a4:m | bes4 g4:m f2.
+      f4 | bes4 d4:m g4:m c4 f2 | s4
+      c4 | g4 c4 f2.
+      c4 | d2:m c2.
+      d4:m | c4 f4 bes4 f4 | c2 f2
+  - type: voice
+    number: 1
+    content: |
+      a'2 | f4 g a c | bes bes a2 r4
+      c | bes a g g a2 |
+      a f4 g a c | bes bes a2 r4
+      c | bes a g g a2 | r4
+      g | g g a2.
+      g4 | f f e2 r4
+      f | g a bes a | g2 f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du Frie -- de -- fürst, Herr Je -- su Christ,
+      wahr’ Mensch und wah -- rer Gott,
+      ein star -- ker Not -- hel -- fer du bist
+      im Le -- ben und im Tod.
+      Drum wir al -- lein
+      im Na -- men dein
+      zu dei -- nem Va -- ter schrei -- en.
+  - type: lyrics
+    number: 2
+    content: |
+      Recht gro -- ße Not uns stö -- ßet an
+      von Krieg und Un -- ge -- mach,
+      da -- raus uns nie -- mand hel -- fen kann
+      denn du; drum führ die Sach.
+      Den Va -- ter bitt,
+      dass er ja nit
+      im Zorn mit uns ver -- fah -- re.
+  - type: lyrics
+    number: 3
+    content: |
+      Wir ha -- ben all das wohl ver -- dient
+      und lei -- dens mit Ge -- duld.
+      Doch größ -- re Gnad sich bei dir findt
+      als uns -- re Sünd und Schuld.
+      Da -- rum ver -- gib
+      nach dei -- ner Lieb,
+      die du uns stets er -- wei -- sest.
+  - type: lyrics
+    number: 4
+    content: |
+      Er -- leuch -- te doch uns Sinn und Herz
+      durch den Geist dei -- ner Gnad,
+      dass wir da -- mit nicht trei -- ben Scherz,
+      der uns -- rer See -- le schad.
+      O Je -- sus Christ,
+      al -- lein du bist,
+      der sol -- ches kann aus -- rich -- ten.
+  - type: lyrics
+    number: 5
+    content: |
+      Ge -- den -- ke, Herr, jetzt an dein Amt,
+      dass du ein Fried -- fürst bist,
+      und hilf uns gnä -- dig al -- le -- samt
+      jetzt und zu al -- ler Frist.
+      Lass uns hin -- fort
+      dein gött -- lich Wort
+      im Fried noch län -- ger schal -- len.

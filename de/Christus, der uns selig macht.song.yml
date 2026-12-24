@@ -1,0 +1,128 @@
+version: 0.1
+title: "Christus, der uns selig macht"
+default_language: de
+tags:
+  author: "Michael Weiße (1531)"
+  composer: "14. Jahrhundert Böhmische Brüder (1531)"
+  reference.de-eg: "77"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 029 (CC BY 4.0)"
+score:
+  key: d phrygian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4:m d4:m bes4 f4 c4:m g4:m d2 |
+      g4:m d4:m es4 d4 c2.:m g4:m d2 |
+      es4 c4:m bes4 c4:m g4 c4:m g2 |
+      c4:m bes4 c4:m bes4 f2. c4:m g2:m |
+      es4 c4:m g4:m bes4 c4:m g4:m c2:m |
+      f4 bes4 es4 d4:m c2.:m g4:m d2 |
+      es4 c4:m bes4 c4:m g4 c4:m g2 |
+      c4:m g4:m c4:m bes4 f2. c4:m d1
+  - type: voice
+    number: 1
+    content: |
+      d'4 d d c c bes a2 |
+      g4 f g a c2.( bes4) a2 |
+      g4 a bes g g es d2 |
+      c4 bes c d f2.( es4) d2 |
+      g4 g g f es d c2 |
+      f4 f g a c2.( bes4) a2 |
+      g4 a bes g g es d2 |
+      c4 bes c d f2.( es4) d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Chris -- tus, der uns se -- lig macht,
+      kein Bös’ hat be -- gan -- gen,
+      ward für uns zur Mit -- ter -- nacht
+      wie ein Dieb ge -- fan -- gen,
+      ei -- lend zum Ver -- hör ge -- bracht,
+      und fälsch -- lich ver -- kla -- get,
+      ver -- höhnt, ver -- speit und ver -- lacht,
+      wie denn die Schrift sa -- get.
+  - type: lyrics
+    number: 2
+    content: |
+      In der ers -- ten Stund am Tag,
+      da er soll -- te lei -- den,
+      bracht man ihn mit har -- ter Klag
+      Pi -- la -- tus dem Hei -- den,
+      der ihn un -- schul -- dig be -- fand,
+      ohn Ur -- sach des To -- des,
+      ihn der -- hal -- ben von sich sandt
+      zum Kö -- nig He -- ro -- des.
+  - type: lyrics
+    number: 3
+    content: |
+      Um drei hat der Got -- tes -- sohn
+      Gei -- ßeln füh -- len müs -- sen;
+      sein Haupt ward mit ei -- ner Kron
+      von Dor -- nen zer -- ris -- sen;
+      ge -- klei -- det zu Hohn und Spott,
+      ward er sehr ge -- schla -- gen
+      und das Kreuz zu sei -- nem Tod
+      musst er sel -- ber tra -- gen.
+  - type: lyrics
+    number: 4
+    content: |
+      Um sechs ward er nackt und bloß
+      an das Kreuz ge -- schla -- gen,
+      an dem er sein Blut ver -- goss,
+      be -- tet mit Weh -- kla -- gen;
+      die Zu -- schau -- er spott’ -- ten sein,
+      auch die bei ihm hin -- gen,
+      bis die Son -- ne ih -- ren Schein
+      ent -- zog sol -- chen Din -- gen.
+  - type: lyrics
+    number: 5
+    content: |
+      Je -- sus schrie zur neun -- ten Stund,
+      gro -- ßer Qual ver -- fal -- len,
+      ihm ward dar -- ge -- reicht zum Mund
+      Es -- sig -- trank mit Gal -- len;
+      da gab er auf sei -- nen Geist
+      und die Erd er -- zit -- tert,
+      des Tem -- pels Vor -- hang zer -- reißt
+      und manch Fels zer -- split -- tert.
+  - type: lyrics
+    number: 6
+    content: |
+      Da man hatt’ zur Ves -- per -- zeit
+      die Schä -- cher zer -- bro -- chen,
+      ward Je -- sus in sei -- ne Seit
+      mit dem Speer ge -- sto -- chen;
+      da -- raus Blut und Was -- ser rann,
+      die Schrift zu er -- fül -- len,
+      wie Jo -- han -- nes zei -- get an,
+      nur um un -- sert -- wil -- len.
+  - type: lyrics
+    number: 7
+    content: |
+      Da der Tag sein En -- de nahm,
+      der A -- bend war kom -- men,
+      ward Je -- sus vom Kreu -- zess -- tamm
+      durch Jo -- seph ge -- nom -- men,
+      herr -- lich, nach der Vä -- ter Art,
+      in ein Grab ge -- le -- get,
+      all -- da mit Hü -- tern ver -- wahrt,
+      wie Mat -- thä -- us zei -- get.
+  - type: lyrics
+    number: 8
+    content: |
+      O hilf, Chri -- ste, Got -- tes Sohn,
+      durch dein bit -- ter Lei -- den,
+      dass wir dir stets un -- ter -- tan
+      Sünd und Un -- recht mei -- den,
+      dei -- nen Tod und sein Ur -- sach
+      frucht -- bar nun be -- den -- ken,
+      da -- für, wie -- wohl arm und schwach,
+      dir Dan -- kop -- fer schen -- ken.

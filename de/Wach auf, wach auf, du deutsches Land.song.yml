@@ -1,0 +1,128 @@
+version: 0.1
+title: "Wach auf, wach auf, du deutsches Land"
+default_language: de
+tags:
+  author: "Johann Walter (1561)"
+  composer: "Johann Walter (1561)"
+  reference.de-eg: "145"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 213 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 b4:m e4:m | a4 d4 b4:m e4 | a2.
+      d4 | g4 a4 d4 b4:m | fis4:m b4:m e2 | a1 |
+      d2 b4:m e4:m | a4 d4 b4:m e4 | a2.
+      d4 | g4 a4 d4 b4:m | fis4:m b4:m e2 | a2.
+      fis4:m | d1 | b2.:m fis4:m | g2 e2:m | b2.:m
+      d4 | a2 d4 b2:m fis4:m e4:m a4 | d2.
+      d4 | b2:m fis4:m g2 b4:m a2 | b4:m e4:m a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      d2 fis4 g | a a b b | a2 r4
+      a | b cis d d | cis( b8 a b2) | a2. r4 |
+      d,2 fis4 g | a a b b | a2 r4
+      a | b cis d d | cis( b8 a b2) | a r4
+      a | d2 a | d2. cis4 | b4.( a8 g4) g | fis2 r4
+      fis | a2 a4 b2 a4 b cis | d2 r4
+      d | d2 a4 b2 fis4 a4.( g8 | fis4 e8 d e2) | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wach auf, wach auf, du deut -- sches Land!
+      Du hast ge -- nug ge -- schla -- fen.
+      Be -- denk, was Gott an dich ge -- wandt,
+      wo -- zu er dich er -- schaf -- fen.
+      Be -- denk, was Gott dir hat ge -- sandt
+      und dir ver -- traut sein höchs -- tes Pfand,
+      drum magst du wohl auf -- wa -- chen.
+  - type: lyrics
+    number: 2
+    content: |
+      Gott hat dich, Deutsch -- land, hoch ge -- ehrt
+      mit sei -- nem Wort der Gna -- den,
+      ein gro -- ßes Licht dir auch be -- schert
+      und hat dich las -- sen la -- den
+      zu sei -- nem Reich, welchs e -- wig ist,
+      da -- zu du denn ge -- la -- den bist,
+      will hei -- len dei -- nen Scha -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      Gott hat dir Chris -- tum, sei -- nen Sohn,
+      die Wahr -- heit und das Le -- ben,
+      sein lie -- bes E -- van -- ge -- li -- on
+      aus lau -- ter Gnad ge -- ge -- ben;
+      denn Chris -- tus ist al -- lein der Mann,
+      der für der Welt Sünd gnug ge -- tan,
+      kein Werk hilft sonst da -- ne -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Für sol -- che Gnad und Gü -- te groß
+      sollst du Gott bil -- lig dan -- ken,
+      nicht lau -- fen aus seim Gna -- den -- schoß,
+      von sei -- nem Wort nicht wan -- ken,
+      dich hal -- ten, wie sein Wort dich lehrt,
+      da -- durch wird Got -- tes Reich ge -- mehrt,
+      ge -- hol -- fen auch den Kran -- ken.
+  - type: lyrics
+    number: 5
+    content: |
+      Du soll -- test brin -- gen gu -- te Frucht,
+      so du recht gläu -- big wä -- rest,
+      in Lieb und Treu, in Scham und Zucht,
+      wie du solchs selbst be -- geh -- rest,
+      in Got -- tes Furcht dich hal -- ten fein
+      und su -- chen Got -- tes Ehr al -- lein,
+      dass du nie -- mand be -- schwe -- rest.
+  - type: lyrics
+    number: 6
+    content: |
+      Die Wahr -- heit wird jetzt un -- ter -- drückt,
+      will nie -- mand Wahr -- heit hö -- ren;
+      die Lü -- ge wird gar fein ge -- schmückt,
+      man hilft ihr oft mit Schwö -- ren;
+      da -- durch wird Got -- tes Wort ver -- acht’,
+      die Wahr -- heit höh -- nisch auch ver -- lacht,
+      die Lü -- ge tut man eh -- ren.
+  - type: lyrics
+    number: 7
+    content: |
+      Wach auf, Deutsch -- land! s’ist ho -- he Zeit,
+      du wirst sonst ü -- ber -- ei -- let,
+      die Straf dir auf dem Hal -- se leit,
+      ob sichs gleich jetzt ver -- wei -- let.
+      Für -- wahr, die Axt ist an -- ge -- setzt
+      und auch zum Hieb sehr scharf ge -- wetzt;
+      was gilts, ob sie dein feh -- let.
+  - type: lyrics
+    number: 8
+    content: |
+      Gott war -- net täg -- lich für und für,
+      das zeu -- gen sei -- ne Zei -- chen,
+      denn Got -- tes Straf ist vor der Tür;
+      Deutsch -- land, lass dich er -- wei -- chen,
+      tu rech -- te Bu -- ße in der Zeit,
+      weil Gott dir noch sein Gnad an -- beut
+      und tut sein Hand dir rei -- chen.
+  - type: lyrics
+    number: 9
+    content: |
+      Das hel -- fe Gott uns al -- len gleich,
+      dass wir von Sün -- den las -- sen,
+      und füh -- re uns zu sei -- nem Reich,
+      dass wir das Un -- recht has -- sen.
+      Herr Je -- su Chri -- ste, hilf uns nu
+      und gib uns dei -- nen Geist da -- zu,
+      dass wir dein War -- nung fas -- sen.

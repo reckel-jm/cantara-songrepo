@@ -1,0 +1,96 @@
+version: 0.1
+title: "O Gott, du frommer Gott"
+default_language: de
+tags:
+  author: "Johann Heermann (1630)"
+  composer: "Adam Krieger (1657), Ahasverus Fritsch (1679), Meiningen (1693)"
+  reference.de-eg: "495"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 182 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | s4 bes4 c2 | d2.:m f4 | c4 d4:m c4 f4 | c2:7 f2 |
+      f2 | s4 bes4 c2 | d2.:m f4 | c4 d4:m c4 f4 | c2:7 f2 |
+      c2 | g4:m f4 bes4 g4:m | f1 | g4 c4 f4 g4 | c2.
+      c4 | f2 g4:m f4 | bes2 f2 | g4:m f4 bes4 c4 | f2
+  - type: voice
+    number: 1
+    content: |
+      f2 | a4 d c4. bes8 | a2 r4 a | c f, g a | g2 f |
+      f | a4 d c4. bes8 | a2 r4 a | c f, g a | g2 f |
+      g | g4 a bes bes | a2 r4 a | g c c b | c2 r4
+      c | c a bes c | d2 c | bes4 a g g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Gott, du from -- mer Gott, du Brunn -- quell gu -- ter Ga -- ben,
+      ohn den nichts ist, was ist, von dem wir al -- les ha -- ben:
+      Ge -- sun -- den Leib gib mir und dass in sol -- chem Leib
+      ein un -- ver -- letz -- te Seel und rein Ge -- wis -- sen bleib.
+  - type: lyrics
+    number: 2
+    content: |
+      Gib, dass ich tu mit Fleiß, was mir zu tun ge -- büh -- ret,
+      wo -- zu mich dein Be -- fehl in mei -- nem Stan -- de füh -- ret.
+      Gib, dass ichs tu -- e bald, zu der Zeit, da ich soll,
+      und wenn ichs tu, so gib, dass es ge -- ra -- te wohl.
+  - type: lyrics
+    number: 3
+    content: |
+      Hilf, dass ich re -- de stets, wo -- mit ich kann be -- ste -- hen;
+      lass kein un -- nütz -- lich Wort aus mei -- nem Mun -- de ge -- hen;
+      und wenn in mei -- nem Amt ich re -- den soll und muss,
+      so gib den Wor -- ten Kraft und Nach -- druck ohn Ver -- druss.
+  - type: lyrics
+    number: 4
+    content: |
+      Findt sich Ge -- fähr -- lich -- keit, so lass mich nicht ver -- za -- gen,
+      gib ei -- nen Hel -- den -- mut, das Kreuz hilf sel -- ber tra -- gen.
+      Gib, dass ich mei -- nen Feind mit Sanft -- mut ü -- ber -- wind
+      und, wenn ich Rat be -- darf, auch gu -- ten Rat er -- find.
+  - type: lyrics
+    number: 5
+    content: |
+      Lass mich mit je -- der -- mann in Fried und Freund -- schaft le -- ben,
+      so -- weit es christ -- lich ist. Willst du mir et -- was ge -- ben
+      an Reich -- tum, Gut und Geld, so gib auch dies da -- bei,
+      dass von un -- rech -- tem Gut nichts un -- ter -- men -- get sei.
+  - type: lyrics
+    number: 6
+    content: |
+      Soll ich auf die -- ser Welt mein Le -- ben hö -- her brin -- gen,
+      durch man -- chen sau -- ren Tritt hin -- durch ins Al -- ter drin -- gen,
+      so gib Ge -- duld; vor Sünd und Scha -- den mich be -- wahr,
+      auf dass ich tra -- gen mag mit Eh -- ren grau -- es Haar.
+  - type: lyrics
+    number: 7
+    content: |
+      Lass mich an mei -- nem End auf Chris -- ti Tod ab -- schei -- den;
+      die See -- le nimm zu Dir hi -- nauf zu dei -- nen Freu -- den;
+      dem Leib ein Räum -- lein gönn bei from -- mer Chris -- ten Grab,
+      auf dass er sei -- ne Ruh an ih -- rer Sei -- te hab!
+  - type: lyrics
+    number: 8
+    content: |
+      Wenn Du die To -- ten wirst an je -- nem Tag er -- we -- cken,
+      so tu auch dei -- ne Hand zu mei -- nem Grab aus -- stre -- cken!
+      Lass hö -- ren dei -- ne Stimm und mei -- nen Leib weck auf
+      und führ ihn, schön ver -- klärt, zum aus -- er -- wähl -- ten Hauf!
+  - type: lyrics
+    number: 9
+    content: |
+      Gott Va -- ter, dir sei Preis hier und im Him -- mel o -- ben!
+      Gott Sohn, Herr Je -- su Christ, dich will ich all -- zeit lo -- ben!
+      Gott Heil -- ger Geist, dein Ruhm er -- schal -- le mehr und mehr!
+      O Gott, dei -- ein’ -- ger Gott, dir sei Lob, Preis und Ehr!

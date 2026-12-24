@@ -5,6 +5,8 @@ tags:
   author: Friedrich Heinrich Ranke nach „Adeste fideles“
   composer: John Francis Wade
   hymnal: EG 45
+  reference.de-eg: "45"
+  reference.de-gl: "443"
   copyright: Public Domain
 score:
   key: g major

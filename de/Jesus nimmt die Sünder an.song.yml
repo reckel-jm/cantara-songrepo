@@ -1,0 +1,110 @@
+version: 0.1
+title: "Jesus nimmt die Sünder an"
+default_language: de
+tags:
+  author: "Wilhelm Appel, Erdmann Neumeister (1718)"
+  composer: "Johann Crüger (1653)"
+  melody: "Jesus, meine Zuversicht"
+  reference.de-eg: "353"
+  reference.de-gl: "278"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 134a (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c4 a4:m b4:m a4:m | d4:m e4 a2:m |
+      g4 c4 d4:m c4 | g2 c2
+  - type: voice
+    number: 1
+    content: |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      e4 fis gis a | a gis a2 |
+      b4 c d e | d d c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus nimmt die Sün -- der an.
+      Sa -- get doch dies Trost -- wort al -- len,
+      wel -- che von der rech -- ten Bahn
+      auf ver -- kehr -- ten Weg ver -- fal -- len.
+      Hier ist, was sie ret -- ten kann:
+      Je -- sus nimmt die Sün -- der an.
+  - type: lyrics
+    number: 2
+    content: |
+      Kei -- ner Gna -- de sind wir wert;
+      doch hat er in sei -- nem Wor -- te
+      eid -- lich sich da -- zu er -- klärt.
+      Se -- het nur, die Gna -- den -- pfor -- te
+      ist hier völ -- lig auf -- ge -- tan:
+      Je -- sus nimmt die Sün -- der an.
+  - type: lyrics
+    number: 3
+    content: |
+      Wenn ein Schaf ver -- lo -- ren ist,
+      su -- chet es ein treu -- er Hir -- te;
+      Je -- sus, der uns nie ver -- gisst,
+      su -- chet treu -- lich das Ver -- irr -- te,
+      dass es nicht ver -- der -- ben kann:
+      Je -- sus nimmt die Sün -- der an.
+  - type: lyrics
+    number: 4
+    content: |
+      Kom -- met al -- le, kom -- met her,
+      kom -- met, ihr be -- trüb -- ten Sün -- der!
+      Je -- sus ru -- fet euch, und er
+      macht aus Sün -- dern Got -- tes Kin -- der.
+      Glau -- bet doch und den -- ket dran:
+      Je -- sus nimmt die Sün -- der an.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich Be -- trüb -- ter kom -- me hier
+      und be -- ken -- ne mei -- ne Sün -- den;
+      lass, mein Hei -- land, mich bei dir
+      Gna -- de zur Ver -- ge -- bung fin -- den,
+      dass dies Wort mich trös -- ten kann:
+      Je -- sus nimmt die Sün -- der an.
+  - type: lyrics
+    number: 6
+    content: |
+      Ich bin ganz ge -- tros -- ten Muts;
+      ob die Sün -- den blut -- rot wä -- ren,
+      müs -- sen sie kraft dei -- nes Bluts
+      den -- noch sich in Schnee -- weiß keh -- ren,
+      da ich gläu -- big spre -- chen kann:
+      Je -- sus nimmt die Sün -- der an!
+  - type: lyrics
+    number: 7
+    content: |
+      Mein Ge -- wis -- sen quält mich nicht,
+      will mich das Ge -- setz ver -- kla -- gen;
+      der mich frei und le -- dig spricht,
+      hat die Schul -- den ab -- ge -- tra -- gen,
+      dass mich nichts ver -- dam -- men kann:
+      Je -- sus nimmt die Sün -- der an.
+  - type: lyrics
+    number: 8
+    content: |
+      Je -- sus nimmt die Sün -- der an;
+      mich hat er auch an -- ge -- nom -- men
+      und den Him -- mel auf -- ge -- tan,
+      dass ich se -- lig zu ihm kom -- men
+      und auf den Trost ster -- ben kann:
+      Je -- sus nimmt die Sün -- der an.

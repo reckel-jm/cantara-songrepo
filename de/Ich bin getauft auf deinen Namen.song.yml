@@ -1,0 +1,100 @@
+version: 0.1
+title: "Ich bin getauft auf deinen Namen"
+default_language: de
+tags:
+  author: "Johann Jakob Rambach (1734)"
+  composer: "Johann Balthasar König (1738)"
+  melody: "O daß ich tausend Zungen hätte"
+  reference.de-eg: "200"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 177 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      f2. | bes4 c4 bes4 f4 | c2 f4
+      f4 c4 d4:m | c4 f4 g4:m f4 | c2.
+      g4 e4:m c4 | f4 a4:m f4 g4 | c2.
+      c4 f2 | bes4 g4:m f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      c a c | d c bes a | g2 f4
+      a g f | g a bes a | g2 r4
+      g g g | a c c b | c2 r4
+      c a f | d' bes a g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich bin ge -- tauft auf dei -- nen Na -- men,
+      Gott Va -- ter, Sohn und Heil -- ger Geist;
+      ich bin ge -- zählt zu dei -- nem Sa -- men,
+      zum Volk, das dir ge -- hei -- ligt heißt;
+      Ich bin in Chris -- tus ein -- ge -- senkt,
+      ich bin mit sei -- nem Geist be -- schenkt.
+  - type: lyrics
+    number: 2
+    content: |
+      Du hast zu dei -- nem Kind und Er -- ben,
+      mein lie -- ber Va -- ter, mich er -- klärt;
+      du hast die Frucht von dei -- nem Ster -- ben,
+      mein treu -- er Hei -- land, mir ge -- währt;
+      du willst in al -- ler Not und Pein,
+      o gu -- ter Geist, mein Trös -- ter sein.
+  - type: lyrics
+    number: 3
+    content: |
+      Doch hab ich dir auch Furcht und Lie -- be,
+      Treu und Ge -- hor -- sam zu -- ge -- sagt;
+      ich hab, o Herr, aus rei -- nem Trie -- be
+      dein Ei -- gen -- tum zu sein ge -- wagt;
+      hin -- ge -- gen sagt ich bis ins Grab
+      des Sa -- tans bö -- sen Wer -- ken ab.
+  - type: lyrics
+    number: 4
+    content: |
+      Mein treu -- er Gott, auf dei -- ner Sei -- te
+      bleibt die -- ser Bund wohl fes -- te stehn;
+      wenn a -- ber ich ihn ü -- ber -- schrei -- te,
+      so lass mich nicht ver -- lo -- ren gehn;
+      nimm mich, dein Kind, zu Gna -- den an,
+      wenn ich hab ei -- nen Fall ge -- tan.
+  - type: lyrics
+    number: 5
+    content: |
+      Ich ge -- be dir, mein Gott, aufs Neu -- e
+      Leib, Seel und Herz zum Op -- fer hin;
+      er -- we -- cke mich zu neu -- er Treu -- e
+      und nimm Be -- sitz von mei -- nem Sinn.
+      Es sei in mir kein Trop -- fen Blut,
+      der nicht, Herr, dei -- nen Wil -- len tut.
+  - type: lyrics
+    number: 6
+    content: |
+      Weich, weich, du Fürst der Fins -- ter -- nis -- se!
+      Ich blei -- be mit dir un -- ver -- mengt.
+      Hier ist zwar ein be -- fleckt Ge -- wis -- sen,
+      je -- doch mit Je -- su Blut be -- sprengt.
+      Weich, eit -- le Welt, du Sün -- de, weich!
+      Gott hört es: Ich ent -- sa -- ge euch.
+  - type: lyrics
+    number: 7
+    content: |
+      Lass die -- sen Vor -- satz nim -- mer wan -- ken,
+      Gott Va -- ter, Sohn und Heil -- ger Geist.
+      Halt mich in dei -- nes Bun -- des Schran -- ken,
+      bis mich dein Wil -- le ster -- ben heißt.
+      So leb ich dir, so sterb ich dir,
+      so lob ich dich dort für und für.

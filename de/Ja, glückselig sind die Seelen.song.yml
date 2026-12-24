@@ -1,0 +1,74 @@
+version: 0.1
+title: "Ja, glückselig sind die Seelen"
+default_language: de
+tags:
+  author: "Gustav Knak"
+  composer: "Loys Bourgeois (1551)"
+  melody: "Freu dich sehr, o meine Seele"
+  reference.de-gl: "421"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 073 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 c4 f2 g4:m | d4:m a4:m bes2 f2 |
+      d2:m c4 f2 g4:m | f2 c2 f2 |
+      f2 c4 f2 g4:m | d4:m a4:m bes2 f2 |
+      d2:m c4 f2 g4:m | f2 c2 f2 |
+      f2 d4:m c2 g4:m | f4 c4 f1 |
+      c2 f4 bes2 c4 | g4:m f4 c1 |
+      f2. bes2 a4:m | d4:m g4:m a2 d2:m |
+      f2 d4:m bes2 f4 | c4 d4:m bes4 c4 f2
+  - type: voice
+    number: 1
+    content: |
+      f2 g4 a2 g4 | f e d2 c |
+      f g4 a2 bes4 | a2 g f |
+      f g4 a2 g4 | f e d2 c |
+      f g4 a2 bes4 | a2 g f |
+      a a4 c2 bes4 | a g a2 r2 |
+      c c4 d2 c4 | bes a g2 r2 |
+      a c4 bes2 a4 | f g a2 f |
+      a a4 bes2 a4 | g f f( e) f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ja, glücks -- e -- lig sind die See -- len,
+      die in ih -- rem E -- he -- stand
+      Dich, den Herrn, zum Füh -- rer wäh -- len
+      und an Dei -- ner treu -- en Hand
+      fest ge -- grün -- det auf Dein Wort,
+      le -- ben still und fried -- lich fort;
+      de -- ren Heil zu al -- len Stun -- den
+      ist in Dei -- nen Lie -- bes -- wun -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Ei -- ner freu -- et sich am an -- dern,
+      ei -- ner trägt des an -- dern Last,
+      und man sieht sie fröh -- lich wan -- dern,
+      weil ihr Glau -- be Dich um -- faßt;
+      Mur -- ren, Ha -- der, Neid und Streit
+      sind von ih -- ren To -- ren weit;
+      a -- ber Ein -- tracht, Fried und Wahr -- heit
+      woh -- nen dort in Dei -- ner Klar -- heit.
+  - type: lyrics
+    number: 3
+    content: |
+      Und ihr Haus ist wie ein Tem -- pel,
+      voll von Lo -- ben und Ge -- bet,
+      und Dein Lie -- ben ihr Ex -- em -- pel,
+      dem sie fol -- gen früh und spät.
+      Ja, Herr Je -- sus, un -- ser Licht,
+      rieht’ auf sie Dein An -- ge -- sicht
+      und präg’ sie durch Dei -- nen Na -- men
+      wie auch uns- im Her -- zen! A -- men!

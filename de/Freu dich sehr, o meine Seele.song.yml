@@ -1,0 +1,128 @@
+version: 0.1
+title: "Freu dich sehr, o meine Seele"
+default_language: de
+tags:
+  author: "Christoph Demantius (1620)"
+  composer: "Genf (1551)"
+  reference.de-eg: "524"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 055b (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 c4 f2 c4 | d4:m a4:m bes2 f2 |
+      f2 c4 f2 bes4 | f2 c2 f2 |
+      f2 c4 f2 c4 | d4:m a4:m bes2 f2 |
+      f2 c4 f2 bes4 | f2 c2 f2 |
+      f2 bes4 c2 bes4 | f4 c4 f1 |
+      f2. bes2 f4 | g4:m f4 c1 |
+      f2 c4:m g2:m f4 | d4:m c4 f2 bes2 |
+      f2. bes2 f4 | c4 d4:m c2 f2
+  - type: voice
+    number: 1
+    content: |
+      f2 g4 a2 g4 | f e d2 c |
+      f g4 a2 bes4 | a2 g f |
+      f g4 a2 g4 | f e d2 c |
+      f g4 a2 bes4 | a2 g f |
+      a bes4 c2 bes4 | a g a1 |
+      c2 c4 d2 c4 | bes a g1 |
+      a2 c4 bes2 a4 | f g a2 f |
+      a a4 bes2 a4 | g f g2 f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Freu dich sehr, o mei -- ne See -- le,
+      und ver -- giss all Not und Qual,
+      weil dich nun Chris -- tus, der Her -- re,
+      ruft aus die -- sem Jam -- mer -- tal.
+      Aus Trüb -- sal und gro -- ßem Leid
+      sollst du fah -- ren in die Freud,
+      die kein Ohr hat je ge -- hö -- ret,
+      die in E -- wig -- keit auch wäh -- ret.
+  - type: lyrics
+    number: 2
+    content: |
+      Tag und Nacht hab ich ge -- ru -- fen
+      zu dem Her -- ren, mei -- nem Gott,
+      weil mich stets viel Kreuz be -- trof -- fen,
+      dass er mir helf aus der Not.
+      Wie sich sehnt ein Wan -- ders -- mann,
+      dass sein Weg ein End mög han,
+      so hab ich ge -- wün -- schet e -- ben,
+      dass sich en -- den mög mein Le -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Denn gleich wie die Ro -- sen ste -- hen
+      un -- ter spit -- zen Dor -- nen gar,
+      al -- so auch die Chris -- ten ge -- hen
+      in viel Ängs -- ten und Ge -- fahr.
+      Wie die Mee -- res -- wel -- len sind
+      und der un -- ge -- stü -- me Wind,
+      al -- so ist all -- hier auf Er -- den
+      un -- ser Lauf vol -- ler Be -- schwer -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Welt und Teu -- fel, Sünd und Höl -- le,
+      un -- ser ei -- gen Fleisch und Blut
+      pla -- gen stets hier uns -- re See -- le,
+      las -- sen uns bei kei -- nem Mut.
+      Wir sind vol -- ler Angst und Plag,
+      lau -- ter Kreuz sind uns -- re Tag;
+      wenn wir nur ge -- bo -- ren wer -- den,
+      Jam -- mer g’nug find’t sich auf Er -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Wenn die Mor -- gen -- röt her -- leuch -- tet
+      und der Schlaf von uns sich wend’t,
+      Sorg und Kum -- mer da -- her -- schlei -- chet,
+      Müh sich find’t an al -- lem End.
+      Uns -- re Trä -- nen sind das Brot,
+      das wir es -- sen früh und spät;
+      wenn die Sonn nicht mehr tut schei -- nen,
+      ist nichts denn nur Klag und Wei -- nen.
+  - type: lyrics
+    number: 6
+    content: |
+      Drum, Herr Christ, du Mor -- gens -- ter -- ne,
+      der du e -- wig -- lich auf -- gehst,
+      sei von mir auch jetzt nicht fer -- ne,
+      weil mich dein Blut hat er -- löst.
+      Hilf, dass ich mit Fried und Freud
+      mög von hin -- nen fah -- ren heut;
+      ach sei du mein Licht und Stra -- ße,
+      mich mit Bei -- stand nicht ver -- las -- se.
+  - type: lyrics
+    number: 7
+    content: |
+      Ob mir schon die Au -- gen bre -- chen,
+      das Ge -- hör auch gar ver -- schwind’t,
+      mei -- ne Zung nicht mehr kann spre -- chen,
+      mein Ver -- stand sich nicht be -- sinnt,
+      bist du doch mein Licht, mein Wort,
+      Le -- ben, Weg und Him -- mels -- pfort;
+      du wirst se -- lig mich re -- gie -- ren,
+      die recht Bahn zum Him -- mel füh -- ren.
+  - type: lyrics
+    number: 8
+    content: |
+      Freu dich sehr, o mei -- ne See -- le,
+      und ver -- giss all Not und Qual,
+      weil dich nun Chris -- tus, dein Her -- re,
+      ruft aus die -- sem Jam -- mer -- tal.
+      Sei -- ne Freud und Herr -- lich -- keit
+      sollst du sehn in E -- wig -- keit,
+      mit den En -- geln ju -- bi -- lie -- ren,
+      e -- wig, e -- wig tri -- um -- phie -- ren.

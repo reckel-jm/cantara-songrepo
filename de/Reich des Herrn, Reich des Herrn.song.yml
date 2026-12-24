@@ -1,0 +1,110 @@
+version: 0.1
+title: "Reich des Herrn, Reich des Herrn"
+default_language: de
+tags:
+  author: "Carl Bernhard Garve (1818)"
+  composer: "Halle (1704)"
+  melody: "Fahre fort, fahre fort"
+  reference.de-gl: "358"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 072 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4 a4:m | g2 d4:m g4 | c2
+      c4 d4:m | c4 d4:m a4:m g4 | c2
+      e4:m c4 | f4 d4:m c4 d4 | g2
+      d4 g4 | e4:m a4:m g4 d4 | g2
+      f4 d4:m | e4:m c4 d4:m g4 | c2
+      g2 | a4:m d4:m c4 f4 g4 c4 | g2
+      c4 a4:m | g2 f4 d4:m | c2
+  - type: voice
+    number: 1
+    content: |
+      c4 e8( f) | g2 a4 b | c2
+      e4 d | c d c b | c2
+      g4 g | a b c d | b g
+      d' d | e c b a | g2
+      a4 a | g g f g | e c
+      d d | c d e f g e | d2
+      c4 e8( f) | g2 a4 b | c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Reich des Herrn, Reich des Herrn,
+      brich her -- vor in vol -- lem Tag!
+      Dei -- ner Strah -- len Macht er -- hel -- le,
+      was in To -- des -- schat -- ten lag!
+      Wolk und Zwei -- fels -- ne -- bel fäl -- le:
+      sen -- de Licht und Wär -- me nah und fern,
+      Reich des Herrn, Reich des Herrn!
+  - type: lyrics
+    number: 2
+    content: |
+      Sie -- ge bald, sie -- ge bald!
+      Komm, das kal -- te Reich der Nacht
+      al -- ler En -- den zu zer -- stö -- ren!
+      Sieh, es sam -- melt sei -- ne Macht;
+      doch wer kann den Sieg Dir weh -- ren?
+      Denn die Son -- ne der Ge -- rech -- tig -- keit
+      führt den Streit. Führt den Streit.
+  - type: lyrics
+    number: 3
+    content: |
+      Got -- tes Held, Got -- tes Held,
+      mit der Gna -- de Siegs -- ge -- walt
+      schla -- ge Feind an Feind da -- nie -- der!
+      Bring in dei -- ne Herr -- schaft bald
+      al -- les Ab -- ge -- fall -- ne wie -- der;
+      dann um -- ar -- men Freud und Frie -- de sich
+      e -- wig -- lich, e -- wig -- lich.
+  - type: lyrics
+    number: 4
+    content: |
+      Ü -- ber -- all, ü -- ber -- all
+      lass bis an der Wel -- ten Rand,
+      lass durch je -- den Kreis der Er -- den
+      dei -- nen Na -- men hell er -- kannt,
+      dei -- ne Kraft ver -- herr -- licht wer -- den,
+      bis Du als der Völ -- ker Frie -- de -- fürst
+      herr -- schen wirst, herr -- schen wirst.
+  - type: lyrics
+    number: 5
+    content: |
+      A -- ber ihr, a -- ber ihr,
+      die der Kö -- nig aus -- ge -- sandt,
+      geht vo -- ran in al -- le Zo -- nen,
+      bahnt die Weg und macht be -- kannt
+      un -- ter al -- len Na -- ti -- o -- nen,
+      wie die Gna -- de, wo der Herr re -- giert,
+      tri -- um -- phiert, tri -- um -- phiert!
+  - type: lyrics
+    number: 6
+    content: |
+      Welch ein Herr, welch ein Herr!
+      Ihm zu die -- nen, welch ein Stand!
+      Wenn wir Sei -- nes Diens -- tes pfle -- gen,
+      lohnt Er uns -- rer schwa -- chen Hand
+      ar -- mes Werk mit rei -- chem Se -- gen;
+      fol -- gen wir, so folgt Sein Frie -- de mit
+      Schritt vor Schritt. Schritt vor Schritt.
+  - type: lyrics
+    number: 7
+    content: |
+      Kommt her -- bei, kommt her -- bei
+      fro -- he Zei -- ten, säu -- met nicht,
+      dass der Herr sich of -- fen -- ba -- re
+      als der Völ -- ker Recht und Licht!
+      Kommt, dass al -- le Welt er -- fah -- re,
+      wie die Men -- schen -- herd’ ihr gro -- ßer Hirt
+      wei -- den wird! Wei -- den wird!

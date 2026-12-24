@@ -1,0 +1,68 @@
+version: 0.1
+title: "Komm zum Kreuz mit deinen Lasten"
+default_language: de
+tags:
+  author: "Johanna Meyer (1891)"
+  composer: "Ethelbert William Bullinger (1874)"
+  melody: "Bullinger"
+  reference.de-gl: "368"
+  copyright: "Public Domain"
+  source: "freehymns, Bullinger (Public Domain)"
+score:
+  key: as major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 des4 as4 | s2. | es4:7 des4 es4:7 | as2. |
+      as2. | f4:m bes4:7 f4:m | es2. |
+      es2.:7 | as2. | f2.:7 | bes2.:m |
+      es2.:7 | s4 des4 es4:7 | as2.
+  - type: voice
+    number: 1
+    content: |
+      es4( f) es | as2 c4 | bes( f) g | f2 es4 |
+      as2 as4 | c( bes) f | bes2. |
+      es,4( f) es | c'2 c4 | c( des) c | c( bes) f |
+      g2.(~ | g4 f) g | as2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Komm zum Kreuz mit Dei -- nen Las -- ten,
+      mü -- der Pil -- ger du!
+      Bei dem Kreu -- ze kannst Du ras -- ten,
+      da ist Ruh!
+  - type: lyrics
+    number: 2
+    content: |
+      Un -- ter des Ge -- rich -- tes Ru -- ten
+      sieh am Kreu -- zess -- tamm
+      für dich dul -- den und ver -- blu -- ten
+      Got -- tes Lamm!
+  - type: lyrics
+    number: 3
+    content: |
+      An dem Kreu -- ze trug der Rei -- ne
+      Dei -- ner Sün -- de Lohn.
+      Sieh, wie liebt dich die -- ser Ei -- ne,
+      Got -- tes Sohn!
+  - type: lyrics
+    number: 4
+    content: |
+      Da stillt Er dein heiß Ver -- lan -- gen,
+      hei -- let dei -- nen Schmerz;
+      Frie -- den wirst du da emp -- fan -- gen
+      mü -- des Herz!
+  - type: lyrics
+    number: 5
+    content: |
+      Trost, Ver -- ge -- bung, ew -- ges Le -- ben
+      fließt von Ihm dir zu;
+      bei dem Kreuz wird Er dir ge -- ben
+      wah -- re Ruh!

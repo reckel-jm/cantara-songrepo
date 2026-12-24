@@ -1,0 +1,82 @@
+version: 0.1
+title: "Machs mit mir, Gott, nach deiner Güt"
+default_language: de
+tags:
+  author: "Johann Hermann Schein (1628)"
+  composer: "Bartholomäus Gesius (1605), Johann Hermann Schein (1628)"
+  reference.de-eg: "525"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 115 (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | s4 as4 bes4 es4 | f4:m es4 bes4
+      bes4 | f4 bes4 es4 bes4 | f2:7 bes4
+      es4 | s4 as4 bes4 es4 | f4:m es4 bes4
+      bes4 | f4 bes4 es4 bes4 | f2:7 bes4
+      es4 | c4:m g4:m as4 es4 | f4:m es4 bes4
+      bes4 | s4 es4 f4:m bes4 | es4 bes4 es4
+  - type: voice
+    number: 1
+    content: |
+      es4 | g as bes bes | as g f
+      bes | c d es d | c2 bes4
+      es, | g as bes bes | as g f
+      bes | c d es d | c2 bes4
+      bes | es d c bes | as g f
+      bes | bes g as bes | g f es \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mach’s mit mir, Gott, nach dei -- ner Güt,
+      hilf mir in mei -- nem Lei -- den;
+      ruf ich dich an, ver -- sag mir’s nicht:
+      Wenn sich mein Seel will schei -- den,
+      so nimm sie, Herr, in dei -- ne Händ;
+      ist al -- les gut, wenn gut das End.
+  - type: lyrics
+    number: 2
+    content: |
+      Gern will ich fol -- gen, liebs -- ter Herr,
+      du lässt mich nicht ver -- der -- ben.
+      Ach du bist doch von mir nicht fern,
+      wenn ich gleich hier muss ster -- ben,
+      ver -- las -- sen mei -- ne liebs -- ten Freund,
+      die’s mit mir herz -- lich gut ge -- meint.
+  - type: lyrics
+    number: 3
+    content: |
+      Ruht doch der Leib sanft in der Erd,
+      die Seel zu dir sich schwin -- get;
+      in dei -- ner Hand sie un -- ver -- sehrt
+      durch Tod ins Le -- ben drin -- get.
+      Hier ist doch nur ein Trä -- nen -- tal,
+      Angst, Not, Müh, Ar -- beit ü -- ber -- all.
+  - type: lyrics
+    number: 4
+    content: |
+      Tod, Teu -- fel, Höll, die Welt und Sünd
+      mir kön -- nen nicht mehr scha -- den;
+      an dir, o Herr, ich Ret -- tung find,
+      ich tröst mich dei -- ner Gna -- den.
+      Dein ein’ -- ger Sohn aus Lieb und Huld
+      für mich be -- zahlt hat al -- le Schuld.
+  - type: lyrics
+    number: 5
+    content: |
+      Was wollt ich denn lang trau -- rig sein,
+      weil ich so wohl be -- ste -- he,
+      be -- kleid’t mit Chris -- ti Un -- schuld rein
+      wie ei -- ne Braut her -- ge -- he?
+      Ge -- hab dich wohl, du schnö -- de Welt,
+      bei Gott zu le -- ben mir ge -- fällt.

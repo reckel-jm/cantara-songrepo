@@ -1,0 +1,119 @@
+version: 0.1
+title: "O komm, du Geist der Wahrheit"
+default_language: de
+tags:
+  author: "Philipp Spitta (1827)"
+  composer: "Böhmische Brüder (1544), Johann Crüger (1662)"
+  melody: "Lob Gott getrost mit Singen"
+  reference.de-eg: "136"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 149 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | c2 e4:m a4:m | d2.
+      d4 | g2 e4:m a4 | d2.
+      g4 | c2 e4:m a4:m | d2.
+      d4 | g2 e4:m a4 | d2.
+      g4 | c4 g4 d4 e4:m | c4 g4 d4
+      d4 | a4:m g4 a4:m e4:m | a2:m
+      b2:m | e4:m d4 g4 c4 | d1 |
+      a2:m g4 d4 | g2. a4:m | d2 g4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g4. fis8 g4 a | fis2 d4
+      a' | b4. a8 g4 e | d2 r4
+      g | g4. fis8 g4 a | fis2 d4
+      a' | b4. a8 g4 e | d2 r4
+      d' | c b a g | c( b) a
+      d | c b a g | a2
+      d, | g4 a b c | d2 a |
+      c b4 a | d4.( c8 b4 a8 g | a4) a g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O komm, du Geist der Wahr -- heit,
+      und keh -- re bei uns ein,
+      ver -- brei -- te Licht und Klar -- heit,
+      ver -- ban -- ne Trug und Schein.
+      Gieß aus dein hei -- lig Feu -- er,
+      rühr Herz und Lip -- pen an,
+      dass jeg -- li -- cher ge -- treu -- er
+      den Herrn be -- ken -- nen kann.
+  - type: lyrics
+    number: 2
+    content: |
+      O du, den un -- ser größ -- ter
+      Re -- gent uns zu -- ge -- sagt:
+      komm zu uns, wer -- ter Trös -- ter,
+      und mach uns un -- ver -- zagt.
+      Gib uns in die -- ser schlaf -- fen
+      und glau -- bens -- ar -- men Zeit
+      die scharf ge -- schliff -- nen Waf -- fen
+      der ers -- ten Chris -- ten -- heit.
+  - type: lyrics
+    number: 3
+    content: |
+      Un -- glaub und Tor -- heit brüs -- ten
+      sich fre -- cher jetzt als je;
+      da -- rum musst du uns rüs -- ten
+      mit Waf -- fen aus der Höh.
+      Du musst uns Kraft ver -- lei -- hen,
+      Ge -- duld und Glau -- bens -- treu
+      und musst uns ganz be -- frei -- en
+      von al -- ler Men -- schen -- scheu.
+  - type: lyrics
+    number: 4
+    content: |
+      Es gilt ein frei Ge -- ständ -- nis
+      in die -- ser uns -- rer Zeit,
+      ein of -- fe -- nes Be -- kennt -- nis
+      bei al -- lem Wi -- der -- streit,
+      trotz al -- ler Fein -- de To -- ben,
+      trotz al -- lem Hei -- den -- tum
+      zu prei -- sen und zu lo -- ben
+      das E -- van -- ge -- li -- um.
+  - type: lyrics
+    number: 5
+    content: |
+      In al -- ler Hei -- den Lan -- de
+      er -- schallt dein kräf -- tig Wort,
+      sie wer -- fen Sa -- tans Ban -- de
+      und ih -- re Göt -- zen fort;
+      von al -- len Sei -- ten kom -- men
+      sie in das Reich he -- rein;
+      ach soll es uns ge -- nom -- men,
+      für uns ver -- schlos -- sen sein?
+  - type: lyrics
+    number: 6
+    content: |
+      O wahr -- lich, wir ver -- die -- nen
+      solch stren -- ges Straf -- ge -- richt;
+      uns ist das Licht er -- schie -- nen,
+      al -- lein wir glau -- ben nicht.
+      Ach las -- set uns ge -- beug -- ter
+      um Got -- tes Gna -- de flehn,
+      dass er bei uns den Leuch -- ter
+      des Wor -- tes las -- se stehn.
+  - type: lyrics
+    number: 7
+    content: |
+      Du Heil -- ger Geist, be -- rei -- te
+      ein Pfingst -- fest nah und fern;
+      mit dei -- ner Kraft be -- glei -- te
+      das Zeug -- nis von dem Herrn.
+      O öff -- ne du die Her -- zen
+      der Welt und uns den Mund,
+      dass wir in Freud und Schmer -- zen
+      das Heil ihr ma -- chen kund.

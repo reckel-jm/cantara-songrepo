@@ -1,0 +1,96 @@
+version: 0.1
+title: "Valet will ich dir geben"
+default_language: de
+tags:
+  author: "Valerius Herberger (1614)"
+  composer: "Melchior Teschner (1614)"
+  reference.de-eg: "523"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 207 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes2 | f4 bes4 es4 c4:m | bes2.
+      bes4 | c4:m bes4 es4 c4:m | bes2
+      bes2 | f4 bes4 es4 c4:m | bes2.
+      bes4 | c4:m bes4 es4 c4:m | bes2.
+      bes4 | s4 d4:m c4 g4:m | f2.
+      d4:m | g4:m f4 c2:m | f2.
+      f4 | bes2 es4 bes4 | f2 bes4
+      g4:m | es4 bes4 f2 | bes2
+  - type: voice
+    number: 1
+    content: |
+      bes2 | f'4 f g a | bes2 bes4
+      d | c bes g a | bes2
+      bes, | f'4 f g a | bes2 bes4
+      d | c bes g a | bes2 r4
+      bes | d d c bes | a2 f4
+      f | bes a g g | f2 r4
+      f | d f g f | f2 d4
+      d | es d c c | bes2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Va -- let will ich dir ge -- ben,
+      du ar -- ge, fal -- sche Welt;
+      dein sünd -- lich bö -- ses Le -- ben
+      durch -- aus mir nicht ge -- fällt.
+      Im Him -- mel ist gut woh -- nen,
+      hi -- nauf steht mein Be -- gier,
+      da wird Gott herr -- lich loh -- nen
+      dem, der ihm dient all -- hier.
+  - type: lyrics
+    number: 2
+    content: |
+      Rat mir nach dei -- nem Her -- zen,
+      o Je -- su, Got -- tes Sohn.
+      Soll ich ja dul -- den Schmer -- zen,
+      hilf mir, Herr Christ, da -- von;
+      ver -- kürz mir al -- les Lei -- den,
+      stärk mei -- nen schwa -- chen Mut,
+      lass mich se -- lig ab -- schei -- den,
+      setz mich in dein Erb -- gut.
+  - type: lyrics
+    number: 3
+    content: |
+      In mei -- nes Her -- zens Grun -- de
+      dein Nam und Kreuz al -- lein
+      fun -- kelt all Zeit und Stun -- de,
+      drauf kann ich fröh -- lich sein.
+      Er -- schein mir in dem Bil -- de
+      zu Trost in mei -- ner Not,
+      wie du, Herr Christ, so mil -- de,
+      dich hast ge -- blut’ zu Tod.
+  - type: lyrics
+    number: 4
+    content: |
+      Ver -- birg mein Seel aus Gna -- den
+      in dei -- ner off -- nen Seit,
+      rück sie aus al -- lem Scha -- den
+      zu dei -- ner Herr -- lich -- keit.
+      Der ist wohl hier ge -- we -- sen,
+      wer kommt ins himm -- lisch Schloss;
+      der ist e -- wig ge -- ne -- sen,
+      wer bleibt in dei -- nem Schoß.
+  - type: lyrics
+    number: 5
+    content: |
+      Schreib mei -- nen Nam aufs Bes -- te
+      ins Buch des Le -- bens ein
+      und bind mein Seel gar fes -- te
+      ins schö -- ne Bün -- de -- lein
+      der’, die im Him -- mel grü -- nen
+      und vor dir le -- ben frei,
+      so will ich e -- wig rüh -- men,
+      dass dein Herz treu -- e sei.

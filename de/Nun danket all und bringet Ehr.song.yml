@@ -1,0 +1,96 @@
+version: 0.1
+title: "Nun danket all und bringet Ehr"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1647)"
+  composer: "Genf (1562), Johann Crüger (1653)"
+  reference.de-eg: "322"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 164 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | bes4 c4 f2 g2:m | f2 c2.
+      f4 | s4 bes4 f2 c2 | f1
+      c2 | f2 bes2 c2 | bes4 f4 c2.
+      c4 | d4:m g4:m f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | d4 c f2 g | a4 a g2 r4
+      a | c bes a2 g | f1
+      c'2 | a4 c d2 c | bes4 a g2 r4
+      c | f, bes a2 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun dan -- ket all und brin -- get Ehr,
+      ihr Men -- schen in der Welt,
+      dem, des -- sen Lob der En -- gel Heer
+      im Him -- mel stets ver -- meldt.
+  - type: lyrics
+    number: 2
+    content: |
+      Er -- mun -- tert euch und singt mit Schall
+      Gott, un -- serm höchs -- ten Gut,
+      der sei -- ne Wun -- der ü -- ber -- all
+      und gro -- ße Din -- ge tut;
+  - type: lyrics
+    number: 3
+    content: |
+      der uns von Mut -- ter -- lei -- be an
+      frisch und ge -- sund er -- hält
+      und, wo kein Mensch uns hel -- fen kann,
+      sich selbst zum Hel -- fer stellt;
+  - type: lyrics
+    number: 4
+    content: |
+      der, ob wir ihn gleich hoch be -- trübt,
+      doch blei -- bet gu -- tes Muts,
+      die Straf er -- lässt, die Schuld ver -- gibt
+      und tut uns al -- les Guts.
+  - type: lyrics
+    number: 5
+    content: |
+      Er ge -- be uns ein fröh -- lich Herz,
+      er -- fri -- sche Geist und Sinn
+      und werf all Angst, Furcht, Sorg und Schmerz
+      ins Mee -- res Tie -- fe hin.
+  - type: lyrics
+    number: 6
+    content: |
+      Er las -- se sei -- nen Frie -- den ruhn
+      auf un -- serm Volk und Land,
+      er ge -- be Glück zu un -- serm Tun
+      und Heil zu al -- lem Stand.
+  - type: lyrics
+    number: 7
+    content: |
+      Er las -- se sei -- ne Lieb und Güt
+      um, bei und mit uns gehn,
+      was a -- ber ängs -- tet und be -- müht,
+      gar fer -- ne von uns stehn.
+  - type: lyrics
+    number: 8
+    content: |
+      So -- lan -- ge die -- ses Le -- ben währt,
+      sei er stets un -- ser Heil,
+      und wenn wir schei -- den von der Erd,
+      ver -- bleib er un -- ser Teil.
+  - type: lyrics
+    number: 9
+    content: |
+      Er drü -- cke, wenn das Her -- ze bricht,
+      uns uns -- re Au -- gen zu
+      und zeig uns drauf sein An -- ge -- sicht
+      dort in der ew -- gen Ruh.

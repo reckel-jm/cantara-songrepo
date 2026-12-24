@@ -1,0 +1,70 @@
+version: 0.1
+title: "O Lamm Gottes, unschuldig"
+default_language: de
+tags:
+  author: "Nikolaus Decius (1522)"
+  composer: "Nikolaus Decius (1522), Erfurt (1542)"
+  reference.de-eg: "190"
+  reference.de-gl: "5"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 189b (CC BY 4.0)"
+score:
+  key: f major
+  time: 2/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d4:m g4:m a4:m c4 | g2 c2
+      a2:m | d4:m g4:m f4 bes4 | c2 f2 |
+      f2 | d4:m g4:m a4:m c4 | g2 c2
+      a2:m | d4:m g4:m f4 bes4 | c2 f2 |
+      d2:m | a4:m f4 c4 a4:m | d4:m g4 c2
+      c2 | f4 g4:m d4:m bes4 | c2 f2
+      bes2 | c4 d4:m g4:m f4 c4 d4:m | c2 f2
+  - type: voice
+    number: 1
+    content: |
+      f2 | a4 bes c c | d2 c
+      c | f,4 g a bes8 a | g2 f |
+      f | a4 bes c c | d2 c
+      c | f,4 g a bes8 a | g2 f |
+      a | a4 a g a | f( d) c2
+      c' | c4 bes a d | c2 a
+      d | c4 a g a8 bes c4 a8 a | g2 f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Lamm Got -- tes un -- schul -- dig,
+      am Stamm des Kreu -- zes ge -- schlach -- tet,
+      all -- zeit fun -- den ge -- dul -- dig,
+      wie -- wohl du wa -- rest ver -- ach -- tet:
+      all Sünd hast du ge -- tra -- gen,
+      sonst müss -- ten wir ver -- za -- gen.
+      Er -- barm dich un -- ser, o Je -- su, o Je -- su!
+  - type: lyrics
+    number: 2
+    content: |
+      O Lamm Got -- tes un -- schul -- dig,
+      am Stamm des Kreu -- zes ge -- schlach -- tet,
+      all -- zeit fun -- den ge -- dul -- dig,
+      wie -- wohl du wa -- rest ver -- ach -- tet:
+      all Sünd hast du ge -- tra -- gen,
+      sonst müss -- ten wir ver -- za -- gen.
+      Er -- barm dich un -- ser, o Je -- su, o Je -- su!
+  - type: lyrics
+    number: 3
+    content: |
+      O Lamm Got -- tes un -- schul -- dig,
+      am Stamm des Kreu -- zes ge -- schlach -- tet,
+      all -- zeit fun -- den ge -- dul -- dig,
+      wie -- wohl du wa -- rest ver -- ach -- tet:
+      all Sünd hast du ge -- tra -- gen,
+      sonst müss -- ten wir ver -- za -- gen.
+      Gib uns dein’ Frie -- den, o Je -- su, o Je -- su!

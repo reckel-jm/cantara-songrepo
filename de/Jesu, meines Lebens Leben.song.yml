@@ -1,0 +1,130 @@
+version: 0.1
+title: "Jesu, meines Lebens Leben"
+default_language: de
+tags:
+  author: "Ernst Christoph Homburg (1659)"
+  composer: "Wolfgang Weßnitzer (1661)"
+  reference.de-eg: "86"
+  reference.de-gl: "507"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 129 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 a4 | fis4:m b4:m e4:m d4 | a4 d4
+      a2 | d4 fis4:m d4 e4 | a2
+      d4 a4 | fis4:m b4:m e4:m d4 | a4 d4
+      a2 | d4 fis4:m d4 e4 | a2
+      a2 | d4 e4:m b4:m d4 | e2:m
+      a4 d4 | g4 d4 g4 a4 | d2
+      a4 d4 | g4 a4 e4:m d4 | a2
+      d2 | g4 d4 a2 | d2
+  - type: voice
+    number: 1
+    content: |
+      d4 e | fis d g fis | e d
+      e e | fis a a gis | a2
+      d,4 e | fis d g fis | e d
+      e e | fis a a gis | a2
+      e4 e | fis g b a | g g
+      a a | b d d cis | d d
+      a fis | b a g fis | e2
+      fis4 d | g fis e e | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- su, mei -- nes Le -- bens Le -- ben,
+      Je -- su, mei -- nes To -- des Tod,
+      der du dich für mich ge -- ge -- ben
+      in die tiefs -- te See -- len -- not,
+      in das äu -- ßers -- te Ver -- der -- ben,
+      nur dass ich nicht möch -- te ster -- ben:
+      Tau -- send-, tau -- send -- mal sei dir,
+      liebs -- ter Je -- su, Dank da -- für.
+  - type: lyrics
+    number: 2
+    content: |
+      Du, ach du hast aus -- ge -- stan -- den
+      Läs -- ter -- re -- den, Spott und Hohn,
+      Spei -- chel, Schlä -- ge, Strick und Ban -- den,
+      du ge -- rech -- ter Got -- tes -- sohn,
+      nur mich Ar -- men zu er -- ret -- ten
+      von des Teu -- fels Sün -- den -- ket -- ten.
+      Tau -- send-, tau -- send -- mal sei dir,
+      liebs -- ter Je -- su, Dank da -- für.
+  - type: lyrics
+    number: 3
+    content: |
+      Du hast las -- sen Wun -- den schla -- gen,
+      dich er -- bärm -- lich rich -- ten zu,
+      um zu hei -- len mei -- ne Pla -- gen,
+      um zu set -- zen mich in Ruh;
+      ach du hast zu mei -- nen Se -- gen
+      las -- sen dich mit Fluch be -- le -- gen.
+      Tau -- send-, tau -- send -- mal sei dir,
+      liebs -- ter Je -- su, Dank da -- für.
+  - type: lyrics
+    number: 4
+    content: |
+      Man hat dich sehr hart ver -- höh -- net,
+      dich mit gro -- ßem Schimpf be -- legt,
+      gar mit Dor -- nen dich ge -- krö -- net:
+      was hat dich da -- zu be -- wegt?
+      Dass du möch -- test mich er -- göt -- zen,
+      mir die Eh -- ren -- kron auf -- set -- zen.
+      Tau -- send-, tau -- send -- mal sei dir,
+      liebs -- ter Je -- su, Dank da -- für.
+  - type: lyrics
+    number: 5
+    content: |
+      Du hast wol -- len sein ge -- schla -- gen,
+      zu be -- frei -- en mich von Pein,
+      fälsch -- lich las -- sen dich an -- kla -- gen,
+      dass ich könn -- te si -- cher sein;
+      dass ich mö -- ge Trost er -- lan -- gen,
+      hast du o -- hne Trost ge -- han -- gen.
+      Tau -- send-, tau -- send -- mal sei dir,
+      liebs -- ter Je -- su, Dank da -- für.
+  - type: lyrics
+    number: 6
+    content: |
+      Du hast dich in Not ge -- ste -- cket,
+      hast ge -- lit -- ten mit Ge -- duld,
+      gar den her -- ben Tod ge -- schme -- cket,
+      um zu bü -- ßen mei -- ne Schuld;
+      dass ich wür -- de los -- ge -- zäh -- let,
+      hast du wol -- len sein ge -- quä -- let.
+      Tau -- send-, tau -- send -- mal sei dir,
+      liebs -- ter Je -- su, Dank da -- für.
+  - type: lyrics
+    number: 7
+    content: |
+      Dei -- ne De -- mut hat ge -- bü -- ßet
+      mei -- nen Stolz und Ü -- ber -- mut,
+      dein Tod mei -- nen Tod ver -- sü -- ßet;
+      es kommt al -- les mir zu -- gut.
+      Dein Ver -- spot -- ten, dein Ver -- spei -- en
+      muss zu Eh -- ren mir ge -- dei -- hen.
+      Tau -- send-, tau -- send -- mal sei dir,
+      liebs -- ter Je -- su, Dank da -- für.
+  - type: lyrics
+    number: 8
+    content: |
+      Nun, ich dan -- ke dir von Her -- zen,
+      Herr, für die ge -- sam -- te Not:
+      für die Wun -- den, für die Schmer -- zen,
+      für den her -- ben, bit -- tern Tod;
+      für dein Zit -- tern, für dein Za -- gen,
+      für dein tau -- send -- fa -- ches Pla -- gen,
+      für dein Angst und tie -- fe Pein
+      will ich e -- wig dank -- bar sein.

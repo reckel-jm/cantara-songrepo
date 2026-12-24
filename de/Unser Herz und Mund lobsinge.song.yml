@@ -1,0 +1,79 @@
+version: 0.1
+title: "Unser Herz und Mund lobsinge"
+default_language: de
+tags:
+  author: "Christian Gottfried Clemens"
+  composer: "Philipp Nicolai (1599)"
+  melody: "Wachet auf, ruft uns die Stimme"
+  reference.de-gl: "107"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 214 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2 |
+      c2 a2:m g1 | c4 g4 a4:m e4:m f2 c2 | s4
+      g4 c4 g4 f4 e4:m g4 c4 | d2 g2.
+      g4 c2 | a4:m c4 f4 g4 c2.
+      c4 | g2. d4:m c4 g4 c2 | s4
+      c4 g2. f4 c4 g4 | a2:m
+      d4:m c4 f2 c2 |
+      c2 f4 d4:m a2:m
+      f4 c4 | g2 c2
+      e2:m a4:m e4:m | f4 c4 f4 g4 c1
+  - type: voice
+    number: 1
+    content: |
+      c2 e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 |
+      c e g2. g4 | g g a( g a2) g | r4
+      g c g c e d e | d2 g, r4
+      g c g | a e f d c2 r4
+      g' | g2. f4 e d c2 | r4
+      g' g2. f4 e d | c2
+      d4 e f2 e |
+      g a4 b c2
+      c4 e | d2 c
+      g c4 g | a e f d c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Un -- ser Herz und Mund lob -- sin -- ge
+      Dir, un -- serm Gott, der gro -- ße Din -- ge
+      An al -- len Sei -- nen Kin -- dern tut.
+      O wie vie -- le Lieb’s -- be -- wei -- se
+      Er -- mun -- tern uns zu Dei -- nem Prei -- se,
+      Wie meinst Du’s doch mit uns so gut!
+      In Dei -- ner Lieb’ und Macht
+      Führst Du uns Tag und Nacht
+      Durch die Wüs -- te,
+      Die nichts uns beut,
+      Als Kampf und Leid,
+      Führst uns in Dei -- ne Herr -- lich -- keit.
+  - type: lyrics
+    number: 2
+    content: |
+      Ja, wir prei -- sen Dei -- ne Gü -- te
+      Mit kind -- lich dank -- ba -- ren Ge -- mü -- te,
+      Wie viel hast Du an uns ge -- tan!
+      Des Er -- bar -- mens nie -- mals mü -- de,
+      Blickt uns Dein An -- ge -- sicht voll Frie -- de
+      Zu je -- der Zeit gleich lieb -- reich an.
+      An -- be -- tung, Preis und Ruhm
+      Sei Dir im Hei -- lig -- tum
+      Von uns al -- len
+      Durch Je -- sum Christ!
+      Wie köst -- lich ist,
+      Dass Du durch Ihn jetzt un -- ser bist!

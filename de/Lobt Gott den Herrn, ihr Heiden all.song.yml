@@ -1,0 +1,58 @@
+version: 0.1
+title: "Lobt Gott den Herrn, ihr Heiden all"
+default_language: de
+tags:
+  author: "Joachim Sartorius (1591)"
+  composer: "Melchior Vulpius (1609)"
+  reference.de-eg: "293"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 150 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 c2 | f2. c4 f4 g4 | c2.
+      c2 f4 | bes2. f4 c2 | f2.
+      f4 c2 | f2. c4 f4 g4 | c2.
+      c2 f4 | bes2. f4 c2 | f2.
+      d4:m f4 c4 | f2 a4:m bes2 f4 | c2.
+      d4:m g4:m f4 | c2 d4:m a2:m g4 | c2.
+      d4:m a4:m f4 | g2.:m d4:m c2 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 c c | a4.( g8 f4) e f d | c2.
+      c'4 c a | d4.( c8 bes4) a g2 | f r4
+      c' c c | a4.( g8 f4) e f d | c2.
+      c'4 c a | d4.( c8 bes4) a g2 | f r4
+      f f g | a2 c4 bes2 a4 | g2 r4
+      f g a | g2 f4 e2 d4 | c2 r4
+      f a c | bes4.( a8 g4) f e2 | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lobt Gott den Herrn, ihr Hei -- den all,
+      lobt Gott von Her -- zens -- grun -- de,
+      preist ihn, ihr Völ -- ker all -- zu -- mal,
+      dankt ihm zu al -- ler Stun -- de,
+      dass er euch auch er -- wäh -- let hat
+      und mit -- ge -- tei -- let sei -- ne Gnad
+      in Chris -- tus, sei -- nem Soh -- ne.
+  - type: lyrics
+    number: 2
+    content: |
+      Denn sei -- ne groß’ Barm -- her -- zig -- keit
+      tut ü -- ber uns stets wal -- ten,
+      sein Wahr -- heit, Gnad und Gü -- tig -- keit
+      er -- schei -- net Jung und Al -- ten
+      und wäh -- ret bis in E -- wig -- keit,
+      schenkt uns aus Gnad die Se -- lig -- keit;
+      drum sin -- get Hal -- le -- lu -- ja.

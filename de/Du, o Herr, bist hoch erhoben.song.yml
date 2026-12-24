@@ -1,0 +1,65 @@
+version: 0.1
+title: "Du, o Herr, bist hoch erhoben"
+default_language: de
+tags:
+  author: "Philipp Friedrich Hiller (1755), Carl Friedrich Brockhaus (1861)"
+  composer: "Johann Löhner (1691)"
+  melody: "Alles ist an Gottes Segen"
+  reference.de-gl: "29"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 007 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m | c4 f4 bes4 c4 | f2
+      d4:m f4 | c4 a4:m d4:m g4 | c2
+      a4:m d4:m | c4 f4 g4:m f4 | c2
+      c2 | a4:m f4 g4:m c4 | f2
+      f2 | c4 a4:m d4:m g4 | c2
+      d4:m c4 | bes4 f4 c2 | f2
+  - type: voice
+    number: 1
+    content: |
+      f4 f | c' a bes c | a f
+      a a | g a f g | e c
+      e f | g a g f | e2
+      g4 g | c a bes c | a f
+      a a | g a f g | e c
+      f g8( a) | bes4 a g g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du, o Herr, bist hoch er -- ho -- ben,
+      weilst zur Rech -- ten Got -- tes dro -- ben,
+      nichts kommt Dei -- ner Grö -- ße gleich.
+      Ja, Dein Thron ist un -- um -- stöß -- lich
+      und Dein Le -- ben un -- auf -- lös -- lich
+      und Dein Reich ein ew’ -- ges Reich.
+  - type: lyrics
+    number: 2
+    content: |
+      Dein ist al -- le Macht und Eh -- re.
+      Dich er -- höhn die Him -- mels -- chö -- re,
+      al -- le En -- gel die -- nen Dir.
+      Al -- le Wer -- ke Dei -- ner Hän -- de,
+      bis an al -- ler Wel -- ten En -- de,
+      gab Dein Gott und Va -- ter Dir.
+  - type: lyrics
+    number: 3
+    content: |
+      Und auch wir sind Dir ge -- ge -- ben,
+      e -- wig -- lich mit Dir zu le -- ben,
+      Dei -- ne Herr -- lich -- keit zu sehn,
+      Dei -- ne Ehr’ und Macht zu tei -- len,
+      Dir zur Rech -- ten dort zu wei -- len,
+      Dei -- nen Ruhm stets zu er -- höhn.

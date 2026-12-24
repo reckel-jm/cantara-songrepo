@@ -1,0 +1,53 @@
+version: 0.1
+title: "Der du bist drei in Einigkeit"
+default_language: de
+tags:
+  author: "Martin Luther (1543)"
+  composer: "Altkirchlich Bei Lukas Lossius (1553)"
+  reference.de-eg: "470"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 036 (CC BY 4.0)"
+score:
+  key: g mixolydian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a4:m e4:m f4 c4 d4:m g4 f4 d4:m c4 a4:m d4:m e4:m |
+      a4:m e4:m f4 c4 d4:m g4 f4 d4:m c4 a4:m d4:m e4:m |
+      d4:m g4 a4:m f4 g4 c4 d4:m e4 |
+      d4:m c4 g4 d4:m f4 c4 a4:m d4:m g2
+  - type: voice
+    number: 1
+    content: |
+      a'4 g( f e f) d f f g( a) a g |
+      a g( f e f) d f f g( a) a g |
+      a b c a g g f e |
+      f g d f f g( a) a g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der du bist drei in Ei -- nig -- keit,
+      ein wah -- rer Gott von E -- wig -- keit:
+      Die Sonn mit dem Tag von uns weicht;
+      lass leuch -- ten uns dein gött -- lich Licht.
+  - type: lyrics
+    number: 2
+    content: |
+      Des Mor -- gens, Gott, dich lo -- ben wir,
+      des A -- bends auch be -- ten vor dir;
+      un -- ser ar -- mes Lied rüh -- met dich
+      jet -- zund, im -- mer und e -- wig -- lich.
+  - type: lyrics
+    number: 3
+    content: |
+      Gott Va -- ter, dem sei e -- wig Ehr,
+      Gott Sohn, der ist der ei -- nig Herr,
+      und dem Trös -- ter, Hei -- li -- gen Geist,
+      von nun an bis in E -- wig -- keit.

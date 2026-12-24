@@ -1,0 +1,59 @@
+version: 0.1
+title: "O Lebenswort! Wer dankt genug"
+default_language: de
+tags:
+  author: "Philipp Friedrich Hiller (1762), Elberfeld (1858)"
+  composer: "Martin Luther (1529)"
+  melody: "Es ist gewißlich an der Zeit"
+  reference.de-gl: "62"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 066 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 c4 g4 | d4 e4:m a4:m d4 | g2
+      g2 | s4 c4 g2 | d2 g2 | s4
+      g4 c4 g4 | d4 e4:m a4:m d4 | g2
+      g2 | s4 c4 g2 | d2 g2 | s4
+      g4 e4:m a4:m | g4 d4 e4:m c4 | g2.
+      g4 | e4:m c4 g4 d4 | e4:m a4:m b2 |
+      e2:m b4:m c4 | g2 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'4 g b | a g a a | b2
+      g | b4 c d b | a2 g | r4
+      g g b | a g a a | b2
+      g | b4 c d b | a2 g | r4
+      b b a | g fis g e | d2 r4
+      d | g g g fis | g a b2 |
+      g b4 c | d b a2 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Le -- bens -- wort! wer dankt ge -- nug,
+      Dass Du im Fleisch ge -- kom -- men,
+      Und nach der Lie -- be tiefs -- tem Zug
+      Das Knechts -- bild an -- ge -- nom -- men!
+      Du schäm -- test Dich der Sün -- der nicht,
+      Gingst sel -- ber für sie ins Ge -- richt
+      Und starbst für ih -- re Sün -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Kein Mensch dies Wun -- der fas -- sen kann,
+      Kein En -- gel kann’s ver -- ste -- hen.
+      Der Glau -- be schaut’s und be -- tet an,
+      Be -- wun -- dert, was ge -- sche -- hen.
+      Drum sei Dir un -- ser Lob ge -- weiht,
+      Denn Dir, dem Herrn der Herr -- lich -- keit,
+      Lob, Ehr’ und Ruhm ge -- büh -- ret.

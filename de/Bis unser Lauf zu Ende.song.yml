@@ -1,0 +1,55 @@
+version: 0.1
+title: "Bis unser Lauf zu Ende"
+default_language: de
+tags:
+  author: "Julius Anton von Poseck"
+  composer: "Melchior Vulpius"
+  melody: "Christus, der ist mein Leben"
+  reference.de-gl: "36"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 028 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s4 a4 d4 g4 | a2 d4
+      g4 | a4 e4:m d4 a4 | d2.
+      d4 | g4 e4:m a4 d4 | e2 a4
+      d4 | a4 b4:m g4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis4 e fis g | a2 fis4
+      b | a g fis e | fis2.
+      a4 | b b cis d | b2 a4
+      fis | e d d cis | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Bis un -- ser Lauf zu En -- de,
+      Hebst Du, Herr Je -- sus Christ,
+      Für uns die Se -- gens -- hän -- de
+      Zum Va -- ter, wo Du bist.
+  - type: lyrics
+    number: 2
+    content: |
+      Lässt je ein Haupt die Glie -- der,
+      Ein Hir -- te wohl sein Lamm?
+      Ein Bru -- der sei -- ne Brü -- der?
+      Die Braut der Bräu -- ti -- gam?
+  - type: lyrics
+    number: 3
+    content: |
+      Und Du, Du soll -- test las -- sen,
+      Was zu Dir seuf -- zet hier?
+      Nein, nie sind wir ver -- las -- sen,
+      Drum fol -- gen freu -- dig wir.

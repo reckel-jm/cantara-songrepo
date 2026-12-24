@@ -1,0 +1,124 @@
+version: 0.1
+title: "Wir pflügen und wir streuen"
+default_language: de
+tags:
+  author: "Matthias Claudius (1783)"
+  composer: "Johann Abraham Peter Schulz (1790), Hannover (1800)"
+  reference.de-eg: "508"
+  reference.de-gl: "430"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 280 (CC BY 4.0)"
+score:
+  key: a major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a4 | s2 e2 | a2.
+      a4 | d4 a4 b4:m fis4:m | e2.
+      a4 | e4 b4 e4 a4 | b4 fis4:m e4
+      cis4:m | fis2:m b2 | e2.
+      e4 | b4 e4 a4 fis4:m | d2 e4
+      e4 | a2 d4 a4 | e2.
+      cis4:m | fis2:m cis2:m | d2 fis4:m
+      fis4:m | b2:m e2 | a1
+  - type: voice
+    number: 1
+    content: |
+      e4 | a a e e | cis'2 a4
+      e | d cis b a | e'2 r4
+      a | gis fis e cis' | b( a) gis
+      e | fis cis' b dis, | e2 r4
+      e | b' b cis cis | d2 b4
+      e, | e' e d cis | b2 r4
+      e, | a a e e | fis2 cis4
+      cis | d b e gis | a2. r4
+  - type: lyrics
+    number: 1
+    content: |
+      Wir pflü -- gen, und wir streu -- en
+      den Sa -- men auf das Land,
+      doch Wachs -- tum und Ge -- dei -- hen
+      steht in des Him -- mels Hand:
+      der tut mit lei -- sem We -- hen
+      sich mild und heim -- lich auf
+      und träuft, wenn heim wir ge -- hen,
+      Wuchs und Ge -- dei -- hen drauf.
+  - type: lyrics
+    number: 2
+    content: |
+      Er sen -- det Tau und Re -- gen
+      und Sonn- und Mon -- den -- schein,
+      er wi -- ckelt sei -- nen Se -- gen
+      gar zart und künst -- lich ein
+      und bringt ihn dann be -- hen -- de
+      in un -- ser Feld und Brot:
+      es geht durch uns -- re Hän -- de,
+      kommt a -- ber her von Gott.
+  - type: lyrics
+    number: 3
+    content: |
+      Was nah ist und was fer -- ne,
+      von Gott kommt al -- les her,
+      der Stroh -- halm und die Ster -- ne,
+      der Sper -- ling und das Meer.
+      Von ihm sind Busch und Blät -- ter
+      und Korn und Obst von ihm,
+      das schö -- ne Früh -- lings -- wet -- ter
+      und Schnee und Un -- ge -- stüm.
+  - type: lyrics
+    number: 4
+    content: |
+      Er lässt die Sonn auf -- ge -- hen,
+      er stellt des Mon -- des Lauf;
+      er lässt die Win -- de we -- hen
+      und tut den Him -- mel auf.
+      Er schenkt uns so viel Freu -- de,
+      er macht uns frisch und rot;
+      er gibt den Kü -- hen Wei -- de
+      und un -- sern Kin -- dern Brot.
+  - type: lyrics
+    number: 5
+    content: |
+      Auch Fromm -- sein und Ver -- trau -- en
+      und stil -- ler, ed -- ler Sinn
+      ihm flehn und auf ihn schau -- en,
+      kommt al -- les uns durch ihn.
+      Er ge -- het un -- ge -- se -- hen
+      im Dor -- fe um und wacht
+      und rührt, die herz -- lich fle -- hen,
+      im Schla -- fe an bei Nacht.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2 fis4:m a4 | e1 | a4
+      a4 d4 a4 | e2.
+      e4 | a4 e4 a4.
+      s8 | fis4:m cis4 fis4.:m
+      s8 | d4 b4:m fis4:m e4 | a2.
+  - type: voice
+    number: 1
+    content: |
+      a'4 a a a | b2 b4 b | cis
+      e d cis | b2 r4
+      b | cis b cis4.
+      b8 | a4 gis a4.
+      e8 | fis4( b) a( gis) | a2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Al -- le gu -- te Ga -- be kommt her
+      von Gott dem Herrn,
+      drum dankt ihm, dankt,
+      drum dankt ihm, dankt
+      und hofft auf ihn!

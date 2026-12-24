@@ -1,0 +1,90 @@
+version: 0.1
+title: "O welch ein Heiland, Herr, bist du!"
+default_language: de
+tags:
+  author: "Johann Ludwig Konrad Allendorf (1744)"
+  composer: "Straßburg (1538), Philipp Nicolai (1597)"
+  melody: "Wie schön leuchtet der Morgenstern"
+  reference.de-gl: "100"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 192a (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | bes4 es4 c4:m bes4 | es4 f4 bes4
+      bes4 | f4 bes4 es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es4
+      es4 | bes4 es4 c4:m es4 | as2 es4
+      es4 | as4 f4:m es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es2 |
+      bes2 es2 | bes2 es2 |
+      as4 es4 bes4 es4 |
+      bes4:7 es4 bes4:7 es4 |
+      f4:m es4 bes2:7 | es2
+      c4:m g4:m | as4 es4 as4 es4 | bes2 es4
+  - type: voice
+    number: 1
+    content: |
+      es4 | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es4
+      es | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es |
+      bes' g | bes g |
+      as4 g f g |
+      as g f g |
+      as g f2 | es
+      es'4 d | c bes as g | f2 es4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O welch ein Hei -- land, Herr, bist Du!
+      Der Sün -- der fin -- det sü -- ße Ruh’,
+      Die nie -- mand kann er -- grün -- den.
+      Ein Ab -- grund der Barm -- her -- zig -- keit
+      Ver -- schlingt ein Meer voll Her -- ze -- leid.
+      Du starbst für uns -- re Sün -- den.
+      Ja, Du, Je -- su,
+      Hast Dein Le -- ben
+      hin -- ge -- ge -- ben,
+      um von Sün -- den
+      Uns auf e -- wig zu ent -- bin -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Hold -- sel’ -- ger, treu -- er Frie -- de -- fürst,
+      Wie hat Dich nach dem Heil ge -- dürst’t,
+      Dem Heil ver -- lor -- ner Sün -- der!
+      Es floss Dein Blut am Kreu -- zess -- tamm,
+      Es floss für uns, o Got -- tes -- lamm,
+      Nun sind wir Got -- tes Kin -- der.
+      Freu -- de! Freu -- de!
+      Durch Dein Ster -- ben
+      sind wir Er -- ben.
+      Dort am Thro -- ne
+      Gibst Du uns die Sie -- ges -- kro -- ne.
+  - type: lyrics
+    number: 3
+    content: |
+      Herr, un -- se -- re Ge -- rech -- tig -- keit,
+      Wie hoch wird des -- sen Geist er -- freut,
+      Der Dich im Glau -- ben ken -- net!
+      Du hast Dein gro -- ßes Werk voll -- bracht,
+      Hast al -- le Furcht zu -- nicht’ ge -- macht,
+      Von Gott uns nichts mehr tren -- net.
+      Lass uns e -- wig,
+      Him -- mels -- son -- ne,
+      See -- len -- won -- ne,
+      Dich ge -- nie -- ßen
+      Und in Dei -- nem Lob zer -- flie -- ßen.

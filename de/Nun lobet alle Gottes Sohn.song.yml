@@ -1,0 +1,83 @@
+version: 0.1
+title: "Nun lobet alle Gottes Sohn"
+default_language: de
+tags:
+  author: "Gerhard Tersteegen (1745)"
+  composer: "Bartholomäus Gesius (1605), Johann Hermann Schein (1628)"
+  melody: "Machs mit mir, Gott, nach deiner Güt"
+  reference.de-gl: "501"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 153 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s2 b4:m a2 d4 | g4 d4 a2.
+      a4 | g4 e4:m d4 a4 | e2 a2
+      d2 | s2 b4:m a2 d4 | g4 d4 a2.
+      a4 | g4 e4:m d4 a4 | e2 a2
+      d2 | b2:m fis4:m g2 a4 | e4:m d4 a2
+      d2 | g2 d4 a2 e4:m | d2 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis fis4 a2 a4 | g fis e2 r4
+      a | b cis d cis | b2 a
+      d, | fis fis4 a2 a4 | g fis e2 r4
+      a | b cis d cis | b2 a
+      a | d cis4 b2 a4 | g fis e2
+      a | g fis4 e2 g4 | fis2 e | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Was wird das sein, wie wer -- den wir
+      von ew -- ger Gna -- de sa -- gen,
+      wie Dei -- ne Lie -- be uns schon hier
+      ge -- sucht, er -- löst, ge -- tra -- gen,
+      wenn Du uns bringst zu -- sam -- men dort
+      aus je -- dem Volk, Ge -- schlecht und Ort!
+  - type: lyrics
+    number: 2
+    content: |
+      Nun lo -- bet al -- le Got -- tes Sohn,
+      der die Er -- lö -- sung fun -- den!
+      Beugt eu -- re Knie vor sei -- nem Thron!
+      Sein Blut hat ü -- ber -- wun -- den.
+      Preis, Lob, Ehr’, Dank, Kraft, Weis -- heit, Macht
+      sei dem er -- würg -- ten Lamm ge -- bracht!
+  - type: lyrics
+    number: 3
+    content: |
+      Es war uns Got -- tes Licht und Gnad’
+      und Le -- ben hart ver -- rie -- gelt,
+      sein tie -- fer Sinn, sein Wun -- der -- rat
+      wohl sie -- ben -- fach ver -- sie -- gelt.
+      Kein Mensch, kein En -- gel öff -- nen kann;
+      du, Got -- tes Sohn, du hast’s ge -- tan.
+  - type: lyrics
+    number: 4
+    content: |
+      Nun, dein er -- wähl -- tes Volk all -- hie
+      spricht: Hal -- le -- lu -- ja, A -- men!
+      Wir beu -- gen wil -- lig uns -- re Knie
+      in dei -- nem Geist und Na -- men,
+      bis du uns bringst zu -- sam -- men dort
+      aus al -- lem Volk, Ge -- schlecht und Ort.
+  - type: lyrics
+    number: 5
+    content: |
+      Was wird das sein! Wie wer -- den wir
+      von ew’ -- ger Gna -- de sa -- gen,
+      wie uns dein Wun -- der -- füh -- ren hier
+      ge -- sucht, er -- löst, ge -- tra -- gen,
+      da je -- des sei -- ne Har -- fe bringt
+      und sein be -- son -- dres Lob -- lied singt!

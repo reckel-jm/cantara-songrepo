@@ -1,0 +1,117 @@
+version: 0.1
+title: "Jerusalem, du hochgebaute Stadt"
+default_language: de
+tags:
+  author: "Johann Matthäus Meyfart (1626)"
+  composer: "Melchior Franck (1663), Darmstadt (1698)"
+  reference.de-eg: "150"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 097 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 a2 | b2.:m d4 | g4 d4 g2 | d2.
+      g4 | a2 d4 b4:m | a1 |
+      d2 a2 | b1:m | e4:m d4 g2 | d2.
+      g4 | a2 d4 b4:m | a1 | s4
+      g4 e4:m a4 | b4:m g4 a2 | d4
+      d4 g4 a4 | g4 d4 a2 |
+      d2 g4 d4 | e4:m d4 a4 d4 | a4
+      d4 g4 d4 | g4 a4 d2
+  - type: voice
+    number: 1
+    content: |
+      d'2 a4 fis8( e) | d2 r4 fis | g a b b | a2 r4
+      b | a e fis gis | a1 |
+      d2 a4 fis8( e) | d2 r4 fis | g a b b | a2 r4
+      b | a e fis gis | a1 | r4
+      b b cis | d b a2 | fis4
+      a b a | g fis e2 |
+      d' b4 a | g fis e( fis8 g) | a4
+      fis g fis | e e d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- ru -- sa -- lem, du hoch -- ge -- bau -- te Stadt,
+      wollt Gott, ich wär in dir!
+      Mein seh -- nend Herz so groß Ver -- lan -- gen hat
+      und ist nicht mehr bei mir.
+      Weit ü -- ber Berg und Ta -- le,
+      weit ü -- ber bla -- ches Feld
+      schwingt es sich ü -- ber al -- le
+      und eilt aus die -- ser Welt.
+  - type: lyrics
+    number: 2
+    content: |
+      O schö -- ner Tag und noch viel schön -- re Stund,
+      wann wirst du kom -- men schier,
+      da ich mit Lust, mit frei -- em Freu -- den -- mund
+      die See -- le geb von mir
+      in Got -- tes treu -- e Hän -- de
+      zum aus -- er -- wähl -- ten Pfand,
+      dass sie mit Heil an -- län -- de
+      in je -- nem Va -- ter -- land?
+  - type: lyrics
+    number: 3
+    content: |
+      O Eh -- ren -- burg, nun sei ge -- grü -- ßet mir,
+      tu auf der Gna -- den Pfort!
+      Wie gro -- ße Zeit hat mich ver -- langt nach dir,
+      eh ich bin kom -- men fort
+      aus je -- nem bö -- sen Le -- ben,
+      aus je -- ner Nich -- tig -- keit
+      und mir Gott hat ge -- ge -- ben
+      das Erb der E -- wig -- keit!
+  - type: lyrics
+    number: 4
+    content: |
+      Was für ein Volk, was für ein e -- dle Schar
+      kommt dort ge -- zo -- gen schon?
+      Was in der Welt von Aus -- er -- wähl -- ten war,
+      seh ich, die bes -- te Kron,
+      die Je -- sus mir, der Her -- re,
+      ent -- ge -- gen hat ge -- sandt,
+      da ich noch war so fer -- ne
+      in mei -- nem Trä -- nen -- land.
+  - type: lyrics
+    number: 5
+    content: |
+      Pro -- phe -- ten groß und Pa -- tri -- ar -- chen hoch,
+      auch Chris -- ten ins -- ge -- mein,
+      die wei -- land dort tru -- gen des Kreu -- zes Joch
+      und der Ty -- ran -- nen Pein,
+      schau ich in Eh -- ren schwe -- ben,
+      in Frei -- heit ü -- ber -- all,
+      mit Klar -- heit hell um -- ge -- ben,
+      mit son -- nen -- lich -- tem Strahl.
+  - type: lyrics
+    number: 6
+    content: |
+      Wenn dann zu -- letzt ich an -- ge -- lan -- get bin
+      im schö -- nen Pa -- ra -- deis,
+      von höchs -- ter Freud er -- fül -- let wird der Sinn,
+      der Mund voll Lob und Preis.
+      Das Hal -- le -- lu -- ja rei -- ne
+      man spielt in Hei -- lig -- keit,
+      das Ho -- si -- an -- na fei -- ne
+      ohn End in E -- wig -- keit
+  - type: lyrics
+    number: 7
+    content: |
+      mit Ju -- bel -- klang, mit In -- stru -- men -- ten schön,
+      in Chö -- ren o -- hne Zahl,
+      dass von dem Schall und von dem sü -- ßen Ton
+      sich regt der Freu -- den -- saal,
+      mit hun -- dert -- tau -- send Zun -- gen,
+      mit Stim -- men noch viel mehr,
+      wie von An -- fang ge -- sun -- gen
+      das gro -- ße Him -- mels -- heer.

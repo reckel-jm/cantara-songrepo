@@ -1,0 +1,74 @@
+version: 0.1
+title: "O Jesu Christe, wahres Licht"
+default_language: de
+tags:
+  author: "Johann Heermann (1630)"
+  composer: "Nürnberg (1676)"
+  reference.de-eg: "72"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 187 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e4:m d4 | g2 b4:m c2 g4 | d2.
+      a4:m g4 c4 | d2 g4 d2. | g2.
+      d4 b4:m e4:m | a2 d4 a2:m a4 | b2.:m
+      e4:m d4 g4 | c2 g4 d2. | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 g a | b2 d4 g,4.( a8) b4 | a2 r4
+      a b c | d2 b4 a2 a4 | g2 r4
+      fis fis g | a4.( g8) fis4 e2 e4 | d2 r4
+      g a b | c2 b4 a2 a4 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Je -- su Chri -- ste, wah -- res Licht,
+      er -- leuch -- te, die dich ken -- nen nicht,
+      und brin -- ge sie zu dei -- ner Herd,
+      dass ih -- re Seel auch se -- lig werd.
+  - type: lyrics
+    number: 2
+    content: |
+      Er -- fül -- le mit dem Gna -- den -- schein,
+      die in Irr -- tum ver -- füh -- ret sein,
+      auch die, so heim -- lich ficht noch an
+      in ih -- rem Sinn ein fal -- scher Wahn;
+  - type: lyrics
+    number: 3
+    content: |
+      und was sich sonst ver -- lau -- fen hat
+      von dir, das su -- che du mit Gnad
+      und ihr ver -- wund’t Ge -- wis -- sen heil,
+      lass sie am Him -- mel ha -- ben teil.
+  - type: lyrics
+    number: 4
+    content: |
+      Den Tau -- ben öff -- ne das Ge -- hör,
+      die Stum -- men rich -- tig re -- den lehr,
+      die nicht be -- ken -- nen wol -- len frei,
+      was ih -- res Her -- zens Glau -- be sei.
+  - type: lyrics
+    number: 5
+    content: |
+      Er -- leuch -- te, die da sind ver -- blend’t,
+      bring her, die sich von uns ge -- trennt,
+      ver -- samm -- le, die zer -- streu -- et gehn,
+      mach fes -- te, die im Zwei -- fel stehn.
+  - type: lyrics
+    number: 6
+    content: |
+      So wer -- den sie mit uns zu -- gleich
+      auf Er -- den und im Him -- mel -- reich
+      hier zeit -- lich und dort e -- wig -- lich
+      für sol -- che Gna -- de prei -- sen dich.

@@ -1,0 +1,90 @@
+version: 0.1
+title: "Was mein Gott will, gescheh allzeit"
+default_language: de
+tags:
+  author: "Albrecht von Preußen (1547)"
+  composer: "Claudin de Sermisy (1529), Antwerpen (1540)"
+  reference.de-eg: "364"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 218 (CC BY 4.0)"
+score:
+  key: a dorian
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a4:m e2:m a2:m g4 c4 | g2 c2.
+      a4:m e4:m a4:m | g2 a2:m e4:m d2:7 e4 | a2.:m |
+      a4:m e2:m a2:m g4 c4 | g2 c2.
+      a4:m e4:m a4:m | g2 a2:m e4:m d2:7 e4 | a2.:m
+      a4:m d2 g2 |
+      a4:m g2 d4 g2.
+      e4:m | d4 g4 c4 g4 a2:m e2 | s4
+      a4:m e2:m a2:m e4:m a4:m | g2 c2.
+      a4:m e4:m a4:m | g2 a2:m d2. e4 | a1:m
+  - type: voice
+    number: 1
+    content: |
+      e4 g2 a g4 c | c b c2 r4
+      c b a | d2 c b4( a2 gis4) | a2 r4 |
+      e g2 a g4 c | c b c2 r4
+      c b a | d2 c b4( a2 gis4) | a2 r4
+      a a a b2 |
+      a4 g2 fis4 g2 r4
+      g | a b c b a2 b | r4
+      e, g2 a g4 c | c b c2 r4
+      c b a | d2 c b4( a2 gis4) | a1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Was mein Gott will, ge -- scheh all -- zeit,
+      sein Will, der ist der bes -- te.
+      Zu hel -- fen dem er ist be -- reit,
+      der an ihn glau -- bet fes -- te.
+      Er hilft aus Not,
+      der treu -- e Gott,
+      er tröst’t die Welt ohn Ma -- ßen.
+      Wer Gott ver -- traut, fest auf ihn baut,
+      den will er nicht ver -- las -- sen.
+  - type: lyrics
+    number: 2
+    content: |
+      Gott ist mein Trost, mein Zu -- ver -- sicht,
+      mein Hoff -- nung und mein Le -- ben;
+      was mein Gott will, dass mir ge -- schicht,
+      will ich nicht wi -- der -- stre -- ben.
+      Sein Wort ist wahr,
+      denn all mein Haar
+      er sel -- ber hat ge -- zäh -- let.
+      Er hüt’t und wacht, stets für uns tracht’t,
+      auf dass uns gar nichts feh -- let.
+  - type: lyrics
+    number: 3
+    content: |
+      Drum, muss ich Sün -- der von der Welt
+      hin -- fahrn nach Got -- tes Wil -- len
+      zu mei -- nem Gott, wenns ihm ge -- fällt,
+      will ich ihm hal -- ten stil -- le.
+      Mein ar -- me Seel
+      ich Gott be -- fehl
+      in mei -- ner letz -- ten Stun -- de:
+      Du treu -- er Gott, Sünd, Höll und Tod
+      hast du mir ü -- ber -- wun -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Noch eins, Herr, will ich bit -- ten dich,
+      du wirst mirs nicht ver -- sa -- gen:
+      Wenn mich der bö -- se Geist an -- ficht,
+      lass mich, Herr, nicht ver -- za -- gen.
+      Hilf, steur und wehr,
+      ach Gott, mein Herr,
+      zu Eh -- ren dei -- nem Na -- men.
+      Wer das be -- gehrt, dem wirds ge -- währt.
+      Drauf Sprech ich fröh -- lich: A -- men.

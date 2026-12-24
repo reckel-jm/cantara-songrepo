@@ -1,0 +1,104 @@
+version: 0.1
+title: "Gott der Vater steh uns bei"
+default_language: de
+tags:
+  author: "Martin Luther (1524)"
+  composer: "Halberstadt (1500), Wittenberg (1524)"
+  reference.de-eg: "138"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 083 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4 e4:m | a4:m g4 c4 a4:m | g4
+      d4:m a4:m e4:m | a4:m f4 c4 g4 | c2
+      c4 e4:m | a4:m g4 c4 a4:m | g4
+      d4:m a4:m e4:m | a4:m f4 c4 g4 | c2
+      a4:m d4:m | c4 e4:m a4:m d4:m | c4.
+      s8 e4:m a4:m | d2:m g4 d4 | g4.
+      s8 g4 a4:m | e2:m a4:m d4:m | e4.:m
+      s8 c4 a4:m | g2 c4 g4 | c2
+      a4:m d4:m | c4 e4:m a4:m d4:m | c4.
+      s8 e4:m a4:m | d2:m g4 d4 | g4.
+      s8 g4 a4:m | e2:m a4:m d4:m | e4.:m
+      s8 c4 a4:m | g2 c4 g4 | c2
+      a4:m d4:m | c4 e4:m a4:m d4:m | e4.
+      s8 g2:7 | a4:m f4 c4 g4 | c1
+  - type: voice
+    number: 1
+    content: |
+      g'4 g | a b c c | b
+      a c g | e f e( d) | c2
+      g'4 g | a b c c | b
+      a c g | e f e( d) | c2
+      c4 d | e e c d | e r8
+      c' b4 c | d4. c8 b4( a) | g r8
+      c, g'4( c) | b g a8( g) f4 | e r8
+      d e4 e | g4. f8 e4( d) | c r4
+      c d | e e c d | e r8
+      c' b4 c | d4. c8 b4( a) | g r8
+      c, g'4( c) | b( g) a8( g) f4 | e r8
+      d e4 e | g4. f8 e4( d) | c r4
+      c d | e e c d | e r8
+      e g4. f8 | e4 f e d | c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott der Va -- ter wohn’ uns bei
+      und lass uns nicht ver -- der -- ben,
+      mach uns al -- ler Sün -- den frei
+      und hilf uns se -- lig ster -- ben.
+      Vor dem Teu -- fel uns be -- wahr’,
+      halt uns bei fes -- tem Glau -- ben
+      und auf dich lass uns bau -- en,
+      aus Her -- zens -- grund ver -- trau -- en!
+      Dir uns las -- sen ganz und gar,
+      mit al -- len rech -- ten Chris -- ten,
+      ent -- flieh’n Teu -- fels Lis -- ten,
+      mit Waf -- fen Gotts uns rüs -- ten.
+      A -- men, A -- men, das sei wahr,
+      so sin -- gen wir: Hal -- le -- lu -- ja!.
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- sus Chris -- tus wohn’ uns bei
+      und lass uns nicht ver -- der -- ben,
+      mach uns al -- ler Sün -- den frei
+      und hilf uns se -- lig ster -- ben.
+      Vor dem Teu -- fel uns be -- wahr’,
+      halt uns bei fes -- tem Glau -- ben
+      und auf dich lass uns bau -- en,
+      aus Her -- zens -- grund ver -- trau -- en!
+      Dir uns las -- sen ganz und gar,
+      mit al -- len rech -- ten Chris -- ten,
+      ent -- flieh’n Teu -- fels Lis -- ten,
+      mit Waf -- fen Gotts uns rüs -- ten.
+      A -- men, A -- men, das sei wahr,
+      so sin -- gen wir: Hal -- le -- lu -- ja!.
+  - type: lyrics
+    number: 3
+    content: |
+      Hei -- lig Geist der wohn’ uns bei
+      und lass uns nicht ver -- der -- ben,
+      mach uns al -- ler Sün -- den frei
+      und hilf uns se -- lig ster -- ben.
+      Vor dem Teu -- fel uns be -- wahr’,
+      halt uns bei fes -- tem Glau -- ben
+      und auf dich lass uns bau -- en,
+      aus Her -- zens -- grund ver -- trau -- en!
+      Dir uns las -- sen ganz und gar,
+      mit al -- len rech -- ten Chris -- ten,
+      ent -- flieh’n Teu -- fels Lis -- ten,
+      mit Waf -- fen Gotts uns rüs -- ten.
+      A -- men, A -- men, das sei wahr,
+      so sin -- gen wir: Hal -- le -- lu -- ja!.

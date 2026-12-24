@@ -1,0 +1,58 @@
+version: 0.1
+title: "Jesus Christus, unser Heiland, der den Tod überwand"
+default_language: de
+tags:
+  author: "Martin Luther (1524)"
+  composer: "Martin Luther (1529), Leipzig (1545)"
+  reference.de-eg: "102"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 131 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2:m d2 e4:m a4:m e4:m a4:m | e1:m c4
+      a4:m g2 | d4 e4:m a1:m
+      e4:m f4 | e2 a2:m
+      e4:m d4 b4:m a4:m | e1:m a2:m
+      d2 | g4 a4:m e4:m b4 e1:m
+  - type: voice
+    number: 1
+    content: |
+      a'2 a g4 a b a | g2( e) g4
+      a b2 | a4 g a2 c
+      b4 a | b2 a4 a
+      g a b a | g2 e a
+      a | b4( a) g fis e1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus Chris -- tus, un -- ser Hei -- land,
+      der den Tod ü -- ber -- wand,
+      ist auf -- er -- stan -- den,
+      die Sünd hat er ge -- fan -- gen.
+      Ky -- rie -- e -- lei -- son.
+  - type: lyrics
+    number: 2
+    content: |
+      Der ohn Sün -- den war ge -- bo -- ren,
+      trug für uns Got -- tes Zorn,
+      hat uns ver -- söh -- net,
+      dass Gott uns sein Huld gön -- net.
+      Ky -- rie -- e -- lei -- son.
+  - type: lyrics
+    number: 3
+    content: |
+      Tod, _ Sünd, Le -- ben und auch Gnad,
+      alls in Hän -- den er hat;
+      er kann er -- ret -- ten
+      al -- le, die zu ihm tre -- ten.
+      Ky -- rie -- e -- lei -- son.

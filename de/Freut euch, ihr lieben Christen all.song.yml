@@ -1,0 +1,68 @@
+version: 0.1
+title: "Freut euch, ihr lieben Christen all"
+default_language: de
+tags:
+  author: "Prag (1612)"
+  composer: "Bartholomäus Gesius (1605)"
+  reference.de-eg: "60"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 075 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | a2 d4 b2:m a4 | d4 g4 a2.
+      d4 | g2 e4:m d2 a4 | e4:m e4 a2.
+      d4 | g2. a4 | fis2.:m b4:m | g2 d2 | a2.
+      e4:m | d2 g2 | a2 d2 | g2. a4 d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | a' a4 b2 a4 | fis g a2 r4
+      a | b2 cis4 d2 cis4 | b b a2 r4
+      a | b2. e,4 | a2. fis4 | g2 fis | e r4
+      e | fis2 g | a fis | e4( d2) cis4 d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Freut euch, ihr lie -- ben Chris -- ten all,
+      lob -- sin -- get Gott mit hel -- lem Schall,
+      ja singt und spielt aus Dank -- bar -- keit
+      dem Herrn im Her -- zen al -- le -- zeit,
+  - type: lyrics
+    number: 2
+    content: |
+      dass er uns sei -- nen liebs -- ten Sohn
+      he -- rab ge -- sandt vons Him -- mels Thron,
+      zu hel -- fen uns aus al -- ler Not,
+      zu til -- gen Teu -- fel, Sünd und Tod.
+  - type: lyrics
+    number: 3
+    content: |
+      Du mein herz -- liebs -- tes Je -- su -- lein
+      wollst un -- ser Herz und Sinn al -- lein
+      da -- bei er -- hal -- ten stet und fest,
+      dass du der recht Not -- hel -- fer bist.
+  - type: lyrics
+    number: 4
+    content: |
+      Wollst uns auch dies an -- ge -- hend Jahr
+      vor Leid be -- hü -- ten und Ge -- fahr,
+      auch Krank -- heit, Tod und Krie -- ges -- not
+      ab -- wen -- den als ein gnäd’ -- ger Gott,
+  - type: lyrics
+    number: 5
+    content: |
+      auf dass dein Wort in die -- sem Land
+      zu -- nehm und wachs ohn Wi -- der -- stand,
+      auch Frie -- de, Treu, Ge -- rech -- tig -- keit
+      be -- för -- dert werd zu al -- ler Zeit.

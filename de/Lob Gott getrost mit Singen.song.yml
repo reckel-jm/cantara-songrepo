@@ -1,0 +1,118 @@
+version: 0.1
+title: "Lob Gott getrost mit Singen"
+default_language: de
+tags:
+  author: "Böhmische Brüder (1544)"
+  composer: "Böhmische Brüder (1544), Johann Crüger (1662)"
+  reference.de-eg: "243"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 149 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | c2 e4:m a4:m | d2.
+      d4 | g2 e4:m a4 | d2.
+      g4 | c2 e4:m a4:m | d2.
+      d4 | g2 e4:m a4 | d2.
+      g4 | c4 g4 d4 e4:m | c4 g4 d4
+      d4 | a4:m g4 a4:m e4:m | a2:m
+      b2:m | e4:m d4 g4 c4 | d1 |
+      a2:m g4 d4 | g2. a4:m | d2 g4
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g4. fis8 g4 a | fis2 d4
+      a' | b4. a8 g4 e | d2 r4
+      g | g4. fis8 g4 a | fis2 d4
+      a' | b4. a8 g4 e | d2 r4
+      d' | c b a g | c( b) a
+      d | c b a g | a2
+      d, | g4 a b c | d2 a |
+      c b4 a | d4.( c8 b4 a8 g | a4) a g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lob Gott ge -- trost mit Sin -- gen,
+      froh -- lock, du christ -- lich Schar!
+      Dir soll es nicht miss -- lin -- gen,
+      Gott hilft dir im -- mer -- dar.
+      Ob du gleich hier musst tra -- gen
+      viel Wi -- der -- wär -- tig -- keit,
+      doch sollst du nicht ver -- za -- gen,
+      er hilft aus al -- lem Leid.
+  - type: lyrics
+    number: 2
+    content: |
+      Dich hat er sich er -- ko -- ren,
+      durch sein Wort auf -- er -- baut,
+      bei sei -- nem Eid ge -- schwo -- ren,
+      die -- weil du ihm ver -- traut,
+      dass er dei -- ner will pfle -- gen
+      in al -- ler Angst und Not,
+      dei -- ne Feind nie -- der -- le -- gen,
+      die schmä -- hen dich mit Spott.
+  - type: lyrics
+    number: 3
+    content: |
+      Kann und mag auch ver -- las -- sen
+      ein Mut -- ter je ihr Kind
+      und al -- so gar ver -- sto -- ßen,
+      dass es kein Gna -- de findt?
+      Und ob sich’s möcht be -- ge -- ben,
+      dass sie ihr Kind ver -- stößt,
+      Gott schwört bei sei -- nem Le -- ben,
+      dass er dich nicht ver -- lässt.
+  - type: lyrics
+    number: 4
+    content: |
+      Da -- rum lass dich nicht schre -- cken,
+      o du christ -- gläub -- ge Schar!
+      Gott wird dir Hilf er -- we -- cken
+      und selbst dein neh -- men wahr.
+      Er hat dich ja ge -- zeich -- net,
+      ge -- grabn in sei -- ne Händ,
+      dein Nam stets vor ihm leuch -- tet,
+      dass er sein Hilf dir send’.
+  - type: lyrics
+    number: 5
+    content: |
+      Sein Wort lässt er jetzt hö -- ren
+      und schal -- len weit und breit,
+      da -- mit tut er zer -- stö -- ren
+      die fal -- sche Hei -- lig -- keit
+      und sei -- nem Volk ver -- kün -- den
+      sehr freu -- den -- rei -- chen Trost,
+      wie sie von al -- len Sün -- den
+      solln frei sein und er -- löst.
+  - type: lyrics
+    number: 6
+    content: |
+      Es tut ihn nicht ge -- reu -- en,
+      was er vor -- längst ge -- deut’,
+      sein Kir -- che zu er -- neu -- en
+      in die -- ser fähr -- lichn Zeit.
+      Er wird herz -- lich an -- schau -- en
+      dein’ Jam -- mer und E -- lend,
+      dich herr -- lich auf -- er -- bau -- en
+      durch Wort und Sa -- kra -- ment.
+  - type: lyrics
+    number: 7
+    content: |
+      Gott solln wir bil -- lig lo -- ben,
+      der sich aus gro -- ßer Gnad
+      durch sei -- ne mil -- den Ga -- ben
+      uns kund -- ge -- ge -- ben hat.
+      Er wird uns auch er -- hal -- ten
+      in Lieb und Ei -- nig -- keit
+      und un -- ser freund -- lich wal -- ten
+      hier und in E -- wig -- keit.

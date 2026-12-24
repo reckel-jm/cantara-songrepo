@@ -5,6 +5,8 @@ tags:
   author: Friedrich Heinrich Ranke
   composer: Georg Friedrich Händel
   hymnal: EG 13
+  reference.de-eg: "13"
+  reference.de-gl: "437"
   copyright: Public Domain
 score:
   key: d major

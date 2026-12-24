@@ -1,0 +1,55 @@
+version: 0.1
+title: "Nun schreib ins Buch des Lebens"
+default_language: de
+tags:
+  author: "Straßburg (1850)"
+  composer: "Melchior Vulpius (1609)"
+  melody: "Christus, der ist mein Leben"
+  reference.de-eg: "207"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 028 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s4 a4 d4 g4 | a2 d4
+      g4 | a4 e4:m d4 a4 | d2.
+      d4 | g4 e4:m a4 d4 | e2 a4
+      d4 | a4 b4:m g4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis4 e fis g | a2 fis4
+      b | a g fis e | fis2.
+      a4 | b b cis d | b2 a4
+      fis | e d d cis | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun schreib ins Buch des Le -- bens,
+      Herr, ih -- re Na -- men ein,
+      und lass sie nicht ver -- ge -- bens
+      dir zu -- ge -- füh -- ret sein.
+  - type: lyrics
+    number: 2
+    content: |
+      Ach prä -- ge je -- dem Kin -- de
+      dein Wort recht tief ins Herz,
+      dass es, be -- wahrt vor Sün -- de,
+      dir dien’ in Freud und Schmerz.
+  - type: lyrics
+    number: 3
+    content: |
+      Du, der du selbst das Le -- ben,
+      der Weg, die Wahr -- heit bist,
+      uns al -- len wollst du ge -- ben
+      dein Heil, Herr Je -- su Christ.

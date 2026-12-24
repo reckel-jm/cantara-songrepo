@@ -1,0 +1,89 @@
+version: 0.1
+title: "Du höchstes Licht, du ewger Schein"
+default_language: de
+tags:
+  author: "Johannes Zwick (1541)"
+  composer: "Johann Walter (1537)"
+  melody: "All Morgen ist ganz frisch und neu"
+  reference.de-eg: "441"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 008 (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2. g2 | a2:m e2:m c4 f4 g2 | c2.
+      f4 e4:m d4:m c4 a4:m | g4 c4 d2 g2.
+      e4:m | a2:m e4:m f2 c4 a4:m d4:m | e2.
+      a4:m e4:m a4:m g2 | f4 c4 g2 c1
+  - type: voice
+    number: 1
+    content: |
+      c'4 c2 b | c g e4( f) d2 | c r4
+      c e f g a | b( c) a2 g r4
+      g | c2 b4 a2 g4 a f | e2 r4
+      c g' a g d | f( e d) d c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du höchs -- tes Licht, du ew -- ger Schein,
+      du Gott und treu -- er Her -- re mein,
+      von dir der Gna -- den Glanz aus -- geht
+      und leuch -- tet schön so früh wie spät.
+  - type: lyrics
+    number: 2
+    content: |
+      Das ist der Her -- re Je -- sus Christ,
+      der ja die gött -- lich Wahr -- heit ist,
+      mit sei -- ner Lehr hell scheint und leucht’,
+      bis er die Her -- zen zu sich zeucht.
+  - type: lyrics
+    number: 3
+    content: |
+      Er ist das Licht der gan -- zen Welt,
+      das je -- dem klar vor Au -- gen stellt
+      den hel -- len, schö -- nen, lich -- ten Tag,
+      an dem er se -- lig wer -- den mag.
+  - type: lyrics
+    number: 4
+    content: |
+      Den Tag, Herr, dei -- nes lie -- ben Sohns
+      lass ste -- tig leuch -- ten ü -- ber uns,
+      da -- mit, die wir ge -- bo -- ren blind,
+      doch wer -- den noch des Ta -- ges Kind’
+  - type: lyrics
+    number: 5
+    content: |
+      und wan -- deln, wie’s dem wohl an -- steht,
+      in des -- sen Her -- zen hell auf -- geht
+      der Tag des Heils, die Gna -- den -- zeit,
+      da fern ist al -- le Dun -- kel -- heit.
+  - type: lyrics
+    number: 6
+    content: |
+      Die Werk der Fins -- ter -- nis sind grob
+      und die -- nen nicht zu dei -- nem Lob;
+      die Werk des Lich -- tes schei -- nen klar,
+      dein Ehr sie ma -- chen of -- fen -- bar.
+  - type: lyrics
+    number: 7
+    content: |
+      Zu -- letzt hilf uns zur heil -- gen Stadt,
+      die we -- der Nacht noch Ta -- ge hat,
+      da du, Gott, strahlst voll Herr -- lich -- keit,
+      du schöns -- tes Licht in E -- wig -- keit.
+  - type: lyrics
+    number: 8
+    content: |
+      O Sonn der Gnad ohn Nie -- der -- gang,
+      nimm von uns an den Lob -- ge -- sang,
+      auf dass er -- klin -- ge die -- se Weis
+      zum Gu -- ten uns und dir zum Preis.

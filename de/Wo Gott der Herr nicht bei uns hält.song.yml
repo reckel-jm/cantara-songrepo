@@ -1,0 +1,98 @@
+version: 0.1
+title: "Wo Gott der Herr nicht bei uns hält"
+default_language: de
+tags:
+  author: "Justus Jonas (1524), Martin Luther (1524)"
+  composer: "Wittenberg (1529)"
+  reference.de-eg: "297"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 237 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2.:m es4 | bes2 f2 | bes2
+      g2:m | d4:m es4 g4:m c4:m | d2 g2:m |
+      g2.:m es4 | bes2 f2 | bes2
+      g2:m | d4:m es4 g4:m c4:m | d2 g2:m | s2
+      f2 | d4:m bes4 f2 | bes4 g4:m d2 |
+      g2:m c2:m | g4:m f4 c4:m c4 | f2
+      bes2 | f4 g4:m es4 c4:m | d2 g2:m
+  - type: voice
+    number: 1
+    content: |
+      bes'2 bes4 g | bes d c c | bes2
+      bes | a4 g bes c | a2 g |
+      bes bes4 g | bes d c c | bes2
+      bes | a4 g bes c | a2 g | r2
+      c | d4 d a c | bes bes a2 |
+      bes c4 g | bes a g g | f2
+      bes | a4 g bes c | a2 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wo Gott der Herr nicht bei uns hält,
+      wenn uns -- re Fein -- de to -- ben,
+      und uns -- rer Sach er nicht zu -- fällt
+      im Him -- mel hoch dort o -- ben,
+      wo er Is -- ra -- els Schutz nicht ist
+      und sel -- ber bricht der Fein -- de List,
+      so ist’s mit uns ver -- lo -- ren.
+  - type: lyrics
+    number: 2
+    content: |
+      Was Men -- schen -- kraft und -witz an -- fängt,
+      soll uns bil -- lig nicht schre -- cken;
+      er sit -- zet an der höchs -- ten Stätt,
+      der wird ihm Rat auf -- de -- cken.
+      Wenn sie’s aufs Klügs -- te grei -- fen an,
+      so geht doch Gott ein and -- re Bahn;
+      es steht in sei -- nen Hän -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      Auf uns so zor -- nig ist ihr Sinn;
+      Wo Gott hätt das zu -- ge -- ben,
+      ver -- schlun -- gen hat -- ten sie uns hin
+      mit gan -- zem Leib und Le -- ben;
+      wir wärn als die ein Flut er -- säuft
+      und ü -- ber die groß Was -- ser läuft
+      und mit Ge -- walt ver -- schwem -- met.
+  - type: lyrics
+    number: 4
+    content: |
+      Gott Lob und Dank, der nicht zu -- gab,
+      dass ihr Schlund uns möcht fan -- gen.
+      Wie ein Vo -- gel des Stricks kommt ab,
+      ist uns -- re Seel ent -- gan -- gen.
+      Strick ist ent -- zwei und wir sind frei;
+      des Her -- ren Na -- me steht uns bei,
+      des Gotts Him -- mels und Er -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Ach Herr Gott, wie reich trös -- test du,
+      die gänz -- lich sind ver -- las -- sen.
+      Der Gna -- den Tür steht nim -- mer zu.
+      Ver -- nunft kann das nicht fas -- sen,
+      sie spricht: "Es ist nun alls ver -- lorn",
+      da doch das Kreuz hat neu ge -- born,
+      die dei -- ner Hil -- fe war -- ten.
+  - type: lyrics
+    number: 6
+    content: |
+      Den Him -- mel hast du und die Erd,
+      Herr, un -- ser Gott, ge -- grün -- det;
+      gib, dass dein Licht uns hel -- le werd,
+      lass un -- ser Herz ent -- zün -- det
+      in rech -- ter Lieb des Glau -- bens dein
+      bis an das End be -- stän -- dig sein.
+      Die Welt lass im -- mer mur -- ren.

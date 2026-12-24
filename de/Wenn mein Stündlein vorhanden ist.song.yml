@@ -1,0 +1,88 @@
+version: 0.1
+title: "Wenn mein Stündlein vorhanden ist"
+default_language: de
+tags:
+  author: "Nikolaus Herman (1560), Bonn (1575)"
+  composer: "Frankfurt (1569), Tübingen (1591)"
+  reference.de-eg: "522"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 220 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 c4 d4:m | c4 f4 g4:m f4 | bes2
+      f2 | c2 d4:m f4 | bes2 f2 |
+      d2:m a4:m f4 | g4:m d4:m c4 a4:m | d2:m
+      d2:m | c2 f2 | bes2 f2 |
+      d2:m a4:m f4 | c4 d4:m g4:m a4 | d2:m
+      c2 | f4 d4:m bes4 g4:m | f4 g4 c2 |
+      f2 d4:m c4 | f2 bes4 f4 | c2 f2
+  - type: voice
+    number: 1
+    content: |
+      f2 c4 d | e f g a | f2
+      a | c4 c a c | bes2 a |
+      a c4 a | g f g a | f2
+      a | c4 c a c | bes2 a |
+      a c4 a | g f g a | f2
+      g | a4 a d, e | f d c2 |
+      c f4 g | a4.( g8 bes4) a | g2 f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wenn mein Stünd -- lein vor -- han -- den ist
+      und soll hin -- fahrn mein Stra -- ße,
+      so g’leit du mich, Herr Je -- su Christ,
+      mit Hilf mich nicht ver -- las -- se.
+      Mein Seel an mei -- nem letz -- ten End
+      be -- fehl ich dir in dei -- ne Händ,
+      du wollst sie mir be -- wah -- ren.
+  - type: lyrics
+    number: 2
+    content: |
+      Mein Sünd’ mich wer -- den krän -- ken sehr,
+      mein Gwis -- sen wird mir na -- gen,
+      denn ihr’ sind viel wie Sand am Meer;
+      doch will ich nicht ver -- za -- gen,
+      ge -- den -- ken will ich an dein’ Tod,
+      Herr Je -- su, und dein Wun -- den rot,
+      die wer -- den mich er -- hal -- ten.
+  - type: lyrics
+    number: 3
+    content: |
+      Ich bin ein Glied an dei -- nem Leib,
+      des tröst ich mich von Her -- zen;
+      von dir ich un -- ge -- schie -- den bleib
+      in To -- des -- not und Schmer -- zen.
+      Wenn ich gleich sterb, so sterb ich dir,
+      ein e -- wigs Le -- ben hast du mir
+      mit dei -- nem Tod er -- wor -- ben.
+  - type: lyrics
+    number: 4
+    content: |
+      Weil du vom Tod er -- stan -- den bist,
+      werd ich im Grab nicht blei -- ben.
+      Mein höchs -- ter Trost dein Auf -- fahrt ist,
+      Tods -- furcht kann sie ver -- trei -- ben;
+      denn wo du bist, da komm ich hin,
+      dass ich stets bei dir leb und bin;
+      drum fahr ich hin mit Freu -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      So fahr ich hin zu Je -- su Christ,
+      mein Arm tu ich aus -- stre -- cken;
+      so schlaf ich ein und ru -- he fein,
+      kein Mensch kann mich auf -- we -- cken
+      als Je -- sus Chris -- tus, Got -- tes Sohn;
+      der wird die Him -- mels -- tür auf -- tun,
+      uns führn zum ew -- gen Le -- ben.

@@ -1,0 +1,97 @@
+version: 0.1
+title: "Dies ist der Tag, den Gott gemacht"
+default_language: de
+tags:
+  author: "Christian Fürchtegott Gellert (1757)"
+  composer: "Martin Luther (1539)"
+  melody: "Vom Himmel hoch da komm ich her"
+  reference.de-eg: "42"
+  reference.de-gl: "295"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 211 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8 a4 e4 | a4 d4 g4 e4:m | d4.
+      s8 b4:m fis4:m | a4 d4 a4 e4:m | b4.:m
+      s8 g4 e4:m | fis4:m e4:m d4 e4 | fis4.:m
+      s8 fis4:m g4 | d2 e4:m a4 | d1
+  - type: voice
+    number: 1
+    content: |
+      d'8 cis4 b | cis a b cis | d r8
+      d d4 a | a fis a g | fis r8
+      fis b4 b | a cis d b | a r8
+      d cis4 b | a a g8( fis) e4 | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Dies ist der Tag, den Gott ge -- macht,
+      sein werd in al -- ler Welt ge -- dacht;
+      ihn prei -- se, was durch Je -- sus Christ
+      im Him -- mel und auf Er -- den ist.
+  - type: lyrics
+    number: 2
+    content: |
+      Die Völ -- ker ha -- ben dein ge -- harrt,
+      bis dass die Zeit er -- fül -- let ward;
+      da sand -- te Gott von sei -- nem Thron
+      das Heil der Welt, dich, sei -- nen Sohn.
+  - type: lyrics
+    number: 3
+    content: |
+      Wenn ich dies Wun -- der fas -- sen will,
+      so steht mein Geist vor Ehr -- furcht still;
+      er be -- tet an und er er -- mißt,
+      dass Got -- tes Lieb un -- end -- lich ist.
+  - type: lyrics
+    number: 4
+    content: |
+      Da -- mit der Sün -- der Gnad er -- hält,
+      er -- nied -- rigst du dich, Herr der Welt,
+      nimmst selbst an uns -- rer Mensch -- heit teil,
+      er -- scheinst im Fleisch und wirst uns Heil.
+  - type: lyrics
+    number: 5
+    content: |
+      Herr, der du Mensch ge -- bo -- ren wirst,
+      Im -- ma -- nu -- el und Frie -- de -- fürst,
+      auf den die Vä -- ter hof -- fend sahn,
+      dich, Gott, mein Hei -- land, bet ich an.
+  - type: lyrics
+    number: 6
+    content: |
+      Du, un -- ser Heil und höchs -- tes Gut,
+      ver -- ei -- nest dich mit Fleisch und Blut,
+      wirst un -- ser Freund und Bru -- der hier,
+      und Got -- tes Kin -- der wer -- den wir.
+  - type: lyrics
+    number: 7
+    content: |
+      Durch ei -- nes Sün -- de fiel die Welt,
+      ein Mitt -- ler ist’s, der sie er -- hält.
+      Was zagt der Mensch, wenn der ihn schützt,
+      der in des Va -- ters Scho -- ße sitzt.
+  - type: lyrics
+    number: 8
+    content: |
+      Jauchzt, Him -- mel, die ihr ihn er -- fuhrt,
+      den Tag der hei -- ligs -- ten Ge -- burt;
+      und Er -- de, die ihn heu -- te sieht,
+      sing ihm, dem Herrn, ein neu -- es Lied!
+  - type: lyrics
+    number: 9
+    content: |
+      Dies ist der Tag, den Gott ge -- macht,
+      sein werd in al -- ler Welt ge -- dacht;
+      ihn prei -- se, was durch Je -- sus Christ
+      im Him -- mel und auf Er -- den ist.

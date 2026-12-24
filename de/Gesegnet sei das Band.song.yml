@@ -1,0 +1,60 @@
+version: 0.1
+title: "Gesegnet sei das Band"
+default_language: de
+tags:
+  author: "Julius Carl Grimmell (1885)"
+  composer: "Johann G. Nägeli"
+  melody: "Dennis"
+  reference.de-gl: "221"
+  copyright: "Public Domain"
+  source: "freehymns, Dennis (Public Domain)"
+score:
+  key: f major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | s2. | c2 c4:7 | f2. f4:7 | bes2. | f2. | c2. |
+      c4 | s2 f4 | c2. | f2 bes4 | f2 bes4 | f2 c4:7 | f2 g4:m | f2
+  - type: voice
+    number: 1
+    content: |
+      a'4 | a( f) a | g( e) g | f2. f4 | f( d) f | f( c) f | e2. |
+      g4 | g( e) g | f( a) c | c( g) bes | a( c) d | c( a) bes | a( f) g | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ge -- seg -- net sei das Band, das uns im Herrn ver -- eint!
+      Ge -- knüpft von Chris -- ti Lie -- bes -- hand, bleibts fest, bis er er -- scheint.
+  - type: lyrics
+    number: 2
+    content: |
+      Vor un -- sers Va -- ters Thron steigt ernst -- lich un -- ser Flehn,
+      in Leid und Freud ein Herz, ein Geist, so klingts dem Va -- ter schön.
+  - type: lyrics
+    number: 3
+    content: |
+      Und schei -- den wir all -- hier, so gibt’s uns tie -- fen Schmerz,
+      doch blei -- ben wir im Geist ver -- eint und pil -- gern him -- mel -- wärts.
+  - type: lyrics
+    number: 4
+    content: |
+      Wir tra -- gen je -- de Last mit Schwer -- ge -- prüf -- ten gern;
+      des Mit -- leids Trä -- nen flie -- ßen oft ver -- eint vor un -- serm Herrn.
+  - type: lyrics
+    number: 5
+    content: |
+      Solch fro -- he Hoff -- nung stärkt den Mut in Kampf und Plag;
+      wir wan -- dern, war -- tend auf den Herrn und sei -- nen gro -- ßen Tag.
+  - type: lyrics
+    number: 6
+    content: |
+      Wir wer -- den gänz -- lich frei von Sün -- de und von Leid,
+      wo ew -- ge Lie -- be nur re -- giert in al -- le E -- wig -- keit.

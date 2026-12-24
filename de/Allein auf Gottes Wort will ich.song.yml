@@ -1,0 +1,151 @@
+version: 0.1
+title: "Allein auf Gottes Wort will ich"
+default_language: de
+tags:
+  author: "Johann Walter (1566)"
+  composer: "Erfurt (1527), Leipzig (1545)"
+  melody: "O Herre Gott, dein göttlich Wort"
+  reference.de-eg: "195"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 185 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 e4:m b4:m | c4 d4 g4 d4 | g4.
+      s8 g4 c4 | g4 d4 a4:m d4 | g2
+      g2 c4 d4 | e4:m d4 e4:m d4 | b4.:m
+      s8 b4:m c4 | g4 d4 a4:m d4 | g4.
+      s8 d4 g4 | e4:m a4:m d4 b4:m | e4:m
+      c4 a2:m | b4:m g4 a2 | d4.
+      s8 g4 b4:m | c2 g4 d4 | g4.
+      s8 g2 | s4 d4 a4:m d4 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 fis | e d g a | b r8
+      a d4 c | b a c8( b a4) | g2
+      g g4 fis | e d g a | b r8
+      a d4( c) | b a c8( b) a4 | g r8
+      g a4 b | g a a b | g
+      e a4. g8 | fis4 g e2 | d4 r8
+      d g4 fis | e4. d8 g4 a | b r8
+      a d4. c8 | b4 a c8( b a4) | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Al -- lein auf Got -- tes Wort will ich
+      mein Grund und Glau -- ben bau -- en.
+      Das soll mein Schatz sein e -- wig -- lich,
+      dem ich al -- lein will trau en.
+      Auch mensch -- lich Weis -- heit will ich nicht
+      dem gött -- lich Wort ver -- glei -- chen,
+      was Got -- tes Wort klar spricht und richt’,
+      dem soll doch al -- les wei -- chen.
+  - type: lyrics
+    number: 2
+    content: |
+      Al -- lein auf Gott und sein Wort rein
+      ge -- trost ich mich ver -- las -- se.
+      Sein Wort soll mir die Leuch -- te sein,
+      zu gehn auf rech -- ter Stra -- ße.
+      O Gott, lass kei -- ne fal -- sche Lehr
+      mich von der Wahr -- heit tren -- nen.
+      Hilf mir, um dei -- nes Na -- mens Ehr
+      die Wahr -- heit zu be -- ken -- nen.
+  - type: lyrics
+    number: 3
+    content: |
+      Al -- lein auf Gott ver -- lass ich mich,
+      auf sei -- ne Gnad und Gü -- te.
+      Ich hoff, er wird mich gnä -- dig -- lich
+      vors Teu -- fels List be -- hü -- ten.
+      Er -- halt mich Gott bei dei -- nem Wort,
+      be -- wahr es klar und rei -- ne.
+      Be -- hüt vor Teu -- fels Trug und Mord,
+      vor al -- lem fal -- schen Schei -- ne.
+  - type: lyrics
+    number: 4
+    content: |
+      Al -- lei -- ne Chris -- tus, Got -- tes Sohn,
+      von E -- wig -- keit ge -- bo -- ren
+      vom Va -- ter, Gott in glei -- chem Thron,
+      hab ich zum Trost er -- ko -- ren.
+      Vom Va -- ter in die Welt ge -- sandt
+      al -- len Men -- schen auf Er -- den
+      und für ihr Sünd als teu -- res Pfand
+      ge -- op -- fert er musst wer -- den.
+  - type: lyrics
+    number: 5
+    content: |
+      Al -- lei -- ne Chris -- tus ist mein Trost,
+      der für mich ist ge -- stor -- ben.
+      Mich durch sein Blut vom Tod er -- löst,
+      die Se -- lig -- keit er -- wor -- ben.
+      Hat mei -- ne Sünd ge -- tra -- gen gar,
+      be -- zahlt an sei -- nem Lei -- be,
+      das ist vor Gott ge -- wiss -- lich wahr,
+      hilf, Gott, dass ichs fest glau -- be.
+  - type: lyrics
+    number: 6
+    content: |
+      Al -- lei -- ne Chris -- tus hat ge -- tan,
+      was mich mit Gott ver -- söh -- net.
+      Kein mensch -- lich Werk mir hel -- fen kann,
+      wie groß und schön es schei -- net.
+      Al -- lei -- ne Chris -- tus ist mein Schatz,
+      der sich für mich ge -- ge -- ben.
+      Mein Werk dient zu des Nächs -- ten Nutz,
+      als Glau -- bens -- frucht im Le -- ben.
+  - type: lyrics
+    number: 7
+    content: |
+      Al -- lei -- ne Gott, der Heil -- ge Geist,
+      gibt die -- se Leh -- re rei -- ne
+      um Chris -- ti wil -- len al -- ler -- meist
+      der christ -- li -- chen Ge -- mein -- de.
+      Mensch -- lich Ver -- nunft, Ver -- stand und Kraft
+      dies Wort nicht kann er -- lan -- gen.
+      Der frei -- e Wil -- le hier nichts schafft,
+      bleibt im Irr -- tum be -- fan -- gen.
+  - type: lyrics
+    number: 8
+    content: |
+      Al -- lei -- ne Gott durch sei -- nen Geist
+      muss Gu -- tes in uns wir -- ken,
+      was Wol -- len und Voll -- brin -- gen heißt,
+      er -- leuch -- ten und auch stär -- ken.
+      Der Mensch, zum Gu -- ten tot und blind,
+      kann sich zu Gott nicht keh -- ren,
+      ist zu ver -- dor -- ben durch die Sünd,
+      kann Gu -- tes nicht be -- geh -- ren.
+  - type: lyrics
+    number: 9
+    content: |
+      Al -- lei -- ne Got -- tes Geist und Stärk
+      das Herz zum Gu -- ten rüh -- ret.
+      Die Neu -- ge -- burt ist Got -- tes Werk,
+      die zu der Wahr -- heit füh -- ret.
+      O Gott, mein Herr, er -- leuch -- te mich,
+      mein Herz auch zu dir wen -- de.
+      Bei dei -- nem Wort er -- hal -- te mich
+      bis an mein se -- lig En -- de.
+  - type: lyrics
+    number: 10
+    content: |
+      Gott Va -- ter, Sohn und Heil -- ger Geist,
+      hilf, dass mein Glaub dich prei -- se.
+      Mein Fleisch dem Geist Ge -- hor -- sam leist,
+      des Glau -- bens Frucht be -- wei -- se.
+      Hilf, Her -- re Christ, aus al -- ler Not,
+      wenn ich von hier muss schei -- den,
+      und füh -- re mich auch aus dem Tod
+      zur Se -- lig -- keit und Freu -- de.

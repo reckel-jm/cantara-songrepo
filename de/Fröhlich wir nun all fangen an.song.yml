@@ -1,0 +1,69 @@
+version: 0.1
+title: "Fröhlich wir nun all fangen an"
+default_language: de
+tags:
+  author: "Zachäus Faber (1601)"
+  composer: "Straßburg (1538)"
+  reference.de-eg: "159"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 077 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | a2 d4 fis4:m | e4:m e4 a2 |
+      d2 b2:m | g4 d4 e4:m d4 | a2 d2 |
+      d2 | a2 d4 fis4:m | e4:m e4 a2 |
+      d2 b2:m | g4 d4 e4:m d4 | a2 d2 |
+      b2:m a4 d4 | g4 a4 d4 g4 | a2
+      d2 | b4:m d4 a4 fis4:m | e4:m e4 a2 |
+      g2 d4 e4:m | b4:m d4 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      d2 | a'4 a fis a | b b a2 |
+      a d4.( cis8 | b4) a g fis | e2 d |
+      d | a'4 a fis a | b b a2 |
+      a d4.( cis8 | b4) a g fis | e2 d |
+      d e4 fis | g e fis g | a2
+      a | d4 d cis a | b b a2 |
+      b a4 g | fis d e2 | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Fröh -- lich wir nun all fan -- gen an
+      den Got -- tes -- dienst mit Schal -- le,
+      weil Gott ihn ja will von uns han
+      und lässt sich’s wohl -- ge -- fal -- len.
+      Zu je -- der Stund an al -- lem Ort,
+      da wir je -- mals ge -- hört sein Wort,
+      will er’s mit Freud uns loh -- nen.
+  - type: lyrics
+    number: 2
+    content: |
+      O se -- lig ü -- ber se -- lig sind,
+      die in seim Dienst sich ü -- ben;
+      Gotts treu -- e Die -- ner, Erbn und Kind
+      sie sind, die er tut lie -- ben,
+      will sie auch in seins Him -- mels Thron
+      mit der Freu -- den und Le -- bens -- kron
+      be -- schen -- ken und be -- gna -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      O Gott, nimm an zu Lob und Preis
+      das Be -- ten und das Sin -- gen,
+      in un -- ser Herz dein’ Geist aus -- gieß,
+      dass es viel Früch -- te brin -- ge
+      des Glau -- bens aus deim heil -- gen Wort,
+      dass wir dich prei -- sen hier und dort.
+      Fröh -- lich wir nun an -- fan -- gen.

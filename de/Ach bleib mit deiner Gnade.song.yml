@@ -1,0 +1,77 @@
+version: 0.1
+title: "Ach bleib mit deiner Gnade"
+default_language: de
+tags:
+  author: "Josua Stegmann (1627)"
+  composer: "Melchior Vulpius (1609)"
+  melody: "Christus, der ist mein Leben"
+  reference.de-eg: "347"
+  reference.de-gl: "73"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 028 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s4 a4 d4 g4 | a2 d4
+      g4 | a4 e4:m d4 a4 | d2.
+      d4 | g4 e4:m a4 d4 | e2 a4
+      d4 | a4 b4:m g4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis4 e fis g | a2 fis4
+      b | a g fis e | fis2.
+      a4 | b b cis d | b2 a4
+      fis | e d d cis | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ach bleib mit dei -- ner Gna -- de
+      bei uns, Herr Je -- su Christ,
+      dass uns hin -- fort nicht scha -- de
+      des bö -- sen Fein -- des List.
+  - type: lyrics
+    number: 2
+    content: |
+      Ach bleib mit dei -- nem Wor -- te
+      bei uns, Er -- lö -- ser wert,
+      dass uns sei hier und dor -- te
+      dein Güt und Heil be -- schert.
+  - type: lyrics
+    number: 3
+    content: |
+      Ach bleib mit dei -- nem Glan -- ze
+      bei uns, du wer -- tes Licht;
+      dein Wahr -- heit uns um -- schan -- ze,
+      da -- mit wir ir -- ren nicht.
+  - type: lyrics
+    number: 4
+    content: |
+      Ach bleib mit dei -- nem Se -- gen
+      bei uns, du rei -- cher Herr;
+      dein Gnad und all’s Ver -- mö -- gen
+      in uns reich -- lich ver -- mehr.
+  - type: lyrics
+    number: 5
+    content: |
+      Ach bleib mit dei -- nem Schut -- ze
+      bei uns, du star -- ker Held,
+      dass uns der Feind nicht trut -- ze
+      noch fäll die bö -- se Welt.
+  - type: lyrics
+    number: 6
+    content: |
+      Ach bleib mit dei -- ner Treu -- e
+      bei uns, mein Herr und Gott;
+      Be -- stän -- dig -- keit ver -- lei -- he,
+      hilf uns aus al -- ler Not.

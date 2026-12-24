@@ -1,0 +1,109 @@
+version: 0.1
+title: "Gott wills machen, dass die Sachen gehen"
+default_language: de
+tags:
+  author: "Johann Daniel Herrnschmidt (1704)"
+  composer: "Freylinghausen (1708)"
+  reference.de-gl: "382"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 067 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e4:m b4 e2:m | s4 c4 d4 e4:m |
+      a4:m d4 g4 e4:m | a4:m e4:m b2 |
+      b4:m g4 d4 g4 | c2 a4:m d4 |
+      e4:m a4:m b4 e4:m | a4:m b4 e2:m
+  - type: voice
+    number: 1
+    content: |
+      e4 b' g e | b' e d b |
+      c a b g | a g fis2 |
+      d'4 d d b | c c c a |
+      g a b g | fis fis e2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Gott will’s ma -- chen, dass die Sa -- chen
+      ge -- hen, wie es heils -- am ist.
+      Lass die Wel -- len im -- mer schwel -- len,
+      wenn du nur bei Je -- sus bist!
+  - type: lyrics
+    number: 2
+    content: |
+      Wer sich krän -- ket, weil er den -- ket,
+      Je -- sus lie -- ge in dem Schlaf,
+      wird mit Kla -- gen nur sich pla -- gen;
+      denn der Un -- glaub lei -- det Straf.
+  - type: lyrics
+    number: 3
+    content: |
+      Du Ver -- äch -- ter, Gott, dein Wäch -- ter,
+      schlä -- fet ja noch schlum -- mert nicht.
+      Zu den Hö -- hen auf -- zu -- se -- hen,
+      wä -- re dei -- ne Glau -- bens -- pflicht.
+  - type: lyrics
+    number: 4
+    content: |
+      Im Ver -- wei -- len und im Ei -- len
+      bleibt er stets ein Va -- ter -- herz:
+      Lass dein Wei -- nen bit -- ter schei -- nen,
+      dein Schmerz ist ihm auch ein Schmerz.
+  - type: lyrics
+    number: 5
+    content: |
+      Glaub nur fes -- te, dass das Bes -- te
+      ü -- ber dich be -- schlos -- sen sei.
+      Bleibt dein Wil -- le nur fein stil -- le,
+      wirst du al -- les Kum -- mers frei.
+  - type: lyrics
+    number: 6
+    content: |
+      Willst du wan -- ken in Ge -- dan -- ken,
+      fass dich in Ge -- las -- sen -- heit;
+      lass den sor -- gen, der auch mor -- gen
+      Herr ist ü -- ber Freud und Leid.
+  - type: lyrics
+    number: 7
+    content: |
+      Got -- tes Hän -- de sind ohn En -- de,
+      sein Ver -- mö -- gen hat kein Ziel.
+      Ist’s be -- schwer -- lich, scheints ge -- fähr -- lich,
+      dei -- nem Gott ist nichts zu viel.
+  - type: lyrics
+    number: 8
+    content: |
+      Wenn die Stun -- den sich ge -- fun -- den,
+      bricht die Hilf mit Macht he -- rein;
+      und dein Grä -- men zu be -- schä -- men,
+      wird es un -- ver -- se -- hens sein.
+  - type: lyrics
+    number: 9
+    content: |
+      Nun so tra -- ge dei -- ne Pla -- ge
+      fein ge -- trost und mit Ge -- duld!
+      Wer das Lei -- den will ver -- mei -- den,
+      häu -- fet sei -- ne Sün -- den -- schuld.
+  - type: lyrics
+    number: 10
+    content: |
+      A -- ber de -- nen, die mit Trä -- nen
+      lie -- ben ih -- res Je -- su Joch,
+      wird die Kro -- ne vor dem Thro -- ne
+      ih -- res Hei -- lands wer -- den noch.
+  - type: lyrics
+    number: 11
+    content: |
+      A -- men, A -- men! In dem Na -- men
+      mei -- nes Je -- su halt ich still.
+      Es ge -- sche -- he und er -- ge -- he,
+      wie und wann und was er will!

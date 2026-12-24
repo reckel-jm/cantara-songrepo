@@ -1,0 +1,74 @@
+version: 0.1
+title: "Vater! Du, der Liebe Fülle"
+default_language: de
+tags:
+  author: "Carl Friedrich Brockhaus (1858)"
+  composer: "Loys Bourgeois (1551)"
+  melody: "Freu dich sehr, o meine Seele"
+  reference.de-gl: "80"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 073 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 c4 f2 g4:m | d4:m a4:m bes2 f2 |
+      d2:m c4 f2 g4:m | f2 c2 f2 |
+      f2 c4 f2 g4:m | d4:m a4:m bes2 f2 |
+      d2:m c4 f2 g4:m | f2 c2 f2 |
+      f2 d4:m c2 g4:m | f4 c4 f1 |
+      c2 f4 bes2 c4 | g4:m f4 c1 |
+      f2. bes2 a4:m | d4:m g4:m a2 d2:m |
+      f2 d4:m bes2 f4 | c4 d4:m bes4 c4 f2
+  - type: voice
+    number: 1
+    content: |
+      f2 g4 a2 g4 | f e d2 c |
+      f g4 a2 bes4 | a2 g f |
+      f g4 a2 g4 | f e d2 c |
+      f g4 a2 bes4 | a2 g f |
+      a a4 c2 bes4 | a g a2 r2 |
+      c c4 d2 c4 | bes a g2 r2 |
+      a c4 bes2 a4 | f g a2 f |
+      a a4 bes2 a4 | g f f( e) f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Va -- ter! Du, der Lie -- be Fül -- le,
+      Blei -- best im -- mer treu und gut.
+      Se -- lig ist das Herz und stil -- le,
+      Wenn’s in Dei -- ner Lie -- be ruht.
+      Du gabst hin für uns -- re Schuld
+      Dei -- nen Sohn– o wel -- che Huld!
+      Soll -- test Du den Sohn uns schen -- ken
+      Und nicht lie -- bend an uns den -- ken?
+  - type: lyrics
+    number: 2
+    content: |
+      Ja, Du sor -- gest ohn’ Er -- mü -- den
+      Für uns al -- le, Tag und Nacht.
+      Nie sind wir ver -- waist hie -- nie -- den,
+      Va -- ter -- treu’ uns stets be -- wacht.
+      Dei -- ner Lie -- be ist al -- lein
+      Nichts zu groß und nichts zu klein.
+      Wo wir ge -- hen, wo wir ste -- hen,
+      Lässt Du Dei -- ne Lieb’ uns se -- hen.
+  - type: lyrics
+    number: 3
+    content: |
+      Du er -- quickst und stärkst die Mü -- den,
+      Machst ge -- trost der Schwa -- chen Herz,
+      Lei -- test sie in Dei -- nem Frie -- den,
+      Lei -- test sie durch Kampf und Schmerz.
+      Dank, o Va -- ter, Dank sei Dir,
+      Preis, An -- be -- tung für und für!
+      O welch Vor -- recht, Dich zu lo -- ben,
+      Dich zu prei -- sen hier und dro -- ben!

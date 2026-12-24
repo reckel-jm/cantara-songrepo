@@ -1,0 +1,72 @@
+version: 0.1
+title: "Mit Fried und Freud ich fahr dahin"
+default_language: de
+tags:
+  author: "Martin Luther (1524)"
+  composer: "Dietrich Buxtehude, Martin Luther (1524), Johann Sebastian Bach (1725)"
+  reference.de-eg: "519"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 159 (CC BY 4.0)"
+score:
+  key: d dorian
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2.:m f4 | c4 d4:m a4:m e4 | a2:m
+      a2:m | f4 a2:m e4 | a2:m
+      c2 | a4:m f4 c4 a4 | d2:m
+      f2 | d4:m g4 c2 |
+      f2 d4:m c2 a4:m c2 | f4.
+      s8 d4:m g4 | a4:m f4 d4:m a4 | d1:m
+  - type: voice
+    number: 1
+    content: |
+      d2 a'4 a | g d' c b | a2
+      c | a4( c) b8( a b4) | a r8 a
+      c4. b8 | c4 a g8 f e4 | d2
+      a'4. g8 | f4( d) c2 |
+      a'4.( g8) f4 c'4. bes8 a4( g8 f) g4 | a4.
+      g8 f4 d | c f e8( d e4) | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mit Fried und Freud ich fahr da -- hin
+      in Got -- tes Wil -- len,
+      ge -- trost ist mir mein Herz und Sinn,
+      sanft und stil -- le.
+      Wie Gott mir ver -- hei -- ßen hat:
+      der Tod ist mein Schlaf wor -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Das macht Chris -- tus, wahr’ Got -- tes Sohn,
+      Der treu -- e Hei -- land,
+      Den du mich, Herr, hast se -- hen lahn,
+      Und macht be -- kannt
+      dass er sei das Leben und Heil
+      in Not und auch im Ster -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Den hat er al -- len vor -- ge -- stellt
+      mit gro -- ßen Gna -- den,
+      zu sei -- nem Reich die gan -- ze Welt
+      hei -- ßen la -- den
+      durch dein teu -- er heils -- am Wort
+      an al -- lem Ort er -- schol -- len.
+  - type: lyrics
+    number: 4
+    content: |
+      Er ist das Heil und se -- lig Licht
+      für die Hei -- den, zu
+      er -- leuch -- ten, die dich ken -- nen nicht,
+      und zu wei -- den.
+      Er ist deins Volks Is -- ra -- el
+      der Preis, Ehr, Freud und Won -- ne.

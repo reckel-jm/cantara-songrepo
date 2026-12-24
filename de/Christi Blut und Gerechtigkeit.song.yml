@@ -1,0 +1,153 @@
+version: 0.1
+title: "Christi Blut und Gerechtigkeit"
+default_language: de
+tags:
+  author: "Leipzig (1638), Nikolaus Ludwig Graf von Zinzendorf (1739), Christian Gregor (1778)"
+  composer: "Nikolaus Herman (1551), Königsberg (1559), Leipzig (1625)"
+  melody: "Wir danken dir, Herr Jesu Christ"
+  reference.de-eg: "350"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 231 (CC BY 4.0)"
+score:
+  key: e minor
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2:m | s4 c4 d4 e2:m a4:m b2 |
+      b2 e4:m b4:m a4:m e4:m b4:m b4 | e2:m
+      e2:m d4 a4 b4:m d4 | g2 a2:m e2:m
+      c2 | a2.:m d4 g2 c2 | e4:m a4:m b2 e2:m
+  - type: voice
+    number: 1
+    content: |
+      e2 | g4 g fis e g a b2 |
+      b g4 b a g fis fis | e2
+      b' d4 cis b a | b2 a g
+      g | a2. a4 b2 e, | g4( a) fis2 e \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Chris -- ti Blut und Ge -- rech -- tig -- keit,
+      das ist mein Schmuck und Eh -- ren -- kleid,
+      da -- mit will ich vor Gott be -- stehn,
+      wenn ich zum Him -- mel werd ein -- gehn.
+  - type: lyrics
+    number: 2
+    content: |
+      Ich glaub an Je -- sus, wel -- cher spricht:
+      Wer glaubt, der kommt nicht ins Ge -- richt.
+      Gott Lob! ich bin schon frei -- ge -- macht,
+      und mei -- ne Schuld ist weg -- ge -- bracht.
+  - type: lyrics
+    number: 3
+    content: |
+      Das hei -- li -- ge, un -- schuld -- ge Lamm,
+      das an dem rau -- hen Kreu -- zess -- tamm
+      für mei -- ne Sünd ge -- stor -- ben ist,
+      er -- kenn ich für den Herrn und Christ.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich glau -- be, dass sein teu -- res Blut
+      ge -- nug für al -- le Sün -- den tut
+      und dass es Got -- tes Schät -- ze füllt
+      und e -- wig in dem Him -- mel gilt.
+  - type: lyrics
+    number: 5
+    content: |
+      Drum soll auch die -- ses Blut al -- lein
+      mein Trost und mei -- ne Hoff -- nung sein.
+      Ich bau im Le -- ben und im Tod
+      al -- lein auf Je -- su Wun -- den rot.
+  - type: lyrics
+    number: 6
+    content: |
+      Und würd ich durch des Herrn Ver -- dienst
+      auch noch so treu in sei -- nem Dienst
+      und sag -- te al -- lem Bö -- sen ab
+      und sün -- dig -- te nicht bis ins Grab:
+  - type: lyrics
+    number: 7
+    content: |
+      So will ich, wenn ich zu ihm komm,
+      nicht den -- ken mehr an gut und fromm,
+      son -- dern: da kommt ein Sün -- der her,
+      der gern fürs Lös -- geld se -- lig wär.
+  - type: lyrics
+    number: 8
+    content: |
+      Da singt der Va -- ter Ab -- ra -- ham
+      und al -- le Hei -- li -- gen dem Lamm;
+      und sieht man in ihr Buch hi -- nein,
+      so stehts, dass sie auch Sün -- der sein.
+  - type: lyrics
+    number: 9
+    content: |
+      Wird dann die Fra -- ge vor -- ge -- bracht:
+      Was hast du in der Welt ge -- macht?
+      so sprech ich: Dank sein mei -- nem Herrn,
+      konnt ich was Guts tun, tat ichs gern.
+  - type: lyrics
+    number: 10
+    content: |
+      Und weil ich wuss -- te, dass sein Blut
+      die Sünd weg -- schwemmt mit sei -- ner Flut
+      und dass man nicht muss will -- gen ein,
+      ließ ich mirs ei -- ne Freu -- de sein.
+  - type: lyrics
+    number: 11
+    content: |
+      Wenn nun kam ei -- ne bö -- se Lust,
+      so dank ich Gott, dass ich nicht musst;
+      ich sprach zur Lust, zum Stolz, zum Geiz:
+      Da -- für hing un -- ser Herr am Kreuz.
+  - type: lyrics
+    number: 12
+    content: |
+      Da macht ich kei -- nen Dis -- pu -- tat,
+      son -- dern das war der kürz -- ste Rat:
+      ich klagt es mei -- nem Herrn so bloß,
+      da wurd ichs im -- mer wie -- der los.
+  - type: lyrics
+    number: 13
+    content: |
+      Da wer -- den al -- le Heil -- gen sich
+      mit mir er -- freu -- en in -- nig -- lich
+      und prei -- sen un -- sern Schmer -- zens -- mann.
+      Dann stimm ich auch mit ih -- nen an:
+  - type: lyrics
+    number: 14
+    content: |
+      Dem Lamm ge -- büh -- ret al -- les gar,
+      weil es für uns ge -- schlach -- tet war;
+      es hat die Sün -- de weg -- ge -- bracht
+      und uns Gott an -- ge -- nehm ge -- macht.
+  - type: lyrics
+    number: 15
+    content: |
+      So -- lang ich noch hie -- nie -- den bin,
+      so ist und blei -- bet das mein Sinn:
+      Ich will die Gnad in Je -- su Blut
+      be -- zeu -- gen mit ge -- tros -- tem Mut.
+  - type: lyrics
+    number: 16
+    content: |
+      Ge -- lo -- bet seist du, Je -- su Christ,
+      dass du ein Mensch ge -- bo -- ren bist
+      und hast für mich und al -- le Welt
+      be -- zahlt ein e -- wig Lö -- se -- geld.
+  - type: lyrics
+    number: 17
+    content: |
+      Du Eh -- ren -- kö -- nig, Je -- su Christ,
+      des Va -- ters ein -- ger Sohn du bist;
+      er -- bar -- me dich der gan -- zen Welt
+      und seg -- ne, was sich zu dir hält.

@@ -1,0 +1,91 @@
+version: 0.1
+title: "Liebster Jesu, wir sind hier, deinem Worte nachzuleben"
+default_language: de
+tags:
+  author: "Benjamin Schmolck (1704)"
+  composer: "Johann Rudolf Ahle (1662)"
+  melody: "Liebster Jesu, wir sind hier"
+  reference.de-eg: "206"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 111 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 d2 | g4 e4:m d2 |
+      e4:m c4 g4 d4 | g4 c4 d2 | g1 |
+      g2 d2 | g2 d2 |
+      e4:m c4 g4 d4 | g4 c4 d2 | g1 |
+      g4 d4 e4:m d4 | g4 a4 d2 |
+      g4 e4:m d4 g4 | c4 g4 d2:7 | g1
+  - type: voice
+    number: 1
+    content: |
+      b'4 g a d | b g a2 |
+      g4 g g a | b c a2 | g1 |
+      b4 g a d | b g a2 |
+      g4 g g a | b c a2 | g1 |
+      d4 d e fis | g a fis d |
+      g g a b | c b a2 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Liebs -- ter Je -- su, wir sind hier,
+      dei -- nem Wor -- te nach -- zu -- le -- ben;
+      die -- ses Kind -- lein kommt zu dir,
+      weil du den Be -- fehl ge -- ge -- ben,
+      dass man sie zu dir hin -- füh -- re,
+      denn das Him -- mel -- reich ist ih -- re.
+  - type: lyrics
+    number: 2
+    content: |
+      Ja, es schal -- let al -- ler -- meist
+      die -- ses Wort in un -- sern Oh -- ren:
+      "Wer durch Was -- ser und durch Geist
+      nicht zu -- vor ist neu -- ge -- bo -- ren,
+      wird von dir nicht auf -- ge -- nom -- men
+      und in Got -- tes Reich nicht kom -- men".
+  - type: lyrics
+    number: 3
+    content: |
+      Da -- rum ei -- len wir zu dir;
+      nimm das Pfand von un -- sern Ar -- men;
+      tritt mit dei -- nem Glanz her -- für
+      und er -- zei -- ge dein Er -- bar -- men,
+      dass es dein Kind hier auf Er -- den
+      und im Him -- mel mö -- ge wer -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Wasch es, Je -- sus, durch dein Blut
+      von der an -- ge -- erb -- ten Sün -- de;
+      dass es jetzt in die -- ser Flut
+      Gna -- de und Ver -- ge -- bung fin -- de.
+      Schenk ihm dei -- nes Geis -- tes Ga -- be,
+      dass es dich im Glau -- ben ha -- be.
+  - type: lyrics
+    number: 5
+    content: |
+      Hir -- te, nimm das Schäf -- lein an;
+      Haupt, mach es zu dei -- nem Glie -- de;
+      Him -- mels -- weg, zeig ihm die Bahn;
+      Frie -- de -- fürst, sei du sein Frie -- de;
+      Wein -- stock, hilf, dass die -- se Re -- be
+      auch im Glau -- ben dich um -- ge -- be.
+  - type: lyrics
+    number: 6
+    content: |
+      Nun wir le -- gen an dein Herz,
+      was vom Her -- zen ist ge -- gan -- gen.
+      Führ die Seuf -- zer him -- mel -- wärts
+      und er -- fül -- le das Ver -- lan -- gen;
+      ja den Na -- men, den wir ge -- ben,
+      schreib ins Le -- bens -- buch zum Le -- ben.

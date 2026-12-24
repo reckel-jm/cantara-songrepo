@@ -1,0 +1,75 @@
+version: 0.1
+title: "Jesu, wahre Lebensquelle"
+default_language: de
+tags:
+  author: "Johann Michael Hahn (1822)"
+  composer: "Christoph Anton (1643)"
+  melody: "Alle Menschen müssen sterben"
+  reference.de-gl: "22"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 006 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 | d4 g4 e4:m d4 | g2
+      g4 d4 | c4 g4 a4:m e4:m | d2
+      g2 | d4 g4 e4:m d4 | g2
+      g4 d4 | c4 g4 a4:m e4:m | d2
+      g2 | s4 c4 d4 a4 | d2
+      g2 | d2 g4 a4 | d4 b4:m
+      e4:m g4 | a4:m d4 g2 | c2
+      g4 d4 | e4:m g4 d2 | g2
+  - type: voice
+    number: 1
+    content: |
+      g'4. g8 | fis4 d e fis | g g
+      b d | c b a g | a2
+      g4. g8 | fis4 d e fis | g g
+      b d | c b a g | a2
+      b4. c8 | d4 g, fis e | fis d
+      b'4. b8 | a4 a g e | fis fis
+      g g | a a b4. b8 | c2
+      b4 a | g8( a) b4 a a | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus, wah -- re Le -- bens -- quel -- le,
+      Son -- ne al -- ler Herr -- lich -- keit!
+      Gnad’ und Fried’, so reich und hel -- le,
+      kommt von Dir uns al -- le -- zeit.
+      Weilst auch jetzt in uns -- rer Mit -- te
+      und er -- hörst der Dei -- nen Bit -- te.
+      Bist zum Seg -- nen stets be -- reit,
+      nährst und pflegst mit Freund -- lich -- keit.
+  - type: lyrics
+    number: 2
+    content: |
+      O be -- le -- be al -- le Glie -- der,
+      Hei -- land Dei -- nes Lei -- bes, Du.
+      Fried’ und Freu -- de ström’ her -- nie -- der,
+      füll’ das Herz mit sel’ -- ger Ruh’.
+      Und Dein Geist zeig’ uns in Klar -- heit
+      Got -- tes Herz voll Gnad’ und Wahr -- heit,
+      bis sich Dei -- ne Ge -- gen -- wart
+      sicht -- bar -- lich uns of -- fen -- bart.
+  - type: lyrics
+    number: 3
+    content: |
+      Gib, dass je -- des Herz sich keh -- re
+      zu Dir, Glanz der E -- wig -- keit,
+      je -- de See -- le nur be -- geh -- re
+      Dich und Dei -- ne Herr -- lich -- keit.
+      Dann wird Freu -- de uns er -- fül -- len,
+      und, er -- ge -- ben Dei -- nem Wil -- len,
+      stei -- get auf aus tiefs -- tem Grund
+      Lob und Dank aus al -- ler Mund.

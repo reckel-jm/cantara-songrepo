@@ -1,0 +1,86 @@
+version: 0.1
+title: "Mit Ernst, o Menschenkinder"
+default_language: de
+tags:
+  author: "Valentin Thilo jun. (1642), Lüneburg (1657)"
+  composer: "Lyon (1557), Erfurt (1563)"
+  melody: "Von Gott will ich nicht lassen"
+  reference.de-eg: "10"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 212 (CC BY 4.0)"
+score:
+  key: g dorian
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4:m | s4 d4 g2:m | a2 bes4
+      d4:m | c4 g4:m a2:m | g2.:m
+      g4:m | s4 d4 g2:m | a2 bes4
+      d4:m | c4 g4:m a2:m | g2.:m
+      bes4 | f4 g4:m es4 f4 | bes2.
+      d4:m | g4:m f4 d4:m g4:m | c2 d4
+      d4:m | bes4 f4 c4 g4:m | a2 d4:m
+      a4:m | bes4 g4:m c4 d4 | g2.:m
+  - type: voice
+    number: 1
+    content: |
+      g'4 | g a bes g | a2 f4
+      f | g g a a | d,2 r4
+      g | g a bes g | a2 f4
+      f | g g a a | d,2 r4
+      d' | c bes bes a | bes2 r4
+      a | bes c d bes | c2 a4
+      a | bes a g g | a2 f4
+      e | d g g fis | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mit Ernst, o Men -- schen -- kin -- der,
+      das Herz in euch be -- stellt;
+      bald wird das Heil der Sün -- der,
+      der wun -- der -- star -- ke Held,
+      den Gott aus Gnad al -- lein
+      der Welt zum Licht und Le -- ben
+      ver -- spro -- chen hat zu ge -- ben,
+      bei al -- len keh -- ren ein.
+  - type: lyrics
+    number: 2
+    content: |
+      Be -- rei -- tet doch fein tüch -- tig
+      den Weg dem gro -- ßen Gast;
+      macht sei -- ne Stei -- ge rich -- tig,
+      lasst al -- les, was er hasst;
+      macht al -- le Bah -- nen recht,
+      die Tä -- ler all er -- hö -- het,
+      macht nied -- rig, was hoch ste -- het,
+      was krumm ist, gleich und schlicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Ein Herz, das De -- mut lie -- bet,
+      bei Gott am höchs -- ten steht;
+      ein Herz, das Hoch -- mut ü -- bet,
+      mit Angst zu -- grun -- de geht;
+      ein Herz, das rich -- tig ist
+      und fol -- get Got -- tes Lei -- ten,
+      das kann sich recht be -- rei -- ten,
+      zu dem kommt Je -- sus Christ.
+  - type: lyrics
+    number: 4
+    content: |
+      Ach ma -- che du mich Ar -- men
+      zu die -- ser heil -- gen Zeit
+      aus Gü -- te und Er -- bar -- men,
+      Herr Je -- su, selbst be -- reit.
+      Zieh in mein Herz hi -- nein
+      vom Stall und von der Krip -- pen,
+      so wer -- den Herz und Lip -- pen
+      dir all -- zeit dank -- bar sein.

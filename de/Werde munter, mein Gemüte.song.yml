@@ -1,0 +1,162 @@
+version: 0.1
+title: "Werde munter, mein Gemüte"
+default_language: de
+tags:
+  author: "Johann Rist (1642)"
+  composer: "Johann Schop (1642), Böhmische Brüder (1661)"
+  reference.de-eg: "475"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 222 (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 d4:m | c4 f4 bes4 f4 | c2
+      f2 | c4 f4 c2 | f2
+      f4 d4:m | c4 f4 bes4 f4 | c2
+      f2 | c4 f4 c2 | f2
+      c4 f4 | g2:m d4:m d4 | g2:m
+      g4:m f4 | bes2 c4 f4 | bes2
+      bes4 f4 | g4:m f4 g4:m d4:m | c2
+      f2 | c4 f4 c2 | f2
+  - type: voice
+    number: 1
+    content: |
+      a'4 a8( bes) | c4 c bes a | g g
+      a4. bes8 | c4 f, g g | f2
+      a4 a8( bes) | c4 c bes a | g g
+      a4. bes8 | c4 f, g g | f2
+      g4 a | bes4. bes8 a4 a | g2
+      bes4 c | d4. d8 c4 c | bes2
+      f4 f | bes a g f | g g
+      a4. bes8 | c4 f, g g | f f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wer -- de mun -- ter, mein Ge -- mü -- te,
+      und ihr Sin -- ne, geht her -- für,
+      dass ihr prei -- set Got -- tes Gü -- te,
+      die er hat ge -- tan an mir,
+      da er mich den gan -- zen Tag
+      vor so man -- cher schwe -- ren Plag,
+      vor Be -- trüb -- nis, Schand und Scha -- den
+      treu be -- hü -- tet hat in Gna -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Lob und Dank sei dir ge -- sun -- gen,
+      Va -- ter der Barm -- her -- zig -- keit,
+      dass mir ist mein Werk ge -- lun -- gen,
+      dass du mich vor al -- lem Leid
+      und vor Sün -- den man -- cher Art
+      so ge -- treu -- lich hast be -- wahrt,
+      auch die Feind hin -- weg -- ge -- trie -- ben,
+      dass ich un -- be -- schä -- digt blie -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Die -- ser Tag ist nun ver -- gan -- gen,
+      und die trü -- be Nacht bricht an,
+      es ist hin der Son -- ne Pran -- gen,
+      so uns all er -- freu -- en kann.
+      Ste -- he mir, o Va -- ter, bei,
+      dass dein Glanz stets vor mir sei,
+      mich um -- ge -- be und be -- schüt -- ze,
+      ob ich gleich im Fins -- tern sit -- ze.
+  - type: lyrics
+    number: 4
+    content: |
+      Herr, ver -- zei -- he mir aus Gna -- den
+      al -- le Sünd und Miss -- e -- tat,
+      die mein ar -- mes Herz be -- la -- den
+      und mich gar ver -- gif -- tet hat.
+      Hilf mir, da des Sa -- tans Spiel
+      mich zur Höl -- le stür -- zen will.
+      Du al -- lein kannst mich er -- ret -- ten,
+      lö -- sen von der Sün -- de Ket -- ten.
+  - type: lyrics
+    number: 5
+    content: |
+      Bin ich gleich von dir ge -- wi -- chen,
+      stell ich mich doch wie -- der ein;
+      hat uns doch dein Sohn ver -- gli -- chen
+      durch sein Angst und To -- des -- pein.
+      Ich ver -- leug -- ne nicht die Schuld;
+      a -- ber dei -- ne Gnad und Huld
+      ist viel grö -- ßer als die Sün -- de,
+      die ich stets in mir be -- fin -- de.
+  - type: lyrics
+    number: 6
+    content: |
+      O du Licht der from -- men See -- len,
+      O du Glanz der E -- wig -- keit,
+      Dir wil ich mich ganz be -- feh -- len
+      Die -- se Nacht und al -- le -- zeit.
+      Blei -- be doch, mein Gott, bei mir,
+      Weil es nun -- mehr dun -- kel schier
+      Und ich mich sehr drob be -- trü -- be;
+      Trös -- te mich mit dei -- ner Lie -- be.
+  - type: lyrics
+    number: 7
+    content: |
+      Schüt -- ze mich fürs Teu -- fels Net -- zen,
+      Für der Macht der Fins -- ter -- nis,
+      Die mir man -- che Nacht zu -- set -- zen
+      Und er -- zei -- gen viel Ver -- drüß;
+      Lass mich dich, o wah -- res Licht,
+      Nim -- mer -- mehr ver -- lie -- ren nicht.
+      Wenn ich dich nur hab’ im Her -- zen,
+      Fühl’ ich nicht der See -- len Schmer -- zen.
+  - type: lyrics
+    number: 8
+    content: |
+      Wann mein’ Au -- gen schon sich schlie -- ßen
+      Und er -- mü -- det schla -- fen ein,
+      Muss mein Herz den -- noch ge -- flis -- sen
+      Und auf dich ge -- rich -- tet sein.
+      Mei -- ner See -- le mit Be -- gier
+      Träu -- me stets, o Gott, von dir,
+      Dass ich fest an dir bek -- lei -- be
+      Und auch schla -- fend dein ver -- blei -- be.
+  - type: lyrics
+    number: 9
+    content: |
+      Lass mich die -- se Nacht emp -- fin -- den
+      ei -- ne sanft und sü -- ße Ruh;
+      al -- les Ü -- bel lass ver -- schwin -- den,
+      de -- cke mich mit Se -- gen zu.
+      Leib und See -- le, Mut und Blut,
+      Weib und Kin -- der, Hab und Gut,
+      Freun -- de, Feind und Haus -- ge -- nos -- sen
+      sein in dei -- nen Schutz ge -- schlos -- sen.
+  - type: lyrics
+    number: 10
+    content: |
+      Ach be -- wah -- re mich vor Schre -- cken,
+      schüt -- ze mich vor Ü -- ber -- fall,
+      lass mich Krank -- heit nicht auf -- we -- cken,
+      trei -- be weg des Krie -- ges Schall;
+      wen -- de Feur- und Was -- sers -- not,
+      Pe -- sti -- lenz und schnel -- len Tod;
+      lass mich nicht in Sün -- den ster -- ben
+      noch an Leib und Seel ver -- der -- ben.
+  - type: lyrics
+    number: 11
+    content: |
+      O du gro -- ßer Gott, er -- hö -- re,
+      was dein Kind ge -- be -- ten hat;
+      Je -- su, den ich herz -- lich eh -- re,
+      blei -- be ja mein Schutz und Rat;
+      und mein Hort, du wer -- ter Geist,
+      der du Freund und Trös -- ter heißt,
+      hö -- re doch mein sehn -- lich Fle -- hen.
+      A -- men, ja das soll ge -- sche -- hen.

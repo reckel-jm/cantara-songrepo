@@ -1,0 +1,120 @@
+version: 0.1
+title: "In allen meinen Taten lass ich den Höchsten raten"
+default_language: de
+tags:
+  author: "Paul Fleming (1633)"
+  composer: "15. Jahrhundert Geistlich um (1505), Bei Bartholomäus Gesius (1605)"
+  melody: "O Welt, ich muß dich lassen"
+  reference.de-eg: "368"
+  reference.de-gl: "407"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 193 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      d4:m | c4 f4 bes4 f4 | c2.
+      a4:m | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      a4:m | d2:m c2 | f2 g2:m | f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | f g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      f | g a bes a | g2 r4
+      a | f2 g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      c | f2 g | a bes | a g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      In al -- len mei -- nen Ta -- ten
+      lass ich den Höchs -- ten ra -- ten,
+      der al -- les kann und hat.
+      Er muss zu al -- len Din -- gen,
+      solls an -- ders wohl ge -- lin -- gen,
+      mir sel -- ber ge -- ben Rat und Tat.
+  - type: lyrics
+    number: 2
+    content: |
+      Nichts ist es spät und frü -- he
+      um al -- le mei -- ne Mü -- he,
+      mein Sor -- gen ist um -- sonst.
+      Er kann mit mei -- nen Sa -- chen
+      nach sei -- nem Wil -- len ma -- chen,
+      ich stells in sei -- ne Va -- ter -- gunst.
+  - type: lyrics
+    number: 3
+    content: |
+      Es kann mir nichts ge -- sche -- hen,
+      als was er hat er -- se -- hen
+      und was mir se -- lig ist.
+      Ich nehm es, wie ers gi -- bet;
+      was ihm von mir be -- lie -- bet,
+      das -- sel -- be hab ich auch er -- kiest.
+  - type: lyrics
+    number: 4
+    content: |
+      Ich trau -- e sei -- ner Gna -- den,
+      die mich vor al -- lem Scha -- den,
+      vor al -- lem Ü -- bel schützt.
+      Leb ich nach sei -- nen Sät -- zen,
+      so wird mich nichts ver -- let -- zen,
+      nichts feh -- len, was mir e -- wig nützt.
+  - type: lyrics
+    number: 5
+    content: |
+      Er wol -- le mei -- ner Sün -- den
+      in Gna -- den mich ent -- bin -- den,
+      durch -- strei -- chen mei -- ne Schuld!
+      Er wird auf mein Ver -- bre -- chen
+      nicht stracks das Ur -- teil spre -- chen
+      und ha -- ben noch mit mir Ge -- duld.
+  - type: lyrics
+    number: 6
+    content: |
+      Leg ich mich spä -- te nie -- der,
+      er -- wach ich frü -- he wie -- der,
+      lieg o -- der zieh ich fort,
+      in Schwach -- heit und in Ban -- den,
+      und was mir stößt zu -- han -- den,
+      so trös -- tet mich all -- zeit sein Wort.
+  - type: lyrics
+    number: 7
+    content: |
+      Hat er es denn be -- schlos -- sen,
+      so will ich un -- ver -- dros -- sen
+      an mein Ver -- häng -- nis gehn;
+      kein Un -- fall un -- ter al -- len
+      wird je zu hart mir fal -- len,
+      mit Gott will ich ihn ü -- ber -- stehn.
+  - type: lyrics
+    number: 8
+    content: |
+      Ihm hab ich mich er -- ge -- ben,
+      zu ster -- ben und zu le -- ben,
+      so -- bald er mir ge -- beut,
+      es sei heut o -- der mor -- gen;
+      da -- für lass ich ihn sor -- gen,
+      er weiß al -- lein die rech -- te Zeit.
+  - type: lyrics
+    number: 9
+    content: |
+      So sei nun, See -- le, dei -- ne
+      und trau -- e dem al -- lei -- ne,
+      der dich ge -- schaf -- fen hat!
+      Es ge -- he, wie es ge -- he,
+      dein Va -- ter in der Hö -- he,
+      der weiß zu al -- len Sa -- chen Rat.

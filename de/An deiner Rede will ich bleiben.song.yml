@@ -1,0 +1,86 @@
+version: 0.1
+title: "An deiner Rede will ich bleiben"
+default_language: de
+tags:
+  author: "Adolf Moraht"
+  composer: "Christian Friedrich Richter (1703)"
+  melody: "Die Tugend wird durch's Kreuz geübet"
+  reference.de-gl: "493"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 033 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | e4:m d4 g2 | d2 g2 | s4
+      g4 d2 | g4 e4:m d4 a4 | d2.
+      g4 | e4:m d4 g4 e4:m | d2 g2 | s4
+      g4 fis4:m d4 | g4 e4:m d4 a4:7 | d2.
+      d4 | a2 d2 | e4:m d4 g2 | s4
+      g4 b4:7 b4:m | e4:m d4 g4 a4 | d2.
+      d4 | g4 a4:m g2 | d2 g2 | s4
+      c4 a4:7 a4:m | d4:7 g2 d4:7 | g2.
+  - type: voice
+    number: 1
+    content: |
+      d4 | g a b g | d' d b g | r4
+      b a d | b e d cis | d2.
+      d,4 | g a b g | d' d b g | r4
+      b a d | b e d cis | d2.
+      a4 | a a fis d | g a b g | r4
+      b a b | g fis e e | d2.
+      d4 | g a b g | d' d b g | r4
+      d' g, c | fis, g8( a) b4 a | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      An Dei -- ner Re -- de will ich blei -- ben,
+      Du treu -- er Hei -- land Je -- sus Christ!
+      Und ob auch kei -- ner dran ver -- blie -- be,
+      ich weiß ja, was Dein Wort mir ist:
+      Wie aus des E -- lends tiefs -- tem Jam -- mer,
+      wie aus des To -- des finst -- rer Nacht,
+      wie aus der Sün -- de Macht und Ban -- den
+      Dein teu -- res Wort mich frei ge -- macht.
+  - type: lyrics
+    number: 2
+    content: |
+      An Dei -- ner Re -- de will ich blei -- ben;
+      drauf lässt sichs bau -- en fel -- sen -- fest.
+      Ich weiß ja, dass von Dei -- nen Wor -- ten
+      Du keins zur Er -- de fal -- len lässt.
+      Eh’ sol -- len Berg und Hü -- gel wei -- chen,
+      eh’ stürzt der gan -- ze Welt -- kreis ein,
+      eh’ auch das kleins -- te Dei -- ner Wor -- te,
+      Herr Je -- sus, un -- er -- füllt wird sein.
+  - type: lyrics
+    number: 3
+    content: |
+      An Dei -- ner Re -- de will ich blei -- ben:
+      Kein Wört -- lein drin sei mir zu klein!
+      Das kleins -- te Wort aus Dei -- nem Mun -- de
+      muss grö -- ßer als die Welt ja sein.
+      Du sprachst ein Wort und sie er -- stan -- den,
+      die Kre -- a -- tu -- ren o -- hne Zahl,
+      Du sprichst ein Wort und Her -- zen schmel -- zen,
+      die kalt und här -- ter sind als Stahl.
+  - type: lyrics
+    number: 4
+    content: |
+      An Dei -- ner Re -- de will ich blei -- ben,
+      wie Kin -- der an der El -- tern Mund;
+      ach lass an Dei -- nem Wort mich han -- gen
+      so fest noch in der let -- zen Stund,
+      und nimm dann hin in Dei -- nem Frie -- den
+      zu Dir Dein teu’r er -- kauf -- tes Kind
+      da -- hin, wo o -- hne Wort Dich schau -- en,
+      die Dei -- ne rech -- ten Jün -- ger sind!

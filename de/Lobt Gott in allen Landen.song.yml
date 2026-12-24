@@ -1,0 +1,96 @@
+version: 0.1
+title: "Lobt Gott in allen Landen"
+default_language: de
+tags:
+  author: "Martin Behm (1606)"
+  composer: "16. Jahrhundert Geistlich (1552)"
+  melody: "Herzlich tut mich erfreuen"
+  reference.de-eg: "500"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 097 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 b4:m g4 d4 b4:m a2 d2 |
+      b2:m fis2:m a4 b2:m a4 d2. |
+      b4:m a4 e4 a4 fis4:m b2:m a2 |
+      e4:m fis2:m b4:m g4 a4 d2. |
+      d4 a4 d4 e4:m b4:m g2 d2 |
+      g2 d2 b4:m a2 e4:m a2 |
+      e2:m fis4:m d4 e4:m fis4:m g2 d2 |
+      g2 a2 b4:m g2 a4 d1
+  - type: voice
+    number: 1
+    content: |
+      d4 d d fis d a'2 a |
+      d cis a4 b2 a4 fis2 r4 |
+      d a' b cis a d2 cis |
+      b4 a2 fis4 g e d2 r4 |
+      d a' a g fis g2 fis |
+      d fis b4 a2 g4 e2 |
+      b' a4 a g fis d2 fis |
+      b a fis4 g2 e4 d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lobt Gott in al -- len Lan -- den
+      und lasst uns fröh -- lich sein:
+      Der Som -- mer ist vor -- han -- den,
+      die Sonn gibt hel -- len Schein,
+      der Win -- ter ist ver -- gan -- gen,
+      das Feld ist vol -- ler Frücht,
+      die wir von Gott emp -- fan -- gen,
+      wie man vor Au -- gen sieht.
+  - type: lyrics
+    number: 2
+    content: |
+      Herr, gib durch dei -- nen Se -- gen
+      den lie -- ben Son -- nen -- schein,
+      da -- zu den sanf -- ten Re -- gen,
+      die du uns schaffst al -- lein.
+      Die Frücht im Feld ver -- meh -- re,
+      be -- hüt vor Reif und Schloss’
+      und al -- lem Un -- heil weh -- re,
+      dein Güt und Macht ist groß.
+  - type: lyrics
+    number: 3
+    content: |
+      Und wenn die Don -- ner schal -- len,
+      dass al -- les saust und kracht,
+      die grel -- len Blit -- ze fal -- len
+      in dei -- nem Zorn mit Macht,
+      so wollst du uns be -- wah -- ren,
+      halt uns in dei -- ner Hut,
+      lass uns nichts wi -- der -- fah -- ren
+      an un -- serm Leib und Gut.
+  - type: lyrics
+    number: 4
+    content: |
+      Gib uns auch hier auf Er -- den
+      die geist -- lich Som -- mer -- zeit,
+      dass uns bei den Be -- schwer -- den
+      dein Hilf stets sei be -- reit,
+      da -- mit wir wil -- lig tra -- gen
+      all Trüb -- sal, Angst und Not
+      und end -- lich nicht ver -- za -- gen,
+      wenn uns hin -- reißt der Tod.
+  - type: lyrics
+    number: 5
+    content: |
+      Füll un -- ser Herz mit Freu -- den
+      durch Wohl -- tat man -- cher -- lei,
+      dass uns nichts mö -- ge schei -- den
+      von dei -- ner Gnad und Treu,
+      so -- lang wir sind auf Er -- den,
+      bis wir vor dei -- nem Thron
+      einst e -- wig se -- lig wer -- den,
+      emp -- fangn die Eh -- ren -- kron.

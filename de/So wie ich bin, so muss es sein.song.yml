@@ -1,0 +1,69 @@
+version: 0.1
+title: "So wie ich bin, so muss es sein"
+default_language: de
+tags:
+  author: "Philipp Bickel"
+  composer: "William Batchelder Bradbury (1849)"
+  melody: "Woodworth"
+  reference.de-gl: "281"
+  copyright: "Public Domain"
+  source: "freehymns, Woodworth (Public Domain)"
+score:
+  key: d major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | s2. | s2. | a2 a4:7 | d2
+      d4 | a2 d4 | a2.:7 | g2 d4 | s2
+      d4 | s2. | s2. | g2. | s2
+      g4 | d2. | s2. | a2. | s2. | d2. | s2
+  - type: voice
+    number: 1
+    content: |
+      d8( e) | fis2 fis4 | a4.( g8) fis4 | e4.( fis8) g4 | fis2
+      a4 | a( e) fis | g2 b4 | b2 a4 | fis2
+      d8( e) | fis2 fis4 | a4.( g8) fis4 | b2 b4 | d4.( cis8)
+      b4 | a2 a4 | a4.( g8) fis4 | e2. | a | fis~ | fis2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      So wie ich bin, so muss es sein,
+      nicht mei -- ne Kraft, nur Du al -- lein;
+      Dein Blut wäscht mich von Fle -- cken rein,
+      o Got -- tes Lamm, ich komm, ich komm.
+  - type: lyrics
+    number: 2
+    content: |
+      So wie ich bin, vom Sturm ge -- jagt,
+      mit ban -- gen Zwei -- feln oft ge -- plagt,
+      vom Feind be -- droht und sehr ver -- zagt,
+      o Got -- tes Lamm, ich komm, ich komm.
+  - type: lyrics
+    number: 3
+    content: |
+      So wie ich bin, blind, arm und irr
+      such’ ich, was mir ge -- bricht, bei Dir:
+      Licht, Reich -- tum, Dei -- ner Gna -- de Zier.
+      O Got -- tes Lamm, ich komm, ich komm.
+  - type: lyrics
+    number: 4
+    content: |
+      Grad wie ich bin, nimmst Du mich an,
+      die Sün -- den -- schuld ist ab -- ge -- tan,
+      weil ich auf Dein Wort trau -- en kann,
+      o Got -- tes Lamm, ich komm, ich komm.
+  - type: lyrics
+    number: 5
+    content: |
+      Grad wie ich bin, was mich noch hält,
+      vor Dei -- ner Lieb wie Staub zer -- fällt,
+      Dir hab ich e -- wig mich ver -- mählt,
+      o Got -- tes Lamm, ich komm, ich komm.

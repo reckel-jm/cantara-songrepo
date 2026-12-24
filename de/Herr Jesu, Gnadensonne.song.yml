@@ -1,0 +1,120 @@
+version: 0.1
+title: "Herr Jesu, Gnadensonne"
+default_language: de
+tags:
+  author: "Ludwig Andreas Gotter (1695)"
+  composer: "Erfurt (1524)"
+  melody: "Herr Christ, der einig Gotts Sohn"
+  reference.de-eg: "404"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 090 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 | c4 g4 a4:m e4:m b2 e2:m |
+      e2:m c4 d2 g4 d2 | g2 |
+      g2 | c4 g4 a4:m e4:m b2 e2:m |
+      e2:m c4 d2 g4 d2 | g2.
+      g4 e4:m g4 c4 a4:m | d2 a2:m
+      d2 g2 | e4:m a2:m e4:m b2 e2:m |
+      b2:m c4 d2 g4 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 | g4 b a g fis2 e |
+      b' c4 a2 b4 a2 | g |
+      g | g4 b a g fis2 e |
+      b' c4 a2 b4 a2 | g r4
+      g b b c c | d2 a
+      d b | g4 a2 g4 fis2 e |
+      b' c4 a2 b4 a2 | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr Je -- su, Gna -- den -- son -- ne,
+      wahr -- haf -- tes Le -- bens -- licht:
+      Mit Le -- ben, Licht und Won -- ne
+      wollst du mein An -- ge -- sicht
+      nach dei -- ner Gnad er -- freu -- en
+      und mei -- nen Geist er -- neu -- en;
+      mein Gott, ver -- sag mir’s nicht.
+  - type: lyrics
+    number: 2
+    content: |
+      Ver -- gib mir mei -- ne Sün -- den
+      und wirf sie hin -- ter dich;
+      lass al -- len Zorn ver -- schwin -- den
+      und hilf mir gnä -- dig -- lich;
+      lass dei -- ne Frie -- dens -- ga -- ben
+      mein ar -- mes Her -- ze la -- ben.
+      Ach, Herr, er -- hö -- re mich!
+  - type: lyrics
+    number: 3
+    content: |
+      Ver -- treib aus mei -- ner See -- len
+      den al -- ten A -- dams -- sinn
+      und lass mich dich er -- wäh -- len,
+      auf dass ich mich fort -- hin
+      zu dei -- nem Dienst er -- ge -- be
+      und dir zu Eh -- ren le -- be,
+      weil ich er -- lö -- set bin.
+  - type: lyrics
+    number: 4
+    content: |
+      Be -- förd -- re dein Er -- kennt -- nis
+      in mir, mein See -- len -- hort,
+      und öff -- ne mein Ver -- ständ -- nis,
+      Herr, durch dein hei -- lig Wort,
+      da -- mit ich an dich glau -- be
+      und in der Wahr -- heit blei -- be
+      zu Trutz der Höl -- len -- pfort.
+  - type: lyrics
+    number: 5
+    content: |
+      Mit dei -- ner Kraft mich rüs -- te,
+      zu kreuz’ -- gen mein Be -- gier
+      und al -- le bö -- sen Lüs -- te,
+      auf dass ich für und für
+      der Sün -- den -- welt abst -- er -- be
+      und nach dem Fleisch ver -- der -- be,
+      hin -- ge -- gen leb in dir.
+  - type: lyrics
+    number: 6
+    content: |
+      Ach zün -- de dei -- ne Lie -- be
+      in mei -- ner See -- le an,
+      dass ich aus in -- nerm Trie -- be
+      dich e -- wig lie -- ben kann
+      und dir zum Wohl -- ge -- fal -- len
+      be -- stän -- dig mö -- ge wal -- len
+      auf rech -- ter Le -- bens -- bahn.
+  - type: lyrics
+    number: 7
+    content: |
+      Nun, Herr, ver -- leih mir Stär -- ke,
+      ver -- leih mir Kraft und Mut;
+      denn das sind Gna -- den -- wer -- ke,
+      die dein Geist schafft und tut;
+      hin -- ge -- gen mei -- ne Sin -- nen,
+      mein Las -- sen und Be -- gin -- nen
+      ist bö -- se und nicht gut.
+  - type: lyrics
+    number: 8
+    content: |
+      Da -- rum, du Gott der Gna -- den,
+      du Va -- ter al -- ler Treu,
+      wend al -- len See -- len -- scha -- den
+      und mach mich täg -- lich neu;
+      gib, dass ich dei -- nen Wil -- len
+      ge -- den -- ke zu er -- fül -- len,
+      und steh mir kräf -- tig bei.

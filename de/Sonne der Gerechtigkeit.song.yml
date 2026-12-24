@@ -1,0 +1,131 @@
+version: 0.1
+title: "Sonne der Gerechtigkeit"
+default_language: de
+tags:
+  author: "Johann Christian Nehring (1704), Christian David (1741), Christian Gottlob Barth (1827)"
+  composer: "Böhmen (1467), Nürnberg (1556), Böhmische Brüder (1566)"
+  reference.de-eg: "262, 263"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 201 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/2
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 g2 | fis2:m d2 a4 e2. | a1
+      e2:m b2:m | a2 b2:m fis4:m b4:m a4 e4:m | fis1
+      b4:m e4:m d4 g4 | a4 fis4:m b2:m
+      fis4:m a4 d4 g4 | a4 b4:m a4
+      e4:m d2 a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      d2 d | a' d cis4( b8 a b4) b | a1
+      b2 b | cis b a4( b a) g | fis1
+      fis4 e fis g | a a d,2
+      fis4 e fis d | cis d e
+      g fis2 e | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Son -- ne der Ge -- rech -- tig -- keit,
+      ge -- he auf zu uns -- rer Zeit;
+      brich in dei -- ner Kir -- che an,
+      dass die Welt es se -- hen kann.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 2
+    content: |
+      Weck die to -- te Chris -- ten -- heit
+      aus dem Schlaf der Si -- cher -- heit;
+      ma -- che dei -- nen Ruhm be -- kannt
+      ü -- ber -- all im gan -- zen Land.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 3
+    content: |
+      Schau -- e die Zer -- tren -- nung an,
+      der kein Mensch sonst weh -- ren kann;
+      samm -- le, gro -- ßer Men -- schen -- hirt,
+      al -- les, was sich hat ver -- irrt.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 4
+    content: |
+      Tu der Völ -- ker Tü -- ren auf;
+      dei -- nes Him -- mel -- rei -- ches Lauf
+      hem -- me kei -- ne List noch Macht.
+      Schaf -- fe Licht in dunk -- ler Nacht.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 5
+    content: |
+      Gib den Bo -- ten Kraft und Mut,
+      Glau -- bens -- hoff -- nung, Lie -- bes -- glut,
+      lass viel Früch -- te dei -- ner Gnad
+      fol -- gen ih -- rer Trä -- nen -- saat.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 6
+    content: |
+      Son -- ne der Ge -- rech -- tig -- keit,
+      ge -- he auf zu uns -- rer Zeit;
+      brich in dei -- ner Kir -- che an,
+      dass die Welt es se -- hen kann.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 7
+    content: |
+      Weck die to -- te Chris -- ten -- heit
+      aus dem Schlaf der Si -- cher -- heit,
+      dass sie dei -- ne Stim -- me hört,
+      sich zu dei -- nem Wort be -- kehrt.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 8
+    content: |
+      Schau -- e die Zer -- tren -- nung an,
+      der sonst nie -- mand weh -- ren kann;
+      samm -- le, gro -- ßer Men -- schen -- hirt,
+      al -- les, was sich hat ver -- irrt.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 9
+    content: |
+      Tu der Völ -- ker Tü -- ren auf;
+      dei -- nes Him -- mel -- rei -- ches Lauf
+      hem -- me kei -- ne List noch Macht.
+      Schaf -- fe Licht in dunk -- ler Nacht.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 10
+    content: |
+      Gib den Bo -- ten Kraft und Mut,
+      Glau -- ben, Hoff -- nung, Lie -- bes -- glut,
+      und lass rei -- che Frucht auf -- gehn,
+      wo sie un -- ter Trä -- nen sä’n.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 11
+    content: |
+      Lass uns dei -- ne Herr -- lich -- keit
+      se -- hen auch in die -- ser Zeit
+      und mit uns -- rer klei -- nen Kraft
+      su -- chen, was den Frie -- den schafft.
+      Er -- barm dich, Herr.
+  - type: lyrics
+    number: 12
+    content: |
+      Lass uns eins sein, Je -- su Christ,
+      wie du mit dem Va -- ter bist,
+      in dir blei -- ben al -- le -- zeit
+      heu -- te wie in E -- wig -- keit.
+      Er -- barm dich, Herr.

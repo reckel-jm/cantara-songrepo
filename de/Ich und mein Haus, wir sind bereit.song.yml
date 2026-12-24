@@ -1,0 +1,132 @@
+version: 0.1
+title: "Ich und mein Haus, wir sind bereit"
+default_language: de
+tags:
+  author: "Philipp Spitta (1827)"
+  composer: "Straßburg (1538), Philipp Nicolai (1597)"
+  melody: "Wie schön leuchtet der Morgenstern"
+  reference.de-gl: "418"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 192a (CC BY 4.0)"
+score:
+  key: es major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es4 | bes4 es4 c4:m bes4 | es4 f4 bes4
+      bes4 | f4 bes4 es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es4
+      es4 | bes4 es4 c4:m es4 | as2 es4
+      es4 | as4 f4:m es4 bes4 | es4 f4 bes4
+      es4 | as4 bes4 as4 es4 | bes2 es2 |
+      bes2 es2 | bes2 es2 |
+      as4 es4 bes4 es4 |
+      bes4:7 es4 bes4:7 es4 |
+      f4:m es4 bes2:7 | es2
+      c4:m g4:m | as4 es4 as4 es4 | bes2 es4
+  - type: voice
+    number: 1
+    content: |
+      es4 | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es4
+      es | bes' g es bes' | c c bes
+      bes | c d es d | c c bes
+      g | c bes as g | f2 es |
+      bes' g | bes g |
+      as4 g f g |
+      as g f g |
+      as g f2 | es
+      es'4 d | c bes as g | f2 es4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich und mein Haus, wir sind be -- reit,
+      dir, Herr, die gan -- ze Le -- bens -- zeit
+      mit Seel und Leib zu die -- nen.
+      Du sollst der Herr im Hau -- se sein;
+      gib dei -- nen Se -- gen nur dar -- ein,
+      dass wir dir wil -- lig die -- nen.
+      Ei -- ne klei -- ne,
+      from -- me, rei -- ne
+      Haus -- ge -- mei -- ne
+      mach aus al -- len;
+      dir nur soll sie wohl ge -- fal -- len.
+  - type: lyrics
+    number: 2
+    content: |
+      Es wir -- ke durch dein kräf -- tig Wort
+      dein gu -- ter Geist stets fort und fort
+      an un -- ser al -- ler See -- len.
+      Es leucht uns wie das Son -- nen -- licht,
+      da -- mit’s am rech -- ten Lich -- te nicht
+      im Hau -- se mö -- ge feh -- len.
+      Rei -- che glei -- che
+      See -- len -- spei -- se
+      auch zur Rei -- se
+      durch dies Le -- ben
+      uns, die wir uns dir er -- ge -- ben.
+  - type: lyrics
+    number: 3
+    content: |
+      Gieß dei -- nen Frie -- den auf das Haus
+      und al -- le, die drin woh -- nen, aus,
+      im Glau -- ben uns ver -- bin -- de.
+      Lass uns in Lie -- be al -- le -- zeit
+      zum Dul -- den, Tra -- gen sein be -- reit,
+      voll De -- mut, sanft und lin -- de.
+      Lie -- be ü -- be
+      je -- de See -- le;
+      kei -- nem feh -- le,
+      dran man ken -- net
+      den, der sich den Dei -- nen nen -- net.
+  - type: lyrics
+    number: 4
+    content: |
+      Lass un -- ser Haus ge -- grün -- det sein
+      auf dei -- ne Gna -- de ganz al -- lein
+      und dei -- ne gro -- ße Gü -- te.
+      Auch lass uns in der Näch -- te Graun
+      auf dei -- ne treu -- e Hil -- fe schaun
+      mit kind -- li -- chem Ge -- mü -- te,
+      se -- lig, fröh -- lich,
+      selbst mit Schmer -- zen
+      in dem Her -- zen
+      dir uns las -- sen
+      und dann in Ge -- duld uns fas -- sen.
+  - type: lyrics
+    number: 5
+    content: |
+      Gibst du uns ir -- disch Glück ins Haus,
+      so schließ den Stolz, die Welt -- lust aus,
+      des Reich -- tums bö -- se Gäs -- te.
+      Denn, wenn das Herz in De -- mut leer
+      und voll von eit -- ler Welt -- lust wär,
+      so fehl -- te uns das Bes -- te:
+      je -- ne schö -- ne,
+      tie -- fe, stil -- le
+      Gna -- den -- fül -- le,
+      die mit Schät -- zen
+      ei -- ner Welt nicht zu er -- set -- zen.
+  - type: lyrics
+    number: 6
+    content: |
+      Und end -- lich flehn wir al -- ler -- meist,
+      dass in dem Haus kein and -- rer Geist
+      als nur dein Geist re -- gie -- re,
+      der ist’s, der al -- les wohl -- be -- stellt,
+      der gu -- te Zucht und Ord -- nung hält,
+      der al -- les lieb -- lich zie -- re.
+      Sen -- de, spen -- de
+      ihn uns al -- len,
+      die wir wal -- len
+      heim und o -- ben
+      dich in dei -- nem Hau -- se lo -- ben!

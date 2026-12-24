@@ -1,0 +1,120 @@
+version: 0.1
+title: "Nun ruhen alle Wälder"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1647)"
+  composer: "15. Jahrhundert Geistlich um (1505), Bei Bartholomäus Gesius (1605)"
+  melody: "O Welt, ich muß dich lassen"
+  reference.de-eg: "477"
+  reference.de-gl: "408"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 193 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      d4:m | c4 f4 bes4 f4 | c2.
+      a4:m | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      a4:m | d2:m c2 | f2 g2:m | f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | f g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      f | g a bes a | g2 r4
+      a | f2 g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      c | f2 g | a bes | a g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun ru -- hen al -- le Wäl -- der,
+      Vieh, Men -- schen, Städt und Fel -- der,
+      es schläft die gan -- ze Welt;
+      ihr a -- ber, mei -- ne Sin -- nen,
+      auf, auf, ihr sollt be -- gin -- nen,
+      was eu -- rem Schöp -- fer wohl -- ge -- fällt.
+  - type: lyrics
+    number: 2
+    content: |
+      Wo bist du, Son -- ne, blie -- ben?
+      Die Nacht hat dich ver -- trie -- ben,
+      die Nacht, des Ta -- ges Feind.
+      Fahr hin; ein and -- re Son -- ne,
+      mein Je -- sus, mei -- ne Won -- ne,
+      gar hell in mei -- nem Her -- zen scheint.
+  - type: lyrics
+    number: 3
+    content: |
+      Der Tag ist nun ver -- gan -- gen,
+      die güld -- nen Stern -- lein pran -- gen
+      am blau -- en Him -- mels -- saal;
+      al -- so werd ich auch ste -- hen,
+      wenn mich wird hei -- ßen ge -- hen
+      mein Gott aus die -- sem Jam -- mer -- tal.
+  - type: lyrics
+    number: 4
+    content: |
+      Der Leib eilt nun zur Ru -- he,
+      legt ab das Kleid und Schu -- he,
+      das Bild der Sterb -- lich -- keit;
+      die zieh ich aus, da -- ge -- gen
+      wird Chris -- tus mir an -- le -- gen
+      den Rock der Ehr und Herr -- lich -- keit.
+  - type: lyrics
+    number: 5
+    content: |
+      Das Haupt, die Füß und Hän -- de
+      sind froh, dass nun zum En -- de
+      die Ar -- beit kom -- men sei.
+      Herz, freu dich, du sollst wer -- den
+      vom E -- lend die -- ser Er -- den
+      und von der Sün -- den Ar -- beit frei.
+  - type: lyrics
+    number: 6
+    content: |
+      Nun geht, ihr mat -- ten Glie -- der,
+      geht hin und legt euch nie -- der,
+      der Bet -- ten ihr be -- gehrt.
+      Es kom -- men Stund und Zei -- ten,
+      da man euch wird be -- rei -- ten
+      zur Ruh ein Bett -- lein in der Erd.
+  - type: lyrics
+    number: 7
+    content: |
+      Mein Au -- gen stehn ver -- dros -- sen,
+      im Nu sind sie ge -- schlos -- sen.
+      Wo bleibt dann Leib und Seel?
+      Nimm sie zu dei -- nen Gna -- den,
+      sei gut für al -- len Scha -- den,
+      du Aug und Wäch -- ter Is -- ra -- el’.
+  - type: lyrics
+    number: 8
+    content: |
+      Breit aus die Flü -- gel bei -- de,
+      o Je -- su, mei -- ne Freu -- de,
+      und nimm dein Küch -- lein ein.
+      Will Sa -- tan mich ver -- schlin -- gen,
+      so lass die Eng -- lein sin -- gen:
+      "Dies Kind soll un -- ver -- let -- zet sein."
+  - type: lyrics
+    number: 9
+    content: |
+      Auch euch, ihr mei -- ne Lie -- ben,
+      soll heu -- te nicht be -- trü -- ben
+      kein Un -- fall noch Ge -- fahr.
+      Gott lass euch se -- lig schla -- fen,
+      stell euch die güld -- nen Waf -- fen
+      ums Bett und sei -- ner En -- gel Schar.

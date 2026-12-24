@@ -1,0 +1,111 @@
+version: 0.1
+title: "Ich liege, Herr, in deiner Hut"
+default_language: de
+tags:
+  author: "Jochen Klepper (1938)"
+  composer: "Böhmen (1595), Michael Praetorius (1610)"
+  melody: "Ich dank dir schon durch deinen Sohn"
+  reference.de-eg: "486"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 105 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/2
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | g4 d4 e2.:m a4 | d4 g4 a2.
+      d4 | g4 e4:m d2 a4 d4 | e2 a2.
+      a4 | d2 a4 b2:m d4 | g2 d4 a2
+      a4 | d2 e2:m b4:m d4 | a2 d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 | d d g2. e4 | fis g a2 r4
+      a | b cis d2( cis4) d | b2 a r4
+      a | fis2 a4 b2 a4 | g2 fis4 e2
+      a4 | a fis g2( fis4) fis | e2 d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich lie -- ge, Herr, in dei -- ner Hut
+      und schla -- fe ganz mit Frie -- den.
+      Dem, der in dei -- nen Ar -- men ruht,
+      ist wah -- re Rast be -- schie -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Du bist’s al -- lein, Herr, der stets wacht,
+      zu hel -- fen und zu stil -- len,
+      wenn mich die Schat -- ten finst -- rer Nacht
+      mit jä -- her Angst er -- fül -- len.
+  - type: lyrics
+    number: 3
+    content: |
+      Dein star -- ker Arm ist aus -- ger -- eckt,
+      dass Un -- heil mich ver -- scho -- ne
+      und ich, was auch den Schlaf noch schreckt,
+      be -- schirmt und si -- cher woh -- ne.
+  - type: lyrics
+    number: 4
+    content: |
+      So will ich, wenn der A -- bend sinkt,
+      des Lei -- des nicht ge -- den -- ken,
+      das man -- cher Er -- den -- tag noch bringt,
+      und mich dar -- ein ver -- sen -- ken,
+  - type: lyrics
+    number: 5
+    content: |
+      wie du, wenn al -- les nich -- tig war,
+      wo -- rauf die Men -- schen hof -- fen,
+      zur Sei -- te warst und wun -- der -- bar
+      mir Plan und Rat ge -- trof -- fen.
+  - type: lyrics
+    number: 6
+    content: |
+      Weil du der mächt’ -- ge Hel -- fer bist,
+      will ich mich ganz be -- schei -- den
+      und, was bei dir ver -- bor -- gen ist,
+      dir zu ent -- rei -- ßen mei -- den.
+  - type: lyrics
+    number: 7
+    content: |
+      Ich ach -- te nicht der künft’ -- gen Angst.
+      Ich har -- re dei -- ner Treu -- e,
+      der du nicht mehr von mir ver -- langst,
+      als dass ich stets aufs neu -- e
+  - type: lyrics
+    number: 8
+    content: |
+      zu kum -- mer -- lo -- sem, tie -- fem Schlaf
+      in dei -- ne Huld mich bet -- te,
+      vor al -- lem, was mich bit -- ter traf,
+      in dei -- ne Lie -- be ret -- te.
+  - type: lyrics
+    number: 9
+    content: |
+      Ich weiß, dass auch der Tag, der kommt,
+      mir dei -- ne Nä -- he kün -- det
+      und dass sich al -- les, was mir frommt,
+      in dei -- nen Rat -- schluss fin -- det.
+  - type: lyrics
+    number: 10
+    content: |
+      Sind nun die dunk -- len Stun -- den da,
+      soll hell vor mir er -- ste -- hen,
+      was du, als ich den Weg nicht sah,
+      zu mei -- nem Heil er -- se -- hen.
+  - type: lyrics
+    number: 11
+    content: |
+      Du hast die Li -- der mir be -- rührt.
+      Ich schla -- fe o -- hne Sor -- gen.
+      Der mich in die -- se Nacht ge -- führt,
+      der lei -- tet mich auch mor -- gen.

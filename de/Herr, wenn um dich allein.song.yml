@@ -1,0 +1,64 @@
+version: 0.1
+title: "Herr, wenn um dich allein"
+default_language: de
+tags:
+  author: "Rudolf Brockhaus (1908)"
+  composer: "Johann Crüger (1647)"
+  melody: "Nun danket alle Gott"
+  reference.de-gl: "141"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 163a (CC BY 4.0)"
+score:
+  key: f major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | c4 f4 bes2 | f2.
+      f4 | bes4 d4:m g4:m f4 | c2 f4
+      f4 | c4 f4 bes2 | f2.
+      f4 | bes4 d4:m g4:m f4 | c2 f4
+      c4 | g4 c4 a4:m f4 | c2.
+      c4 | f4 c4 d4:m g4 | c2.
+      f4 | bes4 f4 g4:m d4 | g2.:m
+      f4 | c4 f4 c2 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 | c c d d | c2 r4
+      a | bes a g a | g2 f4
+      c' | c c d d | c2 r4
+      a | bes a g a | g2 f4
+      g | g g a a | g2 r4
+      g | a c c b | c2 r4
+      c | d c bes a | bes2 r4
+      a | g a g g | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, wenn um Dich al -- lein
+      Die Her -- zen sich be -- we -- gen,
+      Dann fließt wie Him -- mels -- tau
+      He -- rab Dein rei -- cher Se -- gen.
+      Drum zie -- he uns mit Macht
+      Auch jetzt zu Dir em -- por,
+      Gib Stil -- le des Ge -- müts,
+      Und heil’ -- ge Mund und Ohr!
+  - type: lyrics
+    number: 2
+    content: |
+      Ver -- scheu -- che gnä -- dig -- lich
+      Des Fein -- des bö -- se Mäch -- te,
+      Er -- füll’ mit Dei -- nem Geist
+      Die See -- le Dei -- ner Knech -- te!
+      Ja, le -- ge Dei -- ne Kraft
+      In je -- des Wort hi -- nein,
+      Und las -- se Herz und Sinn
+      Auf Dich ge -- rich -- tet sein!

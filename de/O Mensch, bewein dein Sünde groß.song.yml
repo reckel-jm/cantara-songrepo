@@ -1,0 +1,80 @@
+version: 0.1
+title: "O Mensch, bewein dein Sünde groß"
+default_language: de
+tags:
+  author: "Sebald Heyden (1530)"
+  composer: "Matthias Greitter (1525)"
+  melody: "Es sind doch selig, alle, die"
+  reference.de-eg: "76"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 069 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | g4 e4:m d2 | b4:m e4:m a2 |
+      d2 g4 d4 | e4:m b2:m g4 | d2
+      g2 | a4 e4:m b4:m d4 | a2 d2 |
+      d2 | g4 e4:m d2 | b4:m e4:m a2 |
+      d2 g4 d4 | e4:m b2:m g4 | d2
+      g2 | a4 e4:m b4:m d4 | a2 d2 |
+      d2 b2:m | fis2:m b4:m e4:m | fis2
+      b2:m | s2 fis4:m a4 | e4:m e4 a2 |
+      d2 fis4:m b4:m | a4 d4 e4:m a4 | d2
+      a2 | d4 g4 a2 | b4:m d4 a2 |
+      fis2:m e4 a4 | d2 e4:m e4 | a2
+      b2:m | a4 d4 e4:m d4 | a2 d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | d4 e fis d | fis g a2 |
+      a g4 fis | e d fis g | a2
+      b | a4 g fis d | e2 d |
+      d | d4 e fis d | fis g a2 |
+      a g4 fis | e d fis g | a2
+      b | a4 g fis d | e2 d |
+      d' d4 d | cis a b b | fis2
+      d' | d4 d cis a | b b a2 |
+      fis a4 b | a fis g( a) | fis2
+      e | fis4 g a4. g8 | fis4 fis e2 |
+      a b4 cis | d4. cis8 b4 b | a2
+      d, | e4 fis g fis | e2 d \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Mensch, be -- wein dein Sün -- de groß,
+      da -- rum Chris -- tus seins Va -- ters Schoß
+      äu -- ßert und kam auf Er -- den;
+      von ei -- ner Jung -- frau rein und zart
+      für uns er hier ge -- bo -- ren ward,
+      er wollt der Mitt -- ler wer -- den.
+      Den To -- ten er das Le -- ben gab
+      und tat da -- bei all Krank -- heit ab,
+      bis sich die Zeit her dran -- ge,
+      dass er für uns ge -- op -- fert würd,
+      trüg uns -- rer Sün -- den schwe -- re Bürd
+      wohl an dem Kreu -- ze lan -- ge.
+  - type: lyrics
+    number: 2
+    content: |
+      So lasst uns nun ihm dank -- bar sein,
+      dass er für uns litt sol -- che Pein,
+      nach sei -- nem Wil -- len le -- ben.
+      Auch lasst uns sein der Sün -- de Feind,
+      weil uns Gotts Wort so hel -- le scheint,
+      Tag, Nacht da -- nach tun stre -- ben,
+      die Lieb er -- zei -- gen je -- der -- mann,
+      die Chris -- tus hat an uns ge -- tan
+      mit sei -- nem Lei -- den, Ster -- ben.
+      O Men -- schen -- kind, be -- tracht das recht,
+      wie Got -- tes Zorn die Sün -- de schlägt,
+      tu dich da -- vor be -- wah -- ren!

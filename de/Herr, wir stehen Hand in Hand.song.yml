@@ -1,0 +1,74 @@
+version: 0.1
+title: "Herr, wir stehen Hand in Hand"
+default_language: de
+tags:
+  author: "Otto Riethmüller (1932)"
+  composer: "Nach Georg Christoph Strattner (1691)"
+  reference.de-gl: "243"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 315 (CC BY 4.0)"
+score:
+  key: d major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2. | b2.:m | e4:m b4:m e4:m | d2. |
+      fis2.:m | d2. | b4:m fis4:m b4:m | fis2.:7 |
+      d2 fis4:m | g2 d4 | e2:m d4 | a2.:7 |
+      d2 g4 | e2.:m | d2 a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d2 d4 | d2 d4 | e( fis) g | fis2 r4 |
+      a2 a4 | a2 a4 | b( cis) d | cis2 r4 |
+      d2 a4 | b2 a4 | g2 fis4 | e2 r4 |
+      a2 d,4 | e2 g4 | fis2 e4 | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, wir ste -- hen Hand in Hand,
+      die dein Hand und Ruf ver -- band,
+      stehn in dei -- nem gro -- ßen Heer
+      al -- ler Him -- mel, Erd und Meer.
+  - type: lyrics
+    number: 2
+    content: |
+      Wet -- ter leuch -- ten al -- ler -- wärts,
+      schen -- ke uns das fes -- te Herz!
+      Dei -- ne Fah -- nen ziehn vo -- ran,
+      führ auch uns nach dei -- nem Plan!
+  - type: lyrics
+    number: 3
+    content: |
+      Wel -- ten stehn um dich im Krieg,
+      gib uns teil an dei -- nem Sieg!
+      Mit -- ten in der Höl -- len Nacht
+      hast du ihn am Kreuz voll -- bracht.
+  - type: lyrics
+    number: 4
+    content: |
+      In die Wirr -- nis die -- ser Zeit
+      fah -- re, Strahl der E -- wig -- keit!
+      Zeig den Kämp -- fern Platz und Pfad
+      und das Ziel der Got -- tess -- tadt!
+  - type: lyrics
+    number: 5
+    content: |
+      Mach in uns -- rer klei -- nen Schar
+      Her -- zen rein und Au -- gen klar,
+      Wort zur Tat und Waf -- fen blank,
+      Tag und Weg voll Trost und Dank!
+  - type: lyrics
+    number: 6
+    content: |
+      Herr, wir ge -- hen Hand in Hand,
+      Wand -- rer nach dem Va -- ter -- land;
+      lass dein Ant -- litz mit uns gehn,
+      bis wir ganz im Lich -- te stehn.

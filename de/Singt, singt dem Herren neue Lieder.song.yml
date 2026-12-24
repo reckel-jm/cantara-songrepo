@@ -1,0 +1,85 @@
+version: 0.1
+title: "Singt, singt dem Herren neue Lieder"
+default_language: de
+tags:
+  author: "Johannes Stapfer (1775), Matthias Jorissen (1798)"
+  composer: "Lyon (1547)"
+  melody: "Jauchzt, alle Lande, Gott zu Ehren"
+  reference.de-eg: "286"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 123 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 c4 d4 g4 e4:m d4 c4 | g2 d2
+      d2 g4 b4:m | e4:m c4 g2 d2 g2 |
+      g2 c4 d4 g4 e4:m d4 c4 | g2 d2
+      d2 c4 g4 | d4 e4:m c4 d4 g2
+      g2 | d4 a4:m e2:m a2:m g4 d4 | a2 d2
+      b2:m e4:m g4 | d4 e4:m c2 a2:m g2 |
+      g2 e4:m a4:m g2 c4 a4:m | g2 d2
+      g2 c4 g4 | a4:m e4:m c4 d4 g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 e4 d g g a c | b2 a
+      d b4 b | g c b2 a g |
+      g e4 d g g a c | b2 a
+      d c4 b | a g g fis g2
+      d' | d4 c b2 a g4 fis | e2 d
+      d g4 g | fis e g2 a b |
+      g g4 a b g c c | b2 a
+      d c4 b | a g g fis g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Singt, singt dem Her -- ren neu -- e Lie -- der,
+      er ist’s al -- lein, der Wun -- der tut.
+      Seht, sei -- ne Rech -- te sie -- get wie -- der,
+      sein heil -- ger Arm gibt Kraft und Mut.
+      Wo sind nun al -- le uns -- re Lei -- den?
+      Der Herr schafft Ruh und Si -- cher -- heit;
+      er sel -- ber of -- fen -- bart den Hei -- den
+      sein Recht und sei -- ne Herr -- lich -- keit.
+  - type: lyrics
+    number: 2
+    content: |
+      Der Herr ge -- denkt an sein Er -- bar -- men,
+      und sei -- ne Wahr -- heit ste -- het fest;
+      er trägt sein Volk auf sei -- nen Ar -- men
+      und hilft, wenn al -- les uns ver -- lässt.
+      Bald schaut der gan -- ze Kreis der Er -- de,
+      wie un -- sers Got -- tes Huld er -- freut.
+      Gott will, dass sie ein E -- den wer -- de;
+      rühm, Er -- de, Got -- tes Herr -- lich -- keit!
+  - type: lyrics
+    number: 3
+    content: |
+      Froh -- lo -- cket, jauch -- zet, rüh -- met al -- le,
+      er -- he -- bet ihn mit Lob -- ge -- sang!
+      Sein Lob tön im Po -- sau -- nen -- schal -- le,
+      in Psal -- ter- und in Har -- fen -- klang!
+      Auf, al -- le Völ -- ker, jauchzt zu -- sam -- men,
+      Gott macht, dass je -- der jauch -- zen kann;
+      sein Ruhm, sein Lob muss euch ent -- flam -- men,
+      kommt, be -- tet eu -- ren Kö -- nig an!
+  - type: lyrics
+    number: 4
+    content: |
+      Das Welt -- meer brau -- se al -- ler En -- den,
+      jauchzt, Er -- de, Men -- schen, jauchzt ver -- eint!
+      Die Strö -- me klat -- schen wie mit Hän -- den;
+      ihr Ber -- ge hüpft, der Herr er -- scheint!
+      Er kommt, er naht sich, dass er rich -- te
+      den Erd -- kreis in Ge -- rech -- tig -- keit
+      und zwi -- schen Recht und Un -- recht schlich -- te;
+      des sich die Un -- schuld e -- wig freut.

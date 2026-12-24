@@ -1,0 +1,89 @@
+version: 0.1
+title: "Ich heb mein Augen sehnlich auf"
+default_language: de
+tags:
+  author: "Cornelius Becker (1602)"
+  composer: "Guillaume Franc (1543), Johann Baptista Serranus (1567)"
+  melody: "Wenn wir in höchsten Nöten sein"
+  reference.de-eg: "296"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 221 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2 e4:m a4:m | g2 d4 c2 g4 d2 | g2
+      g2 c4 g4 a4:m g4 | d2 e2:m d1 |
+      g2 c4 g4 a2 b2:m | g2 a2 d2
+      g2 | c4 g4 a4:m e4:m g2 d2 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4 a | b2 a4 c2( b4) a2 | g
+      b c4 b a g | fis2 g a1 |
+      d2 c4 b a2 fis | g e d
+      b' | c4 b a g b2 a | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich heb mein Au -- gen sehn -- lich auf
+      und seh die Ber -- ge hoch hi -- nauf,
+      wann mir mein Gott vom Him -- mels -- thron
+      mit sei -- ner Hilf zu -- stat -- ten komm.
+  - type: lyrics
+    number: 2
+    content: |
+      Mein Hil -- fe kommt mir von dem Herrn,
+      er hilft uns ja von Her -- zen gern;
+      Him -- mel und Erd hat er ge -- macht,
+      hält ü -- ber uns die Hut und Wacht.
+  - type: lyrics
+    number: 3
+    content: |
+      Er füh -- ret dich auf rech -- ter Bahn,
+      wird dei -- nen Fuß nicht glei -- ten lan;
+      setz nur auf Gott dein Zu -- ver -- sicht;
+      der dich be -- hü -- tet, schlä -- fet nicht.
+  - type: lyrics
+    number: 4
+    content: |
+      Der treu -- e Hü -- ter Is -- ra -- el’
+      be -- wah -- ret dir dein Leib und Seel;
+      er schläft nicht, we -- der Tag noch Nacht,
+      wird auch nicht mü -- de von der Wacht.
+  - type: lyrics
+    number: 5
+    content: |
+      Vor al -- lem Un -- fall gnä -- dig -- lich
+      der from -- me Gott be -- hü -- tet dich;
+      un -- ter dem Schat -- ten sei -- ner Gnad
+      bist du ge -- si -- chert früh und spat.
+  - type: lyrics
+    number: 6
+    content: |
+      Der Son -- ne Hitz, des Mon -- des Schein
+      sol -- len dir nicht be -- schwer -- lich sein.
+      Gott wen -- det al -- le Trüb -- sal schwer
+      zu dei -- nem Nutz und sei -- ner Ehr.
+  - type: lyrics
+    number: 7
+    content: |
+      Kein Ü -- bel muss be -- geg -- nen dir,
+      des Her -- ren Schutz ist gut da -- für;
+      in Gnad be -- wahrt er dei -- ne Seel
+      vor al -- lem Leid und Un -- ge -- fäll.
+  - type: lyrics
+    number: 8
+    content: |
+      Der Herr dein’ Aus -- gang stets be -- wahr,
+      sind Weg und Steg auch voll Ge -- fahr,
+      bring dich nach Haus in seim Ge -- leit
+      von nun an bis in E -- wig -- keit.

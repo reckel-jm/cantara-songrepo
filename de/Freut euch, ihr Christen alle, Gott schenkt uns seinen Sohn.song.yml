@@ -1,0 +1,86 @@
+version: 0.1
+title: "Freut euch, ihr Christen alle, Gott schenkt uns seinen Sohn"
+default_language: de
+tags:
+  author: "Georg Werner (1639)"
+  composer: "Johann Crüger (1653)"
+  melody: "Zieh ein zu deinen Toren"
+  reference.de-eg: "129"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 242 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m f2 bes4 f4 | c2 f2
+      f2 | g4:m f4 c4 d4:m c2 |
+      f2 | d2:m f2 bes4 f4 | c2 f2
+      f2 | g4:m f4 c4 d4:m c2 | s4
+      c4 f4 a4:m f4 g4 | c2.
+      f4 | c4 d4:m g4:m f4 | bes2 f4
+      d4:m | g2:m c4:m g4:m | d2 g2.:m
+      c4 | g2:m f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      a'2 | f c' bes4 a | g2 f
+      a | g4 f e f g2 |
+      a | f c' bes4 a | g2 f
+      a | g4 f e f g2 | r4
+      g a c c b | c2 r4
+      c | g f g a | bes2 a4
+      a | g d' c bes | a2 g r4
+      g | bes bes a2 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Freut euch, ihr Chris -- ten al -- le,
+      Gott schenkt uns sei -- nen Sohn;
+      lobt ihn mit gro -- ßem Schal -- le,
+      er sen -- det auch vom Thron
+      des Him -- mels sei -- nen Geist,
+      der uns durchs Wort recht leh -- ret,
+      des Glau -- bens Licht ver -- meh -- ret
+      und uns auf Chris -- tus weist.
+  - type: lyrics
+    number: 2
+    content: |
+      Er läs -- set of -- fen -- ba -- ren
+      als un -- ser höchs -- ter Hort
+      uns, die wir To -- ren wa -- ren,
+      das himm -- lisch Gna -- den -- wort.
+      Wie groß ist sei -- ne Güt!
+      Nun kön -- nen wir ihn ken -- nen
+      und un -- sern Va -- ter nen -- nen,
+      der uns all -- zeit be -- hüt’.
+  - type: lyrics
+    number: 3
+    content: |
+      Ver -- leih, dass wir dich lie -- ben,
+      o Gott von gro -- ßer Huld,
+      durch Sünd dich nicht be -- trü -- ben,
+      ver -- gib uns uns -- re Schuld,
+      führ uns auf eb -- ner Bahn,
+      hilf, dass wir dein Wort hö -- ren
+      und tun nach dei -- nen Leh -- ren:
+      das ist recht wohl -- ge -- tan.
+  - type: lyrics
+    number: 4
+    content: |
+      Von o -- ben her uns sen -- de
+      den Geist, den ed -- len Gast;
+      der stär -- ket uns be -- hän -- de,
+      wenn uns drückt Kreu -- zes -- last.
+      Tröst uns in To -- des -- pein,
+      mach auf die Him -- mels -- tü -- re,
+      uns mit -- ein -- an -- der füh -- re
+      zu dei -- nem Freu -- den -- schein!

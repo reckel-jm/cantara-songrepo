@@ -1,0 +1,101 @@
+version: 0.1
+title: "So wahr ich lebe, spricht dein Gott"
+default_language: de
+tags:
+  author: "Johann Heermann (1630)"
+  composer: "Leipzig (1539), Martin Luther (1539)"
+  melody: "Vater unser im Himmelreich"
+  reference.de-eg: "234"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 208 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2:m | g4 c4:m bes4 g4:m | c4:m g4 c2:m |
+      c2:m es4 bes4 | g2:m c4:m f4 | g2
+      c2:m | g4:m f4 es4 bes4 | c4:m g4 c2:m |
+      f2 bes4 c4:m | bes4 f4 c4:m d4 | g2:m
+      f2 | g4:m d4:m bes4 c4:m | es4 bes4 es2 |
+      c2:m f4:m g4:m | as4 f4:m c4:m g4 | c1:m
+  - type: voice
+    number: 1
+    content: |
+      g'2 | g4 es f g | es d c2 |
+      g' g4 f | bes g es f | g2
+      g | bes4 c es d | c b c2 |
+      c d4 c | bes a g fis | g2
+      c | bes4 a bes g | g f es2 |
+      g as4 g | es f es d | c1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      "So wahr ich le -- be", spricht dein Gott,
+      "mir ist nicht lieb des Sün -- ders Tod;
+      viel -- mehr ist dies mein Wunsch und Will,
+      dass er von Sün -- den hal -- te still,
+      von sei -- ner Bos -- heit keh -- re sich
+      und le -- be mit mir e -- wig -- lich."
+  - type: lyrics
+    number: 2
+    content: |
+      Dies Wort be -- denk, o Men -- schen -- kind,
+      ver -- zweif -- le nicht in dei -- ner Sünd;
+      hier fin -- dest du Trost, Heil und Gnad,
+      die Gott dir zu -- ge -- sa -- get hat,
+      und zwar mit ei -- nem teu -- ern Eid.
+      O se -- lig, dem die Sünd ist leid!
+  - type: lyrics
+    number: 3
+    content: |
+      Doch hü -- te dich vor Si -- cher -- heit,
+      denk nicht: "Zur Buß ist noch wohl Zeit,
+      ich will erst fröh -- lich sein auf Erd;
+      wann ich des Le -- bens mü -- de werd,
+      als -- dann will ich be -- keh -- ren mich,
+      Gott wird wohl mein er -- bar -- men sich."
+  - type: lyrics
+    number: 4
+    content: |
+      Wahr ist’s: Gott ist wohl stets be -- reit
+      dem Sün -- der mit Barm -- her -- zig -- keit;
+      doch wer auf Gna -- de sün -- digt hin,
+      fährt fort in sei -- nem bö -- sen Sinn
+      und sei -- ner See -- le selbst nicht schont,
+      dem wird mit Un -- gnad ab -- ge -- lohnt.
+  - type: lyrics
+    number: 5
+    content: |
+      Gnad hat dir zu -- ge -- sa -- get Gott,
+      von we -- gen Chris -- ti Blut und Tod;
+      zu -- sa -- gen hat er nicht ge -- wollt,
+      ob du bis mor -- gen le -- ben sollt;
+      dass du musst ster -- ben, ist dir kund,
+      ver -- bor -- gen ist des To -- des Stund.
+  - type: lyrics
+    number: 6
+    content: |
+      Heut lebst du, heut be -- keh -- re dich!
+      Eh mor -- gen kommt, kann’s än -- dern sich;
+      wer heut ist frisch, ge -- sund und rot,
+      ist mor -- gen krank, ja wohl gar tot.
+      So du nun stir -- best o -- hne Buß,
+      dein Seel und Leib dort bren -- nen muss.
+  - type: lyrics
+    number: 7
+    content: |
+      Hilf, o Herr Je -- su, hilf du mir,
+      dass ich noch heu -- te komm zu dir
+      und Bu -- ße tu den Au -- gen -- blick,
+      eh mich der schnel -- le Tod hin -- rück,
+      auf dass ich heut und je -- der -- zeit
+      zu mei -- ner Heim -- fahrt sei be -- reit.

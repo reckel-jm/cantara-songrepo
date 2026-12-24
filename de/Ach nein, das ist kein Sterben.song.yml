@@ -1,0 +1,76 @@
+version: 0.1
+title: "Ach nein, das ist kein Sterben"
+default_language: de
+tags:
+  author: "Hedwig von Redern"
+  composer: "Melchior Vulpius (1609)"
+  melody: "Christus, der ist mein Leben"
+  reference.de-gl: "192"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 028 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | s4 a4 d4 g4 | a2 d4
+      g4 | a4 e4:m d4 a4 | d2.
+      d4 | g4 e4:m a4 d4 | e2 a4
+      d4 | a4 b4:m g4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      d2 | fis4 e fis g | a2 fis4
+      b | a g fis e | fis2.
+      a4 | b b cis d | b2 a4
+      fis | e d d cis | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ach nein, das ist kein Ster -- ben,
+      wenn Chris -- ten heim -- wärts geh’n,
+      es ist Hin -- ü -- ber -- schrei -- ten
+      vom Glau -- ben hin zum Seh’n.
+  - type: lyrics
+    number: 2
+    content: |
+      Es ist ein Auf -- wärts -- schwin -- gen,
+      dort -- hin, wo sie zu Haus,
+      aus Fremd -- lings -- chaft zur Frei -- heit,
+      zur Ruh’ vom Welt -- ge -- braus.
+  - type: lyrics
+    number: 3
+    content: |
+      Sie gehn vom Er -- den -- dun -- kel
+      ins hel -- le, ew’ -- ge Licht,
+      ver -- tau -- schen Kreuz mit Kro -- ne
+      vor Je -- su An -- ge -- sicht.
+  - type: lyrics
+    number: 4
+    content: |
+      Ach nein, das ist kein Ster -- ben,
+      es ist Tri -- umph und Glück;
+      drum lasst sie uns nicht hal -- ten,
+      drum sehnt sie nicht zu -- rück!
+  - type: lyrics
+    number: 5
+    content: |
+      Sie sind vor -- an -- ge -- gan -- gen,
+      wir blei -- ben hier noch stehn,
+      es ist nur um ein Klei -- nes,
+      so kommt das Wie -- der -- seh’n!
+  - type: lyrics
+    number: 6
+    content: |
+      Das Per -- len -- tor bleibt of -- fen,
+      bis Gott spricht: "Nun ist’s Zeit!"
+      Und al -- les Harr’n und Hof -- fen
+      wird Schau’n und Se -- lig -- keit!

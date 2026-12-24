@@ -1,0 +1,91 @@
+version: 0.1
+title: "Ach Gott und Herr, wie groß und schwer"
+default_language: de
+tags:
+  author: "Martin Rutilius (1604)"
+  composer: "Leipzig (1625), Christoph Peter (1655)"
+  reference.de-eg: "233"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 001 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes2 | d4:m es4 f2.
+      bes4 | es4 c4:m bes2
+      f2 | g4:m f4 c4:m d4:m | c2 f2
+      bes2 | c4:m bes4 f2
+      f2 | bes2 f2
+      bes2 | es4 c4:m g2:m bes4 g4:m | f2 bes2
+  - type: voice
+    number: 1
+    content: |
+      bes'2 | a4 g f2 r4
+      f | g a bes2
+      c | bes4 a g f | g2 f
+      bes | a4 bes c2
+      c | d4 bes c2
+      f, | g4 a bes4.( c8 d4) bes | c2 bes \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ach Gott und Herr,
+      wie groß und schwer
+      sind mein be -- gang -- ne Sün -- den!
+      Da ist nie -- mand,
+      der hel -- fen kann,
+      auf die -- ser Welt zu fin -- den.
+  - type: lyrics
+    number: 2
+    content: |
+      Lief ich gleich weit
+      zu die -- ser Zeit
+      bis an der Er -- de En -- den,
+      wollt le -- dig sein
+      des Kreu -- zes mein,
+      würd ich es doch nicht wen -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      Zu dir flieh ich;
+      ver -- stoß mich nicht,
+      wie ich’s wohl hab ver -- die -- net.
+      Ach Gott, zürn nicht,
+      geh nicht ins G’richt,
+      dein Sohn hat mich ver -- süh -- net.
+  - type: lyrics
+    number: 4
+    content: |
+      Solls ja so sein,
+      dass Straf und Pein
+      auf Sün -- de fol -- gen müs -- sen,
+      so fahr hier fort,
+      nur scho -- ne dort
+      und lass mich hier wohl bü -- ßen.
+  - type: lyrics
+    number: 5
+    content: |
+      Gib, Herr, Ge -- duld,
+      ver -- giss die Schuld,
+      schaff ein ge -- hor -- sam Her -- ze,
+      dass ich nur nicht,
+      wie’s wohl ge -- schicht,
+      mur -- rend mein Heil ver -- scher -- ze.
+  - type: lyrics
+    number: 6
+    content: |
+      Hand -- le mit mir,
+      wie’s dün -- ket dir,
+      durch dein Gnad will ich’s lei -- den;
+      nur wollst du mich
+      nicht e -- wig -- lich,
+      mein Gott, dort von dir schei -- den.

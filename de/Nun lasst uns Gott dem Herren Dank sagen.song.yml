@@ -1,0 +1,82 @@
+version: 0.1
+title: "Nun lasst uns Gott dem Herren Dank sagen"
+default_language: de
+tags:
+  author: "Ludwig Helmbold (1575)"
+  composer: "Nikolaus Selnecker (1587), Johann Crüger (1649)"
+  reference.de-eg: "320"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 169 (CC BY 4.0)"
+score:
+  key: a major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2 | fis2:m cis4:m d2 fis4:m | e2 a2
+      fis2:m | a2 b4 e2. | fis2:m e2
+      cis2:m | fis2:m a4 e2 a4 | b2 e2
+      a2 | d2 a4 b2:m fis4:m | e2 a2
+  - type: voice
+    number: 1
+    content: |
+      a'2 | a gis4 fis2 a4 | b2 a
+      a | a b4 gis2 e4 | a2 gis
+      gis | a a4 b2 cis4 | b2 b
+      cis | d cis4 b2 a4 | b2 a \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun lasst uns Gott dem Her -- ren
+      Dank sa -- gen und ihn eh -- ren
+      für al -- le sei -- ne Ga -- ben,
+      die wir emp -- fan -- gen ha -- ben.
+  - type: lyrics
+    number: 2
+    content: |
+      Den Leib, die Seel, das Le -- ben
+      hat er al -- lein uns ge -- ben;
+      die -- sel -- ben zu be -- wah -- ren,
+      tut er nie et -- was spa -- ren.
+  - type: lyrics
+    number: 3
+    content: |
+      Nah -- rung gibt er dem Lei -- be;
+      die See -- le muss auch blei -- ben,
+      wie -- wohl töd -- li -- che Wun -- den
+      sind kom -- men von der Sün -- den.
+  - type: lyrics
+    number: 4
+    content: |
+      Ein Arzt ist uns ge -- ge -- ben,
+      der sel -- ber ist das Le -- ben;
+      Chris -- tus, für uns ge -- stor -- ben,
+      der hat das Heil er -- wor -- ben.
+  - type: lyrics
+    number: 5
+    content: |
+      Durch ihn ist uns ver -- ge -- ben
+      die Sünd, ge -- schenkt das Le -- ben.
+      Im Him -- mel solln wir ha -- ben,
+      o Gott, wie gro -- ße Ga -- ben!
+  - type: lyrics
+    number: 6
+    content: |
+      Er -- halt uns in der Wahr -- heit,
+      gib e -- wig -- li -- che Frei -- heit,
+      zu prei -- sen dei -- nen Na -- men
+      durch Je -- sus Chris -- tus. A -- men.
+  - type: lyrics
+    number: 7
+    content: |
+      Wir bit -- ten dei -- ne Gü -- te,
+      wollst uns hin -- fort be -- hü -- ten,
+      uns Gro -- ße mit den Klei -- nen;
+      du kannst’s nicht bö -- se mei -- nen.

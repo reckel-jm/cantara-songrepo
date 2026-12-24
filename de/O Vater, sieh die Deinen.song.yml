@@ -1,0 +1,65 @@
+version: 0.1
+title: "O Vater, sieh die Deinen"
+default_language: de
+tags:
+  author: "Rudolf Brockhaus (1898)"
+  composer: "15. Jahrhundert Geistlich um (1505), Bei Bartholomäus Gesius (1605)"
+  melody: "O Welt, ich muß dich lassen"
+  reference.de-gl: "136"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 193 (CC BY 4.0)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      d4:m | c4 f4 bes4 f4 | c2.
+      a4:m | d2:m c4 f2. | bes2 f2.
+      d4:m | c2 f4 g2:m a4:m | d2:m c2.
+      a4:m | d2:m c2 | f2 g2:m | f2 c2 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | f g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      f | g a bes a | g2 r4
+      a | f2 g4 a2 c4 | bes2 a r4
+      a | c2 c4 g2 a4 | f2 e r4
+      c | f2 g | a bes | a g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Va -- ter, sieh die Dei -- nen
+      Vor Dir sich hier ver -- ei -- nen
+      Zu kind -- li -- chem Ge -- bet.
+      Du hö -- rest gern ihr Fle -- hen,
+      Willst al -- les wohl ver -- se -- hen,
+      Dein Herz uns all -- zeit of -- fen steht.
+  - type: lyrics
+    number: 2
+    content: |
+      Du sprichst Dein Ja und A -- men,
+      Wenn wir in Je -- su Na -- men
+      Dir, Va -- ter, bit -- tend nahn.
+      Die Schät -- ze Dei -- ner Gna -- de
+      Sind auf dem Pil -- ger -- pfa -- de
+      Den Dei -- nen reich -- lich auf -- ge -- tan.
+  - type: lyrics
+    number: 3
+    content: |
+      Drum lass uns Dir ver -- trau -- en,
+      Auf Dei -- ne Gü -- te bau -- en,
+      Die je -- den Mor -- gen neu.
+      Dein Lie -- ben ist ohn’ Wan -- ken,
+      So lehr’ uns bit -- ten, dan -- ken
+      In Kin -- des -- ein -- falt, o -- hne Scheu.

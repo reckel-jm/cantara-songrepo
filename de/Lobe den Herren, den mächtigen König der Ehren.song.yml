@@ -1,0 +1,75 @@
+version: 0.1
+title: "Lobe den Herren, den mächtigen König der Ehren"
+default_language: de
+tags:
+  author: "Joachim Neander (1680)"
+  composer: "Stralsund (1665), Halle (1741)"
+  reference.de-eg: "316, 317"
+  reference.de-gl: "152"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 145 (CC BY 4.0)"
+score:
+  key: g major
+  time: 9/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e4:m d4 | g2 e4:m b4:m c4 g4 c4 a4:m e4:m | d2. g2.
+      g4 e4:m d4 | g2 e4:m b4:m c4 g4 c4 a4:m e4:m | d2. g2.
+      g4 d4 g4 | c2.
+      g4 c4 d4 g2. | d2.
+      g4 c4 a4:m e4:m d4 g4 | d2. g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 g d' | b4. a8 g4 fis e d e fis g | a2. g
+      g4 g d' | b4. a8 g4 fis e d e fis g | a2. g
+      d'4 d d | e2.
+      b4 c d d4. c8 b4 | a2.
+      d,4 e fis g a b | a2. g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lo -- be den Her -- ren, den mäch -- ti -- gen Kö -- nig der Eh -- ren,
+      mei -- ne ge -- lie -- be -- te See -- le, das ist mein Be -- geh -- ren.
+      Kom -- met zu -- hauf,
+      Psal -- ter und Har -- fe, wacht auf,
+      las -- set den Lob -- ge -- sang hö -- ren!
+  - type: lyrics
+    number: 2
+    content: |
+      Lo -- be den Her -- ren, der al -- les so herr -- lich re -- gie -- ret,
+      der dich auf A -- de -- lers Fit -- ti -- chen si -- cher ge -- füh -- ret,
+      der dich er -- hält,
+      wie es dir sel -- ber ge -- fällt;
+      hast du nicht die -- ses ver -- spü -- ret?
+  - type: lyrics
+    number: 3
+    content: |
+      Lo -- be den Her -- ren, der künst -- lich und fein dich be -- rei -- tet,
+      der dir Ge -- sund -- heit ver -- lie -- hen, dich freund -- lich ge -- lei -- tet.
+      In wie viel Not
+      hat nicht der gnä -- di -- ge Gott
+      ü -- ber dir Flü -- gel ge -- brei -- tet!
+  - type: lyrics
+    number: 4
+    content: |
+      Lo -- be den Her -- ren, der sicht -- bar dein Le -- ben ge -- seg -- net,
+      der aus dem Him -- mel mit Strö -- men der Lie -- be ge -- reg -- net.
+      Den -- ke da -- ran,
+      was der All -- mäch -- ti -- ge kann,
+      der dir mit Lie -- be be -- geg -- net!
+  - type: lyrics
+    number: 5
+    content: |
+      Lo -- be den Her -- ren, was in mir ist, lo -- be den Na -- men.
+      Al -- les, was O -- dem hat, lo -- be mit A -- bra -- hams Sa -- men.
+      Er ist dein Licht,
+      See -- le, ver -- giss es ja nicht.
+      Lob ihn in E -- wig -- keit! A -- men.

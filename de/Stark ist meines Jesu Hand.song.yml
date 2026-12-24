@@ -1,0 +1,100 @@
+version: 0.1
+title: "Stark ist meines Jesu Hand"
+default_language: de
+tags:
+  author: "Carl Bernhard Garve (1825)"
+  composer: "Johann Crüger (1653)"
+  melody: "Jesus, meine Zuversicht"
+  reference.de-gl: "37"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 134a (CC BY 4.0)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c2 f4 d4:m | c4 a4:m e2
+      f4 c4 | g4 c4 f4 c4 | g2 c2 |
+      c4 a4:m b4:m a4:m | d4:m e4 a2:m |
+      g4 c4 d4:m c4 | g2 c2
+  - type: voice
+    number: 1
+    content: |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      g'4 e a b | c c b2
+      a4 c | g e f e | d2 c |
+      e4 fis gis a | a gis a2 |
+      b4 c d e | d d c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Stark ist mei -- nes Je -- su Hand,
+      und er will mich e -- wig fas -- sen,
+      hat zu viel an mich ge -- wandt,
+      um mich wie -- der los -- zu -- las -- sen.
+      Mein Er -- bar -- mer lässt mich nicht;
+      das ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 2
+    content: |
+      Sieht mein Klein -- mut auch Ge -- fahr,
+      fürcht ich auch zu un -- ter -- lie -- gen,
+      Chris -- tus beut den Arm mir dar,
+      Chris -- tus hilft der Ohn -- macht sie -- gen.
+      Dass mich Got -- tes Held ver -- ficht,
+      das ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Wenn der Klä -- ger mich ver -- klagt,
+      Chris -- tus hat mich schon ver -- tre -- ten;
+      wenn er mich zu sich -- ten wagt,
+      Chris -- tus hat für mich ge -- be -- ten.
+      Dass mein Bür -- ge für mich spricht,
+      das ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 4
+    content: |
+      Wird es Nacht vor mei -- nem Schritt,
+      dass ich kei -- nen Aus -- gang wüss -- te
+      und mit un -- ge -- wis -- sem Tritt
+      o -- hne Licht ver -- za -- gen müss -- te,
+      Chris -- tus ist mein Stab und Licht;
+      das ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 5
+    content: |
+      Mag die Welt im Miss -- ge -- schick
+      be -- ben o -- der ängst -- lich kla -- gen,
+      o -- hne Halt ist all ihr Glück;
+      wahr -- lich, sie hat Grund zu za -- gen.
+      Dass mein An -- ker nie zer -- bricht,
+      das ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 6
+    content: |
+      Will mein Herr durch sanf -- te Zucht
+      mich nach sei -- nem Bild ge -- stal -- ten,
+      o so will ich o -- hne Flucht
+      sei -- ner Hand nur stil -- le hal -- ten.
+      Dann er -- schreckt mich kein Ge -- richt;
+      das ist mei -- ne Zu -- ver -- sicht.
+  - type: lyrics
+    number: 7
+    content: |
+      Sei -- ner Hand ent -- reißt mich nichts;
+      sollt ich ihn mit Klein -- mut schmä -- hen?
+      Mein Er -- bar -- mer selbst ver -- spricht’s;
+      sollt ich ihm sein Wort ver -- dre -- hen?
+      Nein, er lässt mich e -- wig nicht;
+      das ist mei -- ne Zu -- ver -- sicht.

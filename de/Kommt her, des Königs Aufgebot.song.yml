@@ -1,0 +1,78 @@
+version: 0.1
+title: "Kommt her, des Königs Aufgebot"
+default_language: de
+tags:
+  author: "Friedrich Spitta (1898)"
+  composer: "Heinrich Schütz (1661)"
+  reference.de-eg: "259"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 139 (CC BY 4.0)"
+score:
+  key: c dorian
+  time: 3/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4:m f4 es4 | bes2 g4:m c4:m d4:m d4 | g2:m es4
+      bes4 d4:m g4:m | c2.:m f4 g2 | c2.:m
+      c4:m f4 es4 | bes2 g4:m c4:m d4:m d4 | g2:m es4
+      bes4 d4:m g4:m | c2.:m f4 g2 | c2.:m
+      c2:m f4 | bes2 c4:m as4 es4 bes4 | es2.
+      g4 c4:m bes4 | es2 bes4 c4:m d2 | g2.:m
+      g4:m c4:m as4 | bes2. g4:m c4:m f4 | g2.
+      g4:m g4 g4:m | c2:m es4 c4:m d2 | g2:m
+      bes4 es2 bes4 | f2. c4:m g2 | c2.:m
+  - type: voice
+    number: 1
+    content: |
+      c'4 c es | d4.( c8 bes4) c a a | bes4.( a8 g4)
+      f f g | es4.( d8 c4) f d2 | c r4
+      c' c es | d4.( c8 bes4) c a a | bes4.( a8 g4)
+      f f g | es4.( d8 c4) f d2 | c r4
+      c g' a | bes4.( as8 g4) as g f | es2 r4
+      d es f | g4.( a8 bes4) c a2 | g r4
+      bes g as | f4.( es8 d4) g es f | d2 r4
+      d d d | es4.( f8 g4) g fis2 | g
+      bes4 g2 bes4 | a4.( bes8 c4) es d2 | c r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Kommt her, des Kö -- nigs Auf -- ge -- bot,
+      die sei -- ne Fah -- ne fas -- sen,
+      dass freu -- dig wir in Drang und Not
+      sein Lob er -- schal -- len las -- sen.
+      Er hat uns sei -- ner Wahr -- heit Schatz
+      zu wah -- ren an ver -- trau -- et.
+      Für ihn wir tre -- ten auf den Platz,
+      und wo’s den Her -- zen grau -- et,
+      zum Kö -- nig auf -- ge -- schau -- et.
+  - type: lyrics
+    number: 2
+    content: |
+      Ob auch der Feind mit gro -- ßem Trutz
+      und man -- cher List will stür -- men,
+      wir ha -- ben Ruh und si -- chern Schutz
+      durch sei -- nes Ar -- mes Schir -- men.
+      Wie Gott zu un -- sern Vä -- tern trat
+      auf ihr Ge -- bet und Kla -- gen,
+      wird er, zu Spott dem fei -- gen Rat,
+      uns durch die Flu -- ten tra -- gen.
+      Mit ihm wir wol -- len’s wa -- gen.
+  - type: lyrics
+    number: 3
+    content: |
+      Er ma -- che uns im Glau -- ben kühn
+      und in der Lie -- be rei -- ne.
+      Er las -- se Herz und Zun -- ge glühn,
+      zu we -- cken die Ge -- mei -- ne.
+      Und ob auch un -- ser Au -- ge nicht
+      in sei -- nen Plan mag drin -- gen:
+      Er führt durch Dun -- kel uns zum Licht,
+      lässt Schloss und Rie -- gel sprin -- gen.
+      Des wolln wir fröh -- lich sin -- gen!

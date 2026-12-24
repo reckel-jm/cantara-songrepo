@@ -1,0 +1,152 @@
+version: 0.1
+title: "Du meine Seele, singe"
+default_language: de
+tags:
+  author: "Paul Gerhardt (1653)"
+  composer: "Johann Georg Ebeling (1666)"
+  reference.de-eg: "302"
+  reference.de-gl: "227"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 053 (CC BY 4.0)"
+score:
+  key: bes major
+  time: 2/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes2 | g4:m f4 bes2 | f1
+      f2 | g4:m d4:m bes2 | s1
+      bes2 | g4:m f4 bes2 | f1
+      f2 | g4:m d4:m bes2 | s1
+      bes2 | g2.:m c4 | f2.
+      bes4 | f4 g4:m d2:7 | g2:m
+      f2 | g4:m c4:m d4 es4 | c2:m g4:m
+      c4:m | g4:m bes4 es2 | bes1
+  - type: voice
+    number: 1
+    content: |
+      bes2 | d4 f bes d | c2 c
+      a | bes4 f f4. es8 | d1
+      bes2 | d4 f bes d | c2 c
+      a | bes4 f f4. es8 | d1
+      bes'2 | bes4. f8 g4 g | f2 f4
+      d' | c bes a4. a8 | g2
+      f | bes4 c d bes | es2 d4
+      c | bes bes bes4. a8 | bes1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Du mei -- ne See -- le, sin -- ge,
+      wohl -- auf und sin -- ge schön
+      dem, wel -- chem al -- le Din -- ge
+      zu Dienst und Wil -- len stehn.
+      Ich will den Her -- ren dro -- ben
+      hier prei -- sen auf der Erd;
+      ich will Ihn herz -- lich lo -- ben,
+      so -- lang ich le -- ben werd.
+  - type: lyrics
+    number: 2
+    content: |
+      Wohl dem, der ein -- zig schau -- et
+      nach Ja -- kobs Gott und Heil!
+      Wer dem sich an -- ver -- trau -- et,
+      der hat das bes -- te Teil,
+      das höchs -- te Gut er -- le -- sen,
+      den schöns -- ten Schatz ge -- liebt;
+      sein Herz und gan -- zes We -- sen
+      bleibt e -- wig un -- ge -- trübt.
+  - type: lyrics
+    number: 3
+    content: |
+      Hier sind die star -- ken Kräf -- te,
+      die un -- er -- schöpf -- te Macht;
+      das wei -- sen die Ge -- schäf -- te,
+      die Sei -- ne Hand ge -- macht:
+      der Him -- mel und die Er -- de
+      mit ih -- rem gan -- zen Heer,
+      der Fisch un -- zähl’ -- ge Her -- de
+      im gro -- ßen wil -- den Meer.
+  - type: lyrics
+    number: 4
+    content: |
+      Hier sind die treu -- en Sin -- nen,
+      die nie -- mand Un -- recht tun,
+      all de -- nen Gu -- tes gön -- nen,
+      die in der Treu be -- ruhn.
+      Gott hält sein Wort mit Freu -- den,
+      und was Er spricht, ge -- schicht,
+      und wer Ge -- walt muss lei -- den,
+      den schützt Er im Ge -- richt.
+  - type: lyrics
+    number: 5
+    content: |
+      Er weiß viel tau -- send Wei -- sen,
+      zu ret -- ten aus dem Tod,
+      er -- nährt und gi -- bet Spei -- sen
+      zur Zeit der Hun -- gers -- not,
+      macht schö -- ne ro -- te Wan -- gen
+      oft bei ge -- rin -- gem Mahl;
+      und die da sind ge -- fan -- gen,
+      die reißt Er aus der Qual.
+  - type: lyrics
+    number: 6
+    content: |
+      Er ist das Licht der Blin -- den,
+      er -- leuch -- tet ihr Ge -- sicht;
+      und die sich schwach be -- fin -- den,
+      die stellt Er auf -- ge -- richt’.
+      Er lie -- bet al -- le From -- men,
+      und die Ihm güns -- tig seind,
+      die fin -- den, wenn sie kom -- men,
+      an Ihm den bes -- ten Freund.
+  - type: lyrics
+    number: 7
+    content: |
+      Er ist der Frem -- den Hüt -- te,
+      die Wai -- sen nimmt Er an,
+      er -- füllt der Wit -- wen Bit -- te,
+      wird selbst ihr Trost und Mann.
+      Die a -- ber, die Ihn has -- sen,
+      be -- zah -- let Er mit Grimm,
+      ihr Haus und wo sie sa -- ßen,
+      das wirft Er um und um.
+  - type: lyrics
+    number: 8
+    content: |
+      Ach ich bin viel zu we -- nig,
+      zu rüh -- men Sei -- nen Ruhm;
+      der Herr al -- lein ist Kö -- nig,
+      ich ei -- ne wel -- ke Blum.
+      Je -- doch weil ich ge -- hö -- re
+      gen Zi -- on in Sein Zelt,
+      ist’s bil -- lig, dass ich meh -- re
+      Sein Lob vor al -- ler Welt.
+  - type: lyrics
+    number: 9
+    content: |
+      Ihr Men -- schen lasst euch leh -- ren,
+      es wird sehr nütz -- lich sein.
+      Lasst euch doch nicht be -- tö -- ren
+      die Welt mit ih -- rem Schein:
+      ver -- las -- se sich ja kei -- ner
+      auf Fürs -- ten -- macht und –gunst,
+      weil sie wie un -- ser ei -- ner
+      nichts sind, als nur ein Dunst.
+  - type: lyrics
+    number: 10
+    content: |
+      Was Mensch ist muss erb -- las -- sen
+      und sin -- ken in den Tod;
+      er muss den Geist aus -- las -- sen,
+      selbst wer -- den Erd und Kot.
+      All -- da ist’s dann ge -- sche -- hen
+      mit sei -- nem klu -- gen Rat
+      und ist frei, klar zu se -- hen,
+      wie schwach sei Men -- schen -- tat.

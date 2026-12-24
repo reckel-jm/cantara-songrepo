@@ -5,6 +5,7 @@ tags:
   author: Paul Gerhardt
   composer: Johann Georg Ebeling (Melodie „Warum sollt ich mich denn grämen“); Fassung nach Johann Sebastian Bach (BWV 248)
   hymnal: EG 36 (Text), EG 370 (Melodie)
+  reference.de-eg: "36"
   copyright: Public Domain
 score:
   key: g major

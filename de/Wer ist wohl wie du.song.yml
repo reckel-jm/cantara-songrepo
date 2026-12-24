@@ -1,0 +1,181 @@
+version: 0.1
+title: "Wer ist wohl wie du"
+default_language: de
+tags:
+  author: "Johann Anastasius Freylinghausen (1704), Carl Friedrich Brockhaus (1858)"
+  composer: "Adam Drese (1698)"
+  melody: "Jesu, geh voran"
+  reference.de-gl: "39"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 126 (CC BY 4.0)"
+score:
+  key: g major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 d4 e4:m | d2. |
+      g2 d4 | g2. |
+      g4 d4 a4:m | g2 d4 |
+      e4:m g4 d4 | e2:m b4 |
+      e4:m d4 e4:m | d2. |
+      g2 d4 | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'8 g fis4 g | a2 r4 |
+      g8 a b4 a | g2 r4 |
+      b8 c d4 c | b8 a b4 a |
+      g8 a b4 a | g8 fis g4 fis |
+      g8 g fis4 g | a2 r4 |
+      g8 a b4 a | g2 r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wer ist wohl wie Du,
+      Je -- su, sü -- ße Ruh’!
+      Bist vom Va -- ter aus -- er -- ko -- ren,
+      zu er -- ret -- ten was ver -- lo -- ren.
+      Wer ist wohl wie Du,
+      Je -- su, sü -- ße Ruh’!
+  - type: lyrics
+    number: 2
+    content: |
+      Du gingst in den Tod,
+      lit -- test Angst und Not.
+      Bist am Kreuz für uns ge -- rich -- tet,
+      hast der Sün -- de Macht ver -- nich -- tet.
+      Kein Ge -- richt mehr droht,
+      du gingst in den Tod.
+  - type: lyrics
+    number: 3
+    content: |
+      Dei -- ner Lie -- be Macht
+      hat das Werk voll -- bracht.
+      Und Du gingst zum Va -- ter wie -- der,
+      der Dich sandt’ zu uns her -- nie -- der,
+      als das Werk voll -- bracht
+      dei -- ner Lie -- be Macht.
+  - type: lyrics
+    number: 4
+    content: |
+      Bald kommst Du zu -- rück
+      O welch se -- lig Glück!
+      Füh -- rest uns aus Kampf und Lei -- den
+      hin zu Dir, zu ew’ -- gen Freu -- den.
+      O welch se -- lig Glück!
+      Du kommst bald zu -- rück.
+  - type: lyrics
+    number: 5
+    content: |
+      Wer ist wohl wie du,
+      Je -- su, sü -- ße Ruh?
+      Un -- ter vie -- len aus -- er -- ko -- ren,
+      Le -- ben de -- rer, die ver -- lo -- ren,
+      und ihr Licht da -- zu,
+      Je -- su, sü -- ße Ruh!
+  - type: lyrics
+    number: 6
+    content: |
+      Le -- ben, das den Tod,
+      mich aus al -- ler Not
+      zu er -- lö -- sen, hat ge -- schme -- cket,
+      mei -- ne Schul -- den zu -- ge -- de -- cket
+      und mich aus der Not
+      hat ge -- führt zu Gott.
+  - type: lyrics
+    number: 7
+    content: |
+      Glanz der Herr -- lich -- keit,
+      du bist vor der Zeit
+      zum Er -- lö -- ser uns ge -- schen -- ket
+      und in un -- ser Fleisch ge -- sen -- ket
+      in der Füll der Zeit,
+      Glanz der Herr -- lich -- keit.
+  - type: lyrics
+    number: 8
+    content: |
+      Gro -- ßer Sie -- ges -- held,
+      Tod, Sünd, Höll und Welt,
+      al -- le Kraft des al -- ten Dra -- chen
+      hast du wolln zu -- schan -- den ma -- chen
+      durch das Lö -- se -- geld
+      dei -- nes Bluts, o Held.
+  - type: lyrics
+    number: 9
+    content: |
+      Lass mich dei -- nen Ruhm
+      als dein Ei -- gen -- tum
+      durch des Geis -- tes Licht er -- ken -- nen,
+      stets in dei -- ner Lie -- be bren -- nen
+      als dein Ei -- gen -- tum,
+      al -- ler -- schöns -- ter Ruhm.
+  - type: lyrics
+    number: 10
+    content: |
+      Dei -- ner Sanft -- mut Schild,
+      dei -- ner De -- mut Bild
+      mir an -- le -- ge, in mich prä -- ge,
+      dass kein Zorn noch Stolz sich re -- ge;
+      vor dir sonst nichts gilt
+      als dein ei -- gen Bild.
+  - type: lyrics
+    number: 11
+    content: |
+      Steu -- re mei -- nem Sinn,
+      der zur Welt will hin,
+      dass ich nicht mög von dir wan -- ken,
+      son -- dern blei -- ben in den Schran -- ken;
+      sei du mein Ge -- winn,
+      gib mir dei -- nen Sinn.
+  - type: lyrics
+    number: 12
+    content: |
+      We -- cke mich recht auf,
+      dass ich mei -- nen Lauf
+      un -- ver -- rückt zu dir forts -- et -- ze
+      und mich nicht auf sei -- nem Net -- ze
+      Sa -- tan hal -- te auf;
+      förd -- re mei -- nen Lauf.
+  - type: lyrics
+    number: 13
+    content: |
+      Dei -- nes Geis -- tes Trieb
+      in die See -- le gib,
+      dass ich wa -- chen mög und be -- ten,
+      freu -- dig vor dein Ant -- litz tre -- ten;
+      un -- ge -- färb -- te Lieb
+      in die See -- le gib.
+  - type: lyrics
+    number: 14
+    content: |
+      Wenn der Wel -- len Macht
+      in der trü -- ben Nacht
+      will des Her -- zens Schiff -- lein de -- cken,
+      wollst du dei -- ne Hand aus -- stre -- cken;
+      ha -- be auf mich acht,
+      Hü -- ter, in der Nacht.
+  - type: lyrics
+    number: 15
+    content: |
+      Ei -- nen Hel -- den -- mut,
+      der da Gut und Blut
+      gern um dei -- net -- wil -- len las -- se
+      und des Flei -- sches Lüs -- te has -- se,
+      gib mir, höchs -- tes Gut,
+      durch dein teu -- res Blut.
+  - type: lyrics
+    number: 16
+    content: |
+      Solls zum Ster -- ben gehn,
+      wollst du bei mir stehn,
+      mich durchs To -- des -- tal ge -- lei -- ten
+      und zur Herr -- lich -- keit be -- glei -- ten,
+      dass ich einst mag sehn
+      mich zur Rech -- ten stehn.

@@ -1,0 +1,83 @@
+version: 0.1
+title: "Morgenglanz der Ewigkeit"
+default_language: de
+tags:
+  author: "Martin Opitz (1634), Christian Knorr von Rosenroth (1684)"
+  composer: "Johann Rudolf Ahle (1662), Halle (1708)"
+  reference.de-eg: "450"
+  reference.de-gl: "405, 406"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 161 (CC BY 4.0)"
+score:
+  key: d major
+  time: 2/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | a4 b4:m e2:m | d2
+      d4 a4 | e4 a4 d4 a4 | s1 |
+      d2 | a4 b4:m e2:m | d2
+      d4 a4 | e4 a4 d4 a4 | s1 |
+      d4 a4 | b4:m d4 g4 d4 | a2
+      d4 a4 | d2
+  - type: voice
+    number: 1
+    content: |
+      fis4 d | a' b g4. fis8 | fis2
+      d'4 cis | b cis d( cis8 d) | b4. a8 a2 |
+      fis4 d | a' b g4. fis8 | fis2
+      d'4 cis | b cis d( cis8 d) | b4. a8 a2 |
+      a4 a | b a g fis8( e) | e2
+      fis4 e | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Mor -- gen -- glanz der E -- wig -- keit,
+      Licht vom un -- er -- schaff -- nen Lich -- te,
+      schick uns die -- se Mor -- gen -- zeit
+      dei -- ne Strah -- len zu Ge -- sich -- te
+      und ver -- treib durch dei -- ne Macht
+      uns -- re Nacht.
+  - type: lyrics
+    number: 2
+    content: |
+      Dei -- ner Gü -- te Mor -- gen -- tau
+      fall auf un -- ser matt Ge -- wis -- sen;
+      lass die dür -- re Le -- bens -- au
+      lau -- ter sü -- ßen Trost ge -- nie -- ßen
+      und er -- quick uns, dei -- ne Schar,
+      im -- mer -- dar.
+  - type: lyrics
+    number: 3
+    content: |
+      Gib, dass dei -- ner Lie -- be Glut
+      uns -- re kal -- ten Wer -- ke tö -- te,
+      und er -- weck uns Herz und Mut
+      bei ent -- stand -- ner Mor -- gen -- rö -- te,
+      dass wir eh wir gar ver -- gehn,
+      recht auf -- stehn.
+  - type: lyrics
+    number: 4
+    content: |
+      Ach du Auf -- gang aus der Höh,
+      gib, dass auch am Jüngs -- ten Ta -- ge
+      un -- ser Leib ver -- klärt er -- steh
+      und, ent -- fernt von al -- ler Pla -- ge,
+      sich auf je -- ner Freu -- den -- bahn
+      freu -- en kann.
+  - type: lyrics
+    number: 5
+    content: |
+      Leucht uns selbst in je -- ner Welt,
+      du ver -- klär -- te Gna -- den -- son -- ne;
+      führ uns durch das Trä -- nen -- feld
+      in das Land der sü -- ßen Won -- ne,
+      da die Lust, die uns er -- höht,
+      nie ver -- geht.

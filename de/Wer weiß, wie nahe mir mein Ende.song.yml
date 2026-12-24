@@ -1,0 +1,126 @@
+version: 0.1
+title: "Wer weiß, wie nahe mir mein Ende"
+default_language: de
+tags:
+  author: "Aemilie Juliane von Schwarzburg-Rudolstadt (1686)"
+  composer: "Rothenburg o. T. 1623 Elberfeld (1805)"
+  reference.de-eg: "530"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 225 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 e4:m | b4:m d4 g4 a4 | e2:m d4
+      fis4:m e4 a4 | b4:m fis4:m d4 e4 | a2. |
+      d2 e4:m | b4:m d4 g4 a4 | e2:m d4
+      fis4:m e4 a4 | b4:m fis4:m d4 e4 | a2.
+      a4 | d2 b4:m g2 b4:m | a4 d4 e4:m a4 | d2.
+      b4:m e4:m a4 | b4:m e4:m d4 a4 | d2.
+  - type: voice
+    number: 1
+    content: |
+      a'4 fis e | d a' b a | g2 fis4
+      a b cis | d cis b b | a2 r4 |
+      a fis e | d a' b a | g2 fis4
+      a b cis | d cis b b | a2 r4
+      a | fis2 d'4 b2 b4 | a fis g a | fis2 r4
+      fis e a | d, g fis e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wer weiß, wie na -- he mir mein En -- de!
+      Hin geht die Zeit, her kommt der Tod.
+      Ach wie ge -- schwin -- de und be -- hen -- de
+      kann kom -- men mei -- ne To -- des -- not!
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!
+  - type: lyrics
+    number: 2
+    content: |
+      Es kann vor Nacht leicht an -- ders wer -- den,
+      als es am frü -- hen Mor -- gen war;
+      denn weil ich leb auf die -- ser Er -- den,
+      leb ich in ste -- ter Tods -- ge -- fahr.
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!
+  - type: lyrics
+    number: 3
+    content: |
+      Herr, lehr mich stets mein End be -- den -- ken
+      und, wenn ich eins -- tens ster -- ben muss,
+      die Seel in Je -- su Wun -- den sen -- ken
+      und ja nicht spa -- ren mei -- ne Buß.
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!
+  - type: lyrics
+    number: 4
+    content: |
+      Lass mich bei -- zeit mein Haus be -- stel -- len,
+      dass ich be -- reit sei für und für
+      und sa -- ge frisch in al -- len Fäl -- len:
+      Herr, wie du willst, so schick’s mit mir.
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!
+  - type: lyrics
+    number: 5
+    content: |
+      Ach Va -- ter, deck all mei -- ne Sün -- den
+      mit dem Ver -- diens -- te Chris -- ti zu;
+      da -- rauf al -- lein will ich mich grün -- den,
+      das gibt al -- lein mir wah -- re Ruh.
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!
+  - type: lyrics
+    number: 6
+    content: |
+      Ich weiß, in Je -- su Blut und Wun -- den,
+      da hab ich ei -- ne sich -- re Stätt,
+      da find ich Trost in To -- dess -- tun -- den
+      und al -- les, was ich ger -- ne hätt.
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!
+  - type: lyrics
+    number: 7
+    content: |
+      Nichts ist, das mich von Je -- sus schei -- de,
+      nichts, es sei Le -- ben o -- der Tod.
+      Ich leg die Hand in sei -- ne Sei -- te
+      und sa -- ge: Mein Herr und mein Gott!
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!
+  - type: lyrics
+    number: 8
+    content: |
+      Ich ha -- be Je -- sus an -- ge -- zo -- gen
+      schon längst in mei -- ner heil -- gen Tauf;
+      du bist mir auch da -- her ge -- wo -- gen,
+      hast mich zum Kind ge -- nom -- men auf.
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!
+  - type: lyrics
+    number: 9
+    content: |
+      Ich ha -- be Je -- su Leib ge -- ges -- sen,
+      ich hab sein Blut ge -- trun -- ken hier.
+      Nun kann er mei -- ner nicht ver -- ges -- sen,
+      ich bleib in ihm und er in mir.
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!
+  - type: lyrics
+    number: 10
+    content: |
+      So komm mein End heut o -- der mor -- gen,
+      ich weiß, da mir’s mit Je -- sus glückt.
+      Ich bin und bleib in dei -- nen Sor -- gen,
+      mit Je -- su Blut schön aus -- ge -- schmückt.
+      Mein Gott, mein Gott, ich bitt durch Chris -- ti Blut,
+      mach’s nur mit mei -- nem En -- de gut!

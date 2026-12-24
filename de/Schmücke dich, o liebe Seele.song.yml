@@ -1,0 +1,118 @@
+version: 0.1
+title: "Schmücke dich, o liebe Seele"
+default_language: de
+tags:
+  author: "Johann Franck (1653)"
+  composer: "Johann Crüger (1649)"
+  reference.de-eg: "218"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 196 (CC BY 4.0)"
+score:
+  key: es major
+  time: 3/2
+  partial: 1
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es2 bes2 | c4:m f4:m es2 | as2 es2 |
+      bes2 es2 | as4 bes4 c4:m es4 | bes2 es2 |
+      es2 bes2 | c4:m f4:m es2 | as2 es2 |
+      bes2 es2 | as4 bes4 c4:m es4 | bes2 es2 |
+      g2:m f4:m es2 c4:m | g4:m bes4 f2 bes2 |
+      es2 as4 es2. | bes2 f2 bes2 |
+      f2:m g2:m | f2:m c4 des4 | bes4:m c4 f2:m |
+      es1 | as4 es4 f4:m c4:m | bes2 es2
+  - type: voice
+    number: 1
+    content: |
+      g'2 f | es4 f g bes | as2 g |
+      bes g | as4 g8( f) es4 g | f2 es |
+      g f | es4 f g bes | as2 g |
+      bes g | as4 g8( f) es4 g | f2 es |
+      bes' c4 es2 es4 | d bes c2 bes |
+      bes c4 es2 es4 | d bes c2 bes |
+      f g | as4 as g f | f( e) f2 |
+      g bes | as4 g f es | f2 es \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Schmü -- cke dich, o lie -- be See -- le,
+      lass die dunk -- le Sün -- den -- höh -- le,
+      komm ans hel -- le Licht ge -- gan -- gen,
+      fan -- ge herr -- lich an zu pran -- gen;
+      denn der Herr voll Heil und Gna -- den
+      will dich jetzt zu Gas -- te la -- den;
+      der den Him -- mel kann ver -- wal -- ten,
+      will jetzt Her -- berg in dir hal -- ten.
+  - type: lyrics
+    number: 2
+    content: |
+      Ach wie hun -- gert mein Ge -- mü -- te,
+      Men -- schen -- freund, nach dei -- ner Gü -- te!
+      Ach wie pfleg ich oft mit Trä -- nen
+      mich nach die -- ser Kost zu seh -- nen!
+      Ach wie pfle -- get mich zu dürs -- ten
+      nach dem Trank des Le -- bens -- fürs -- ten,
+      dass in die -- sem Brot und Wei -- ne
+      Chris -- tus sich mit mir ver -- ei -- ne!
+  - type: lyrics
+    number: 3
+    content: |
+      Heil -- ge Lust und tie -- fes Ban -- gen
+      nimmt mein Her -- ze jetzt ge -- fan -- gen.
+      Das Ge -- heim -- nis die -- ser Spei -- se
+      und die un -- er -- forsch -- te Wei -- se
+      ma -- chet, dass ich früh ver -- mer -- ke,
+      Herr, die Grö -- ße dei -- ner Stär -- ke.
+      Ist auch wohl ein Mensch zu fin -- den,
+      der dein All -- macht sollt’ er -- grün -- den?
+  - type: lyrics
+    number: 4
+    content: |
+      Nein, Ver -- nunft, die muss hier wei -- chen,
+      kann dies Wun -- der nicht er -- rei -- chen,
+      dass dies Brot nie wird ver -- zeh -- ret,
+      ob es gleich viel Tau -- send näh -- ret,
+      und dass mit dem Saft der Re -- ben
+      uns wird Chris -- ti Blut ge -- ge -- ben.
+      O der gro -- ßen Heim -- lich -- kei -- ten,
+      die nur Got -- tes Geist kann deu -- ten!
+  - type: lyrics
+    number: 5
+    content: |
+      Je -- su, mei -- ne Le -- bens -- son -- ne,
+      Je -- su, mei -- ne Freud und Won -- ne,
+      Je -- su, du mein ganz Be -- gin -- nen,
+      Le -- bens -- quell und Licht der Sin -- nen:
+      hier fall ich zu dei -- nen Fü -- ßen;
+      lass mich wür -- dig -- lich ge -- nie -- ßen
+      die -- ser dei -- ner Him -- melss -- pei -- se
+      mir zum Heil und dir zum Prei -- se!
+  - type: lyrics
+    number: 6
+    content: |
+      Herr, es hat dein treu -- es Lie -- ben
+      dich vom Him -- mel her -- ge -- trie -- ben,
+      dass du wil -- lig hast dein Le -- ben
+      in den Tod für mich ge -- ge -- ben
+      und da -- zu ganz un -- ver -- dros -- sen,
+      Herr, dein Blut für mich ver -- gos -- sen,
+      das uns jetzt kann kräf -- tig trän -- ken,
+      dei -- ner Lie -- be zu ge -- den -- ken.
+  - type: lyrics
+    number: 7
+    content: |
+      Je -- su, wah -- res Brot des Le -- bens,
+      hilf, dass ich doch nicht ver -- ge -- bens
+      o -- der mir viel -- leicht zum Scha -- den
+      sei zu dei -- nem Tisch ge -- la -- den.
+      Lass mich durch dies See -- len -- es -- sen
+      dei -- ne Lie -- be recht er -- mes -- sen,
+      dass ich auch, wie jetzt auf Er -- den,
+      mög’ dein Gast im Him -- mel wer -- den.

@@ -1,0 +1,96 @@
+version: 0.1
+title: "Ach bleib bei uns, Herr Jesu Christ"
+default_language: de
+tags:
+  author: "Philipp Melanchthon (1551), Nikolaus Selnecker (1572)"
+  composer: "Dresden (1593)"
+  reference.de-eg: "246"
+  copyright: "Public Domain"
+  source: "Anhaltisches Choralbuch digital, Nr. 001 (CC BY 4.0)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | s4 d4 g4 c4 | f4 g4 c4
+      g4 | d4:7 e4:m c4 g4 | c4 d4:7 g4
+      g4 | d4:7 b4 e4:m a4:7 | d4 e4:m d4
+      g4 | d4 g4 d4 g4 | c4 d4 g4
+  - type: voice
+    number: 1
+    content: |
+      b'4 | b d b g | a b c
+      b | a g g b | a a g
+      b | a b g e | fis g a
+      b | a g fis b | a8( g) fis4 g \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ach bleib bei uns, Herr Je -- su Christ,
+      weil es nun A -- bend wor -- den ist;
+      dein gött -- lich Wort, das hel -- le Licht,
+      lass ja bei uns aus -- lö -- schen nicht!
+  - type: lyrics
+    number: 2
+    content: |
+      In die -- ser schwern, be -- trüb -- ten Zeit
+      ver -- leih uns, Herr, Be -- stän -- dig -- keit,
+      dass wir dein Wort und Sa -- kra -- ment
+      be -- hal -- ten rein bis an das End.
+  - type: lyrics
+    number: 3
+    content: |
+      Herr Je -- su, hilf, dein Kirch er -- halt,
+      wir sind arg, si -- cher, träg und kalt;
+      gib Glück und Heil zu dei -- nem Wort,
+      schaff, dass es schall an man -- chem Ort!
+  - type: lyrics
+    number: 4
+    content: |
+      Er -- halt uns nur bei dei -- nem Wort
+      und wehr des Teu -- fels Trug und Mord!
+      Gib dei -- ner Kir -- che Gnad und Huld,
+      Fried, Ei -- nig -- keit, Mut und Ge -- duld!
+  - type: lyrics
+    number: 5
+    content: |
+      Ach Gott, es geht gar ü -- bel zu,
+      auf die -- ser Erd ist kei -- ne Ruh,
+      viel Sek -- ten und groß Schwär -- me -- rei
+      auf ei -- nen Hau -- fen kommt her -- bei.
+  - type: lyrics
+    number: 6
+    content: |
+      Den stol -- zen Geis -- tern weh -- re doch,
+      die sich mit Gwalt er -- he -- ben hoch
+      und brin -- gen stets was Neu -- es her,
+      zu fäl -- schen dei -- ne rech -- te Lehr.
+  - type: lyrics
+    number: 7
+    content: |
+      Die Sach und Ehr, Herr Je -- su Christ,
+      nicht un -- ser, son -- dern dein ja ist;
+      da -- rum so steh du de -- nen bei,
+      die sich auf dich ver -- las -- sen frei!
+  - type: lyrics
+    number: 8
+    content: |
+      Dein Wort ist un -- sers Her -- zens Trutz
+      und dei -- ner Kir -- che wah -- rer Schutz;
+      da -- bei er -- halt uns, lie -- ber Herr,
+      dass wir nichts an -- ders su -- chen mehr!
+  - type: lyrics
+    number: 9
+    content: |
+      Gib, dass wir lebn in dei -- nem Wort
+      und da -- rauf fer -- ner fah -- ren fort
+      von hin -- nen aus dem Jam -- mer -- tal
+      zu dir in dei -- nen Him -- mels -- saal!

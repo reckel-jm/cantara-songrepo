@@ -1,0 +1,124 @@
+version: 0.1
+title: "Der Herr bricht ein um Mitternacht"
+default_language: de
+tags:
+  author: "Johann Christoph Rube (1712), Albert Knapp (1837)"
+  composer: "Wolfgang Karl Briegel (1687)"
+  reference.de-gl: "394"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 306 (CC BY 4.0)"
+score:
+  key: g minor
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2:m | d4:m g4:m c4:m d4:m | es2 d2 |
+      d2 g4:m bes4 | es4 f4 bes2 |
+      d2:m g4:m f4 | bes2 es2 | d4
+      g4:m a4:m g4:m | d2:7 g2:m
+  - type: voice
+    number: 1
+    content: |
+      d2 | d4 g es d | d c d2 |
+      fis g4 bes | bes a bes2 |
+      a bes4 c | d d g,4. a8 | fis4
+      g a bes | a4. a8 g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Der Herr bricht ein um Mit -- ter -- nacht.
+      jetzt ist noch al -- les still.
+      Wohl dem, der nun sich fer -- tig macht
+      und ihm be -- geg -- nen will!
+  - type: lyrics
+    number: 2
+    content: |
+      Er hat es uns zu -- vor ge -- sagt
+      und ei -- nen Tag be -- stellt.
+      er kommt, wenn nie -- mand nach ihm fragt,
+      noch es für mög -- lich hält.
+  - type: lyrics
+    number: 3
+    content: |
+      Wie liegt die Welt so blind und tot,
+      sie schläft in Si -- cher -- heit
+      und meint, des gro -- ßen Ta -- ges Not
+      sei noch so fern und weit!
+  - type: lyrics
+    number: 4
+    content: |
+      Wer wacht und hält sich nun be -- reit
+      als ein ge -- treu -- er Knecht,
+      dass er in je -- ner Rech -- nungs -- zeit
+      vor Gott be -- ste -- he recht?
+  - type: lyrics
+    number: 5
+    content: |
+      Wer gibt sein Pfund auf Wu -- cher hin
+      und nüt -- zet sei -- nen Tag,
+      dass er mit himm -- li -- schem Ge -- winn
+      vor Je -- sum tre -- ten mag?
+  - type: lyrics
+    number: 6
+    content: |
+      Weckt ihr ein -- an -- der aus der Ruh’,
+      dass nie -- mand si -- cher sei?
+      Ruft ihr ein -- an -- der flei -- ßig zu:
+      sei wa -- cker, fromm und treu?
+  - type: lyrics
+    number: 7
+    content: |
+      So wa -- che denn, mein Herz und Sinn
+      und schlumm -- re ja nicht mehr!
+      Blick täg -- lich auf sein Kom -- men hin,
+      als ob es heu -- te wär!
+  - type: lyrics
+    number: 8
+    content: |
+      Der Tag der Ra -- che na -- het sich,
+      der Herr kommt zum Ge -- richt.
+      O, mei -- ne Seel’, er -- man -- ne dich,
+      sieh und ver -- za -- ge nicht!
+  - type: lyrics
+    number: 9
+    content: |
+      Dein Ta -- ge -- werk ist schön und groß.
+      Mit Je -- su wird’s voll -- bracht,
+      der ein so se -- lig schö -- nes Los
+      dem Treu -- en zu -- ge -- dacht,
+  - type: lyrics
+    number: 10
+    content: |
+      Dem Knech -- te, der auf schma -- lem Pfad
+      ihm folg -- te Schritt für Schritt,
+      fromm blieb, wenn al -- les ü -- bel tat,
+      ge -- dul -- dig stritt und litt.
+  - type: lyrics
+    number: 11
+    content: |
+      Dann, wenn der Rich -- ter wie ein Blitz
+      vom Him -- mel nie -- der -- fährt,
+      wenn al -- ler Sün -- der Lust und Witz
+      in Heu -- len sich ver -- kehrt:
+  - type: lyrics
+    number: 12
+    content: |
+      Dann kommt er dir als Mor -- gens -- tern
+      mit ew’ -- gem Gna -- den -- schein,
+      dann ge -- hest du mit dei -- nem Herrn
+      zu sei -- nen Freu -- den ein.
+  - type: lyrics
+    number: 13
+    content: |
+      Der Herr bricht ein um Mit -- ter -- nacht.
+      Jetzt ist noch al -- les still.
+      Wohl dem, der nun sich fer -- tig macht
+      und ihm be -- geg -- nen will!

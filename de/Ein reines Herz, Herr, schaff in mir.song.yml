@@ -1,0 +1,68 @@
+version: 0.1
+title: "Ein reines Herz, Herr, schaff in mir"
+default_language: de
+tags:
+  author: "Heinrich Georg Neuss (1703)"
+  composer: "Nürnberg (1676)"
+  melody: "O Jesu Christe, wahres Licht"
+  reference.de-eg: "389"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 187 (CC BY 4.0)"
+score:
+  key: g major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 e4:m d4 | g2 b4:m c2 g4 | d2.
+      a4:m g4 c4 | d2 g4 d2. | g2.
+      d4 b4:m e4:m | a2 d4 a2:m a4 | b2.:m
+      e4:m d4 g4 | c2 g4 d2. | g2.
+  - type: voice
+    number: 1
+    content: |
+      g'4 g a | b2 d4 g,4.( a8) b4 | a2 r4
+      a b c | d2 b4 a2 a4 | g2 r4
+      fis fis g | a4.( g8) fis4 e2 e4 | d2 r4
+      g a b | c2 b4 a2 a4 | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ein rei -- nes Herz, Herr, schaff in mir,
+      schließ zu der Sün -- de Tor und Tür;
+      ver -- trei -- be sie und lass nicht zu,
+      dass sie in mei -- nem Her -- zen ruh.
+  - type: lyrics
+    number: 2
+    content: |
+      Dir öffn ich, Je -- su, mei -- ne Tür,
+      ach komm und woh -- ne du bei mir;
+      treib all Un -- rei -- nig -- keit hi -- naus
+      aus dei -- nem Tem -- pel, dei -- nem Haus.
+  - type: lyrics
+    number: 3
+    content: |
+      Lass dei -- nes gu -- ten Geis -- tes Licht
+      und dein hell glän -- zend An -- ge -- sicht
+      er -- leuch -- ten mein Herz und Ge -- müt,
+      o Brun -- nen un -- er -- schöpf -- ter Güt.
+  - type: lyrics
+    number: 4
+    content: |
+      Und ma -- che dann mein Herz zu -- gleich
+      an Him -- mels -- gut und Se -- gen reich;
+      gib Weis -- heit, Stär -- ke, Rat, Ver -- stand
+      aus dei -- ner mil -- den Gna -- den -- hand.
+  - type: lyrics
+    number: 5
+    content: |
+      So will ich dei -- nes Na -- mens Ruhm
+      aus -- brei -- ten als dein Ei -- gen -- tum
+      und die -- ses ach -- ten für Ge -- winn,
+      wenn ich nur dir er -- ge -- ben bin.

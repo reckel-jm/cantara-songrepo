@@ -1,0 +1,75 @@
+version: 0.1
+title: "Herr, das Wort aus deinem Munde"
+default_language: de
+tags:
+  author: "Andreas Stoll (1882)"
+  composer: "Wolfgang Weßnitzer, Celle (1661)"
+  melody: "Jesu, meines Lebens Leben"
+  reference.de-gl: "140"
+  copyright: "Public Domain"
+  source: "Neues Thüringer Choralbuch digital, Nr. 129 (CC BY 4.0)"
+score:
+  key: d major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 a4 | fis4:m b4:m e4:m d4 | a4 d4
+      a2 | d4 fis4:m d4 e4 | a2
+      d4 a4 | fis4:m b4:m e4:m d4 | a4 d4
+      a2 | d4 fis4:m d4 e4 | a2
+      a2 | d4 e4:m b4:m d4 | e2:m
+      a4 d4 | g4 d4 g4 a4 | d2
+      a4 d4 | g4 a4 e4:m d4 | a2
+      d2 | g4 d4 a2 | d2
+  - type: voice
+    number: 1
+    content: |
+      d4 e | fis d g fis | e d
+      e e | fis a a gis | a2
+      d,4 e | fis d g fis | e d
+      e e | fis a a gis | a2
+      e4 e | fis g b a | g g
+      a a | b d d cis | d d
+      a fis | b a g fis | e2
+      fis4 d | g fis e e | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Herr, das Wort aus Dei -- nem Mun -- de
+      Ist so lieb -- lich, süß und hold!
+      Gu -- te Bot -- schaft, fro -- he Kun -- de,
+      Bes -- ser als das reins -- te Gold!
+      Dei -- ne ew’ -- gen Heils -- ge -- dan -- ken,
+      Dei -- ne Lie -- be o -- hne Schran -- ken,
+      Dein Herz, das sich zu uns neigt,
+      Hast Du völ -- lig uns ge -- zeigt.
+  - type: lyrics
+    number: 2
+    content: |
+      Eins ist not- auf Dich zu hö -- ren,
+      Auf Dein Wort voll Huld und Heil,
+      Zu be -- wah -- ren Dei -- ne Leh -- ren,
+      Ist das al -- ler -- bes -- te Teil.
+      Ja, das Wort, das Du ge -- ge -- ben,
+      Es ist Wahr -- heit, Geist und Le -- ben,
+      Un -- sers We -- ges hel -- les Licht,
+      Wer ihm folgt, der ir -- ret nicht.
+  - type: lyrics
+    number: 3
+    content: |
+      Va -- ter, Dank für die -- se Quel -- le,
+      Le -- bens -- man -- na, Him -- mels -- gab’,
+      Die -- se Leuch -- te uns -- rer See -- le,
+      Die -- sen gu -- ten Wan -- der -- stab!
+      Dank für die -- se Kraft der Schwa -- chen,
+      Weis -- heit, To -- ren klug zu ma -- chen,
+      Dank für die -- ses Schwert im Krieg,
+      Dank für die -- sen Weg zum Sieg!
