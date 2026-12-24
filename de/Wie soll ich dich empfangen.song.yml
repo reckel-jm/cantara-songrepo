@@ -1,0 +1,103 @@
+version: 0.1
+title: Wie soll ich dich empfangen
+default_language: de
+tags:
+  author: Paul Gerhardt
+  composer: Johann Crüger
+  hymnal: EG 11
+  copyright: Public Domain
+score:
+  key: d major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | d e:m d2 | g d4 e:m | d b:m a2 | d1 |
+      d4 e:m d2 | g d4 e:m | d b:m a2 | d1 |
+      d2 a/cis | b4:m a e:sus4 e | a2. d4 |
+      d2 e4:m d | a2. d4 |
+      b2:m a4 d | g2 d | e4:m b:m a2:7 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d4 | fis g a a | g2 fis4
+      g | fis d e e | d2 r4
+      d | fis g a a | g2 fis4
+      g | fis d e e | d2 r4
+      a' | d2 cis | b4 a a( gis) | a2 r4
+      fis | a a g fis | e2 r4
+      fis | d d e fis | g2 fis4
+      a | g fis e e | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Wie soll ich dich emp -- fan -- gen
+      und wie be -- gegn ich dir,
+      o al -- ler Welt Ver -- lan -- gen,
+      o mei -- ner See -- len Zier?
+      O Je -- su, Je -- su, set -- ze
+      mir selbst die Fa -- ckel bei,
+      da -- mit, was dich er -- göt -- ze,
+      mir kund und wis -- send sei.
+  - type: lyrics
+    number: 2
+    content: |
+      Dein Zi -- on streut dir Pal -- men
+      und grü -- ne Zwei -- ge hin,
+      und ich will dir in Psal -- men
+      er -- mun -- tern mei -- nen Sinn.
+      Mein Her -- ze soll dir grü -- nen
+      in ste -- tem Lob und Preis
+      und dei -- nem Na -- men die -- nen,
+      so gut es kann und weiß.
+  - type: lyrics
+    number: 3
+    content: |
+      Ich lag in schwe -- ren Ban -- den,
+      du kommst und machst mich los;
+      ich stand in Spott und Schan -- den,
+      du kommst und machst mich groß
+      und hebst mich hoch zu Eh -- ren
+      und schenkst mir gro -- ßes Gut,
+      das sich nicht lässt ver -- zeh -- ren,
+      wie ir -- disch Reich -- tum tut.
+  - type: lyrics
+    number: 4
+    content: |
+      Nichts, nichts hat dich ge -- trie -- ben
+      zu mir vom Him -- mels -- zelt
+      als das ge -- lieb -- te Lie -- ben,
+      da -- mit du al -- le Welt
+      in ih -- ren tau -- send Pla -- gen
+      und gro -- ßen Jam -- mer -- last,
+      die kein Mund kann aus -- sa -- gen,
+      so fest um -- fan -- gen hast.
+  - type: lyrics
+    number: 5
+    content: |
+      Das schreib dir in dein Her -- ze,
+      du hoch -- be -- trüb -- tes Heer,
+      bei de -- nen Gram und Schmer -- ze
+      sich häuft je mehr und mehr;
+      seid un -- ver -- zagt, ihr ha -- bet
+      die Hil -- fe vor der Tür;
+      der eu -- re Her -- zen la -- bet
+      und trös -- tet, steht all -- hier.
+  - type: lyrics
+    number: 6
+    content: |
+      Er kommt zum Welt -- ge -- rich -- te:
+      zum Fluch dem, der ihm flucht,
+      mit Gnad und sü -- ßem Lich -- te
+      dem, der ihn liebt und sucht.
+      Ach komm, ach komm, o Son -- ne,
+      und hol uns all -- zu -- mal
+      zum ew -- gen Licht und Won -- ne
+      in dei -- nen Freu -- den -- saal.
