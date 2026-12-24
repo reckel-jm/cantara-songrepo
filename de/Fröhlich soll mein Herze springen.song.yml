@@ -1,0 +1,87 @@
+version: 0.1
+title: Fröhlich soll mein Herze springen
+default_language: de
+tags:
+  author: Paul Gerhardt
+  composer: Johann Crüger (1653)
+  hymnal: EG 36
+  copyright: Public Domain
+score:
+  key: c major
+  time: 2/2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 g2 | c1 f4 c4 | g2 c2 | d2:m g2 |
+      c4 d4 e2:m | d1:m | a2 d2:m | g2 c2 |
+      f2 d2:m | e2 a2:m | g2 c2 | g2 a2:m |
+      f2 d2:m7 | g2 c2
+  - type: voice
+    number: 1
+    content: |
+      c2 d | \time 3/2 e2. g4 f e | \time 2/2 d2 c |
+      f4 e d2 | e4 fis g2 |
+      f4 g a d, | e2 d |
+      g2 e | f4 g a a | gis2 a |
+      b4 b c2 | g4 f e2 |
+      a4 g f e | d2 c \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Fröh -- lich soll mein Her -- ze sprin -- gen
+      die -- ser Zeit, da vor Freud
+      al -- le En -- gel sin -- gen.
+      Hört, hört, wie mit vol -- len Chö -- ren
+      al -- le Luft lau -- te ruft:
+      Chris -- tus ist ge -- bo -- ren!
+  - type: lyrics
+    number: 2
+    content: |
+      Heu -- te geht aus sei -- ner Kam -- mer
+      Got -- tes Held, der die Welt
+      reißt aus al -- lem Jam -- mer.
+      Gott wird Mensch, dir, Mensch, zu -- gu -- te,
+      Got -- tes Kind, das ver -- bindt
+      sich mit un -- serm Blu -- te.
+  - type: lyrics
+    number: 3
+    content: |
+      Sollt uns Gott nun kön -- nen has -- sen,
+      der uns gibt, was er liebt
+      ü -- ber al -- le Ma -- ßen?
+      Gott gibt, un -- serm Leid zu weh -- ren,
+      sei -- nen Sohn aus dem Thron
+      sei -- ner Macht und Eh -- ren.
+  - type: lyrics
+    number: 4
+    content: |
+      Er nimmt auf sich, was auf Er -- den
+      wir ge -- tan, gibt sich dran,
+      un -- ser Lamm zu wer -- den,
+      un -- ser Lamm, das für uns stir -- bet
+      und bei Gott für den Tod
+      Gnad und Fried er -- wir -- bet.
+  - type: lyrics
+    number: 5
+    content: |
+      Wer sich fühlt be -- schwert im Her -- zen,
+      wer emp -- findt sei -- ne Sünd
+      und Ge -- wis -- sens -- schmer -- zen,
+      sei ge -- trost: hier wird ge -- fun -- den,
+      der in Eil ma -- chet heil
+      die ver -- gift -- ten Wun -- den.
+  - type: lyrics
+    number: 6
+    content: |
+      Ich will dich mit Fleiß be -- wah -- ren;
+      ich will dir le -- ben hier,
+      dir will ich hin -- fah -- ren;
+      mit dir will ich end -- lich schwe -- ben
+      vol -- ler Freud oh -- ne Zeit
+      dort im an -- dern Le -- ben.

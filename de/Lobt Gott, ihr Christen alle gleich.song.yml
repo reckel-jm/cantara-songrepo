@@ -1,0 +1,64 @@
+version: 0.1
+title: Lobt Gott, ihr Christen alle gleich
+default_language: de
+tags:
+  author: Nikolaus Herman
+  composer: Nikolaus Herman
+  hymnal: EG 27
+  copyright: Public Domain
+score:
+  key: e major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e4 | e2 b4 e4 | a4 b4 e2 | a2 fis2:m | b2. b4:7 |
+      e2 gis2:m | e4 a4 b2 | cis2:m b2 | cis2:m e2 |
+      e2 b2 | e2.
+  - type: voice
+    number: 1
+    content: |
+      e4 | b' b b b | cis b8( a) gis4 \breathe
+      gis | a b cis cis | b2. \breathe
+      b4 | b b b gis | b a8( gis) fis4 \breathe
+      b | gis fis8( e) fis4 fis | e2 \breathe
+      gis | b4 a8( gis) fis4 fis | e2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Lobt Gott, ihr Chris -- ten al -- le gleich,
+      in sei -- nem höchs -- ten Thron,
+      der heut schließt auf sein Him -- mel -- reich
+      und schenkt uns sei -- nen Sohn,
+      und schenkt uns sei -- nen Sohn.
+  - type: lyrics
+    number: 2
+    content: |
+      Er kommt aus sei -- nes Va -- ters Schoß
+      und wird ein Kind -- lein klein,
+      er liegt dort e -- lend, nackt und bloß
+      in ei -- nem Krip -- pe -- lein,
+      in ei -- nem Krip -- pe -- lein.
+  - type: lyrics
+    number: 3
+    content: |
+      Er äu -- ßert sich all sei -- ner G’walt,
+      wird nied -- rig und ge -- ring
+      und nimmt an sich eins Knechts Ge -- stalt,
+      der Schöp -- fer al -- ler Ding,
+      der Schöp -- fer al -- ler Ding.
+  - type: lyrics
+    number: 4
+    content: |
+      Heut schließt er wie -- der auf die Tür
+      zum schö -- nen Pa -- ra -- deis;
+      der Che -- rub steht nicht mehr da -- für.
+      Gott sei Lob, Ehr und Preis,
+      Gott sei Lob, Ehr und Preis!

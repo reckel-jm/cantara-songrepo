@@ -1,0 +1,69 @@
+version: 0.1
+title: Joy to the World
+default_language: en
+tags:
+  author: Isaac Watts
+  composer: Lowell Mason (after George Frideric Handel)
+  bible: Psalm 98
+  copyright: Public Domain
+score:
+  key: d major
+  time: 2/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 | d | d4 a:7 | d2 | g | a:7 | d |
+      d2 | d | d | d |
+      d2 | d | a:7 | a:7 |
+      d4. g8 | d2 | d4/a a:7 | d2
+  - type: voice
+    number: 1
+    content: |
+      d'4 cis8. b16 | a4. g8 | fis4 e | d4.
+      a'8 | b4. b8 | cis4. cis8 | d4.
+      d8 | d( cis) b( a) | a8.( g16 fis8) d' | d( cis) b( a) | a8.( g16 fis8)
+      fis | fis fis fis fis16( g) | a4.
+      g16( fis) | e8 e e e16( fis) | g4.
+      fis16( e) | d8( d'4) b8 | a8.( g16 fis8) g | fis4 e | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Joy to the world! the Lord is come;
+      Let earth re -- ceive her King;
+      Let ev -- ’ry heart pre -- pare him room,
+      And heav’n and na -- ture sing,
+      And heav’n and na -- ture sing,
+      And heav’n, and heav’n and na -- ture sing.
+  - type: lyrics
+    number: 2
+    content: |
+      Joy to the earth! the Sav -- ior reigns;
+      Let men their songs em -- ploy;
+      While fields and floods, rocks, hills and plains
+      Re -- peat the sound -- ing joy,
+      Re -- peat the sound -- ing joy,
+      Re -- peat, re -- peat the sound -- ing joy.
+  - type: lyrics
+    number: 3
+    content: |
+      No more let sins and sor -- rows grow,
+      Nor thorns in -- fest the ground;
+      He comes to make his bless -- ings flow
+      Far as the curse is found,
+      Far as the curse is found,
+      Far as, far as the curse is found.
+  - type: lyrics
+    number: 4
+    content: |
+      He rules the world with truth and grace,
+      And makes the na -- tions prove
+      The glo -- ries of his right -- eous -- ness,
+      And won -- ders of his love,
+      And won -- ders of his love,
+      And won -- ders, won -- ders of his love.

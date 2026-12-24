@@ -1,0 +1,60 @@
+version: 0.1
+title: Ihr Kinderlein, kommet
+default_language: de
+tags:
+  author: Christoph von Schmid
+  composer: Johann Abraham Peter Schulz
+  hymnal: EG 43
+  copyright: Public Domain
+score:
+  key: d major
+  time: 2/4
+  partial: 8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8 | d2 | d2 | a2:7 | d2 |
+      d2 | d2 | a2:7 | d2 |
+      a2 | a2:7 | d2 | g2 |
+      d2 | b2:m | a2:7 | d4.
+  - type: voice
+    number: 1
+    content: |
+      a'8 | a4 fis8 a | a4 fis8 a | g4 e8 g | fis4 r8
+      a | a4 fis8 a | a4 fis8 a | g4 e8 g | fis4 r8
+      fis | e4 e8 e | g4 g8 g | fis4 fis8 fis | b4. \breathe
+      b8 | a4 a8 a | d4 a8 fis | g4 e8 cis | d4. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ihr Kin -- der -- lein, kom -- met, o kom -- met doch all!
+      Zur Krip -- pe her kom -- met in Beth -- le -- hems Stall
+      und seht, was in die -- ser hoch -- hei -- li -- gen Nacht
+      der Va -- ter im Him -- mel für Freu -- de uns macht.
+  - type: lyrics
+    number: 2
+    content: |
+      O seht in der Krip -- pe im nächt -- li -- chen Stall,
+      seht hier bei des Licht -- leins hell -- glän -- zen -- dem Strahl
+      in rein -- li -- chen Win -- deln das himm -- li -- sche Kind,
+      viel schö -- ner und hol -- der, als En -- ge -- lein sind.
+  - type: lyrics
+    number: 3
+    content: |
+      Da liegt es, das Kind -- lein, auf Heu und auf Stroh,
+      Ma -- ri -- a und Jo -- sef be -- trach -- ten es froh;
+      die red -- li -- chen Hir -- ten knien be -- tend da -- vor,
+      hoch o -- ben schwebt ju -- belnd der En -- ge -- lein Chor.
+  - type: lyrics
+    number: 4
+    content: |
+      O beugt wie die Hir -- ten an -- be -- tend die Knie,
+      er -- he -- bet die Hän -- de und dan -- ket wie sie;
+      stimmt freu -- dig, ihr Kin -- der, wer wollt sich nicht freun,
+      stimmt freu -- dig zum Ju -- bel der En -- gel mit ein!

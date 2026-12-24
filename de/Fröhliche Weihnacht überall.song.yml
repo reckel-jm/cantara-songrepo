@@ -1,0 +1,76 @@
+version: 0.1
+title: "Fröhliche Weihnacht überall"
+default_language: de
+tags:
+  author: Rebecca S. Cook (1870), deutsch 1880
+  composer: Rebecca S. Cook (1870)
+  copyright: Public Domain
+score:
+  key: f major
+  time: 4/4
+orders:
+  - refrain-stanza-refrain
+parts:
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f1 | d4:m c4 f2 | f1 | c2:7 f2 |
+      c1 | f1 | c2 f2 | g2:m7 c2 |
+      f1 | f4 c4 f2 | f1 | c2 f2
+  - type: voice
+    number: 1
+    content: |
+      c'8( bes) a bes c4 a | f g a r |
+      a8 g f g a4 f | c e f r |
+      g c c2 | a4 c c2 |
+      g4 d' c a | c bes8( a) g2 |
+      c8( bes) a bes c4 a | f g a r |
+      a8 g f g a4 f | c e f r
+  - type: lyrics
+    number: 1
+    content: |
+      „Fröh -- li -- che Weih -- nacht ü -- ber -- all!“
+      tö -- net durch die Lüf -- te fro -- her Schall.
+      Weih -- nachts -- ton, Weih -- nachts -- baum,
+      Weih -- nachts -- duft in je -- dem Raum!
+      „Fröh -- li -- che Weih -- nacht ü -- ber -- all!“
+      tö -- net durch die Lüf -- te fro -- her Schall.
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c1 | f1 | d1 | g1:m |
+      c1:7 | f1 | f2 c2:7 | f1
+  - type: voice
+    number: 1
+    content: |
+      g'4. a8 bes4 g | a( bes) c2 |
+      d4 c bes a | g2. r4 |
+      g4. a8 bes4 g | a bes c2 |
+      c,4 a' a g | f2. r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Da -- rum al -- le [stim -- met] ein
+      in den Ju -- bel -- ton,
+      denn es kommt das Licht der Welt
+      von des Va -- ters Thron.
+  - type: lyrics
+    number: 2
+    content: |
+      Licht auf dunk -- lem We -- ge,
+      un -- ser Licht bist du;
+      denn du führst, die dir ver -- traun,
+      ein zur sel’ -- gen Ruh.
+  - type: lyrics
+    number: 3
+    content: |
+      Was wir an -- dern ta -- ten,
+      sei ge -- tan für dich,
+      dass be -- ken -- nen je -- der muss,
+      Christ -- kind kam für mich.

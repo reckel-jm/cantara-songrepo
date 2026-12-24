@@ -1,0 +1,66 @@
+version: 0.1
+title: Nun komm, der Heiden Heiland
+default_language: de
+tags:
+  author: Martin Luther nach Ambrosius von Mailand
+  composer: Martin Luther; Fassung nach Johann Sebastian Bach (BWV 36)
+  hymnal: EG 4
+  copyright: Public Domain
+score:
+  key: a minor
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2:m g4 c | e2 a:m |
+      a2:m g4 c | g c a2:m |
+      c4 g c a:m | g e a2:m |
+      a2:m g4 c | e2 a:m
+  - type: voice
+    number: 1
+    content: |
+      a'4 a g c | b8( a) b4 a2 \breathe |
+      a8( b) c4 d c | d e c2 \breathe |
+      c4 d e8( d) c4 | d8( c) b4 a2 \breathe |
+      a4 a g c | b8( a) b4 a2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Nun komm, der Hei -- den Hei -- land,
+      der Jung -- frau -- en Kind er -- kannt,
+      dass sich wun -- der al -- le Welt,
+      Gott solch Ge -- burt ihm be -- stellt.
+  - type: lyrics
+    number: 2
+    content: |
+      Er ging aus der Kam -- mer sein,
+      [dem kö -- nig -- li -- chen] Saal so rein,
+      Gott von Art und Mensch, ein Held;
+      sein’ Weg er zu lau -- fen eilt.
+  - type: lyrics
+    number: 3
+    content: |
+      Sein Lauf kam vom Va -- ter her
+      und kehrt wie -- der zum Va -- ter,
+      fuhr hin -- un -- ter zu der Höll
+      und wie -- der zu Got -- tes Stuhl.
+  - type: lyrics
+    number: 4
+    content: |
+      Dein Krip -- pen glänzt hell und klar,
+      die Nacht gibt ein neu Licht dar.
+      Dun -- kel muss nicht kom -- men drein,
+      der Glaub bleib im -- mer im Schein.
+  - type: lyrics
+    number: 5
+    content: |
+      Lob sei Gott dem Va -- ter g’tan;
+      Lob sei Gott seim ein -- gen Sohn,
+      Lob sei Gott dem Heil -- gen Geist
+      im -- mer und in E -- wig -- keit.

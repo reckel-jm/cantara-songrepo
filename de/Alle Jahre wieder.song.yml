@@ -1,0 +1,49 @@
+version: 0.1
+title: "Alle Jahre wieder"
+default_language: de
+tags:
+  author: Wilhelm Hey (1837)
+  composer: Friedrich Silcher (1842)
+  copyright: Public Domain
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4. f8 c4 g4 | c2 g2 | a2:m d4:m c4 | d2 g2 |
+      c2 c2:7 | f2 g4 f4 | c2 d4:m g4:7 | c1
+  - type: voice
+    number: 1
+    content: |
+      g'4. a8 g4 f | e2 d |
+      c4 d8( e) f4 e | d2. r4 |
+      e4 g a g | c2 b4( a) |
+      g f8( e) f4 g | e2. r4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Al -- le Jah -- re wie -- der
+      kommt das Chris -- tus -- kind
+      auf die Er -- de nie -- der,
+      wo wir Men -- schen sind.
+  - type: lyrics
+    number: 2
+    content: |
+      Kehrt mit sei -- nem Se -- gen
+      ein in je -- des Haus,
+      geht auf al -- len We -- gen
+      mit uns ein und aus.
+  - type: lyrics
+    number: 3
+    content: |
+      Ist auch mir zur Sei -- te
+      still und un -- er -- kannt,
+      dass es treu mich lei -- te
+      an der lie -- ben Hand.

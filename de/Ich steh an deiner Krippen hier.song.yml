@@ -1,0 +1,75 @@
+version: 0.1
+title: Ich steh an deiner Krippen hier
+default_language: de
+tags:
+  author: Paul Gerhardt
+  composer: Johann Sebastian Bach (BWV 469)
+  hymnal: EG 37
+  copyright: Public Domain
+score:
+  key: a minor
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e4 | a1:m | g2 c2 | f2 a2:m | e1 |
+      a1:m | g2 c2 | f1 | e2. g4 |
+      c2 f4 c4 | d4:m g4 c4 g4 | c2 f4 c4 | d4:m g4 c2 |
+      d4 e4 a2:m | e2 a2:m | a2.:m
+  - type: voice
+    number: 1
+    content: |
+      e4 | a b c a | g4. f8 e4 \breathe
+      g | c,4. b8 c4 d | e2 e4 \breathe
+      e | a b c a | g4. f8 e4 \breathe
+      g | c,4. b8 c4 d | e2 e4 \breathe
+      g | c g a g | f4. g8 e4 \breathe
+      g | c g a g | f4. g8 e4 \breathe
+      e | fis gis a8( c) b( a) | gis2 a2~ | a2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ich steh an dei -- ner Krip -- pen hier,
+      o Je -- su, du mein Le -- ben;
+      ich kom -- me, bring und schen -- ke dir,
+      was du mir hast ge -- ge -- ben.
+      Nimm hin, es ist mein Geist und Sinn,
+      Herz, Seel und Mut, nimm al -- les hin
+      und lass dir’s wohl -- ge -- fal -- len.
+  - type: lyrics
+    number: 2
+    content: |
+      Da ich noch nicht ge -- bo -- ren war,
+      da bist du mir ge -- bo -- ren
+      und hast mich dir zu ei -- gen gar,
+      eh ich dich kannt, er -- ko -- ren.
+      Eh ich durch dei -- ne Hand ge -- macht,
+      da hast du schon bei dir be -- dacht,
+      wie du mein woll -- test wer -- den.
+  - type: lyrics
+    number: 3
+    content: |
+      Ich lag in tiefs -- ter To -- des -- nacht,
+      du wa -- rest mei -- ne Son -- ne,
+      die Son -- ne, die mir zu -- ge -- bracht
+      Licht, Le -- ben, Freud und Won -- ne.
+      O Son -- ne, die das wer -- te Licht
+      des Glau -- bens in mir zu -- ge -- richt’,
+      wie schön sind dei -- ne Strah -- len!
+  - type: lyrics
+    number: 4
+    content: |
+      Ich se -- he dich mit Freu -- den an
+      und kann mich nicht satt se -- hen;
+      und weil ich nun nichts wei -- ter kann,
+      bleib ich an -- be -- tend ste -- hen.
+      O dass mein Sinn ein Ab -- grund wär
+      und mei -- ne Seel ein wei -- tes Meer,
+      dass ich dich möch -- te fas -- sen!

@@ -1,0 +1,52 @@
+version: 0.1
+title: O du fröhliche
+default_language: de
+tags:
+  author: "Str. 1: Johannes Daniel Falk; Str. 2–3: Heinrich Holzschuher"
+  composer: Sizilien, vor 1788
+  hymnal: EG 44
+  copyright: Public Domain
+score:
+  key: d major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2 g2 | d2. a4:7 | d2 g2 | a2 d4 a4:7 |
+      d2 a2 | e2:7 a4 b4:m | a2 e2:7 | a1 |
+      a2. b4 | e2:m a2 | d2. a4 | d1 |
+      b2:m g4 d4 | g2 a2 | b2:m a2 | d1
+  - type: voice
+    number: 1
+    content: |
+      a'2 b | a4. g8 fis4( g) | a2 b | a4. g8 fis4( g) |
+      a2 a | b cis4 d | cis2 b | a1 |
+      e4.( fis8) e4 fis | g4.( a8) g2 | fis4.( g8) fis4 g | a4.( b8) a2 |
+      d4( cis) b( a) | d b a g | fis2 e | d1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O du fröh -- li -- che, o du se -- li -- ge,
+      gna -- den -- brin -- gen -- de Weih -- nachts -- zeit!
+      Welt ging ver -- lo -- ren, Christ ist ge -- bo -- ren:
+      Freu -- e, freu -- e dich, o Chris -- ten -- heit!
+  - type: lyrics
+    number: 2
+    content: |
+      O du fröh -- li -- che, o du se -- li -- ge,
+      gna -- den -- brin -- gen -- de Weih -- nachts -- zeit!
+      Christ ist er -- schie -- nen, uns zu ver -- süh -- nen:
+      Freu -- e, freu -- e dich, o Chris -- ten -- heit!
+  - type: lyrics
+    number: 3
+    content: |
+      O du fröh -- li -- che, o du se -- li -- ge,
+      gna -- den -- brin -- gen -- de Weih -- nachts -- zeit!
+      Himm -- li -- sche Hee -- re jauch -- zen dir Eh -- re:
+      Freu -- e, freu -- e dich, o Chris -- ten -- heit!

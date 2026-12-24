@@ -1,0 +1,75 @@
+version: 0.1
+title: Es ist ein Ros entsprungen
+default_language: de
+tags:
+  author: "Str. 1–2: Trier 1599; Str. 3–4: Friedrich Layriz"
+  composer: Speyerer Gesangbuch, Köln 1599
+  hymnal: EG 30
+  copyright: Public Domain
+score:
+  key: f major
+  time: 4/4
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | c4 f4 bes4 f4 | c2 d2:m | bes2 f4 c4 | c4 d4:m bes4 c4 |
+      f1 | c4 f4 bes4 f4 | c2 d2:m | bes2 f4 c4 |
+      c4 d4:m bes4 c4 | f1 | c4 a4:m d4:m g4 | c1 |
+      f2 bes4 f4 | c2 d2 | g2:m f4 c4 | c4 d4:m bes4 c4 | f2
+  - type: voice
+    number: 1
+    content: |
+      c'2 | c4 c d c | c2 a |
+      bes a4 g~ | g f2 e4 | f2 \breathe
+      c'2 | c4 c d c | c2 a |
+      bes a4 g~ | g f2 e4 | f2 r4
+      a | g e f d | c2 r4
+      c' | c c d c | c2 a |
+      bes a4 g~ | g f2 e4 | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Es ist ein Ros ent -- sprun -- gen
+      aus ei -- ner Wur -- zel zart,
+      wie uns die Al -- ten sun -- gen,
+      von Jes -- se kam die Art
+      und hat ein Blüm -- lein bracht
+      mit -- ten im kal -- ten Win -- ter
+      wohl zu der hal -- ben Nacht.
+  - type: lyrics
+    number: 2
+    content: |
+      Das Blüm -- lein, das ich mei -- ne,
+      da -- von Je -- sa -- ja sagt,
+      hat uns ge -- bracht al -- lei -- ne
+      Ma -- rie, die rei -- ne Magd;
+      aus Got -- tes ew -- gem Rat
+      hat sie ein Kind ge -- bo -- ren,
+      wel -- ches uns se -- lig macht.
+  - type: lyrics
+    number: 3
+    content: |
+      Das Blü -- me -- lein so klei -- ne,
+      das duf -- tet uns so süß;
+      mit sei -- nem hel -- len Schei -- ne
+      ver -- treibt’s die Fins -- ter -- nis.
+      Wahr’ Mensch und wah -- rer Gott,
+      hilft uns aus al -- lem Lei -- de,
+      ret -- tet von Sünd und Tod.
+  - type: lyrics
+    number: 4
+    content: |
+      O Je -- su, bis zum Schei -- den
+      aus die -- sem Jam -- mer -- tal
+      lass dein Hilf uns ge -- lei -- ten
+      hin in den Freu -- den -- saal,
+      in dei -- nes Va -- ters Reich,
+      da wir dich e -- wig lo -- ben;
+      o Gott, uns das ver -- leih!

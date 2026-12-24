@@ -1,0 +1,84 @@
+version: 0.1
+title: Hark! The Herald Angels Sing
+default_language: en
+tags:
+  author: Charles Wesley, George Whitefield
+  composer: Felix Mendelssohn Bartholdy
+  copyright: Public Domain
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. c4 | f4/a f4 f4/c c4 | f4/a f4:7/a bes4 g4:m | f4/c c4 f2 |
+      f2. c4 | d4:m f4/c g2:7/b | a4:m g4/b c4 c4/e | f4:maj7 g4 c2 |
+      c2/e f2 | bes4 f4 f4/c c4 | c2/e f2 | bes4 f4 f4/c c4 |
+      bes2. f4 | g4:m d4 g2:m | c4 c4/bes f2/a | bes4 c4 f2
+  - type: voice
+    number: 1
+    content: |
+      c4 f f4. e8 | f4 a a( g) |
+      c c c4. bes8 | a4 g a2 |
+      c,4 f f4. e8 | f4 a a( g) |
+      c g g4. e8 | e4 d c2 |
+      c'4 c c f, | bes a a( g) |
+      c c c f, | bes a a( g) |
+      d'4. d8 d4 c | bes a bes2 |
+      g4 a8( bes) c4. f,8 | f4 g a2
+  - type: lyrics
+    number: 1
+    content: |
+      Hark! the her -- ald an -- gels sing,
+      “Glo -- ry to the new -- born King;
+      Peace on earth, and mer -- cy mild,
+      God and sin -- ners re -- con -- ciled!”
+      Joy -- ful, all ye na -- tions, rise,
+      Join the tri -- umph of the skies;
+      With th’an -- gel -- ic host pro -- claim,
+      “Christ is born in Beth -- le -- hem!”
+  - type: lyrics
+    number: 2
+    content: |
+      Christ, by high -- est heav’n a -- dored;
+      Christ, the ev -- er -- last -- ing Lord;
+      Late in time be -- hold him come,
+      Off -- spring of a vir -- gin’s womb.
+      Veiled in flesh the God -- head see;
+      Hail th’in -- car -- nate De -- i -- ty,
+      Pleased as man with man to dwell,
+      Je -- sus, our Em -- man -- u -- el.
+  - type: lyrics
+    number: 3
+    content: |
+      Hail the heav’n -- born Prince of Peace!
+      Hail the Sun of Right -- eous -- ness!
+      Light and life to all he brings,
+      Ris’n with heal -- ing in his wings.
+      Mild he lays his glo -- ry by,
+      Born that man no more may die,
+      Born to raise the sons of earth,
+      Born to give them sec -- ond birth.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2. d4:7 | g4:m d4 g2:m | c2/bes f2/a | bes4 c4 f2
+  - type: voice
+    number: 1
+    content: |
+      d'4. d8 d4 c | bes a bes2 |
+      g4 a8( bes) c4. f,8 | f4 g f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Hark! the her -- ald an -- gels sing,
+      “Glo -- ry to the new -- born King!”
