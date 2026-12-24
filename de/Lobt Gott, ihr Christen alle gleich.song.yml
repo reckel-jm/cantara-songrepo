@@ -3,13 +3,13 @@ title: Lobt Gott, ihr Christen alle gleich
 default_language: de
 tags:
   author: Nikolaus Herman
-  composer: Nikolaus Herman; Fassung nach Johann Sebastian Bach (BWV 375/376)
+  composer: Nikolaus Herman
   hymnal: EG 27
   reference.de-eg: "27"
   reference.de-gl: "441"
   copyright: Public Domain
 score:
-  key: g major
+  key: e major
   time: 4/4
   partial: 4
 orders:
@@ -21,17 +21,17 @@ parts:
   - type: chords
     number: 1
     content: |
-      g4 | g1 | c4 g g d | g d d a:7 | d2. g4 |
-      g1 | g2 d | a4:m g d2:7 | g1 |
-      a4:m g d2:7 | g2.
+      e4 | e2 b4 e4 | a4 b4 e2 | a2 fis2:m | b2. b4:7 |
+      e2 gis2:m | e4 a4 b2 | cis2:m b2 | cis2:m e2 |
+      e2 b2 | e2.
   - type: voice
     number: 1
     content: |
-      g'4 | d' d d d | e d8( c) b4 \breathe
-      a | b8( cis) d4 d cis | d2. \breathe
-      d4 | d d d8( c) b( c) | d( c) b4 a \breathe
-      d | c b a a | g8( a b c d4) \breathe
-      d | c b a a | g2. \bar "|."
+      e4 | b' b b b | cis b8( a) gis4 \breathe
+      gis | a b cis cis | b2. \breathe
+      b4 | b b b gis | b a8( gis) fis4 \breathe
+      b | gis fis8( e) fis4 fis | e2 \breathe
+      gis | b4 a8( gis) fis4 fis | e2. \bar "|."
   - type: lyrics
     number: 1
     content: |

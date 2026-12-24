@@ -9,7 +9,7 @@ tags:
   reference.de-eg: "48"
   copyright: Public Domain
 score:
-  key: f major
+  key: d major
   time: 3/4
 orders:
   - stanza-refrain-stanza
@@ -20,18 +20,18 @@ parts:
   - type: chords
     number: 1
     content: |
-      f2 bes4 | f2 bes4 | f2 c4 | f2. |
-      f2 bes4 | f2 bes4 | f2 c4 | f2. |
-      f2. | f2 c4 | f2. | f2 c4 |
-      f2 c4 | f2.
+      d2 g4 | d2 g4 | d4 b4:m a4 | d2. |
+      d2 g4 | d2 g4 | d4 b4:m a4 | d2. |
+      d2. | b2:m a4 | d2. | b2:m a4 |
+      d2 a4 | d2.
   - type: voice
     number: 1
     content: |
-      c'4 c8( a) d( bes) | c4 c8( a) d( bes) | c4 a8( c) g( a) | f2. |
-      c'4 c8( a) d( bes) | c4 c8( a) d( bes) | c4 a8( c) g( a) | f2. |
-      f4 a8 f a c | f,4 a8 f g c, |
-      f4 a8 f a c | f,4 a8 f g c, |
-      c'4 a8( c) g( a) | f2. \bar "|."
+      a'4 a8( fis) b( g) | a4 a8( fis) b( g) | a4 fis8( a) e( fis) | d2. \breathe |
+      a'4 a8( fis) b( g) | a4 a8( fis) b( g) | a4 fis8( a) e( fis) | d2. \breathe |
+      d4 fis8 d fis a | d,4 fis8 d e a, |
+      d4 fis8 d fis a | d,4 fis8 d e a, |
+      a'4 fis8( a) e( fis) | d2. \bar "|."
   - type: lyrics
     number: 1
     content: |

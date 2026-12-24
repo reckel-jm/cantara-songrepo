@@ -21,9 +21,9 @@ parts:
   - type: chords
     number: 1
     content: |
-      g4 | g1 | d | g4 d g c | g2 d4 g |
-      g2 d4 a | d g d g | d2 a | d1 |
-      g1 | c2 g | d4 g2 d4 | d2.
+      g4 | g1 | d1 | g4 d4 g4 c4 | g2 d2 |
+      e2:m b4:7 e4:m | d2. g4 | d2 a2 | d1 |
+      g2 c4 g4 | c2 g2 | d4 g4 e4:m a4 | d2.
   - type: voice
     number: 1
     content: |
@@ -60,8 +60,8 @@ parts:
   - type: chords
     number: 1
     content: |
-      g4 | g d g d | g1 | g4 d g c | g2 d4 g |
-      c4 g d g | d2 g4 c | g2 d | g2.
+      d4 | g1 | g1 | g4 d4 g4 c4 |
+      g2 d4 e4:7 | c4 g4 d4 e4:m | d2 g4 c4 | g2 d2 | g2.
   - type: voice
     number: 1
     content: |

@@ -19,10 +19,10 @@ parts:
   - type: chords
     number: 1
     content: |
-      d2 g | d1 | d2 g | d1 |
-      d2 a | g a4 d | a2 e:7 | a1 |
-      a1 | a:7 | d1 | d |
-      b1:m | g2 a | d a:7 | d1
+      d2 g2 | d2. a4:7 | d2 g2 | a2 d4 a4:7 |
+      d2 a2 | e2:7 a4 b4:m | a2 e2:7 | a1 |
+      a2. b4 | e2:m a2 | d2. a4 | d1 |
+      b2:m g4 d4 | g2 a2 | b2:m a2 | d1
   - type: voice
     number: 1
     content: |

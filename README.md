@@ -31,3 +31,5 @@ Changes: only the melody was taken over, the lyrics were laid under it, and the 
 Most melodies and chords of the Christmas songs without a `source` tag are based on the scores of [Musikpiraten/public-domain-season-songs](https://github.com/Musikpiraten/public-domain-season-songs), which are released into the public domain (Unlicense). Some have been transposed or corrected.
 
 Other melodies follow the chorales of J. S. Bach (as noted in the `composer` tag) or, for "Wie soll ich dich empfangen", the [German Wikipedia](https://de.wikipedia.org/wiki/Wie_soll_ich_dich_empfangen).
+
+Where a song is part of the songbook "Macht hoch die Tür – eine Sammlung bekannter Advents- und Weihnachtslieder" (Karlsruhe, November 2023), its key, melody and chords follow that book.

@@ -6,7 +6,7 @@ tags:
   composer: Felix Mendelssohn Bartholdy
   copyright: Public Domain
 score:
-  key: g major
+  key: f major
   time: 4/4
 orders:
   - stanza-refrain-stanza
@@ -17,21 +17,21 @@ parts:
   - type: chords
     number: 1
     content: |
-      g1 | g2. d4 | g1 | g4 d g2 |
-      g1 | g2 e:m | d1 | d4 a:7 d2 |
-      g1 | d4:7 g g d | g1 | d4:7 g g d |
-      c2. g4 | a4:m e:7 a2:m | d:7 g | g4 d g2
+      f2. c4 | f4/a f4 f4/c c4 | f4/a f4:7/a bes4 g4:m | f4/c c4 f2 |
+      f2. c4 | d4:m f4/c g2:7/b | a4:m g4/b c4 c4/e | f4:maj7 g4 c2 |
+      c2/e f2 | bes4 f4 f4/c c4 | c2/e f2 | bes4 f4 f4/c c4 |
+      bes2. f4 | g4:m d4 g2:m | c4 c4/bes f2/a | bes4 c4 f2
   - type: voice
     number: 1
     content: |
-      d4 g g4. fis8 | g4 b b( a) |
-      d d d4. c8 | b4 a b2 |
-      d,4 g g4. fis8 | g4 b b( a) |
-      d a a4. fis8 | fis4 e d2 |
-      d'4 d d g, | c b b( a) |
-      d d d g, | c b b( a) |
-      e' e e d | c b c2 |
-      a4 b8( c) d4. g,8 | g4 a b2
+      c4 f f4. e8 | f4 a a( g) |
+      c c c4. bes8 | a4 g a2 |
+      c,4 f f4. e8 | f4 a a( g) |
+      c g g4. e8 | e4 d c2 |
+      c'4 c c f, | bes a a( g) |
+      c c c f, | bes a a( g) |
+      d'4. d8 d4 c | bes a bes2 |
+      g4 a8( bes) c4. f,8 | f4 g a2
   - type: lyrics
     number: 1
     content: |
@@ -71,12 +71,12 @@ parts:
   - type: chords
     number: 1
     content: |
-      c2. g4 | a4:m e:7 a2:m | d:7 g | g4 d:7 g2
+      d2. d4:7 | g4:m d4 g2:m | c2/bes f2/a | bes4 c4 f2
   - type: voice
     number: 1
     content: |
-      e'4 e e d | c b c2 |
-      a4 b8( c) d4. g,8 | g4 a g2 \bar "|."
+      d'4. d8 d4 c | bes a bes2 |
+      g4 a8( bes) c4. f,8 | f4 g f2 \bar "|."
   - type: lyrics
     number: 1
     content: |
