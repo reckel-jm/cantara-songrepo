@@ -1,0 +1,85 @@
+version: 0.1
+title: "Es wird scho glei dumpa"
+default_language: de
+tags:
+  author: Anton Reidinger (1884)
+  composer: Anton Reidinger (1884)
+  copyright: Public Domain
+score:
+  key: g major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Strophe
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      r4 | g2 d4:7 | g2 g8 d8:7 | g2 d4:7 | g2 d4:7 |
+      g2 d4:7 | g2 g8 d8:7 | g2 d4:7 | g2. |
+      g2. | d2.:7 | g2. | d2. |
+      g2 d4:7 | g2 g8 d8:7 | g2 d4:7 | g2
+  - type: voice
+    number: 1
+    content: |
+      d4 | g g a | b8( d) d4. \breathe
+      c8 | b4 b a | g2 \breathe
+      d4 | g g a | b8( d) d4. \breathe
+      c8 | b4 b a | g2 \breathe
+      d'4 | d b d | d8( c) a4. \breathe
+      c8 | b4 g b | a2 \breathe
+      d,4 | g g a | b8( d) d4. \breathe
+      c8 | b4 b a | g2 \breathe
+  - type: lyrics
+    number: 1
+    content: |
+      Es wird scho glei dum -- pa,
+      es wird scho glei Nacht,
+      drum kimm i zu dir her,
+      mei Hei -- land, auf d’Wacht.
+      Will sin -- ga a Lia -- dl
+      dem Lieb -- ling, dem gloan,
+      du mogst ja net schla -- fa,
+      i hear di scho woan.
+  - type: lyrics
+    number: 2
+    content: |
+      Ver -- giss jetzt, o Kin -- derl,
+      dein Kum -- ma, dei Load,
+      dass du da muasst lei -- dn
+      im Stall auf da Hoad.
+      Es ziern ja die En -- gerl
+      dei Lia -- ga -- statt aus,
+      möcht sche -- na nit sei drin
+      an Kö -- nig sei Haus.
+  - type: lyrics
+    number: 3
+    content: |
+      Schliaß zua dei -- ne Äu -- gerl
+      in Ruah und in Fried
+      und gib ma zum Ab -- schied
+      dein Segn no grad mit.
+      Dann wird a mei Schla -- ferl
+      so sor -- gen -- los sein,
+      dann ko i mi ru -- hig
+      aufs Nie -- da -- legn gfrein.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4:7 | g2 d4:7 | g2. | g2 d4:7 | g2
+  - type: voice
+    number: 1
+    content: |
+      c'8( fis,) | g2 a8( d,) | g2 \breathe
+      g8( b) | d4 b8( g) a8( d,) | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Hei, hei, hei, hei,
+      schlof siaß, herz -- liabs Kind!
