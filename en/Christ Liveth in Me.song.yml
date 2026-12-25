@@ -1,0 +1,84 @@
+version: 0.1
+title: "Christ Liveth in Me"
+default_language: en
+tags:
+  author: "Daniel Webster Whittle (1891)"
+  composer: "James McGranahan (1840–1907)"
+  copyright: "Public Domain"
+  source: "freehymns, Christ Liveth In Me (Public Domain)"
+score:
+  key: g major
+  time: 6/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | s2 d4:7 e2:m g4 | c2. g2
+      g4 | c1. | g1 s4
+      d4:7 | g1 d4 g4:7 | s2 c2.
+      c4 | g2. d2.:7 | g1.
+  - type: voice
+    number: 1
+    content: |
+      d4 | b'2 a4 g2 g4 | g( fis) e d2
+      d4 | e2 g4 c2 e4 | d2.~ d2
+      c4 | b2 b4 b( a) b | d2 c4 g2
+      a4 | b2 b4 a d, a' | g2.~ g
+  - type: lyrics
+    number: 1
+    content: |
+      Once far from God and dead in sin,
+      No light my heart could see;
+      But in God’s Word the light I found,
+      Now Christ _ liv -- eth in me.
+  - type: lyrics
+    number: 2
+    content: |
+      As rays of light from yon -- der sun,
+      The flow’rs of earth set free,
+      So life and light and love came forth
+      From Christ _ liv -- ing in me.
+  - type: lyrics
+    number: 3
+    content: |
+      As lives the flow’r with -- in the seed,
+      As in the cone the tree,
+      So, praise the God of truth and grace,
+      His Spir -- it dwell -- eth in me.
+  - type: lyrics
+    number: 4
+    content: |
+      With long -- ing all my heart is filled,
+      That like Him I may be,
+      As on the won -- drous thought I dwell
+      That Christ _ liv -- eth in me.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g2. b4:m a4:m g4 | d1. |
+      e1.:m | b1. |
+      c1. | g1 s4
+      c4 | g2. d2.:7 | g1 s4
+  - type: voice
+    number: 1
+    content: |
+      b'2. d4 c b | a1. |
+      g2. b4 a g | fis1. |
+      e2. g4 c e | d2 b4 g2
+      a4 | b2. a4 d, a' | g1~ g4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Christ liv -- eth in me,
+      Christ liv -- eth in me,
+      Oh! what a sal -- va -- tion this,
+      That Christ liv -- eth in me.

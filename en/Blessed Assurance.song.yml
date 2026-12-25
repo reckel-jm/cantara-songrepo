@@ -1,0 +1,76 @@
+version: 0.1
+title: "Blessed Assurance"
+default_language: en
+tags:
+  author: "Fanny Crosby (1873)"
+  composer: "Phoebe Palmer Knapp (1873)"
+  copyright: "Public Domain"
+  source: "freehymns, Assurance (Public Domain)"
+score:
+  key: d major
+  time: 9/8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4. | s1 s8 | s2.
+      d4. | s4. a4. e4.:7 | a2.
+      d4. | s1 s8 | s2.
+      d4. | e2.:m a4.:7 | d2.
+  - type: voice
+    number: 1
+    content: |
+      fis8 e d | a'4. a g8 a b | a2.
+      a8 fis a | d4. cis4 cis8 b a gis | a2.
+      fis8 e d | a'4. a g8 a b | a2.
+      d,8 e fis | g4. e d8 e cis | d2.
+  - type: lyrics
+    number: 1
+    content: |
+      Bless -- èd as -- sur -- ance, Je -- sus is mine!
+      O what a fore -- taste of glo -- ry di -- vine!
+      Heir of sal -- va -- tion, pur -- chase of God,
+      Born of His Spir -- it, washed in His blood.
+  - type: lyrics
+    number: 2
+    content: |
+      Per -- fect sub -- mis -- sion, per -- fect de -- light,
+      Vi -- sions of rap -- ture now burst on my sight;
+      An -- gels de -- scend -- ing bring from a -- bove
+      Ech -- oes of mer -- cy, whis -- pers of love.
+  - type: lyrics
+    number: 3
+    content: |
+      Per -- fect sub -- mis -- sion, all is at rest
+      I in my Sav -- ior am hap -- py and blest,
+      Watch -- ing and wait -- ing, look -- ing a -- bove,
+      Filled with His good -- ness, lost in His love.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4. | s2. g4. | d2.
+      d4. | g4. d4. a4. | s2.
+      a4.:7 | d1 s8 | s2.
+      d4. | e2.:m a4.:7 | d2.
+  - type: voice
+    number: 1
+    content: |
+      a'8 a a | d4. a b8 b b | a2.
+      a8 a a | b4. d cis8 cis b | cis2.
+      cis8 d e | d4. a b8 a b | a2.
+      d,8 e fis | g4. e d8. e16 cis8 | d2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      This is my sto -- ry, this is my song,
+      Prais -- ing my Sav -- ior, all the day long;
+      This is my sto -- ry, this is my song,
+      Prais -- ing my Sav -- ior, all the day long.

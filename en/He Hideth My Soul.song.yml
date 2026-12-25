@@ -1,0 +1,87 @@
+version: 0.1
+title: "He Hideth My Soul"
+default_language: en
+tags:
+  author: "Fanny Crosby (1890)"
+  composer: "William James Kirkpatrick (1890)"
+  copyright: "Public Domain"
+  source: "freehymns, He Hideth My Soul (Public Domain)"
+score:
+  key: d major
+  time: 6/8
+  partial: 8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d8 | s2. | g4. d4
+      s8 | d2 a4:7 | s2 s8
+      s8 | d2. | g2 s8
+      s8 | d2 a4:7 | d2 s8
+  - type: voice
+    number: 1
+    content: |
+      a'8 | a8. g16 fis8 fis e d | b'8. b16 b8 a4
+      a8 | a8. g16 fis8 fis g fis | e4.~ e4
+      a8 | a8. g16 fis8 fis e d | b'8. b16 b8 d4
+      b8 | a8. a16 a8 a g e | d4.~ d4
+  - type: lyrics
+    number: 1
+    content: |
+      A won -- der -- ful Sav -- ior is Je -- sus my Lord,
+      A won -- der -- ful Sav -- ior to me;
+      He hid -- eth my soul in the cleft of the rock,
+      Where riv -- ers of pleas -- ure I see.
+  - type: lyrics
+    number: 2
+    content: |
+      A won -- der -- ful Sav -- ior is Je -- sus my Lord,
+      He tak -- eth my bur -- den a -- way;
+      He hold -- eth me up, and I shall not be moved,
+      He giv -- eth me strength as my day.
+  - type: lyrics
+    number: 3
+    content: |
+      With num -- ber -- less bless -- ings each mo -- ment He crowns,
+      And filled with His full -- ness di -- vine,
+      I sing in my rap -- ture, oh, glo -- ry to God
+      For such a Re -- deem -- er as mine!
+  - type: lyrics
+    number: 4
+    content: |
+      When clothed in His bright -- ness, trans -- port -- ed I rise
+      To meet Him in clouds of the sky,
+      His per -- fect sal -- va -- tion, His won -- der -- ful love
+      I’ll shout with the mil -- lions on high.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      s8 | a2.:7 | d4 g8 d4
+      s8 | a2:7 a4 | d2 s8
+      s8 | d2. | g2 s8
+      s8 | d2. | s2 s8
+      s8 | d4 a2:7 | d2 s8
+  - type: voice
+    number: 1
+    content: |
+      a'8 | cis8. cis16 cis8 cis4 b16 cis | d8. cis16 b8 a4
+      a8 | g fis g e b' a | fis4.~ fis4
+      a8 | d8. d16 d8 d4 d16 d | e8. d16 d8 d4
+      b8 | a8. a16 a8 a a a | a4.~ a4
+      b8 | a8. fis16 d8 g8. cis,16 cis8 | d4.~ d4 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      He hid -- eth my soul in the cleft of the rock
+      That shad -- ows a dry, thirst -- y land;
+      He hid -- eth my life in the depths of His love,
+      And cov -- ers me there with His hand,
+      And cov -- ers me there with His hand.

@@ -1,0 +1,83 @@
+version: 0.1
+title: "I Will Sing of My Redeemer"
+default_language: en
+tags:
+  author: "Philip Paul Bliss (1876)"
+  composer: "James McGranahan (1877)"
+  copyright: "Public Domain"
+  source: "freehymns, My Redeemer (Public Domain)"
+score:
+  key: as major
+  time: 9/8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4. | s1 s8 | es2.
+      es4. | es1:7 s8 | as2.
+      as4. | s1 s8 | es2.
+      es4. | es1:7 s8 | as2.
+  - type: voice
+    number: 1
+    content: |
+      \time 9/8 es8( as) bes | c4. c c8( bes) as | bes4. bes
+      es,8( g) bes | des4.~ des4 des8 des( c) bes | c2.
+      es,8( as) bes | c4. c c8( bes) as | bes4. bes
+      es,8( g) as | bes4.~ bes4 bes8 bes( as) g | as2.
+  - type: lyrics
+    number: 1
+    content: |
+      I will sing of my Re -- deem -- er,
+      And His won -- drous love to me;
+      On the cru -- el cross He suf -- fered,
+      From the curse to set me free.
+  - type: lyrics
+    number: 2
+    content: |
+      I will tell the won -- drous sto -- ry,
+      How my lost es -- tate to save,
+      In His bound -- less love and mer -- cy,
+      He the ran -- som free -- ly gave.
+  - type: lyrics
+    number: 3
+    content: |
+      I will praise my dear Re -- deem -- er,
+      His tri -- um -- phant pow’r I’ll tell,
+      How the vic -- to -- ry He giv -- eth
+      O -- ver sin, and death, and hell.
+  - type: lyrics
+    number: 4
+    content: |
+      I will sing of my Re -- deem -- er,
+      And His heav’n -- ly love to me;
+      He from death to life hath brought me,
+      Son of God with Him to be.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4. | des1. | as1 s8
+      as4. | es1. | as1 s8
+      as4. | des1. | as1 s8
+      as4. | s1. | s1 s8
+  - type: voice
+    number: 1
+    content: |
+      \time 12/8 as'8( bes) c | des2.~ des4 des8 f,( as) des | c4. c2.
+      es,8( as) c | bes2.~ bes4 bes8 bes( as) bes | c2.~ c4.
+      as8( bes) c | des2.~ des4 des8 f,( as) des | c4. c2.
+      es,8( as) c | es2.~ es4 des8 c4 bes8 | as2.~ as4. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Sing, oh sing, of my Re -- deem -- er,
+      With His blood, He pur -- chased me.
+      On the cross, He sealed my par -- don,
+      Paid the debt, and made me free.

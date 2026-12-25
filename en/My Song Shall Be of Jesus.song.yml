@@ -1,0 +1,74 @@
+version: 0.1
+title: "My Song Shall Be of Jesus"
+default_language: en
+tags:
+  author: "Fanny Crosby (1875)"
+  composer: "William Howard Doane (1875)"
+  melody: "Alstyne"
+  copyright: "Public Domain"
+  source: "freehymns, Alstyne (Public Domain)"
+score:
+  key: g major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | s1 | s2 d4
+      d4:7 | g2 d4:7 g4 | d2.
+      g4 | s1 | c2.
+      c4 | g2 d4 d4:7 | g2.
+      d4 | b2.:m d4 | s2.
+      d4 | s2 d4:7 g4 | s2.
+      g4 | s1 | c2.
+      c4 | g2 d4 d4:7 | g2.
+  - type: voice
+    number: 1
+    content: |
+      d4 | d4. e8 d4 g | g2 fis4
+      fis | g g c b | d,2.
+      b'8( c) | d4. b8 a4 g | g2 e4
+      e | d g fis e8( fis) | g2.
+      d4 | d'4. d8 d4 c8( b) | a2 d,4
+      d | a'4. a8 a4 g8( a) | b2.
+      b8( c) | d4. b8 a4 g | g2 e4
+      e | d g fis e8( fis) | g2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      My song shall be of Je -- sus;
+      His mer -- cy crowns my days,
+      He fills my cup with bless -- ings,
+      And tunes my heart to praise;
+      My song shall be of Je -- sus,
+      The pre -- cious Lamb of God;
+      Who gave Him -- self my ran -- som,
+      And bought me with His blood.
+  - type: lyrics
+    number: 2
+    content: |
+      My song shall be of Je -- sus;
+      When, sit -- ting at His feet,
+      I call to mind His good -- ness,
+      In med -- i -- ta -- tion sweet;
+      My song shall be of Je -- sus,
+      What -- ev -- er ill be -- tide;
+      I’ll sing the grace that saves me,
+      And keeps me at His side.
+  - type: lyrics
+    number: 3
+    content: |
+      My song shall be of Je -- sus,
+      While press -- ing on my way
+      To reach the bliss -- ful re -- gion
+      Of pure and per -- fect day.
+      And when my soul shall en -- ter
+      The gate of E -- den fair,
+      A song of praise to Je -- sus
+      I’ll sing for -- ev -- er there.

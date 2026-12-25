@@ -1,0 +1,89 @@
+version: 0.1
+title: "Arise, My Soul, Arise"
+default_language: en
+tags:
+  author: "Charles Wesley (1742)"
+  composer: "Lewis Edson (1748–1820)"
+  melody: "Lenox"
+  copyright: "Public Domain"
+  source: "freehymns, Lenox (Public Domain)"
+score:
+  key: bes major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4 | s2. es4 | f2.
+      d4:m | g4:m f4 bes4 f4:7 | bes2.
+      bes4 | s4 f4 bes2 | f2.
+      f4 | bes4 g4:m c4:m f4 | bes2.
+      bes4 | s1 | es2.
+      bes4 | f2. d4:m | g2.:m
+      bes4 | es2. bes4 | f1 | bes2.
+  - type: voice
+    number: 1
+    content: |
+      bes'4 | bes bes f g | f2.
+      f4 | bes c d c | bes2.
+      bes4 | d f d bes | c2.
+      c4 | d bes c a | bes2.
+      f4 | bes bes bes f | g g g
+      bes | c c c d | bes bes bes
+      f | g g g bes | c2 a | bes2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      A -- rise, my soul, a -- rise;
+      Shake off thy guilt -- y fears;
+      The bleed -- ing sac -- ri -- fice
+      In my be -- half ap -- pears:
+      Be -- fore the throne my sure -- ty stands,
+      Be -- fore the throne my sure -- ty stands,
+      My name is writ -- ten on His hands.
+  - type: lyrics
+    number: 2
+    content: |
+      He ev -- er lives a -- bove,
+      For me to in -- ter -- cede;
+      His all re -- deem -- ing love,
+      His pre -- cious blood, to plead:
+      His blood a -- toned for all our race,
+      His blood a -- toned for all our race,
+      And sprin -- kles now the throne of grace.
+  - type: lyrics
+    number: 3
+    content: |
+      Five bleed -- ing wounds He bears;
+      Re -- ceived on Cal -- va -- ry;
+      They pour ef -- fec -- tual prayers;
+      They strong -- ly plead for me:
+      For -- give him, O for -- give, they cry,
+      For -- give him, O for -- give, they cry,
+      Nor let that ran -- somed sin -- ner die!
+  - type: lyrics
+    number: 4
+    content: |
+      The Fa -- ther hears Him pray,
+      His dear a -- noint -- ed One;
+      He can -- not turn a -- way,
+      The pres -- ence of His Son;
+      His Spir -- it an -- swers to the blood,
+      His Spir -- it an -- swers to the blood,
+      And tells me I am born of God.
+  - type: lyrics
+    number: 5
+    content: |
+      My God is rec -- on -- ciled;
+      His pard -- ’ning voice I hear;
+      He owns me for His child;
+      I can no long -- er fear:
+      With con -- fi -- dence I now draw nigh,
+      With con -- fi -- dence I now draw nigh,
+      And Fa -- ther, Ab -- ba, Fa -- ther, cry.

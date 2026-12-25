@@ -1,0 +1,90 @@
+version: 0.1
+title: "I Will Pass over You"
+default_language: en
+tags:
+  author: "Daniel Webster Whittle (1891)"
+  composer: "James McGranahan (1840–1907)"
+  copyright: "Public Domain"
+  source: "freehymns, I Will Pass Over You (Public Domain)"
+score:
+  key: d major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4. | s2 a4:7 | d2
+      d4 | b2:m e4:7 | a4.
+      s8 a4 | d2. | g2
+      a4:7 | d2 a4:7 | d4.
+  - type: voice
+    number: 1
+    content: |
+      a'8 a a | a4. fis8 g e | fis2
+      d4 | d'4. d8 cis b | a4.
+      a8 a a | a4. fis8 g a | b2
+      cis4 | d4. fis,8 b a | d,4.
+  - type: lyrics
+    number: 1
+    content: |
+      When God of old the way of life
+      Would teach to all His own,
+      He placed them safe be -- yond the reach
+      Of death, by blood a -- lone.
+  - type: lyrics
+    number: 2
+    content: |
+      By Christ, the sin -- less Lamb of God,
+      The pre -- cious blood was shed,
+      When He ful -- filled God’s ho -- ly Word,
+      And suf -- fered in our stead.
+  - type: lyrics
+    number: 3
+    content: |
+      O soul, for thee sal -- va -- tion thus
+      By God is free -- ly giv’n;
+      The blood of Christ a -- tones for sin,
+      And makes us meet for Heav’n.
+  - type: lyrics
+    number: 4
+    content: |
+      The wrath of God that was our due,
+      Up -- on the Lamb was laid;
+      And by the shed -- ding of His blood,
+      The debt for us was paid.
+  - type: lyrics
+    number: 5
+    content: |
+      How calm the Judg -- ment hour shall pass
+      To all who do o -- bey
+      The Word of God, and trust the blood,
+      And make that Word their stay!
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      s8 d4 | a2.:7 | d2
+      d4 | a2.:7 | d4.
+      s8 d4 | a2.:7 | d2
+      d4:7 | g2 a4:7 | d4.
+  - type: voice
+    number: 1
+    content: |
+      fis8 a d | cis4. g8 cis b | a2
+      a4 | a4. a8 a a | a4.
+      fis8 a d | cis4. g8 cis8. b16 | a4. r8
+      d4 | d r8 d cis e | d4. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      It is His Word, God’s pre -- cious Word,
+      It stands for -- ev -- er true;
+      When I the Lord, shall see the blood,
+      I will pass o -- ver you.

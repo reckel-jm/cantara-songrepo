@@ -1,0 +1,87 @@
+version: 0.1
+title: "Christ Returneth (It May Be at Morn)"
+default_language: en
+tags:
+  author: "H. L. Turner (1878)"
+  composer: "James McGranahan (1878)"
+  copyright: "Public Domain"
+  source: "freehymns, Christ Returneth (Public Domain)"
+score:
+  key: d major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | s2. | s2. | s2. | s4 a4
+      a4 | d2 a4 | b2:m d4 | a4 e2:7 | a2
+      a4:7 | d4 g4 a4:7 | d2 a4 | a2.:7 | d2
+      d4 | g2. | d2 a4:7 | d2.
+  - type: voice
+    number: 1
+    content: |
+      d8 d | fis4 e d | a'2 b8. a16 | fis4 e d | fis e
+      e4 | fis fis a | d4. e8 d4 | cis d b | b a
+      a4 | a b cis | d2 cis8. d16 | e4. d8 e4 | fis d
+      d8. d16 | d4. cis8 b4 | a( d) cis | d2.
+  - type: lyrics
+    number: 1
+    content: |
+      It _ may be at morn, when the day is a -- wak -- ing,
+      When sun -- light through dark -- ness and shad -- ow is break -- ing
+      That Je -- sus will come in the full -- ness of glo -- ry
+      To re -- ceive from the world His own.
+  - type: lyrics
+    number: 2
+    content: |
+      It _ may be at mid -- day, it may be at twi -- light,
+      It may be, per -- chance, that the black -- ness of mid -- night
+      Will burst in -- to light in the blaze of His glo -- ry,
+      When _ Je -- sus re -- ceives His own.
+  - type: lyrics
+    number: 3
+    content: |
+      While its hosts cry Ho -- san -- na, from Heav -- en de -- scend -- ing,
+      With glo -- ri -- fied saints and the an -- gels at -- tend -- ing,
+      With grace on His brow, like a ha -- lo of glo -- ry,
+      Will _ Je -- sus re -- ceive His own.
+  - type: lyrics
+    number: 4
+    content: |
+      Oh, _ joy! oh, de -- light! Should we go with -- out dy -- ing,
+      No sick -- ness, no sad -- ness, no dread and no cry -- ing.
+      Caught up through the clouds with our Lord in -- to glo -- ry,
+      When _ Je -- sus re -- ceives His own.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d2. | s4 a4:7 d4 | g2. | s2
+      g4 | s4 a4:7 g4 | d2
+      a4 | d2 a4:7 | d2
+      a4 | d2 a4:7 | d2
+      d4 | s4 a2:7 | d2
+  - type: voice
+    number: 1
+    content: |
+      a'2 fis4 | fis g a | b2 b4 | d2
+      d8. d16 | d4 cis b | a2
+      cis8. cis16 | d4 d cis8. cis16 | d4 d
+      e8. e16 | fis4 d cis | d2
+      fis,8. fis16 | a4 g e | d2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O Lord Je -- sus, how long, how long
+      Ere we shout the glad song,
+      Christ re -- turn -- eth! Hal -- le -- lu -- jah!
+      Hal -- le -- lu -- jah! A -- men.
+      Hal -- le -- lu -- jah! A -- men.

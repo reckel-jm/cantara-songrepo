@@ -1,0 +1,106 @@
+version: 0.1
+title: "And Can It Be"
+default_language: en
+tags:
+  author: "Charles Wesley (1738)"
+  composer: "Thomas Campbell (1825)"
+  melody: "Sagina"
+  copyright: "Public Domain"
+  source: "freehymns, Sagina (Public Domain)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g1 | s1 | a2:m d2:7 | g2.
+      g4 | c2 d4 d4:7 | g2 a4:m g4 | d2 a2:7 | d1 |
+      d2. g4 | s2 d4 d4:7 | g1 | d2.
+      g4 | c1 | g2. c4 | g2 d2:7 | g1 |
+      g2 d4 d4:7 | g2 d4 g4 | c2 a4 a4:7 | d2.
+      d4 | g1 | c1 | d2. d4:7 | g2.
+      g4 | s1 | d2. a4:m | c2 d2:7 | g2.
+      b4:m | e4:m c2. | g2 a2:m | g2 d2:7 | g1
+  - type: voice
+    number: 1
+    content: |
+      g'2 g4. a8 | b2. d4 | c( e,) fis( a) | g2.
+      b,4 | c( a') fis( d) | g2 a4( g) | fis2 e | d1 |
+      d2 fis4 g | g2( fis4) d | g2 b | a2.
+      d,4 | e( g2) e4 | d( g2) a4 | b2 a | g1 |
+      b2 a4 d, | g2 a4( b) | c( e,) a( g) | fis4.( e8 d4)
+      d | b( d g) d | e( g c) e, | fis( a d) fis, | g2.
+      g4 | b2 b | a2. a4 | c2 c | b2.
+      b4 | e( g,) e'2 | d c4( a) | g2 fis | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      And can it be that I should gain
+      An in -- t’rest in the Sav -- ior’s blood?
+      Died He for me, who caused His pain,
+      For me, who Him to death pur -- sued?
+      A -- maz -- ing love! How can it be,
+      That Thou, my God, shouldst die for me?
+      A -- maz -- ing love! How can it be,
+      That Thou, my God, shouldst die for me?
+  - type: lyrics
+    number: 2
+    content: |
+      ’Tis mys -- t’ry all: th’Im -- mor -- tal dies:
+      Who can ex -- plore His strange de -- sign?
+      In vain the first -- born ser -- aph tries
+      To sound the depths of love di -- vine.
+      ’Tis mer -- cy all! Let earth a -- dore,
+      Let an -- gel minds in -- quire no more.
+      ’Tis mer -- cy all! Let earth a -- dore;
+      Let an -- gel minds in -- quire no more.
+  - type: lyrics
+    number: 3
+    content: |
+      He left His Fa -- ther’s throne a -- bove
+      So free, so in -- fi -- nite His grace,
+      Emp -- tied Him -- self of all but love,
+      And bled for Ad -- am’s help -- less race:
+      ’Tis mer -- cy all, im -- mense and free,
+      For O my God, it found out me!
+      ’Tis mer -- cy all, im -- mense and free,
+      For O my God, it found out me!
+  - type: lyrics
+    number: 4
+    content: |
+      Long my im -- pris -- oned spir -- it lay,
+      Fast bound in sin and na -- ture’s night;
+      Thine eye dif -- fused a quick -- ’ning ray,
+      I woke, the dun -- geon flamed with light;
+      My chains fell off, my heart was free,
+      I rose, went forth, and fol -- lowed Thee.
+      My chains fell off, my heart was free,
+      I rose, went forth, and fol -- lowed Thee.
+  - type: lyrics
+    number: 5
+    content: |
+      Still the small in -- ward voice I hear,
+      That whis -- pers all my sins for -- giv’n;
+      Still the a -- ton -- ing blood is near,
+      That quenched the wrath of hos -- tile Heav’n.
+      I feel the life His wounds im -- part;
+      I feel the Sav -- ior in my heart.
+      I feel the life His wounds im -- part;
+      I feel the Sav -- ior in my heart.
+  - type: lyrics
+    number: 6
+    content: |
+      No con -- dem -- na -- tion now I dread;
+      Je -- sus, and all in Him, is mine;
+      A -- live in Him, my liv -- ing head,
+      And clothed in right -- eous -- ness di -- vine,
+      Bold I ap -- proach th’e -- ter -- nal throne,
+      And claim the crown, through Christ my own.
+      Bold I ap -- proach th’e -- ter -- nal throne,
+      And claim the crown, through Christ my own.

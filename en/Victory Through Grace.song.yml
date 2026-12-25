@@ -1,0 +1,96 @@
+version: 0.1
+title: "Victory Through Grace"
+default_language: en
+tags:
+  author: "Fanny Crosby (1890)"
+  composer: "John Robson Sweney (1837–1899)"
+  copyright: "Public Domain"
+  source: "freehymns, Victory Through Grace (Public Domain)"
+score:
+  key: bes major
+  time: 9/8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4. | s1 s8 | s2.
+      bes4. | c4.:m bes4. f4.:7 | bes2.
+      bes4. | s1 s8 | s2.
+      bes4. | c4. c2.:7 | f2.
+      f4. | es2. d4. | g2.:m
+      g4.:m | f4.:7 bes4. f4. | bes2.
+      bes4.:7 | es1 s8 | bes2.
+      bes4. | c4.:m bes4. f4. | bes2.
+  - type: voice
+    number: 1
+    content: |
+      bes8 d f | bes4. f d8( f) bes | d4. bes
+      bes8 c d | c4. bes a | bes2.
+      bes,8 d f | bes4. f d8( f) bes | d4. bes
+      bes8 c d | c4. bes g | f2.
+      f8 f f | g4. g a | bes bes
+      bes8 bes bes | c4. bes c | d2.
+      d8 d d | f4. es c | es d
+      bes8 c d | c4. bes a | bes2.
+  - type: lyrics
+    number: 1
+    content: |
+      Con -- quer -- ing now and still to con -- quer,
+      Rid -- eth a king in His might;
+      Lead -- ing the host of all the faith -- ful
+      In -- to the midst of the fight;
+      See them with cour -- age ad -- vanc -- ing,
+      Clad in their bril -- liant ar -- ray,
+      Shout -- ing the name of their lead -- er,
+      Hear them ex -- ult -- ing -- ly say:
+  - type: lyrics
+    number: 2
+    content: |
+      Con -- quer -- ing now and still to con -- quer,
+      Who is this won -- der -- ful king?
+      Whence are the ar -- mies which He lead -- eth,
+      While of His glo -- ry they sing?
+      He is our Lord and Re -- deem -- er,
+      Sav -- ior and mon -- arch di -- vine;
+      They are the stars that for -- ev -- er
+      Bright in His king -- dom shall shine.
+  - type: lyrics
+    number: 3
+    content: |
+      Con -- quer -- ing now and still to con -- quer,
+      Je -- sus, Thou rul -- er of all,
+      Thrones and their scep -- ters all shall per -- ish,
+      Crowns and their splen -- dor shall fall,
+      Yet shall the ar -- mies Thou lead -- est,
+      Faith -- ful and true to the last,
+      Find in Thy man -- sions e -- ter -- nal
+      Rest, when their war -- fare is past.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes4. | s1 s8 | c4.:m f4.
+      d4.:m | f4. bes4. f4.:7 | bes2.
+      bes4.:7 | es1 s8 | bes2.
+      bes4. | c4.:m bes4. f4. | bes2.
+  - type: voice
+    number: 1
+    content: |
+      f8 g a | bes2. bes8( a) bes | c4. f,
+      f8 f f | c'4. d es | d2.
+      d8 d d | f4. es c | es d
+      bes8 c d | c4. bes a | bes2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Not to the strong is the bat -- tle,
+      Not to the swift is the race,
+      Yet to the true and the faith -- ful
+      Vic -- t’ry is prom -- ised through grace.

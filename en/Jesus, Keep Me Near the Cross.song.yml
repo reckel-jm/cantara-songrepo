@@ -1,0 +1,83 @@
+version: 0.1
+title: "Jesus, Keep Me Near the Cross"
+default_language: en
+tags:
+  author: "Fanny Crosby (1869)"
+  composer: "William Howard Doane (1869)"
+  copyright: "Public Domain"
+  source: "freehymns, Near The Cross (Public Domain)"
+score:
+  key: f major
+  time: 6/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 bes4 f2 c4:7 | d2:m bes1 |
+      f1. | s2. c2. |
+      f2 bes4 f2 c4:7 | d2:m bes1 |
+      f1 s4 c4 | c2.:7 f2.
+  - type: voice
+    number: 1
+    content: |
+      a'2 bes4 a2 g4 | f2 d4 d2. |
+      c2 f4 f2 a4 | a2. g |
+      a2 bes4 a2 g4 | f2 d4 d2. |
+      c2 f4 f2 e4 | g2. f
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus, keep me near the cross,
+      There a pre -- cious foun -- tain
+      Free to all, a heal -- ing stream
+      Flows from Cal -- v’ry’s moun -- tain.
+  - type: lyrics
+    number: 2
+    content: |
+      Near the cross, a trem -- bling soul,
+      Love and mer -- cy found me;
+      There the bright and morn -- ing star
+      Sheds its beams a -- round me.
+  - type: lyrics
+    number: 3
+    content: |
+      Near the cross! O Lamb of God,
+      Bring its scenes be -- fore me;
+      Help me walk from day to day,
+      With its shad -- ow o’er me.
+  - type: lyrics
+    number: 4
+    content: |
+      Near the cross I’ll watch and wait
+      Hop -- ing, trust -- ing ev -- er,
+      Till I reach the gold -- en strand,
+      Just be -- yond the riv -- er.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f1. | bes1. |
+      f2 bes4 f2. | s2. c2. |
+      f2 g4:m f2 a4:7 | d2:m bes1 |
+      f1 s4 c4 | c2.:7 f2.
+  - type: voice
+    number: 1
+    content: |
+      a'2 c4 c2. | bes2 d4 d2. |
+      c2 d4 c2 a4 | a2. g |
+      a2 bes4 a2 g4 | f2 d4 d2. |
+      c2 f4 f2 e4 | g2. f \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      In the cross, in the cross,
+      Be my glo -- ry ev -- er;
+      Till my rap -- tured soul shall find
+      Rest be -- yond the riv -- er.

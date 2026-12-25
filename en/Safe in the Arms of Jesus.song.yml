@@ -1,0 +1,96 @@
+version: 0.1
+title: "Safe in the Arms of Jesus"
+default_language: en
+tags:
+  author: "Fanny Crosby (1868)"
+  composer: "William Howard Doane (1832–1915)"
+  copyright: "Public Domain"
+  source: "freehymns, Safe In The Arms Of Jesus (Public Domain)"
+score:
+  key: g major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g1 | s1 |
+      g1 | d1 |
+      g1 | s2 g2:7 |
+      c2 g4 d4:7 | g1 |
+      d1 | s1 |
+      a4 a4:7 g4 a4:7 | d1 |
+      d2. d4:7 | g1 |
+      d4 a2. | d2 d2:7
+  - type: voice
+    number: 1
+    content: |
+      b'4 a8. g16 d4 g | b4.( c8) b2 |
+      d4 e8. d16 b4 g | a1 |
+      b4 a8. g16 d4 g | b4.( c8) d2 |
+      d8( c) b a g4 fis | g1 |
+      a4 a8. b16 a4 a | a2 d |
+      cis4 cis8. cis16 b4 a | a2( d) |
+      a4 a8. b16 a4 d | d2 b |
+      a4 cis8. d16 e4 cis | d2( c)
+  - type: lyrics
+    number: 1
+    content: |
+      Safe in the arms of Je -- sus,
+      Safe on His gen -- tle breast,
+      There by His love o’er -- shad -- ed,
+      Sweet -- ly my soul shall rest.
+      Hark! ’tis the voice of an -- gels,
+      Borne in a song to me.
+      O -- ver the fields of glo -- ry,
+      O -- ver the jas -- per sea.
+  - type: lyrics
+    number: 2
+    content: |
+      Safe in the arms of Je -- sus,
+      Safe from cor -- rod -- ing care,
+      Safe from the world’s temp -- ta -- tions,
+      Sin can -- not harm me there.
+      Free from the blight of sor -- row,
+      Free from my doubts and fears;
+      On -- ly a few more tri -- als,
+      On -- ly a few more tears!
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- sus, my heart’s dear ref -- uge,
+      Je -- sus has died for me;
+      Firm on the Rock of Ag -- es,
+      Ev -- er my trust shall be.
+      Here let me wait with pa -- tience,
+      Wait till the night is o’er;
+      Wait till I see the morn -- ing
+      Break on the gold -- en shore.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g1 | s1 |
+      g1 | d1 |
+      g1 | s2 g2:7 |
+      c2 g4 d4:7 | g1
+  - type: voice
+    number: 1
+    content: |
+      b'4 a8. g16 d4 g | b4.( c8) b2 |
+      d4 e8. d16 b4 g | a1 |
+      b4 a8. g16 d4 g | b4.( c8) d2 |
+      d8( c) b a g4 fis | g1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Safe in the arms of Je -- sus,
+      Safe on His gen -- tle breast
+      There by His love o’er -- shad -- ed,
+      Sweet -- ly my soul shall rest.

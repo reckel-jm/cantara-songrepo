@@ -1,0 +1,68 @@
+version: 0.1
+title: "O for a Thousand Tongues to Sing"
+default_language: en
+tags:
+  author: "Charles Wesley (1739)"
+  composer: "Carl Gotthelf Gläser (1828)"
+  melody: "Azmon"
+  copyright: "Public Domain"
+  source: "freehymns, Azmon (Public Domain)"
+score:
+  key: g major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      d4 | g4 d2 | g4 e4:m
+      d4 | g4 d4:7 g4 | d2
+      d4 | g2. | c2
+      c4 | g2 d4:7 | g2
+  - type: voice
+    number: 1
+    content: |
+      d4 | g8 g a4 a | b8 a g4
+      a | b8 b c4 b | a2
+      d4 | d8 b b4 g | g8 e e4
+      g8( c,) | d g g4 a | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O for a thou -- sand tongues to sing
+      My great Re -- deem -- er’s praise,
+      The glo -- ries of my God and King,
+      The tri -- umphs of his grace!
+  - type: lyrics
+    number: 2
+    content: |
+      My gra -- cious Mast -- er and my God,
+      As -- sist me to pro -- claim,
+      To spread through all the earth a -- broad,
+      The hon -- ors of Thy name.
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- sus! the name that charms our fears,
+      That bids our sor -- rows cease;
+      ’Tis mu -- sic in the sin -- ner’s ears,
+      ’Tis life, and health, and peace.
+  - type: lyrics
+    number: 4
+    content: |
+      He breaks the pow’r of can -- celed sin,
+      He sets the pris -- ’ner free;
+      His blood can make the foul -- est clean;
+      His blood a -- vailed for me.
+  - type: lyrics
+    number: 5
+    content: |
+      Hear Him, ye deaf; His praise, ye dumb,
+      Your loos -- ened tongues em -- ploy;
+      Ye blind, be -- hold your Sav -- ior come,
+      And leap, ye lame, for joy.

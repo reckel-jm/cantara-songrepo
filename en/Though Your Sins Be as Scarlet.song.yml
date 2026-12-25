@@ -1,0 +1,83 @@
+version: 0.1
+title: "Though Your Sins Be as Scarlet"
+default_language: en
+tags:
+  author: "Fanny Crosby (1887)"
+  composer: "William Howard Doane (1832–1915)"
+  copyright: "Public Domain"
+  source: "freehymns, Though Your Sins Be As Scarlet (Public Domain)"
+score:
+  key: as major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 | s2. | des4 as4
+      as4 | es2 des4 | as2
+      as4 | s2. | des4 as4
+      as4 | es2 es4:7 | as2
+      es4:7 | s2. | as2
+      bes4:7 | c2.:m | f2:m
+      es4:7 | as2. | des4 as4
+      as4 | s2. | des4 as4
+      as4 | des2. | as2
+      as4 | es2 es4:7 | as2
+  - type: voice
+    number: 1
+    content: |
+      es8. es16 | es2 c16( des) es8 | f4 es
+      es8. as16 | g8. as16 g4 f | es2
+      es8. es16 | es2 c16( des) es8 | f4 es
+      es8. as16 | g8. as16 g4 bes | as2
+      es16 f es8 | bes'2(~ bes16 c) bes8 | as4 as
+      as8 bes | c2 c,4 | f2
+      es8. es16 | es2 c16( des) es8 | f4 es
+      c'8. c16 | c2 as16( bes) c8 | des4 c
+      bes8 as | as4. g8 as8. f16 | es2
+      es8 es | es4. es8 es8. es16 | es2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Though your sins be as scar -- let,
+      They shall be as white as snow;
+      Though your sins be as scar -- let,
+      They shall be as white as snow;
+      Though they be red like crim -- son,
+      They shall be as wool!
+      Though your sins be as scar -- let,
+      Though your sins be as scar -- let,
+      They shall be as white as snow,
+      They shall be as white as snow.
+  - type: lyrics
+    number: 2
+    content: |
+      Hear the voice that en -- treats you,
+      “O re -- turn ye un -- to God!”
+      Hear the voice that en -- treats you,
+      “O re -- turn ye un -- to God!”
+      He is of great com -- pas -- sion,
+      And of won -- drous love;
+      Hear the voice that en -- treats you,
+      Hear the voice that en -- treats you,
+      “O re -- turn ye un -- to God!
+      O re -- turn ye un -- to God!”
+  - type: lyrics
+    number: 3
+    content: |
+      He’ll for -- give your trans -- gres -- sions,
+      And re -- mem -- ber them no more;
+      He’ll for -- give your trans -- gres -- sions,
+      And re -- mem -- ber them no more;
+      Look un -- to Me, ye peo -- ple,
+      Saith the Lord your God!
+      He’ll for -- give your trans -- gres -- sions,
+      He’ll for -- give your trans -- gres -- sions,
+      And re -- mem -- ber them no more,
+      And re -- mem -- ber them no more.

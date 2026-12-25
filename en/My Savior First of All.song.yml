@@ -1,0 +1,96 @@
+version: 0.1
+title: "My Savior First of All"
+default_language: en
+tags:
+  author: "Fanny Crosby (1820–1915)"
+  composer: "John Robson Sweney (1837–1899)"
+  copyright: "Public Domain"
+  source: "freehymns, My Savior First Of All (Public Domain)"
+score:
+  key: as major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 | s2.
+      as4 | s4 des4 as4
+      as4 | s2. es4 | s2.
+      as4 | s2.
+      as4 | des2.
+      des4 | as2 es2:7 | as2.
+  - type: voice
+    number: 1
+    content: |
+      as'8 bes | c4 c8 c c c
+      bes as | c as as f es4
+      es8 es | as as as as as c bes as | bes2.
+      c8 des | es4 as,8 bes c c
+      es, es | f f f f as4
+      g8 f | es es as c c bes f g | as2.
+  - type: lyrics
+    number: 1
+    content: |
+      When my life work is end -- ed,
+      And I cross the swell -- ing tide,
+      When the bright and glor -- ious morn -- ing I shall see;
+      I shall know my Re -- deem -- er
+      When I reach the oth -- er side,
+      And His smile will be the first to wel -- come me.
+  - type: lyrics
+    number: 2
+    content: |
+      Oh, the soul thrill -- ing rap -- ture
+      When I view His bless -- èd face,
+      And the lust -- er of His kind -- ly beam -- ing eye;
+      How my full heart will praise Him
+      For the mer -- cy, love and grace,
+      That pre -- pare for me a man -- sion in the sky.
+  - type: lyrics
+    number: 3
+    content: |
+      Oh, the dear ones in glo -- ry,
+      How they beck -- on me to come,
+      And our par -- ting at the riv -- er I re -- call;
+      To the sweet vales of E -- den
+      They will sing my wel -- come home;
+      But I long to meet my Sav -- ior first of all.
+  - type: lyrics
+    number: 4
+    content: |
+      Through the gates to the cit -- y
+      In a robe of spot -- less white,
+      He will lead me where no tears will ev -- er fall;
+      In the glad song of ag -- es
+      I shall min -- gle with de -- light;
+      But I long to meet my Sav -- ior first of all.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 | es1:7 | as2.
+      as4 | s2. es4 | s2.
+      as4 | as1 | des2.
+      des4 | as2 es2:7 | as2.
+  - type: voice
+    number: 1
+    content: |
+      c'8 c | bes2~ bes8 g f g | as2 es4
+      as8 bes | c4 c8 c des( c) bes as | bes2.
+      c8 des | es2( es8) c des c | bes2 f4
+      g8 f | es4 as8 c c( bes) f g | as2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      I shall know Him, I shall know Him,
+      And re -- deemed by His side I shall stand,
+      I shall know Him, I shall know Him,
+      By the print of the nails in His hand.

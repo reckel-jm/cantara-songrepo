@@ -1,0 +1,89 @@
+version: 0.1
+title: "O for a Heart to Praise My God"
+default_language: en
+tags:
+  author: "Charles Wesley (1742)"
+  composer: "Thomas Augustine Arne (1762)"
+  melody: "Arlington"
+  copyright: "Public Domain"
+  source: "freehymns, Arlington (Public Domain)"
+score:
+  key: f major
+  time: 3/2
+  partial: 2
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2 | s1 c2:7 | d1:m
+      c2 | f4 a4:m g2:m f2 | s2 c2
+      c2:7 | f1 bes2 | f1
+      f2 | g2:m f2 c2:7 | f1
+  - type: voice
+    number: 1
+    content: |
+      f2 | a4. a8 a2 g | f4. f8 f2
+      g | a4 c bes2 a | a( g)
+      bes | a4. a8 a2 d | c4. c8 c2
+      f, | g4 bes a2 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      O for a heart to praise my God,
+      A heart from sin set free!
+      A heart that al -- ways feels Thy blood
+      So free -- ly spilt for me!
+  - type: lyrics
+    number: 2
+    content: |
+      A heart re -- signed, sub -- mis -- sive, meek,
+      My dear Re -- deem -- er’s throne,
+      Where on -- ly Christ is heard to speak,
+      Where Je -- sus reigns a -- lone.
+  - type: lyrics
+    number: 3
+    content: |
+      A hum -- ble, low -- ly, con -- trite, heart,
+      Be -- liev -- ing, true and clean,
+      Which nei -- ther life nor death can part
+      From Him that dwells with -- in.
+  - type: lyrics
+    number: 4
+    content: |
+      A heart in ev -- ’ry thought re -- newed
+      And full of love di -- vine,
+      Per -- fect and right and pure and good,
+      A cop -- y, Lord, of Thine.
+  - type: lyrics
+    number: 5
+    content: |
+      Thy tend -- er heart is still the same,
+      And melts at hu -- man woe:
+      Je -- su, for Thee dis -- tressed I am,
+      I want Thy love to know.
+  - type: lyrics
+    number: 6
+    content: |
+      My heart, Thou know’st, can nev -- er rest
+      Till Thou cre -- ate my peace;
+      Till of mine E -- den re -- pos -- sessed,
+      From self, and sin, I cease.
+  - type: lyrics
+    number: 7
+    content: |
+      Fruit of Thy gra -- cious lips, on me
+      Be -- stow that peace un -- known,
+      The hid -- den man -- na, and the tree
+      Of life, and the white stone.
+  - type: lyrics
+    number: 8
+    content: |
+      Thy na -- ture, gra -- cious Lord, im -- part;
+      Come quick -- ly from a -- bove;
+      Write Thy new name up -- on my heart,
+      Thy new, best name of Love.

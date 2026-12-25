@@ -1,0 +1,95 @@
+version: 0.1
+title: "Christ the Lord Is Risen Today"
+default_language: en
+tags:
+  author: "Charles Wesley (1739)"
+  composer: "Lyra Davidica (1708)"
+  melody: "Easter Hymn"
+  copyright: "Public Domain"
+  source: "freehymns, Christ the Lord Is Risen Today (Public Domain)"
+score:
+  key: c major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c2 g4 c4 | f2. c4 |
+      c2 d4:m c4 | s4 g4:7 c2 |
+      f4 c4 f4 c4 | d4:m c2 g4 |
+      c2 d4:m c4 | s4 g4:7 c2 |
+      g4 a4:m g2 | c4 d4:m c2 |
+      g2 d4:7 g4 | s4 d4:7 g2 |
+      g2 c2 | f2. c4 |
+      c2 f4 c4 | s4 g4:7 c2
+  - type: voice
+    number: 1
+    content: |
+      c4 e g c, | f a a( g) |
+      e8( f g c, f4) e8( f) | e4( d) c2 |
+      f4 g a g | f e e( d) |
+      e8( f g c, f4) e8( f) | e4( d) c2 |
+      b'4 c d g, | c d e2 |
+      b8( c d g, c4) b8( c) | b4( a) g2 |
+      g8( a) b( g) c4 e, | f a a( g) |
+      c8( b c g a b) c( d) | c4( b) c2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Christ the Lord is ris’n to -- day,
+      Al -- le -- lu -- ia!
+      Sons of men and an -- gels say:
+      Al -- le -- lu -- ia!
+      Raise your joys and tri -- umphs high,
+      Al -- le -- lu -- ia!
+      Sing, ye heav’ns, and earth re -- ply,
+      Al -- le -- lu -- ia!
+  - type: lyrics
+    number: 2
+    content: |
+      Love’s re -- deem -- ing work is done,
+      Al -- le -- lu -- ia!
+      Fought the fight, the bat -- tle won,
+      Al -- le -- lu -- ia!
+      Lo! the Sun’s e -- clipse is o’er,
+      Al -- le -- lu -- ia!
+      Je -- sus lives to die no more.
+      Al -- le -- lu -- ia!
+  - type: lyrics
+    number: 3
+    content: |
+      Vain the stone, the watch, the seal,
+      Al -- le -- lu -- ia!
+      Christ hath burst the gates of hell,
+      Al -- le -- lu -- ia!
+      Death in vain for -- bids Him rise,
+      Al -- le -- lu -- ia!
+      Christ hath o -- pened par -- a -- dise,
+      Al -- le -- lu -- ia!
+  - type: lyrics
+    number: 4
+    content: |
+      Lives a -- gain our glor -- ious king;
+      Al -- le -- lu -- ia!
+      Where, O death, is now thy sting?
+      Al -- le -- lu -- ia!
+      Once He died our souls to save,
+      Al -- le -- lu -- ia!
+      Where thy vic -- to -- ry, O grave?
+      Al -- le -- lu -- ia!
+  - type: lyrics
+    number: 5
+    content: |
+      Soar we now where Christ hath led,
+      Al -- le -- lu -- ia!
+      Fol -- lowing our ex -- alt -- ed head,
+      Al -- le -- lu -- ia!
+      Made like Him, like Him we rise,
+      Al -- le -- lu -- ia!
+      Ours the cross, the grave, the skies,
+      Al -- le -- lu -- ia!

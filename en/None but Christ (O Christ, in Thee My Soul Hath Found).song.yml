@@ -1,0 +1,84 @@
+version: 0.1
+title: "None but Christ (O Christ, in Thee My Soul Hath Found)"
+default_language: en
+tags:
+  author: "B. E. (attributed to Emma Frances Bevan, 1827–1909)"
+  composer: "James McGranahan (1879)"
+  copyright: "Public Domain"
+  source: "freehymns, None But Christ (Public Domain)"
+score:
+  key: f major
+  time: 4/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | s4 d4:m a4:m f4 | c4:7 f4 c4
+      f4 | bes2 c2 | f2.
+      f4 | s4 d4:m a4:m f4 | c4:7 f4 c4
+      f4 | c2 d4:m g4:7 | c2.:7
+  - type: voice
+    number: 1
+    content: |
+      c8( f) | a4 a a f8( a) | c4 c c
+      c8( a) | g4. g8 g4 f8( g) | a2.
+      c,8( f) | a4 a a f8( a) | c4 c c
+      c8( a) | g4. c8 c( b) a( b) | c2.
+  - type: lyrics
+    number: 1
+    content: |
+      O Christ, in Thee my soul hath found,
+      And found in Thee a -- lone,
+      The peace, the joy I sought so long,
+      The bliss till now un -- known.
+  - type: lyrics
+    number: 2
+    content: |
+      I sighed for rest and hap -- pi -- ness,
+      I yearned for them, not Thee;
+      But, while I passed my Sav -- ior by,
+      His love laid hold on me.
+  - type: lyrics
+    number: 3
+    content: |
+      I tried the bro -- ken cis -- terns, Lord,
+      But, ah, the wa -- ters failed;
+      E’en as I stooped to drink they fled,
+      And mocked me as I wailed.
+  - type: lyrics
+    number: 4
+    content: |
+      The pleas -- ures lost I sad -- ly mourned,
+      But nev -- er wept for Thee,
+      Till grace the sight -- less eyes re -- ceived,
+      Thy love -- li -- ness to see.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4:7 | f2. bes4 | f2.
+      f4 | s2 d2:m | c2.
+      c4 | f1 | f4:7 bes2
+      g4:m | f4 bes4 f4 c4 | f2.
+  - type: voice
+    number: 1
+    content: |
+      c'4 | c4. c8 c( a) d( c) | c4. bes8 a4
+      f8( g) | a4. a8 a( c) bes( a) | g2.
+      c,4 | f4. f8 a4. a8 | c( a bes) c d4
+      d | c8( a) bes( g) f4 e | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Now none but Christ can sat -- is -- fy,
+      None oth -- er name for me!
+      There’s love, and life, and last -- ing joy,
+      Lord Je -- sus, found in Thee.
