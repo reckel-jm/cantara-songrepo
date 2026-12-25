@@ -1,0 +1,83 @@
+version: 0.1
+title: "To God Be the Glory"
+default_language: en
+tags:
+  author: "Fanny Crosby (1875)"
+  composer: "William Howard Doane (1832–1915)"
+  copyright: "Public Domain"
+  source: "freehymns, To God Be The Glory (Public Domain)"
+score:
+  key: as major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 | s2 es4:7 | as2. | es2. | as2
+      as4 | des2. | as2. | bes2.:7 | es2
+      es4:7 | as2 es4:7 | as2. | es2. | as2
+      as4:7 | des4 bes2:m | as4 es4 as4 | s2 es4:7 | as2
+  - type: voice
+    number: 1
+    content: |
+      es4 | es2 f8. g16 | as4 es as | bes es, bes' | c2
+      c4 | des f, des' | c as c | c bes f | bes2
+      es,4 | es2 f8. g16 | as4 es as | bes es, bes' | c2
+      c4 | es des bes | as g as | c c bes | as2
+  - type: lyrics
+    number: 1
+    content: |
+      To God be the glo -- ry, great things He has done;
+      So loved He the world that He gave us His Son,
+      Who yield -- ed His life an a -- tone -- ment for sin,
+      And o -- pened the life gate that all may go in.
+  - type: lyrics
+    number: 2
+    content: |
+      O per -- fect re -- demp -- tion, the pur -- chase of blood,
+      To ev -- ’ry be -- liev -- er the prom -- ise of God;
+      The vil -- est of -- fend -- er who tru -- ly be -- lieves,
+      That mo -- ment from Je -- sus a par -- don re -- ceives.
+  - type: lyrics
+    number: 3
+    content: |
+      Great things He has taught us, great things He has done,
+      And great our re -- joi -- cing through Je -- sus the Son;
+      But pur -- er, and high -- er, and great -- er will be
+      Our won -- der, our trans -- port, when Je -- sus we see.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 | s2. | s2
+      as4 | s4 bes4:m as4 | es2
+      es4 | es2:7 es4 | es2:7
+      es4:7 | as2 es4:7 | as2
+      es4:7 | as2 es4:7 | as2. | es2. | as2
+      as4:7 | des4 bes2:m | as4 es4 as4 | s2 es4:7 | as2
+  - type: voice
+    number: 1
+    content: |
+      c'8. des16 | es2 c8. des16 | es2
+      es8. c16 | as4 bes c | bes2
+      bes8. c16 | des2 bes8. c16 | des2
+      des8 bes | es4 es des | c2
+      es,4 | es2 f8. g16 | as4 es as | bes es, bes' | c2
+      c4 | es des bes | as g as | c c bes | as2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Praise the Lord, praise the Lord,
+      Let the earth hear His voice!
+      Praise the Lord, praise the Lord,
+      Let the peo -- ple re -- joice!
+      O come to the Fa -- ther, through Je -- sus the Son,
+      And give Him the glo -- ry, great things He has done.

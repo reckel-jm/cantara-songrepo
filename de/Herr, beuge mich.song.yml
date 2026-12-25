@@ -31,7 +31,7 @@ parts:
       es4 | g( as) f | es2 g4 | bes2 c4 | bes2
       bes4 | es2 d4 | c2 bes4 | bes( as) g | g( f)
       f | bes2 c4 | d2 bes4 | es( g,) a | bes2
-      es,4 | as2 g4 | f2 es4 | es8.( f16 g4) d | es2 \bar "|."
+      es,4 | as2 g4 | f2 es4 | es8.( f16 g4) f | es2 \bar "|."
   - type: lyrics
     number: 1
     content: |

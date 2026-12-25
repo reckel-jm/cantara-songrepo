@@ -1,0 +1,61 @@
+version: 0.1
+title: "Ye Servants of God"
+default_language: en
+tags:
+  author: "Charles Wesley (1744)"
+  composer: "William Croft (1708)"
+  melody: "Hanover"
+  copyright: "Public Domain"
+  source: "freehymns, Hanover (Public Domain)"
+score:
+  key: as major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 | s2 es4 | as2 es4 | f4:m bes4:m es4 | as2
+      es4 | as4 es4 f4:m | es2 as4 | es4 as4 bes4:7 | es2
+      c4 | f4:m bes4:m c4 | f2:m es4:7 | as4 es4 bes4:7 | es2
+      c4:m | des4 es4:7 f4:m | es2 as4 | des4 bes4:m es4:7 | as2
+  - type: voice
+    number: 1
+    content: |
+      es4 | as as bes | c2 es4 | as, bes g | as2
+      bes4 | c bes as | g2 as4 | bes as8( g) f4 | es2
+      g4 | as bes c | as f des' | c bes as | es'2
+      es,4 | f g as | bes es, c' | f, bes g | as2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Ye serv -- ants of God, your Mas -- ter pro -- claim,
+      And pub -- lish a -- broad His won -- der -- ful name;
+      The name all -- vic -- to -- rious of Je -- sus ex -- tol;
+      His king -- dom is glo -- rious and rules o -- ver all.
+  - type: lyrics
+    number: 2
+    content: |
+      God rul -- eth on high, al -- might -- y to save;
+      And still He is nigh, His pres -- ence we have;
+      The great con -- gre -- ga -- tion His tri -- umph shall sing,
+      As -- crib -- ing sal -- va -- tion to Je -- sus, our King.
+  - type: lyrics
+    number: 3
+    content: |
+      Sal -- va -- tion to God, who sits on the throne!
+      Let all cry a -- loud and hon -- or the Son;
+      The prais -- es of Je -- sus the an -- gels pro -- claim,
+      Fall down on their fac -- es and wor -- ship the Lamb.
+  - type: lyrics
+    number: 4
+    content: |
+      Then let us a -- dore and give Him His right:
+      All glo -- ry and pow’r, all wis -- dom and might,
+      All hon -- or and bless -- ing with an -- gels a -- bove,
+      And thanks nev -- er ceas -- ing and in -- fi -- nite love.

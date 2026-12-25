@@ -1,0 +1,61 @@
+version: 0.1
+title: "A Charge to Keep I Have"
+default_language: en
+tags:
+  author: "Charles Wesley (1762)"
+  composer: "Lowell Mason (1833)"
+  melody: "Boylston"
+  copyright: "Public Domain"
+  source: "freehymns, Boylston (Public Domain)"
+score:
+  key: c major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      c4 | s2 f4 | c2
+      c4 | d4:7 c4 d4:7 | g2
+      c4 | s2. | f4 c4
+      g4 | c4 g4 g4:7 | c2
+  - type: voice
+    number: 1
+    content: |
+      g'4 | e8 f g4 a | g2
+      c4 | c8 b a4 a | g2
+      g4 | e8 f g4 g | a8 b c4
+      b | c8 a g4 g | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      A charge to keep I have,
+      A God to glo -- ri -- fy,
+      A nev -- er -- dy -- ing soul to save,
+      And fit it for the sky.
+  - type: lyrics
+    number: 2
+    content: |
+      To serve the pres -- ent age,
+      My call -- ing to ful -- fill;
+      O may it all my pow’rs en -- gage
+      To do my Mas -- ter’s will!
+  - type: lyrics
+    number: 3
+    content: |
+      Arm me with jeal -- ous care,
+      As in Thy sight to live;
+      And O Thy serv -- ant, Lord, pre -- pare
+      A strict ac -- count to give!
+  - type: lyrics
+    number: 4
+    content: |
+      Help me to watch and pray,
+      And on Thy -- self re -- ly,
+      As -- sured, if I my trust be -- tray,
+      I shall for -- ev -- er die.

@@ -1,0 +1,95 @@
+version: 0.1
+title: "Soldiers of Christ, Arise"
+default_language: en
+tags:
+  author: "Charles Wesley (1749)"
+  composer: "George Job Elvey (1868)"
+  melody: "Diademata"
+  copyright: "Public Domain"
+  source: "freehymns, Diademata (Public Domain)"
+score:
+  key: e major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e2 cis2:m | a2.
+      a4 | e4 a4 fis4:m e4 | b2.
+      b4 | e4 b4 cis4:m e4 | fis4 fis4:7 b4
+      cis4:m | b4 e4 fis4:m fis4 | b2.
+      b4:7 | e2 fis4:m e4 | a2.
+      cis4:7 | fis2 e4 fis4:m | b2.
+      b4:7 | e2 a4 e4 | fis4:m b4 e4
+      e4 | a4 e4 b2 | e1
+  - type: voice
+    number: 1
+    content: |
+      e4 e8 e gis4 gis | cis2.
+      cis4 | b e, a gis | fis2.
+      fis4 | gis b cis b | ais gis8( fis) b4
+      e | dis e cis cis | b2.
+      b4 | b gis fis e | cis'2.
+      cis4 | cis ais gis fis | dis'2.
+      dis4 | e4. dis8 cis4 b | a fis gis
+      b | a gis fis fis | e1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Sol -- diers of Christ, a -- rise,
+      And put your ar -- mor on,
+      Strong in the strength which God sup -- plies
+      Through His e -- ter -- nal Son.
+      Strong in the Lord of hosts,
+      And in His might -- y pow’r,
+      Who in the strength of Je -- sus trusts
+      Is more than con -- quer -- or.
+  - type: lyrics
+    number: 2
+    content: |
+      Stand then in His great might,
+      With all His strength en -- dued,
+      And take, to arm you for the fight,
+      The pan -- o -- ply of God;
+      That, hav -- ing all things done,
+      And all your con -- flicts past,
+      Ye may o’er -- come through Christ a -- lone
+      And stand com -- plete at last.
+  - type: lyrics
+    number: 3
+    content: |
+      Stand then a -- gainst your foes,
+      In close and firm ar -- ray;
+      Le -- gions of wil -- y fiends op -- pose
+      Through -- out the e -- vil day;
+      But meet the sons of night,
+      And mock their vain de -- sign,
+      Armed in the arms of heav’n -- ly light,
+      Of right -- eous -- ness di -- vine.
+  - type: lyrics
+    number: 4
+    content: |
+      Pray with -- out ceas -- ing, pray,
+      Your cap -- tain gives the word;
+      His sum -- mons cheer -- ful -- ly o -- bey
+      And call up -- on the Lord;
+      To God your ev -- ’ry want
+      In in -- stant prayer dis -- play,
+      Pray al -- ways; pray and nev -- er faint,
+      Pray, with -- out ceas -- ing, pray!
+  - type: lyrics
+    number: 5
+    content: |
+      From strength to strength go on,
+      Wres -- tle, and fight, and pray,
+      Tread all the pow’rs of dark -- ness down,
+      And win the well -- fought day;
+      Still let the Spir -- it cry
+      In all His sol -- diers, Come!
+      Till Christ the Lord de -- scends from high
+      And takes the conq’ -- rors home.

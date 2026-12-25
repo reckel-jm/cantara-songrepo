@@ -1,0 +1,83 @@
+version: 0.1
+title: "All the Way My Savior Leads Me"
+default_language: en
+tags:
+  author: "Fanny Crosby (1875)"
+  composer: "Robert Lowry (1875)"
+  copyright: "Public Domain"
+  source: "freehymns, All The Way (Public Domain)"
+score:
+  key: as major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 | s2. | s2
+      as4 | es2 as4 | s2
+      as4 | s2. | s4 es4
+      es4 | bes2.:7 | es2
+      es4:7 | as2. | s2
+      as4 | s2. | es2
+      as4 | s2 es4 | des2
+      des4 | as2 es4 | as2
+      as4 | s2 es4:7 | des2
+      des4 | as4 c4:m es4:7 | as2
+  - type: voice
+    number: 1
+    content: |
+      c'8. c16 | c4. c8 bes as | es4 as
+      as8 c | bes4. g8 as bes | c2
+      c8 c | des4. c8 bes as | c4 bes
+      bes8 bes | bes4. f8 g as | g2
+      f8 es | as4. bes8 as f | es4 as
+      as8 bes | c4. as8 des c | bes2
+      c8 des | es4. c8 bes as | bes4 as
+      g8 f | es as c4 bes | c2
+      c8 des | es4. c8 bes as | bes4 as
+      g8 f | es as c4 bes | as2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      All the way my Sav -- ior leads me;
+      What have I to ask be -- side?
+      Can I doubt His tend -- er mer -- cy,
+      Who through life has been my guide?
+      Heav’n -- ly peace, di -- vin -- est com -- fort,
+      Here by faith in Him to dwell!
+      For I know, what -- e’er be -- fall me,
+      Je -- sus do -- eth all things well;
+      For I know, what -- e’er be -- fall me,
+      Je -- sus do -- eth all things well.
+  - type: lyrics
+    number: 2
+    content: |
+      All the way my Sav -- ior leads me,
+      Cheers each wind -- ing path I tread;
+      Gives me grace for ev -- ’ry tri -- al,
+      Feeds me with the liv -- ing bread.
+      Though my wea -- ry steps may fal -- ter,
+      And my soul a -- thirst may be,
+      Gush -- ing from the rock be -- fore me,
+      Lo! A spring of joy I see;
+      Gush -- ing from the rock be -- fore me,
+      Lo! A spring of joy I see.
+  - type: lyrics
+    number: 3
+    content: |
+      All the way my Sav -- ior leads me
+      O the full -- ness of His love!
+      Per -- fect rest to me is prom -- ised
+      In my Fa -- ther’s house a -- bove.
+      When my spir -- it, clothed im -- mor -- tal,
+      Wings its flight to realms of day
+      This my song through end -- less ag -- es:
+      Je -- sus led me all the way;
+      This my song through end -- less ag -- es:
+      Je -- sus led me all the way.

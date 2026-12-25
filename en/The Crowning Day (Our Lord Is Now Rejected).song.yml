@@ -1,0 +1,111 @@
+version: 0.1
+title: "The Crowning Day (Our Lord Is Now Rejected)"
+default_language: en
+tags:
+  author: "Daniel Webster Whittle (1881)"
+  composer: "James McGranahan (1840–1907)"
+  copyright: "Public Domain"
+  source: "freehymns, The Crowning Day (Public Domain)"
+score:
+  key: as major
+  time: 4/4
+  partial: 8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as8 | s2. s8
+      s8 | des2 as4.
+      s8 | as2. s8
+      s8 | as2 es4.
+      s8 | es2 f4.:m
+      s8 | des2 as4
+      as4 | s4 des4 as4 es4:7 | as2.
+  - type: voice
+    number: 1
+    content: |
+      es8 | es as as bes c4 bes8
+      as | f as as8. f16 es4.
+      es16( es) | es8 as as bes c4 c8
+      des | es c c as bes4.
+      bes8 | bes des c bes as4 as8
+      g | f as g f es4
+      as8 bes | c es des f es16 c8. bes as16 | as2.
+  - type: lyrics
+    number: 1
+    content: |
+      Our Lord is now re -- ject -- ed,
+      And by the world dis -- owned,
+      By man -- y still neg -- lect -- ed,
+      And by the few en -- throned,
+      But soon He’ll come in glo -- ry,
+      The hour is draw -- ing nigh,
+      For the crown -- ing day is com -- ing by and by.
+  - type: lyrics
+    number: 2
+    content: |
+      The heav’ns shall glow with splen -- dor,
+      But bright -- er far than they
+      The saints shall shine in glo -- ry,
+      As Christ shall them ar -- ray,
+      The beau -- ty of the Sav -- ior,
+      Shall daz -- zle ev -- ’ry eye,
+      In the crown -- ing day that’s com -- ing by and by.
+  - type: lyrics
+    number: 3
+    content: |
+      Our pain shall then be o -- ver,
+      We’ll sin and sigh no more,
+      Be -- hind us all of sor -- row,
+      And naught but joy be -- fore,
+      A joy in our Re -- deem -- er,
+      As we to Him are nigh,
+      In the crown -- ing day that’s com -- ing by and by.
+  - type: lyrics
+    number: 4
+    content: |
+      Let all that look for has -- ten
+      The com -- ing joy -- ful day,
+      By ear -- nest con -- se -- cra -- tion,
+      To walk the nar -- row way,
+      By gath -- ’ring in the lost ones,
+      For whom our Lord did die,
+      For the crown -- ing day that’s com -- ing by and by.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4 | des2. s8.
+      s16 | as2.
+      as4 | f2.:m c8
+      s8 | es2.
+      es4 | as2. s8
+      s8 | des2 as4
+      as4 | s4 des4 as4 es4:7 | as2.
+  - type: voice
+    number: 1
+    content: |
+      as'8 as | as des des des des16 f4.
+      f16 | f es8. es c16 es4
+      c8 bes | as8. as16 as8 as as4 g8
+      as | bes8. a16 bes8 c bes4
+      es8 des | c8. des16 es8 c as4 as8
+      g | f16 as8. as f16 es4
+      as8 bes | c es des f es16 c8. bes as16 | as2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Oh, the crown -- ing day is com -- ing,
+      Is com -- ing by and by,
+      When our Lord shall come in pow -- er,
+      And glo -- ry from on high.
+      Oh, the glor -- ious sight will glad -- den,
+      Each wait -- ing, watch -- ful eye,
+      In the crown -- ing day that’s com -- ing by and by.

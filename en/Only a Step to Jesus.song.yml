@@ -1,0 +1,89 @@
+version: 0.1
+title: "Only a Step to Jesus"
+default_language: en
+tags:
+  author: "Fanny Crosby (1873)"
+  composer: "William Howard Doane (1832–1915)"
+  copyright: "Public Domain"
+  source: "freehymns, Only A Step (Public Domain)"
+score:
+  key: as major
+  time: 6/8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as4. des4. | s2 s8
+      s8 | as2. | es2. |
+      as4. des4. | s2 s8
+      s8 | as2. | s2.
+  - type: voice
+    number: 1
+    content: |
+      c'8 c c des4 c8 | bes4. as4
+      f8 | es4 as8 as4 c8 | bes2. |
+      c8 c c des4 c8 | bes4. as4
+      f8 | es4 as8 c4 bes8 | as2.
+  - type: lyrics
+    number: 1
+    content: |
+      On -- ly a step to Je -- sus!
+      Then why not take it now?
+      Come, and thy sin con -- fess -- ing,
+      To Him, thy Sav -- ior, bow.
+  - type: lyrics
+    number: 2
+    content: |
+      On -- ly a step to Je -- sus!
+      Be -- lieve, and thou shalt live;
+      Lov -- ing -- ly now He’s wait -- ing,
+      And read -- y to for -- give.
+  - type: lyrics
+    number: 3
+    content: |
+      On -- ly a step to Je -- sus!
+      A step from sin to grace;
+      What has thy heart de -- cid -- ed
+      The mo -- ments fly a -- pace?
+  - type: lyrics
+    number: 4
+    content: |
+      On -- ly a step to Je -- sus!
+      O why not come and say,
+      Glad -- ly to Thee my Sav -- ior,
+      I give my -- self a -- way.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      des2. | as2. |
+      as2. | es2. |
+      es2. | s2. |
+      as2. | s2. |
+      as4. des4. | s2 s8
+      s8 | as2. | s2.
+  - type: voice
+    number: 1
+    content: |
+      f8 f f as4. | es8 es es c'4. |
+      c4 des8 es4 c8 | bes2. |
+      bes8 bes bes bes4 c8 | des4. bes |
+      c8 c c c4 des8 | es4. c |
+      c8 c c des4 c8 | bes4. as4
+      f8 | es4 as8 c4 bes8 | as2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      On -- ly a step, on -- ly a step,
+      Come, He waits for thee;
+      Come, and thy sin con -- fess -- ing,
+      Thou shalt re -- ceive a bless -- ing;
+      Do not re -- ject the mer -- cy
+      He free -- ly of -- fers thee.

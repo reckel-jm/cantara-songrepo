@@ -1,0 +1,84 @@
+version: 0.1
+title: "Saved by Grace"
+default_language: en
+tags:
+  author: "Fanny Crosby (1891)"
+  composer: "George Coles Stebbins (1894)"
+  melody: "Silver Cord"
+  copyright: "Public Domain"
+  source: "freehymns, Silver Cord (Public Domain)"
+score:
+  key: f major
+  time: 3/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 bes8 | f2 c4:7 | f4.
+      s8 f4 | bes2 g4:7 | c4.:7
+      s8 f4 | s2 c4:7 | f4.
+      s8 c4:7 | bes4 f2 | s4.
+  - type: voice
+    number: 1
+    content: |
+      a'8 a bes | a4. g8 c, g' | f4.
+      f8 e f | bes4. a8 g8. d16 | g4.
+      a8 a bes | a4. g8 c, g' | f4.
+      a8 g a | c bes a4. g8 | f4.
+  - type: lyrics
+    number: 1
+    content: |
+      Some day the sil -- ver cord will break,
+      And I no more as now shall sing;
+      But oh, the joy when I shall wake
+      With -- in the pal -- ace of the King!
+  - type: lyrics
+    number: 2
+    content: |
+      Some day my earth -- ly house will fall.
+      I can -- not tell how soon ’twill be;
+      But this I know, my All in All
+      Has now a place in Heav’n for me.
+  - type: lyrics
+    number: 3
+    content: |
+      Some day, when fades the gold -- en sun
+      Be -- neath the ros -- y tint -- ed west,
+      My bless -- èd Lord will say, Well done!
+      And I shall en -- ter in -- to rest.
+  - type: lyrics
+    number: 4
+    content: |
+      Some day: till then I’ll watch and wait,
+      My lamp all trimmed and burn -- ing bright,
+      That when my Sav -- ior opes the gate,
+      My soul to Him may take its flight.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      s8 f4 | s2. | c4.:7
+      s8 c4:7 | s2. | f4.
+      s8 f4 | s2. | c4.:7
+      s8 f4:7 | bes4 f2 | s2.
+  - type: voice
+    number: 1
+    content: |
+      a'8 a c | c4. d8 a c | c4.
+      c8 c bes | bes c e4. d8 | c4.
+      a8 a c | c4. d8 a c | c4.
+      c8 c f, | f bes a4. g8 | f2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      And I shall see Him face to face,
+      And tell the sto -- ry, saved by grace;
+      And I shall see Him face to face,
+      And tell the sto -- ry, saved by grace.

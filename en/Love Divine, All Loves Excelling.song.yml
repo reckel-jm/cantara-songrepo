@@ -1,0 +1,84 @@
+version: 0.1
+title: "Love Divine, All Loves Excelling"
+default_language: en
+tags:
+  author: "Charles Wesley (1747)"
+  composer: "John Zundel (1870)"
+  melody: "Beecher"
+  copyright: "Public Domain"
+  source: "freehymns, Beecher (Public Domain)"
+score:
+  key: bes major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes2 es4 bes4 | s4 f2:7 bes4 |
+      f4:7 es2. | bes4 f4:7 bes2 |
+      bes2 es4 bes4 | s4 f2:7 g4:m |
+      es2 bes2 | f2:7 bes2 |
+      g2.:m d4:7 | g2:m d4 d4:m |
+      bes2 es4 bes4 | f4 c4:7 f2:7 |
+      bes2 es4 bes4 | s4 f2:7 g4:m |
+      es2 bes2 | f2:7 bes2
+  - type: voice
+    number: 1
+    content: |
+      f4 f g f | d' c8( d) c4 bes |
+      a g bes g | f es8( f) d2 |
+      f4 f g f | d' c8( d) c4 bes |
+      g es' d bes | a g8( a) bes2 |
+      bes4 bes bes a | g a8( g) fis4 d |
+      d' d es d | c c8( d) c2 |
+      f,4 f g f | d' c8( d) c4 bes |
+      g es' d bes | a g8( a) bes2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Love di -- vine, all loves ex -- cel -- ling,
+      Joy of Heav’n to earth come down;
+      Fix in us thy hum -- ble dwell -- ing;
+      All thy faith -- ful mer -- cies crown!
+      Je -- sus, Thou art all com -- pas -- sion,
+      Pure un -- bound -- ed love Thou art;
+      Vis -- it us with Thy sal -- va -- tion;
+      En -- ter ev -- ’ry trem -- bling heart.
+  - type: lyrics
+    number: 2
+    content: |
+      Breathe, O breathe Thy lov -- ing Spir -- it,
+      In -- to ev -- ’ry trou -- bled breast!
+      Let us all in Thee in -- her -- it;
+      Let us find that sec -- ond rest.
+      Take a -- way our bent to sin -- ning;
+      Al -- pha and O -- me -- ga be;
+      End of faith, as its be -- gin -- ning,
+      Set our hearts at lib -- er -- ty.
+  - type: lyrics
+    number: 3
+    content: |
+      Come, Al -- might -- y to de -- liv -- er,
+      Let us all Thy life re -- ceive;
+      Sud -- den -- ly re -- turn and nev -- er,
+      Nev -- er more Thy tem -- ples leave.
+      Thee we would be al -- ways bless -- ing,
+      Serve Thee as Thy hosts a -- bove,
+      Pray and praise Thee with -- out ceas -- ing,
+      Glo -- ry in Thy per -- fect love.
+  - type: lyrics
+    number: 4
+    content: |
+      Fin -- ish, then, Thy new cre -- a -- tion;
+      Pure and spot -- less let us be.
+      Let us see Thy great sal -- va -- tion
+      Per -- fect -- ly re -- stored in Thee;
+      Changed from glo -- ry in -- to glo -- ry,
+      Till in Heav’n we take our place,
+      Till we cast our crowns be -- fore Thee,
+      Lost in won -- der, love, and praise.

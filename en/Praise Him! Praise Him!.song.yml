@@ -1,0 +1,80 @@
+version: 0.1
+title: "Praise Him! Praise Him!"
+default_language: en
+tags:
+  author: "Fanny Crosby (1869)"
+  composer: "Chester G. Allen (1869)"
+  copyright: "Public Domain"
+  source: "freehymns, Praise Him, Praise Him (Public Domain)"
+score:
+  key: as major
+  time: 6/8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as2. | s2. | des2. | as2. |
+      as2. | f2.:m | bes2.:7 | es2. |
+      as2. | s2. | des2. | as2. |
+      as4. as4.:7 | des2. | as2. | s2. |
+      es4. as4. | es2. | s4. as4. | s4. es4. |
+      as2. | f2.:m | bes2.:7 | es2.
+  - type: voice
+    number: 1
+    content: |
+      c'4. es | as, c | bes8 c bes as g f | es4. as |
+      c es | as, c | c8 bes as bes4 c8 | bes4.~ bes4 r8 |
+      c4. es | as, c | bes8 c bes as g f | es4. as |
+      c es | des bes | as8 g as c4 bes8 | as4.~ as4 r8 |
+      bes4. c | bes4( g8) es4. | des'8 c bes c4 des8 | c4. bes |
+      c es | as, c | c8 bes as bes4 c8 | bes4.~ bes4 r8
+  - type: lyrics
+    number: 1
+    content: |
+      Praise Him! Praise Him! Je -- sus, our bless -- ed Re -- deem -- er!
+      Sing, O Earth, His won -- der -- ful love pro -- claim!
+      Hail Him! Hail Him! High -- est arch -- an -- gels in glo -- ry;
+      Strength and hon -- or give to His ho -- ly Name!
+      Like a shep -- herd, Je -- sus will guard His chil -- dren,
+      In His arms He car -- ries them all day long.
+  - type: lyrics
+    number: 2
+    content: |
+      Praise Him! Praise Him! Je -- sus, our bless -- ed Re -- deem -- er!
+      For our sins He suf -- fered, and bled, and died.
+      He our Rock, our hope of e -- ter -- nal sal -- va -- tion,
+      Hail Him! Hail Him! Je -- sus the Cru -- ci -- fied.
+      Sound His prais -- es! Je -- sus who bore our sor -- rows,
+      Love un -- bound -- ed, won -- der -- ful, deep and strong.
+  - type: lyrics
+    number: 3
+    content: |
+      Praise Him! Praise Him! Je -- sus, our bless -- ed Re -- deem -- er!
+      Heav’n -- ly por -- tals loud with ho -- san -- nas ring!
+      Je -- sus, Sav -- ior, reign -- eth for -- ev -- er and ev -- er;
+      Crown Him! Crown Him! Proph -- et, and Priest, and King!
+      Christ is com -- ing! o -- ver the world vic -- tor -- ious,
+      Pow’r and glo -- ry un -- to the Lord be -- long.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      as2. | s2. | des2. | as2. |
+      as4. as4.:7 | des2. | as2. | s2.
+  - type: voice
+    number: 1
+    content: |
+      c'4. es | as, c | bes8 c bes as g f | es4. as |
+      c es | des bes | as8 g as c4 bes8 | as2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Praise Him! Praise Him! Tell of His ex -- cel -- lent great -- ness;
+      Praise Him! Praise Him! Ev -- er in joy -- ful song!

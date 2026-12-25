@@ -1,0 +1,83 @@
+version: 0.1
+title: "Jesus Is Coming!"
+default_language: en
+tags:
+  author: "Daniel Webster Whittle (1881)"
+  composer: "James McGranahan (1840–1907)"
+  copyright: "Public Domain"
+  source: "freehymns, Jesus Is Coming (Public Domain)"
+score:
+  key: bes major
+  time: 6/8
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      bes2. | f4.:7 bes4. |
+      bes2. | s4. f4. |
+      bes2 es4 | bes2. |
+      f2.:7 | bes2.
+  - type: voice
+    number: 1
+    content: |
+      f8 d es f16 bes8. bes8 | a8. bes16 c8 bes4. |
+      f8 d es f bes c | d8. es16 d8 c4. |
+      d8. c16 bes8 bes a g | f d f bes4. |
+      a8. a16 a8 a bes c | bes2.
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus is com -- ing! _ Sing the glad word!
+      Com -- ing for those He re -- deemed by His blood,
+      Com -- ing to reign as the glo -- ri -- fied Lord!
+      Je -- sus is com -- ing a -- gain!
+  - type: lyrics
+    number: 2
+    content: |
+      Je -- sus is com -- ing! The dead shall a -- rise,
+      Loved ones shall meet in a joy -- ful sur -- prise,
+      Caught up to -- geth -- er to Him in the skies
+      Je -- sus is com -- ing a -- gain!
+  - type: lyrics
+    number: 3
+    content: |
+      Je -- sus is com -- ing! His saints to re -- lease;
+      Com -- ing to give to the war -- ring earth peace:
+      Sin -- ning and sigh -- ing, and sor -- row shall cease.
+      Je -- sus is com -- ing a -- gain.
+  - type: lyrics
+    number: 4
+    content: |
+      Je -- sus is com -- ing! The prom -- ise is true;
+      Who are the cho -- sen, the faith -- ful, the few,
+      Wait -- ing and watch -- ing, pre -- pared for re -- view?
+      Je -- sus is com -- ing a -- gain!
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      es2. | bes2. |
+      bes2. | f2. |
+      bes2. | s4. es4. |
+      f2.:7 | bes2.
+  - type: voice
+    number: 1
+    content: |
+      es'8. es16 es8 es es es | d d d d4. |
+      d8. c16 d8 f es d | c2. |
+      f,8. d16 es8 f bes c | d8. c16 d8 es4. |
+      es8. d16 c8 c bes a | bes2. \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Je -- sus is com -- ing, is com -- ing a -- gain!
+      Je -- sus is com -- ing a -- gain!
+      Shout the glad ti -- dings o’er moun -- tain and plain!
+      Je -- sus is com -- ing a -- gain!

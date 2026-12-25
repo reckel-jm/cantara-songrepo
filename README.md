@@ -28,6 +28,8 @@ The `source` tag of a song names the edition its melody was taken from:
 
 Changes: only the melody was taken over, the lyrics were laid under it, and the guitar chords were derived from the four-part settings. The melodies themselves are in the public domain. The attribution above has to be kept when these files are passed on.
 
+The lyrics of the English gospel songs and hymns (Fanny Crosby, Charles Wesley, James McGranahan and others) come from freehymns as well, apart from "A Charge to Keep I Have" and "Ye Servants of God"; obvious slips were corrected.
+
 Most melodies and chords of the Christmas songs without a `source` tag are based on the scores of [Musikpiraten/public-domain-season-songs](https://github.com/Musikpiraten/public-domain-season-songs), which are released into the public domain (Unlicense). Some have been transposed or corrected.
 
 Other melodies follow the chorales of J. S. Bach (as noted in the `composer` tag) or, for "Wie soll ich dich empfangen", the [German Wikipedia](https://de.wikipedia.org/wiki/Wie_soll_ich_dich_empfangen).

@@ -1,0 +1,83 @@
+version: 0.1
+title: "Verily, Verily (Oh, What a Savior That He Died for Me)"
+default_language: en
+tags:
+  author: "James McGranahan (1878)"
+  composer: "James McGranahan (1878)"
+  copyright: "Public Domain"
+  source: "freehymns, Verily, Verily (Public Domain)"
+score:
+  key: f major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f2. c4:7 | f4 c4 f2 |
+      c1 | s4 f4 c2:7 |
+      f4 f4:7 bes4 g4:m | c4:7 d4 g2:m |
+      bes4 f2 c4:7 | f1
+  - type: voice
+    number: 1
+    content: |
+      f4 f8. g16 f8 e d c | f4 g a2 |
+      g4 g8 a g f e f | g4 a bes2 |
+      a4 c8. c16 bes8 a g f | e4 d bes'2 |
+      d4 c8 bes a4 g | f1
+  - type: lyrics
+    number: 1
+    content: |
+      Oh, what a Sav -- ior that He died for me!
+      From con -- dem -- na -- tion He hath made me free;
+      “He that be -- liev -- eth on the Son,” said He,
+      “Hath ev -- er -- last -- ing life.”
+  - type: lyrics
+    number: 2
+    content: |
+      All my in -- iq -- ui -- ties on Him were laid,
+      All my in -- debt -- ed -- ness by Him was paid;
+      All who be -- lieve on Him, the Lord hath said,
+      “Hath ev -- er -- last -- ing life.”
+  - type: lyrics
+    number: 3
+    content: |
+      Though poor and need -- y, I can trust my Lord;
+      Though weak and sin -- ful I be -- lieve His Word;
+      O glad _ mes -- sage! Ev -- ’ry child of God
+      “Hath ev -- er -- last -- ing life.”
+  - type: lyrics
+    number: 4
+    content: |
+      Though all un -- wor -- thy, yet I will not doubt;
+      For him that com -- eth He will not cast out:
+      “He that be -- liev -- eth, oh, the good news shout!
+      Hath ev -- er -- last -- ing life.”
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f1 | bes4 c2.:7 |
+      c4 c2.:7 | s4 f2. |
+      f4 f4:7 bes4 g4:m | c4:7 d4 g2:m |
+      bes4 f2 c4:7 | f1
+  - type: voice
+    number: 1
+    content: |
+      a'8. bes16 c4 a8. bes16 c4 | d8 c bes a bes2 |
+      g8. a16 bes4 g8. a16 bes4 | c8 bes a g a2 |
+      a4 c8. c16 bes8 a g f | e4 d bes'2 |
+      d4 c8 bes a4 g | f1 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      “Ver -- i -- ly, ver -- i -- ly, I say un -- to you;
+      Ver -- i -- ly, ver -- i -- ly, mes -- sage ev -- er new!
+      He that be -- liev -- eth on the Son,” ’tis true!
+      “Hath ev -- er -- last -- ing life!”

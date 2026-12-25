@@ -1,0 +1,85 @@
+version: 0.1
+title: "Take the World, but Give Me Jesus"
+default_language: en
+tags:
+  author: "Fanny Crosby (1879)"
+  composer: "John Robson Sweney (1879)"
+  melody: "Abruzzo"
+  copyright: "Public Domain"
+  source: "freehymns, Abruzzo (Public Domain)"
+score:
+  key: f major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | s2 c4:7 | c4 c4:7
+      c4:7 | s2. | f2
+      f4 | s2 c4:7 | c4 c4:7
+      c4:7 | s2 f4 | s2
+  - type: voice
+    number: 1
+    content: |
+      f8. g16 | a4. a8 g8. a16 | c4 bes
+      bes8. a16 | g4. f8 g8. a16 | f2
+      f8. g16 | a4. a8 g8. a16 | c4 bes
+      bes8. a16 | g4. f8 a8. g16 | f2
+  - type: lyrics
+    number: 1
+    content: |
+      Take the world, but give me Je -- sus,
+      All its joys are but a name;
+      But His love a -- bid -- eth ev -- er,
+      Through e -- ter -- nal years the same.
+  - type: lyrics
+    number: 2
+    content: |
+      Take the world, but give me Je -- sus,
+      Sweet -- est com -- fort of my soul;
+      With my Sav -- ior watch -- ing o’er me,
+      I can sing though bil -- lows roll.
+  - type: lyrics
+    number: 3
+    content: |
+      Take the world, but give me Je -- sus,
+      Let me view His con -- stant smile;
+      Then through -- out my pil -- grim jour -- ney
+      Light will cheer me all the while.
+  - type: lyrics
+    number: 4
+    content: |
+      Take the world, but give me Je -- sus.
+      In His cross my trust shall be,
+      Till, with clear -- er, bright -- er vi -- sion,
+      Face to face my Lord I see.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      f4 | bes2. | f2
+      f4 | c2 d4:m | c2:7
+      f4 | s2 c4:7 | c4 c4:7
+      c4:7 | s2 f4 | s2
+  - type: voice
+    number: 1
+    content: |
+      c'8. c16 | d4. d8 bes8. d16 | c4 a
+      a8. a16 | g4. g8 a8. b16 | c2
+      f,8. g16 | a4. a8 g8. a16 | c4 bes
+      bes8. a16 | g4. f8 a8. g16 | f2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Oh, the height and depth of mer -- cy!
+      Oh, the length and breadth of love!
+      Oh, the full -- ness of re -- demp -- tion,
+      Pledge of end -- less life a -- bove!

@@ -1,0 +1,83 @@
+version: 0.1
+title: "Go Ye into All the World"
+default_language: en
+tags:
+  author: "James McGranahan (1886)"
+  composer: "James McGranahan (1886)"
+  copyright: "Public Domain"
+  source: "freehymns, Go Ye Into All The World (Public Domain)"
+score:
+  key: a major
+  time: 4/4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a4 d4 a2 | fis4:7 gis4:m a4 e4 |
+      e1 | a4 b4:7 e2 |
+      a4 d4 a2 | fis4:7 gis4:m a4 e4 |
+      e2 fis4:m d4 | a4 e4:7 a2
+  - type: voice
+    number: 1
+    content: |
+      cis'4 a8. fis16 e4. cis8 | e fis gis a cis4 b |
+      b b8. ais16 b4. b8 | cis a a8. fis16 e2 |
+      cis'4 a8. fis16 e4. cis8 | e fis gis a cis4 b |
+      d cis8. b16 cis8 a a fis | e4 gis a2
+  - type: lyrics
+    number: 1
+    content: |
+      Far, far a -- way, in heath -- en dark -- ness dwell -- ing,
+      Mil -- lions of souls for -- ev -- er may be lost;
+      Who, who will go, sal -- va -- tion’s sto -- ry tell -- ing,
+      Look -- ing to Je -- sus, heed -- ing not the cost?
+  - type: lyrics
+    number: 2
+    content: |
+      See o’er the world wide o -- pen doors in -- vit -- ing,
+      Sol -- diers of Christ, a -- rise and en -- ter in!
+      Chris -- tians, a -- wake! your forc -- es all u -- nit -- ing,
+      Send forth the Gos -- pel, break the chains of sin.
+  - type: lyrics
+    number: 3
+    content: |
+      Why will you die? the voice of God is call -- ing.
+      Why will you die? re -- ech -- o in His name;
+      Je -- sus has died to save from death ap -- pall -- ing,
+      Life and sal -- va -- tion, there -- fore go pro -- claim.
+  - type: lyrics
+    number: 4
+    content: |
+      God speed the day, when those of ev -- ’ry na -- tion
+      Glo -- ry to God tri -- um -- phant -- ly shall sing.
+      Ran -- somed, re -- deemed, re -- joi -- cing in sal -- va -- tion,
+      Shout Hal -- le -- lu -- jah, for the Lord is king.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      a2. cis4:m | d1 |
+      b2. b4:7 | e1 |
+      e4 gis4:7 a2 | s4 e4 d4 a8:7
+      s8 | a4:7 d4 a4 e4 | e2:7 a2
+  - type: voice
+    number: 1
+    content: |
+      e2 a4 gis | gis8. fis16 fis8. fis16 fis2 |
+      fis b4 a | a8. gis16 gis8. gis16 gis2 |
+      e8 e fis gis a8. a16 a8 cis | cis4 b d cis8
+      e | e4 d8 b a4 gis | b2 a \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      All pow’r is giv -- en un -- to Me,
+      All pow’r is giv -- en un -- to Me,
+      Go ye in -- to all the world and preach the Gos -- pel,
+      And lo, I am with you al -- ways.

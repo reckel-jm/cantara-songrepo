@@ -1,0 +1,73 @@
+version: 0.1
+title: "Close to Thee"
+default_language: en
+tags:
+  author: "Fanny Crosby (1874)"
+  composer: "Silas Jones Vail (1874)"
+  copyright: "Public Domain"
+  source: "freehymns, Close To Thee (Public Domain)"
+score:
+  key: g major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      g4 | s2 d4 | g2
+      g4 | s2. | d2
+      g4 | s2. | c2
+      c4 | g2 b4:m | g2
+      d4 | d2.:7 | g2
+      g4 | s2. | d2
+      g4 | s2. | c2
+      c4 | g2 b4:m | g2
+  - type: voice
+    number: 1
+    content: |
+      d8 g | b4. g8 fis8. a16 | g4 d
+      g8 b | d4. b8 g8. b16 | a2
+      d,8 g | b4. b8 b8. d16 | d4 c
+      b8 a | g4. b8 b8. a16 | g2
+      fis8. g16 | a2 c8. fis,16 | g2
+      b8. c16 | d2 d8. b16 | a2
+      d,8 g | b4. b8 b8. d16 | d4 c
+      b8 a | g4. b8 b8. a16 | g2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Thou my ev -- er -- last -- ing por -- tion,
+      More than friend or life to me,
+      All a -- long my pil -- grim jour -- ney,
+      Sav -- ior, let me walk with Thee.
+      Close to Thee, close to Thee,
+      Close to Thee, close to Thee,
+      All a -- long my pil -- grim jour -- ney,
+      Sav -- ior, let me walk with Thee.
+  - type: lyrics
+    number: 2
+    content: |
+      Not for ease or world -- ly pleas -- ure,
+      Nor for fame my prayer shall be;
+      Glad -- ly will I toil and suf -- fer,
+      On -- ly let me walk with Thee.
+      Close to Thee, close to Thee,
+      Close to Thee, close to Thee,
+      Glad -- ly will I toil and suf -- fer,
+      On -- ly let me walk with Thee.
+  - type: lyrics
+    number: 3
+    content: |
+      Lead me through the vale of shad -- ows,
+      Bear me o’er life’s fit -- ful sea;
+      Then the gate of life e -- ter -- nal
+      May I en -- ter, Lord, with Thee.
+      Close to Thee, close to Thee,
+      Close to Thee, close to Thee,
+      Then the gate of life e -- ter -- nal
+      May I en -- ter, Lord, with Thee.

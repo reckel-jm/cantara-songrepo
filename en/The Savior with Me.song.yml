@@ -1,0 +1,84 @@
+version: 0.1
+title: "The Savior with Me"
+default_language: en
+tags:
+  author: "Fanny Crosby (1884)"
+  composer: "John Robson Sweney (1837–1899)"
+  copyright: "Public Domain"
+  source: "freehymns, The Savior With Me (Public Domain)"
+score:
+  key: e major
+  time: 3/4
+  partial: 4
+orders:
+  - stanza-refrain-stanza
+parts:
+- type: stanza
+  name: Stanza
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      e4 | s2. | s2
+      a4 | b2 gis4:m | e2
+      e4 | s2. | s2
+      e4 | dis2:m b4 | s2
+  - type: voice
+    number: 1
+    content: |
+      \time 3/4 gis'8. a16 | b4. gis8 e'8. cis16 | b4 gis
+      cis8. b16 | fis4. gis8 b8. a16 | gis2
+      gis8. a16 | b4. gis8 e'8. cis16 | b4 gis
+      e'8. e16 | dis4. cis8 b8. ais16 | b2
+  - type: lyrics
+    number: 1
+    content: |
+      I must have the Sav -- ior with me,
+      For I dare not go a -- lone,
+      I must feel His pres -- ence near me,
+      And His arm a -- round me thrown.
+  - type: lyrics
+    number: 2
+    content: |
+      I must have the Sav -- ior with me,
+      For my faith, at best, is weak;
+      He can whis -- per words of com -- fort,
+      That no oth -- er voice can speak.
+  - type: lyrics
+    number: 3
+    content: |
+      I must have the Sav -- ior with me,
+      In the on -- ward march of life,
+      Through the tem -- pest and the sun -- shine,
+      Through the bat -- tle and the strife.
+  - type: lyrics
+    number: 4
+    content: |
+      I must have the Sav -- ior with me,
+      And His eye the way must guide,
+      Till I reach the vale of Jor -- dan,
+      Till I cross the roll -- ing tide.
+- type: refrain
+  name: Refrain
+  contents:
+  - type: chords
+    number: 1
+    content: |
+      b4 | s2. e4 | s2.
+      e4 | a1 | e2.
+      b4 | e2. b4:7 | a2.
+      a4 | e2 gis2:m | e2
+  - type: voice
+    number: 1
+    content: |
+      \time 4/4 b'8. b16 | b2~ b8. a16 gis8. fis16 | gis2.
+      e'8. dis16 | cis2~ cis8. e16 dis8. cis16 | b2.
+      b8. b16 | e2~ e8. gis,16 a8. b16 | dis4 cis2
+      a8. fis16 | e4 gis gis4. fis8 | e2 \bar "|."
+  - type: lyrics
+    number: 1
+    content: |
+      Then my soul shall fear no ill,
+      Let Him lead me where He will,
+      I will go with -- out a mur -- mur,
+      And His foot -- steps fol -- low still.
